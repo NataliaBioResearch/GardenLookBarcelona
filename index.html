@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Garden Look Barcelona | Plantes de Viver, Lots i Hort Urbà</title>
+  <style>
+    :root {
+      --verd-fosc: #1e3f2b;
+      --verd-mig: #2e6041;
+      --verd-clar: #e8f1eb;
+      --crema: #faf8f3;
+      --terra: #c67d53;
+      --text: #1f2922;
+      --blanc: #ffffff;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', system-ui, sans-serif; }
+    body { background-color: var(--crema); color: var(--text); line-height: 1.6; }
+    
+    /* Capçalera */
+    header {
+      background: linear-gradient(135deg, var(--verd-fosc), var(--verd-mig));
+      color: var(--blanc);
+      padding: 1.5rem 1rem;
+      text-align: center;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.15);
+    }
+    header h1 { font-size: 1.6rem; letter-spacing: 0.5px; }
+    header p { font-size: 0.9rem; opacity: 0.9; margin-top: 0.2rem; }
+    
+    /* Navegació per pestanyes */
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.5rem;
+      background: var(--blanc);
+      padding: 0.75rem;
+      border-bottom: 1px solid #ddd;
+    }
+    nav button {
+      background: var(--verd-clar);
+      color: var(--verd-fosc);
+      border: none;
+      padding: 0.55rem 1rem;
+      border-radius: 20px;
+      font-weight: 600;
+      cursor: pointer;
+      font-size: 0.9rem;
+      transition: 0.2s;
+    }
+    nav button.actiu, nav button:hover {
+      background: var(--verd-fosc);
+      color: var(--blanc);
+    }
+
+    main { max-width: 1150px; margin: 1.5rem auto; padding: 0 1rem 5rem; }
+    .seccio { display: none; }
+    .seccio.activa { display: block; }
+
+    /* Avís estat setmanal */
+    .banner-estat {
+      background: var(--verd-clar);
+      border-left: 5px solid var(--verd-mig);
+      padding: 1rem;
+      border-radius: 8px;
+      margin-bottom: 1.5rem;
+      font-size: 0.95rem;
+    }
+    .banner-tancat {
+      background: #fff3cd;
+      border-left: 5px solid #d97706;
+      padding: 2rem;
+      border-radius: 10px;
+      text-align: center;
+      margin: 2rem 0;
+    }
+
+    /* Filtres catàleg */
+    .barra-filtres {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin-bottom: 1.5rem;
+    }
+    .barra-filtres input, .barra-filtres select {
+      padding: 0.65rem 1rem;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-size: 0.95rem;
+      flex: 1;
+      min-width: 200px;
+    }
+
+    /* Graella de productes */
+    .graella {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 1.25rem;
+    }
+    .targeta {
+      background: var(--blanc);
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.06);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      border: 1px solid #eee;
+    }
+    .targeta img {
+      width: 100%;
+      height: 190px;
+      object-fit: cover;
+      background: #f0f4f1;
+    }
+    .targeta-cos { padding: 1rem; flex: 1; display: flex; flex-direction: column; justify-content: space-between; }
+    .etiqueta {
+      display: inline-block;
+      background: var(--verd-clar);
+      color: var(--verd-fosc);
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 0.2rem 0.55rem;
+      border-radius: 4px;
+      margin-bottom: 0.4rem;
+      text-transform: uppercase;
+    }
+    .targeta h3 { font-size: 1.05rem; color: var(--verd-fosc); margin-bottom: 0.25rem; }
+    .detall { font-size: 0.85rem; color: #555; margin-bottom: 0.75rem; }
+    .peu-targeta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-top: 0.75rem;
+      padding-top: 0.75rem;
+      border-top: 1px solid #f0f0f0;
+    }
+    .preu { font-size: 1.2rem; font-weight: 700; color: var(--verd-fosc); }
+    .btn-afegir {
+      background: var(--verd-mig);
+      color: var(--blanc);
+      border: none;
+      padding: 0.5rem 0.9rem;
+      border-radius: 8px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .btn-afegir:hover { background: var(--verd-fosc); }
+
+    /* Guia de consells */
+    .guia-bloc {
+      background: var(--blanc);
+      border-radius: 12px;
+      padding: 1.5rem;
+      margin-bottom: 1.25rem;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    }
+    .guia-bloc h2 { color: var(--verd-fosc); margin-bottom: 0.75rem; font-size: 1.25rem; }
+    .guia-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1rem;
+      margin-top: 1rem;
+    }
+    .consell-card {
+      background: var(--verd-clar);
+      padding: 1rem;
+      border-radius: 8px;
+    }
+    .consell-card.alerta { background: #fde8e8; border-left: 4px solid #c81e1e; }
+    .consell-card h4 { color: var(--verd-fosc); margin-bottom: 0.35rem; }
+
+    /* Carta B2B */
+    .carta-b2b {
+      background: var(--blanc);
+      padding: 2rem;
+      border-radius: 12px;
+      border: 1px solid #ddd;
+      max-width: 800px;
+      margin: 0 auto;
+    }
+    .carta-b2b p { margin-bottom: 1rem; }
+
+    /* Botó flotant carretó */
+    .carreto-flotant {
+      position: fixed;
+      bottom: 1.25rem;
+      right: 1.25rem;
+      background: var(--terra);
+      color: var(--blanc);
+      border: none;
+      padding: 0.9rem 1.4rem;
+      border-radius: 50px;
+      font-size: 1rem;
+      font-weight: 700;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.25);
+      cursor: pointer;
+      z-index: 200;
+    }
+
+    /* Modal Carretó */
+    .modal {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(0,0,0,0.6);
+      z-index: 300;
+      justify-content: center;
+      align-items: center;
+      padding: 1rem;
+    }
+    .modal.obert { display: flex; }
+    .modal-contingut {
+      background: var(--blanc);
+      width: 100%;
+      max-width: 550px;
+      max-height: 90vh;
+      overflow-y: auto;
+      border-radius: 14px;
+      padding: 1.5rem;
+    }
+    .item-carreto {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0.6rem 0;
+      border-bottom: 1px solid #eee;
+      gap: 0.5rem;
+    }
+    .form-grup { margin-top: 1rem; }
+    .form-grup label { display: block; font-weight: 600; margin-bottom: 0.3rem; font-size: 0.9rem; }
+    .form-grup input, .form-grup select, .form-grup textarea {
+      width: 100%;
+      padding: 0.6rem;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+    }
+    .btn-whatsapp {
+      width: 100%;
+      background: #25D366;
+      color: var(--blanc);
+      border: none;
+      padding: 0.9rem;
+      border-radius: 8px;
+      font-size: 1.05rem;
+      font-weight: 700;
+      margin-top: 1rem;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>🌿 Garden Look Barcelona</h1>
+  <p>Planta directa de viver del Maresme • Repartiment Barcelona, Maresme i Girona</p>
+</header>
+
+<nav>
+  <button class="actiu" onclick="mostrarSeccio('setmanal', this)">🌱 Ofertes Setmanals</button>
+  <button onclick="mostrarSeccio('lots', this)">🏡 Lots Prèmium (150 €)</button>
+  <button onclick="mostrarSeccio('hort', this)">🥕 Hort Urbà i Llavors</button>
+  <button onclick="mostrarSeccio('consells', this)">📖 Consells de Cura</button>
+  <button onclick="mostrarSeccio('empreses', this)">🏢 Comerços i Entitats</button>
+</nav>
+
+<main>
+  <!-- SECCIÓ 1: CATÀLEG SETMANAL -->
+  <section id="setmanal" class="seccio activa">
+    <div class="banner-estat">
+      <strong>📅 Comandes obertes de dimarts a dilluns:</strong> Tria les teves plantes de la setmana. Recollim al viver i t'ho portem a casa entre dijous i divendres. <strong>Pagament a l'entrega</strong> després de revisar el producte. Comanda mínima recomanada: 25 €.
+    </div>
+
+    <div id="avis-tancat" class="banner-tancat" style="display:none;">
+      <h2>🔄 Estem renovant el catàleg setmanal de viver!</h2>
+      <p>Cada dilluns a la nit tanquem la comanda setmanal i actualitzem les noves ofertes del viver.</p>
+      <p><strong>Tornem a obrir dimarts al matí amb plantes noves.</strong> Mentrestant, pots encarregar els nostres Lots Prèmium de 150 € o les Caixes d'Hort Urbà!</p>
+    </div>
+
+    <div id="zona-cataleg">
+      <div class="barra-filtres">
+        <input type="text" id="cercador" placeholder="Cerca per nom de planta (ex. Lavandula, Monstera, Enciam...)" oninput="filtrarCataleg()" />
+        <select id="filtre-categoria" onchange="filtrarCataleg()">
+          <option value="TOTES">Totes les categories</option>
+        </select>
+      </div>
+      <div id="graella-productes" class="graella">
+        <p>Carregant catàleg setmanal de viver...</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECCIÓ 2: LOTS PRÈMIUM 150 € -->
+  <section id="lots" class="seccio">
+    <div class="banner-estat">
+      <strong>✨ Transformació integral en una sola entrega:</strong> Cada lot inclou entre 10 i 18 plantes grans seleccionades directament del viver amb transport VIP inclòs i pagament al rebre-les.
+    </div>
+    <div class="graella" id="graella-lots"></div>
+  </section>
+
+  <!-- SECCIÓ 3: HORT URBÀ I LLAVORS SOLIDÀRIES -->
+  <section id="hort" class="seccio">
+    <div class="banner-estat">
+      <strong>👨‍👩‍👧‍👦 Aprenentatge familiar i regal sostenible:</strong> Ideal per a balcons, terrasses, patis, jardins i regals d'aniversari, Nadal o Reis.
+    </div>
+    <div class="graella" id="graella-hort"></div>
+  </section>
+
+  <!-- SECCIÓ 4: CONSELLS DE CURA (DEL TEU PDF) -->
+  <section id="consells" class="seccio">
+    <div class="guia-bloc">
+      <h2>🌱 Guia Completa per Cultivar Hortalisses a Casa</h2>
+      <p>Del planter al trasplantament: tots els secrets per començar amb bon peu amb els nostres sobrets de llavors, fibra de coco i planter biodegradable.</p>
+      <div class="guia-grid">
+        <div class="consell-card">
