@@ -1,0 +1,41 @@
+name: Actualitzar Cataleg Corma
+
+on:
+  schedule:
+    # S'executa cada dimarts a les 08:30 UTC (09:30/10:30 hora de Barcelona)
+    - cron: '30 8 * * 2'
+  workflow_dispatch: # Permet executar-lo manualment amb un clic
+
+permissions:
+  contents: write
+
+jobs:
+  update-catalog:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Descarregar repositori
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Instal·lar dependències i navegador
+        run: |
+          pip install -r requirements.txt
+          playwright install chromium
+
+      - name: Executar robot de Corma
+        env:
+          CORMA_USER: ${{ secrets.CORMA_USER }}
+          CORMA_PASS: ${{ secrets.CORMA_PASS }}
+        run: python bot_corma.py
+
+      - name: Guardar nou catàleg a GitHub
+        run: |
+          git config --local user.email "bot@gardenlookbarcelona.com"
+          git config --local user.name "GardenLook Bot"
+          git add data/cataleg.json
+          git commit -m "Actualització setmanal catàleg Corma" || exit 0
+          git push
