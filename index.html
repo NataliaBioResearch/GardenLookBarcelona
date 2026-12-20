@@ -317,3 +317,307 @@
       <p>Del planter al trasplantament: tots els secrets per començar amb bon peu amb els nostres sobrets de llavors, fibra de coco i planter biodegradable.</p>
       <div class="guia-grid">
         <div class="consell-card">
+          <h4>1. Hidratació Prèvia (24-48 h)</h4>
+          <p>Manteniu les llavors en remull entre 24 i 48 hores abans de la sembra per activar el seu metabolisme adormit i augmentar la taxa de germinació.</p>
+        </div>
+        <div class="consell-card">
+          <h4>2. Profunditat i Sembra</h4>
+          <p>Enterreu les llavors entre 3 i 4 vegades la seva mida. Poseu 2 o 3 llavors per alvèol per assegurar l'èxit i etiqueteu sempre què heu plantat i quan.</p>
+        </div>
+        <div class="consell-card">
+          <h4>3. Temperatura i Reg</h4>
+          <p>Manteniu l'ambient entre 16 i 24 °C. Utilitzeu sempre un <strong>polvoritzador</strong> per regar sense arrossegar les llavors minúscules.</p>
+        </div>
+        <div class="consell-card">
+          <h4>4. El Moment del Trasplantament</h4>
+          <p>Entre les setmanes 3 i 6, quan tinguin mínim <strong>2 parelles de fulles vertaderes</strong>. Regueu abans, feu-ho en dies núvols o a la tarda i agafeu sempre per les fulles o la soca, mai per la tija.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="guia-bloc">
+      <h2>⚠️ Errors Típics a Evitar i Solucions Naturals</h2>
+      <div class="guia-grid">
+        <div class="consell-card alerta">
+          <h4>Excés d'Aigua i Fong Blanc</h4>
+          <p>Comproveu la humitat abans de regar (màxim 4 cops per setmana). Si surt fong blanc superficial, empolvoreu <strong>canyella en pols</strong> o apliqueu una <strong>infusió de camamilla</strong>.</p>
+        </div>
+        <div class="consell-card alerta">
+          <h4>Enfilament de les Plàntules</h4>
+          <p>Passa per falta de llum directa: la planta s'estira massa i es debilita. Apropeu el planter a una finestra ben il·luminada des del primer dia.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECCIÓ 5: COMERÇOS I ENTITATS (B2B) -->
+  <section id="empreses" class="seccio">
+    <div class="carta-b2b">
+      <h2>🏢 Naturalització Urbana per a Comerços, Comunitats i Entitats</h2>
+      <p>Benvolguts,</p>
+      <p>Ens adrecem a la vostra agrupació comercial o entitat per presentar-vos una proposta única de naturalització urbana. Avui dia, la clientela busca experiències de compra més humanes, càlides i sostenibles; un local que respira natura transmet immediatament sensibilitat, confort i proximitat.</p>
+      <p>Des de <strong>Garden Look Barcelona</strong> volem ajudar els comerços i comunitats a transformar el seu espai de cop per un <strong>preu tancat de 150 € per lot (de 10 a 18 plantes grans seleccionades)</strong>, provinents directament de viver propi del Maresme i amb transport VIP a la porta inclòs:</p>
+      <ul style="margin: 0 0 1rem 1.5rem;">
+        <li><strong>Caliu interior i aparadors:</strong> El lot <em>Interior Tropical</em> o l'<em>Oasi de Cactus</em> creen ambients altament estètics i acollidors que conviden a entrar i quedar-se.</li>
+        <li><strong>Entrades i exteriors amb encant:</strong> El lot <em>Aromàtiques Gourmet Pro</em> (amb mini llimoner) o el de <em>Superaliments</em> aporten fragància i identitat local.</li>
+      </ul>
+      <p><strong>La nostra política de transparència i qualitat:</strong></p>
+      <ul style="margin: 0 0 1rem 1.5rem;">
+        <li><strong>Sense pagaments per avançat:</strong> El pagament es realitza exclusivament en el moment del lliurament, després de revisar el producte a la mateixa porta.</li>
+        <li><strong>Logística pròpia cuidada:</strong> Les plantes viatgen en els nostres vehicles i es lliuren 100% llestes per lluir.</li>
+      </ul>
+      <p>Per coordinar una comanda única per a la vostra entitat o comerç, podeu afegir qualsevol Lot Prèmium al carretó marcant la modalitat <em>Compra Única Entitat/Empresa</em> o escriure'ns directament:</p>
+      <a href="mailto:gardenlookbarcelona@https://gmail.com" class="btn-afegir" style="display:inline-block; text-decoration:none; margin-top:0.5rem;">✉️ Contactar amb gardenlookbarcelona@gmail.com</a>
+    </div>
+  </section>
+</main>
+
+<!-- BOTÓ FLOTANT CARRETÓ -->
+<button class="carreto-flotant" onclick="obrirCarreto()">🛒 La meva comanda (<span id="comptador-carreto">0</span>)</button>
+
+<!-- MODAL DEL CARRETÓ -->
+<div id="modal-carreto" class="modal">
+  <div class="modal-contingut">
+    <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:1rem;">
+      <h2>🛒 Resum de la Comanda</h2>
+      <button onclick="tancarCarreto()" style="background:none; border:none; font-size:1.5rem; cursor:pointer;">✕</button>
+    </div>
+
+    <div id="llista-carreto"></div>
+    <p style="text-align:right; font-size:1.2rem; font-weight:700; margin-top:1rem;">Total estimat: <span id="total-carreto">0,00 €</span></p>
+
+    <div class="form-grup">
+      <label>Modalitat de comanda</label>
+      <select id="modalitat-comanda">
+        <option value="Comanda Setmanal Particular">Particular - Comanda Setmanal (Entrega dijous/divendres)</option>
+        <option value="Hort Urbà Familiar / Regal">Subscripció / Regal Hort Urbà</option>
+        <option value="Compra Única Empresa / Entitat">Compra Única - Empresa / Comerç / Comunitat de Veïns</option>
+      </select>
+    </div>
+
+    <div class="form-grup">
+      <label>Nom i Cognoms (o Nom del Comerç/Entitat) *</label>
+      <input type="text" id="client-nom" placeholder="Ex. Maria Puig / Botiga Verd" required />
+    </div>
+
+    <div class="form-grup">
+      <label>Població i Adreça d'entrega (Barna, Maresme o Girona) *</label>
+      <input type="text" id="client-adreca" placeholder="Ex. Carrer Major 15, Mataró" required />
+    </div>
+
+    <div class="form-grup">
+      <label>Notes o varietats escollides (per a caixes de llavors o horari)</label>
+      <textarea id="client-notes" rows="2" placeholder="Ex. Caixa llavors: Hort urbà i Aromàtiques. Entrega preferible dijous tarda."></textarea>
+    </div>
+
+    <div class="form-grup" style="display:flex; gap:0.5rem; align-items:flex-start;">
+      <input type="checkbox" id="accepta-compromis" style="width:auto; margin-top:4px;" />
+      <label for="accepta-compromis" style="font-weight:400; font-size:0.85rem;">
+        Confirmo que vull rebre aquesta comanda i realitzaré el pagament al moment del lliurament després de revisar les plantes.
+      </label>
+    </div>
+
+    <button class="btn-whatsapp" onclick="enviarPerWhatsApp()">📲 Confirmar comanda per WhatsApp</button>
+    <p style="text-align:center; font-size:0.8rem; color:#666; margin-top:0.6rem;">
+      També ens pots escriure a <a href="mailto:gardenlookbarcelona@gmail.com">gardenlookbarcelona@gmail.com</a>
+    </p>
+  </div>
+</div>
+
+<script>
+  // CONFIGURACIÓ OCULTA DEL TELÈFON (Codificat en Base64 per protegir-lo i canviar-lo fàcilment a WhatsApp Business)
+  // Substitueix aquest codi pel teu número amb prefix 34 en Base64 (ex. btoa("34600112233"))
+  const TELEFON_B64 = "MzQ2MDAwMDAwMDA=";
+
+  const LOTS_FIXOS = [
+    { ean: "LOT-01", categoria: "LOTS 150€", nom: "Lot Balcó Mediterrani XL", detall: "12-16 plantes grans resistents al sol i baixa demanda hídrica + Transport VIP", pvp: 150.00, imatge: "https://unsplash.com" },
+    { ean: "LOT-02", categoria: "LOTS 150€", nom: "Lot Aromàtiques Gourmet Pro", detall: "Selecció culinària XXL amb mini llimoner inclòs + Transport VIP", pvp: 150.00, imatge: "https://unsplash.com" },
+    { ean: "LOT-03", categoria: "LOTS 150€", nom: "Lot Oasi de Cactus i Crasses", detall: "10-18 exemplars escultòrics de baix manteniment + Transport VIP", pvp: 150.00, imatge: "https://unsplash.com" },
+    { ean: "LOT-04", categoria: "LOTS 150€", nom: "Lot Interior Tropical", detall: "Plantes purificadores de gran port per a salons, oficines i aparadors + Transport VIP", pvp: 150.00, imatge: "https://unsplash.com" },
+    { ean: "LOT-05", categoria: "LOTS 150€", nom: "Lot Superaliments i Fruits", detall: "Fruits del bosc, cítric nan i planter productiu de temporada + Transport VIP", pvp: 150.00, imatge: "https://unsplash.com" }
+  ];
+
+  const PRODUCTES_HORT = [
+    { ean: "CAIXA-6", categoria: "LLAVORS SOLIDÀRIES", nom: "Caixa de 6 Sobres de Llavors + Accessoris", detall: "Inclou instruccions, fibra de coco i tests biodegradables. Tria varietat: Hort urbà, Aromàtiques, Florals o Medicinals. (+3 € enviament opcional)", pvp: 28.50, imatge: "https://unsplash.com" },
+    { ean: "CAIXA-12", categoria: "LLAVORS SOLIDÀRIES", nom: "Caixa de 12 Sobres de Llavors + Accessoris", detall: "Edició familiar completa amb guia pas a pas. Tria varietat: Hort urbà, Aromàtiques, Florals o Medicinals. (+3 € enviament opcional)", pvp: 42.00, imatge: "https://unsplash.com" },
+    { ean: "SUBS-MENSUAL", categoria: "SUBSCRIPCIÓ FAMILIAR", nom: "Caixeta Mensual Planter d'Hort Urbà", detall: "Rep cada mes el planter de temporada llest per trasplantar al teu balcó o terrassa amb fitxa educativa familiar.", pvp: 24.90, imatge: "https://unsplash.com" },
+    { ean: "REGAL-ANUAL", categoria: "PACK REGAL", nom: "Subscripció Anual Regal (12 Mesos de Collita)", detall: "El regal perfecte d'aniversari, Nadal o Reis: 12 lliuraments mensuals amb planter i llavors de cada estació + Val Regal personalitzat.", pvp: 260.00, imatge: "https://unsplash.com" }
+  ];
+
+  let catalegSetmanal = [];
+  let carreto = [];
+
+  // Control d'aturada tècnica: Dilluns de 00:00 a 10:00 (mentre es renova el PDF de Corma)
+  function comprovarHorari() {
+    const ara = new Date();
+    const dia = ara.getDay(); // 1 = Dilluns
+    const hora = ara.getHours();
+    if (dia === 1 && hora < 10) {
+      document.getElementById("avis-tancat").style.display = "block";
+      document.getElementById("zona-cataleg").style.display = "none";
+    }
+  }
+
+  function mostrarSeccio(id, boto) {
+    document.querySelectorAll('.seccio').forEach(s => s.classList.remove('activa'));
+    document.querySelectorAll('nav button').forEach(b => b.classList.remove('actiu'));
+    document.getElementById(id).classList.add('activa');
+    boto.classList.add('actiu');
+  }
+
+  function renderitzarTargetes(llista, contenidorId) {
+    const contenidor = document.getElementById(contenidorId);
+    if (!llista.length) {
+      contenidor.innerHTML = "<p>No s'han trobat plantes amb aquest filtre.</p>";
+      return;
+    }
+    const imgDefecte = "https://unsplash.com";
+    contenidor.innerHTML = llista.map(p => {
+      const nomMostrar = p.nom_comu || p.nom || p.nom_botanic;
+      const subtitol = p.nom_comu ? `${p.nom_botanic} • ${p.detall}` : p.detall;
+      const img = p.imatge || imgDefecte;
+      const obj = JSON.stringify({ ean: p.ean, nom: nomMostrar, pvp: p.pvp }).replace(/"/g, '&quot;');
+      return `
+        <div class="targeta">
+          <img src="${img}" alt="${nomMostrar}" loading="lazy" onerror="this.src='${imgDefecte}'" />
+          <div class="targeta-cos">
+            <div>
+              <span class="etiqueta">${p.categoria}</span>
+              <h3>${nomMostrar}</h3>
+              <p class="detall">${subtitol}</p>
+            </div>
+            <div class="peu-targeta">
+              <span class="preu">${p.pvp.toFixed(2).replace('.', ',')} €</span>
+              <button class="btn-afegir" onclick="afegirCarreto(${obj})">+ Afegir</button>
+            </div>
+          </div>
+        </div>
+      `;
+    }).join('');
+  }
+
+  async function carregarCataleg() {
+    renderitzarTargetes(LOTS_FIXOS, "graella-lots");
+    renderitzarTargetes(PRODUCTES_HORT, "graella-hort");
+    try {
+      const res = await fetch("data/cataleg.json");
+      if (!res.ok) throw new Error("Encara no generat");
+      catalegSetmanal = await res.json();
+
+      const select = document.getElementById("filtre-categoria");
+      const cats = [...new Set(catalegSetmanal.map(p => p.categoria))];
+      cats.forEach(c => {
+        const opt = document.createElement("option");
+        opt.value = c;
+        opt.textContent = c;
+        select.appendChild(opt);
+      });
+      renderitzarTargetes(catalegSetmanal, "graella-productes");
+    } catch (e) {
+      document.getElementById("graella-productes").innerHTML =
+        "<p>El catàleg setmanal s'està actualitzant des del viver. Torna en uns minuts o explora els nostres Lots Prèmium i Caixes d'Hort!</p>";
+    }
+  }
+
+  function filtrarCataleg() {
+    const text = document.getElementById("cercador").value.toLowerCase();
+    const cat = document.getElementById("filtre-categoria").value;
+    const filtrats = catalegSetmanal.filter(p => {
+      const coincideixCat = cat === "TOTES" || p.categoria === cat;
+      const totText = `${p.nom_botanic} ${p.nom_comu} ${p.detall}`.toLowerCase();
+      return coincideixCat && totText.includes(text);
+    });
+    renderitzarTargetes(filtrats, "graella-productes");
+  }
+
+  function afegirCarreto(prod) {
+    const existent = carreto.find(i => i.ean === prod.ean);
+    if (existent) existent.quantitat++;
+    else carreto.push({ ...prod, quantitat: 1 });
+    actualitzarCarretoUI();
+  }
+
+  function canviarQuantitat(ean, delta) {
+    const idx = carreto.findIndex(i => i.ean === ean);
+    if (idx === -1) return;
+    carreto[idx].quantitat += delta;
+    if (carreto[idx].quantitat <= 0) carreto.splice(idx, 1);
+    actualitzarCarretoUI();
+  }
+
+  function actualitzarCarretoUI() {
+    const totalUnitats = carreto.reduce((acc, i) => acc + i.quantitat, 0);
+    document.getElementById("comptador-carreto").textContent = totalUnitats;
+
+    const llista = document.getElementById("llista-carreto");
+    if (!carreto.length) {
+      llista.innerHTML = "<p>Encara no has afegit cap planta o lot.</p>";
+      document.getElementById("total-carreto").textContent = "0,00 €";
+      return;
+    }
+
+    let suma = 0;
+    llista.innerHTML = carreto.map(i => {
+      const subtotal = i.pvp * i.quantitat;
+      suma += subtotal;
+      return `
+        <div class="item-carreto">
+          <div style="flex:1;"><strong>${i.nom}</strong><br><small>${i.pvp.toFixed(2)} € / ut.</small></div>
+          <div>
+            <button onclick="canviarQuantitat('${i.ean}', -1)" style="padding:2px 8px;">-</button>
+            <span style="margin:0 6px; font-weight:700;">${i.quantitat}</span>
+            <button onclick="canviarQuantitat('${i.ean}', 1)" style="padding:2px 8px;">+</button>
+          </div>
+          <div style="width:70px; text-align:right; font-weight:700;">${subtotal.toFixed(2)} €</div>
+        </div>
+      `;
+    }).join('');
+    document.getElementById("total-carreto").textContent = `${suma.toFixed(2).replace('.', ',')} €`;
+  }
+
+  function obrirCarreto() {
+    actualitzarCarretoUI();
+    document.getElementById("modal-carreto").classList.add("obert");
+  }
+
+  function tancarCarreto() {
+    document.getElementById("modal-carreto").classList.remove("obert");
+  }
+
+  function enviarPerWhatsApp() {
+    if (!carreto.length) return alert("Afegeix almenys un producte al carretó.");
+    const nom = document.getElementById("client-nom").value.trim();
+    const adreca = document.getElementById("client-adreca").value.trim();
+    const modalitat = document.getElementById("modalitat-comanda").value;
+    const notes = document.getElementById("client-notes").value.trim();
+    const compromis = document.getElementById("accepta-compromis").checked;
+
+    if (!nom || !adreca) return alert("Si us plau, indica el teu nom i l'adreça d'entrega.");
+    if (!compromis) return alert("Cal marcar la casella de compromís d'entrega i pagament al rebre-ho.");
+
+    let total = 0;
+    const linies = carreto.map(i => {
+      const sub = i.pvp * i.quantitat;
+      total += sub;
+      return `• ${i.quantitat}x ${i.nom} (${i.ean}) - ${sub.toFixed(2)} €`;
+    }).join("\n");
+
+    const missatge = `🌿 *NOVA COMANDA - GARDEN LOOK BARCELONA*\n\n` +
+      `*Modalitat:* ${modalitat}\n` +
+      `*Client:* ${nom}\n` +
+      `*Adreça:* ${adreca}\n` +
+      (notes ? `*Notes:* ${notes}\n` : ``) +
+      `\n*Productes:*\n${linies}\n\n` +
+      `*TOTAL ESTIMAT:* ${total.toFixed(2)} €\n` +
+      `✅ _Confirmo la comanda amb pagament a l'entrega després de revisar el producte a la porta._`;
+
+    const telefon = atob(TELEFON_B64);
+    const url = `https://wa.me{telefon}?text=${encodeURIComponent(missatge)}`;
+    window.open(url, "_blank");
+  }
+
+  comprovarHorari();
+  carregarCataleg();
+</script>
+</body>
+</html>
