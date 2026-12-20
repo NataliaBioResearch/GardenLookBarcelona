@@ -1,0 +1,4 @@
+playwright
+pdfplumber
+beautifulsoup4
+requests
