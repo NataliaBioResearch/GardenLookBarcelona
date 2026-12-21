@@ -59,17 +59,44 @@ def main():
         form.locator('button[type="submit"], input[type="submit"]').first.click()
         page.wait_for_timeout(5000)
 
-        # 2. Baixar per la pàgina i clicar "Disponible semanal"
-        page.evaluate("window.scrollTo(0, document.body.scrollHeight)")
-        page.wait_for_timeout(1500)
-
+                # 2. Clicar "Disponible semanal" i interceptar el PDF quan el servidor el generi
         boto_pdf = page.locator('text=/Disponible/i >> visible=true').first
         boto_pdf.scroll_into_view_if_needed()
 
-        with page.expect_download(timeout=30000) as download_info:
-            boto_pdf.click()
-        download = download_info.value
-        download.save_as(pdf_path)
+        pdf_descarregat = False
+
+        def guardar_resposta_pdf(response):
+            nonlocal pdf_descarregat
+            content_type = response.headers.get("content-type", "").lower()
+            if ("application/pdf" in content_type or ".pdf" in response.url.lower()) and not pdf_descarregat:
+                try:
+                    dades = response.body()
+                    if dades and len(dades) > 1000:
+                        with open(pdf_path, "wb") as f:
+                            f.write(dades)
+                        pdf_descarregat = True
+                except Exception:
+                    pass
+
+        page.on("response", guardar_resposta_pdf)
+        context.on("page", lambda nova_p: nova_p.on("response", guardar_resposta_pdf))
+
+        # També escoltem la descàrrega tradicional en paral·lel per si de cas
+        try:
+            with page.expect_download(timeout=25000) as download_info:
+                boto_pdf.click()
+            download = download_info.value
+            download.save_as(pdf_path)
+            pdf_descarregat = True
+        except Exception:
+            # Si no ha saltat 'download', esperem fins a 15 segons a que acabi la petició AJAX del PDF
+            for _ in range(15):
+                if pdf_descarregat:
+                    break
+                page.wait_for_timeout(1000)
+
+        if not pdf_descarregat or not os.path.exists(pdf_path):
+            raise RuntimeError("No s'ha pogut capturar el PDF després de clicar Disponible semanal.")
 
         # 3. Extreure dades del PDF
         categoria_actual = "GENERAL"
