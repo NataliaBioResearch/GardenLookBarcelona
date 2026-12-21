@@ -59,38 +59,43 @@ def main():
         form.locator('button[type="submit"], input[type="submit"]').first.click()
         page.wait_for_timeout(5000)
 
-                # 2. Clicar "Disponible semanal" i interceptar el PDF quan el servidor el generi
+        # 2. Diagnòstic i clic a "Disponible semanal"
+        print("URL actual després de login:", page.url)
         boto_pdf = page.locator('text=/Disponible/i >> visible=true').first
         boto_pdf.scroll_into_view_if_needed()
+        print("HTML del botó trobat:", boto_pdf.evaluate("el => el.outerHTML"))
 
         pdf_descarregat = False
 
         def guardar_resposta_pdf(response):
             nonlocal pdf_descarregat
-            content_type = response.headers.get("content-type", "").lower()
-            if ("application/pdf" in content_type or ".pdf" in response.url.lower()) and not pdf_descarregat:
+            url_r = response.url
+            ct = response.headers.get("content-type", "").lower()
+            if any(k in url_r.lower() for k in ["pdf", "disponible", "export", "print", "download"]) or "pdf" in ct:
+                print(f"Resposta detectada: {url_r} | Type: {ct} | Status: {response.status}")
+            if ("application/pdf" in ct or ".pdf" in url_r.lower() or "octet-stream" in ct) and not pdf_descarregat:
                 try:
                     dades = response.body()
                     if dades and len(dades) > 1000:
                         with open(pdf_path, "wb") as f:
                             f.write(dades)
                         pdf_descarregat = True
-                except Exception:
-                    pass
+                except Exception as err:
+                    print("Error llegint cos resposta:", err)
 
         page.on("response", guardar_resposta_pdf)
         context.on("page", lambda nova_p: nova_p.on("response", guardar_resposta_pdf))
 
-        # També escoltem la descàrrega tradicional en paral·lel per si de cas
         try:
-            with page.expect_download(timeout=25000) as download_info:
-                boto_pdf.click()
+            with page.expect_download(timeout=35000) as download_info:
+                boto_pdf.click(force=True)
             download = download_info.value
+            print("Descàrrega capturada:", download.suggested_filename)
             download.save_as(pdf_path)
             pdf_descarregat = True
-        except Exception:
-            # Si no ha saltat 'download', esperem fins a 15 segons a que acabi la petició AJAX del PDF
-            for _ in range(15):
+        except Exception as e:
+            print("Avís expect_download:", e)
+            for _ in range(20):
                 if pdf_descarregat:
                     break
                 page.wait_for_timeout(1000)
