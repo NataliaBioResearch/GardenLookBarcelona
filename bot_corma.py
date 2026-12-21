@@ -33,21 +33,29 @@ def main():
         context = browser.new_context(locale="ca-ES", viewport={"width": 1440, "height": 900})
         page = context.new_page()
 
-        # 1. Anar directament a la intranet en català
+        # 1. Anar directament a la intranet en català (amb www.)
         url_intranet = "https://corma.es" + "/intranet/ca/"
         page.goto(url_intranet, wait_until="domcontentloaded", timeout=60000)
-        page.wait_for_timeout(2000)
+        page.wait_for_timeout(3000)
 
-        # Clicar només el botó "Acceptar" que sigui visible
+        # Clicar només el botó "Acceptar" de les galetes si és visible
         try:
             page.locator('button:visible:has-text("Acceptar"), a:visible:has-text("Acceptar")').first.click(timeout=5000)
             page.wait_for_timeout(1000)
         except Exception:
             pass
 
-        # Omplir els camps VISIBLES de "Nom d'usuari" i "Contrasenya" i prémer "Entreu"
-        page.locator('input[type="text"]:visible, input[type="email"]:visible').first.fill(CORMA_USER)
-        page.locator('input[type="password"]:visible').first.fill(CORMA_PASS)
+        # Si el formulari està amagat sota "Inici de sessió" o "El meu compte", l'obrim
+        if page.locator('input[type="password"]:visible').count() == 0:
+            try:
+                page.locator('a:visible:has-text("Inici de sessió"), a:visible:has-text("Accés Clients"), a:visible:has-text("El meu compte")').first.click(timeout=5000)
+                page.wait_for_timeout(2000)
+            except Exception:
+                pass
+
+        # Omplir "Nom d'usuari" i "Contrasenya" pel seu text d'etiqueta exacte
+        page.get_by_label("Nom d'usuari").first.fill(CORMA_USER)
+        page.get_by_label("Contrasenya").first.fill(CORMA_PASS)
         page.locator('button:visible:has-text("Entreu"), button[type="submit"]:visible').first.click()
         page.wait_for_timeout(5000)
 
