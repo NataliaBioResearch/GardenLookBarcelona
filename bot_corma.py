@@ -29,26 +29,34 @@ def main():
     productes = []
 
     with sync_playwright() as p:
-        browser = p.chromium.launch(headless=True)
-        context = browser.new_context(locale="ca-ES", viewport={"width": 1440, "height": 900})
+        browser = p.chromium.launch(
+            headless=True,
+            args=["--disable-blink-features=AutomationControlled"]
+        )
+        context = browser.new_context(
+            locale="ca-ES",
+            viewport={"width": 1440, "height": 900},
+            user_agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+        )
         page = context.new_page()
 
-        # 1. Anar directament a la pàgina exacta d'inici de sessió
+        # 1. Anar a la pàgina exacta d'inici de sessió (amb www.)
         url_login = "https://corma.es" + "/intranet/ca/inici%20de%20sessi%C3%B3"
         page.goto(url_login, wait_until="domcontentloaded", timeout=60000)
-        page.wait_for_timeout(2000)
+        page.wait_for_timeout(3000)
 
-        # Clicar el botó "Accept" de les galetes
+        # Clicar el botó "Accept" o "Acceptar" de les galetes
         try:
-            page.locator('button:visible:has-text("Accept"), a:visible:has-text("Accept")').first.click(timeout=5000)
+            page.locator('button:visible:has-text("Accept"), a:visible:has-text("Accept")').first.click(timeout=4000)
             page.wait_for_timeout(1000)
         except Exception:
             pass
 
-        # Omplir les caselles pel seu placeholder exacte ("Nom d'usuari" i "Contrasenya")
-        page.get_by_placeholder("Nom d'usuari").fill(CORMA_USER)
-        page.get_by_placeholder("Contrasenya").fill(CORMA_PASS)
-        page.locator('button:visible:has-text("Entreu")').first.click()
+        # Omplir la primera casella del formulari (sigui en català o castellà) i la contrasenya
+        form = page.locator('form:has(input[type="password"])').first
+        form.locator('input[type="text"], input[type="email"]').first.fill(CORMA_USER)
+        form.locator('input[type="password"]').first.fill(CORMA_PASS)
+        form.locator('button[type="submit"], input[type="submit"]').first.click()
         page.wait_for_timeout(5000)
 
         # 2. Baixar per la pàgina i clicar "Disponible semanal"
