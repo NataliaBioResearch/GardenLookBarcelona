@@ -35,26 +35,28 @@ def main():
         page = context.new_page()
 
         # 1. Anar directament a la intranet en català
-        url_intranet = "https://corma.es" + "/intranet/ca/"
+        url_intranet = "https://www.corma.es" + "/intranet/ca/"
         page.goto(url_intranet, wait_until="domcontentloaded", timeout=60000)
         page.wait_for_timeout(2000)
 
-        # Tancar l'avís de galetes (Cookies) si apareix
-        if page.locator('text="Acceptar"').count() > 0:
-            page.locator('text="Acceptar"').first.click()
+        # Clicar només el botó "Acceptar" que sigui visible a la pantalla
+        try:
+            page.locator('button:visible:has-text("Acceptar"), a:visible:has-text("Acceptar")').first.click(timeout=5000)
             page.wait_for_timeout(1000)
+        except Exception:
+            pass
 
-        # Omplir "Nom d'usuari" i "Contrasenya" i prémer "Entreu"
-        page.locator('input[type="text"], input[type="email"]').first.fill(CORMA_USER)
-        page.locator('input[type="password"]').first.fill(CORMA_PASS)
-        page.locator('button:has-text("Entreu"), button[type="submit"]').first.click()
+        # Omplir els camps VISIBLES de "Nom d'usuari" i "Contrasenya" i prémer "Entreu"
+        page.locator('input[type="text"]:visible, input[type="email"]:visible').first.fill(CORMA_USER)
+        page.locator('input[type="password"]:visible').first.fill(CORMA_PASS)
+        page.locator('button:visible:has-text("Entreu"), button[type="submit"]:visible').first.click()
         page.wait_for_timeout(5000)
 
-        # 2. Baixar per la pàgina i clicar "Disponible semanal"
+        # 2. Baixar per la pàgina i clicar l'enllaç VISIBLE "Disponible semanal"
         page.evaluate("window.scrollTo(0, document.body.scrollHeight)")
         page.wait_for_timeout(1500)
 
-        boto_pdf = page.locator('text="Disponible semanal"').first
+        boto_pdf = page.locator('a:visible:has-text("Disponible")').first
         boto_pdf.scroll_into_view_if_needed()
 
         with page.expect_download(timeout=30000) as download_info:
