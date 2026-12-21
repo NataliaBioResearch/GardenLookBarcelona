@@ -148,17 +148,20 @@ def main():
                 vistos.add(prod["ean"])
                 unics.append(prod)
 
-        # 4. Cercar imatge i nom comú per EAN a Corma
+                # 4. Cercar imatge i nom comú per EAN a Corma (només si hi ha coincidència real)
         url_base_cerca = "https://corma.es" + "/intranet/ca/cercar?controller=search&s="
         for prod in unics:
             try:
                 page.goto(url_base_cerca + prod["ean"], wait_until="domcontentloaded", timeout=15000)
-                img_el = page.query_selector(".product-thumbnail img, .product-cover img")
-                if img_el:
-                    prod["imatge"] = img_el.get_attribute("src") or ""
-                sub_el = page.query_selector(".product-description h2, .product-title")
-                if sub_el:
-                    prod["nom_comu"] = sub_el.inner_text().strip()
+                if page.locator("#products .product-miniature").count() == 1:
+                    img_el = page.query_selector("#products .product-thumbnail img")
+                    if img_el:
+                        src = img_el.get_attribute("src") or ""
+                        if "echgr-40" not in src or "ECHGR" in prod["detall"]:
+                            prod["imatge"] = src
+                    sub_el = page.query_selector("#products .product-title")
+                    if sub_el:
+                        prod["nom_comu"] = sub_el.inner_text().strip()
             except Exception:
                 pass
 
