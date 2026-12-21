@@ -33,33 +33,28 @@ def main():
         context = browser.new_context(locale="ca-ES", viewport={"width": 1440, "height": 900})
         page = context.new_page()
 
-        # 1. Anar directament a la intranet en català (amb www.)
-        url_intranet = "https://corma.es" + "/intranet/ca/"
-        page.goto(url_intranet, wait_until="domcontentloaded", timeout=60000)
-        page.wait_for_timeout(3000)
+        # 1. Anar directament a la pàgina exacta d'inici de sessió
+        url_login = "https://corma.es" + "/intranet/ca/inici%20de%20sessi%C3%B3"
+        page.goto(url_login, wait_until="domcontentloaded", timeout=60000)
+        page.wait_for_timeout(2000)
 
-        # Clicar només el botó "Acceptar" de les galetes si és visible
+        # Clicar el botó "Accept" de les galetes
         try:
-            page.locator('button:visible:has-text("Acceptar"), a:visible:has-text("Acceptar")').first.click(timeout=5000)
+            page.locator('button:visible:has-text("Accept"), a:visible:has-text("Accept")').first.click(timeout=5000)
             page.wait_for_timeout(1000)
         except Exception:
             pass
 
-        # Si el formulari està amagat sota "Inici de sessió" o "El meu compte", l'obrim
-        if page.locator('input[type="password"]:visible').count() == 0:
-            try:
-                page.locator('a:visible:has-text("Inici de sessió"), a:visible:has-text("Accés Clients"), a:visible:has-text("El meu compte")').first.click(timeout=5000)
-                page.wait_for_timeout(2000)
-            except Exception:
-                pass
-
-        # Omplir "Nom d'usuari" i "Contrasenya" pel seu text d'etiqueta exacte
-        page.get_by_label("Nom d'usuari").first.fill(CORMA_USER)
-        page.get_by_label("Contrasenya").first.fill(CORMA_PASS)
-        page.locator('button:visible:has-text("Entreu"), button[type="submit"]:visible').first.click()
+        # Omplir les caselles pel seu placeholder exacte ("Nom d'usuari" i "Contrasenya")
+        page.get_by_placeholder("Nom d'usuari").fill(CORMA_USER)
+        page.get_by_placeholder("Contrasenya").fill(CORMA_PASS)
+        page.locator('button:visible:has-text("Entreu")').first.click()
         page.wait_for_timeout(5000)
 
-        # 2. Buscar qualsevol element visible que contingui "Disponible" i descarregar el PDF
+        # 2. Baixar per la pàgina i clicar "Disponible semanal"
+        page.evaluate("window.scrollTo(0, document.body.scrollHeight)")
+        page.wait_for_timeout(1500)
+
         boto_pdf = page.locator('text=/Disponible/i >> visible=true').first
         boto_pdf.scroll_into_view_if_needed()
 
