@@ -34,9 +34,8 @@ def main():
         context = browser.new_context()
         page = context.new_page()
 
-        # 1. Iniciar sessió a través d'"Accés Clients"
+        # 1. Anar directament a la intranet (mostra el formulari d'accés si no s'ha iniciat sessió)
         page.goto("https://corma.es", wait_until="domcontentloaded", timeout=60000)
-        page.locator('a:has-text("Accés Clients"), a:has-text("El meu compte")').first.click()
         page.wait_for_selector('input[type="password"]', timeout=30000)
 
         page.locator('input[type="email"], input[name="email"]').first.fill(CORMA_USER)
@@ -44,12 +43,7 @@ def main():
         page.locator('button[type="submit"]').first.click()
         page.wait_for_timeout(4000)
 
-        # Assegurar que som dins la intranet
-        if "/intranet/" not in page.url:
-            page.goto("https://corma.es", wait_until="domcontentloaded", timeout=60000)
-            page.wait_for_timeout(3000)
-
-        # 2. Baixar i fer clic a "Disponible semanal" (a la columna esquerra)
+        # 2. Baixar per la pàgina i clicar "Disponible" (sigui en català o castellà)
         page.evaluate("window.scrollTo(0, document.body.scrollHeight)")
         page.wait_for_timeout(1500)
 
