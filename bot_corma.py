@@ -148,7 +148,7 @@ def main():
                 vistos.add(prod["ean"])
                 unics.append(prod)
 
-                # 4. Cercar imatge i nom comú per EAN a Corma (només si hi ha coincidència real)
+        # 4. Cercar imatge i nom comú per EAN a Corma (només si hi ha coincidència real)
         url_base_cerca = "https://corma.es" + "/intranet/ca/cercar?controller=search&s="
         for prod in unics:
             try:
