@@ -471,7 +471,7 @@
       contenidor.innerHTML = "<p>No s'han trobat plantes amb aquest filtre.</p>";
       return;
     }
-    const imgDefecte = "img/lot1.jpg";
+    const imgDefecte = "img/Cartell.jpg";
     contenidor.innerHTML = llista.map(p => {
       const nomMostrar = p.nom_comu || p.nom || p.nom_botanic;
       const subtitol = p.nom_comu ? `${p.nom_botanic} • ${p.detall}` : p.detall;
