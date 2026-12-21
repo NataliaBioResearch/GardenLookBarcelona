@@ -322,7 +322,7 @@
   <!-- SECCIÓ 1: CATÀLEG SETMANAL -->
   <section id="setmanal" class="seccio activa">
     <div class="banner-estat">
-      <strong>📅 Comandes obertes de dimarts a dilluns:</strong> Tria les teves plantes de la setmana. Recollim al viver i t'ho portem a casa entre dijous i divendres. <strong>Pagament a l'entrega</strong> després de revisar el producte. Comanda mínima recomanada: 25 €.
+      <strong>📅 Comandes obertes de dimarts a dilluns:</strong> Tria les teves plantes de la setmana. Recollim al viver i t'ho portem a casa entre dijous i divendres. <strong>Pagament a l'entrega</strong> després de revisar el producte. Comanda mínima recomanada: 150 €.
     </div>
 
     <div id="avis-tancat" class="banner-tancat" style="display:none;">
@@ -436,7 +436,7 @@
 
     <div id="llista-carreto"></div>
     <p style="text-align:right; font-size:1.2rem; font-weight:700; margin-top:1rem;">Total estimat: <span id="total-carreto">0,00 €</span></p>
-    <div id="barra-minim" class="avis-minim">Afegeix productes per arribar a la comanda mínima recomanada de 25,00 €.</div>
+    <div id="barra-minim" class="avis-minim">Afegeix productes per arribar a la comanda mínima recomanada de 150,00 €.</div>
 
     <div class="form-grup">
       <label>Modalitat de comanda</label>
@@ -610,7 +610,7 @@
       llista.innerHTML = "<p>Encara no has afegit cap planta o lot.</p>";
       document.getElementById("total-carreto").textContent = "0,00 €";
       barraMinim.className = "avis-minim";
-      barraMinim.textContent = "Afegeix productes per arribar a la comanda mínima recomanada de 25,00 €.";
+      barraMinim.textContent = "Afegeix productes per arribar a la comanda mínima recomanada de 150,00 €.";
       return;
     }
 
@@ -632,13 +632,13 @@
     }).join('');
     document.getElementById("total-carreto").textContent = suma.toFixed(2).replace('.', ',') + " €";
 
-    if (suma >= 25) {
+    if (suma >= 150) {
       barraMinim.className = "avis-minim ok";
-      barraMinim.textContent = "✅ Has superat la comanda mínima de 25,00 €! Ja pots tramitar l'enviament.";
+      barraMinim.textContent = "✅ Has superat la comanda mínima de 150,00 €! Ja pots tramitar l'enviament.";
     } else {
-      const falta = (25 - suma).toFixed(2).replace('.', ',');
+      const falta = (150 - suma).toFixed(2).replace('.', ',');
       barraMinim.className = "avis-minim";
-      barraMinim.textContent = "Et falten " + falta + " € per arribar a la comanda mínima recomanada de 25,00 €.";
+      barraMinim.textContent = "Et falten " + falta + " € per arribar a la comanda mínima recomanada de 150,00 €.";
     }
   }
 
