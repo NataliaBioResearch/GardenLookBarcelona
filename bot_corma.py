@@ -9,7 +9,7 @@ CORMA_USER = os.environ.get("CORMA_USER")
 CORMA_PASS = os.environ.get("CORMA_PASS")
 
 def calcular_pvp(preu_cost):
-    # Fórmula estàndard viver: cost * 2.3 + arrodoniment a .50 o .90 €
+    # Fórmula estàndard viver: cost * 2.1 - 2.8 + arrodoniment a .50 o .90 €
     if preu_cost < 1.0:
         pvp = preu_cost * 2.8
     elif preu_cost < 5.0:
@@ -31,23 +31,30 @@ def main():
 
     with sync_playwright() as p:
         browser = p.chromium.launch(headless=True)
-        context = browser.new_context()
+        context = browser.new_context(locale="ca-ES")
         page = context.new_page()
 
-        # 1. Anar directament a la intranet (mostra el formulari d'accés si no s'ha iniciat sessió)
-        page.goto("https://corma.es", wait_until="domcontentloaded", timeout=60000)
-        page.wait_for_selector('input[type="password"]', timeout=30000)
+        # 1. Anar directament a la intranet en català
+        url_intranet = "https://corma.es" + "intranet/ca/"
+        page.goto(url_intranet, wait_until="domcontentloaded", timeout=60000)
+        page.wait_for_timeout(2000)
 
-        page.locator('input[type="email"], input[name="email"]').first.fill(CORMA_USER)
+        # Tancar l'avís de galetes (Cookies) si apareix
+        if page.locator('text="Acceptar"').count() > 0:
+            page.locator('text="Acceptar"').first.click()
+            page.wait_for_timeout(1000)
+
+        # Omplir "Nom d'usuari" i "Contrasenya" i prémer "Entreu"
+        page.locator('input[type="text"], input[type="email"]').first.fill(CORMA_USER)
         page.locator('input[type="password"]').first.fill(CORMA_PASS)
-        page.locator('button[type="submit"]').first.click()
-        page.wait_for_timeout(4000)
+        page.locator('button:has-text("Entreu"), button[type="submit"]').first.click()
+        page.wait_for_timeout(5000)
 
-        # 2. Baixar per la pàgina i clicar "Disponible" (sigui en català o castellà)
+        # 2. Baixar per la pàgina i clicar "Disponible semanal"
         page.evaluate("window.scrollTo(0, document.body.scrollHeight)")
         page.wait_for_timeout(1500)
 
-        boto_pdf = page.locator('a:has-text("Disponible")').first
+        boto_pdf = page.locator('text="Disponible semanal"').first
         boto_pdf.scroll_into_view_if_needed()
 
         with page.expect_download(timeout=30000) as download_info:
@@ -101,8 +108,7 @@ def main():
                             "cost": cost,
                             "pvp": pvp,
                             "imatge": "",
-                            "nom_comu": "",
-                            "mides": ""
+                            "nom_comu": ""
                         })
 
         # Eliminar duplicats per EAN mantenint la primera categoria
@@ -113,10 +119,11 @@ def main():
                 vistos.add(prod["ean"])
                 unics.append(prod)
 
-        # 4. Cercar imatge i nom comú per EAN a Corma (ex. primers 120 o tots)
+        # 4. Cercar imatge i nom comú per EAN a Corma
+        url_base_cerca = "https://corma.es" + "intranet/ca/cercar?controller=search&s="
         for prod in unics:
             try:
-                page.goto(f"https://corma.es{prod['ean']}", timeout=15000)
+                page.goto(url_base_cerca + prod["ean"], wait_until="domcontentloaded", timeout=15000)
                 img_el = page.query_selector(".product-thumbnail img, .product-cover img")
                 if img_el:
                     prod["imatge"] = img_el.get_attribute("src") or ""
