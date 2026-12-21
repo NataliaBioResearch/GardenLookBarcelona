@@ -29,9 +29,9 @@ def main():
     pdf_path = "data/disponible.pdf"
     productes = []
 
-    with sync_playwright() as p:
+        with sync_playwright() as p:
         browser = p.chromium.launch(headless=True)
-        context = browser.new_context(locale="ca-ES")
+        context = browser.new_context(locale="ca-ES", viewport={"width": 1440, "height": 900})
         page = context.new_page()
 
         # 1. Anar directament a la intranet en català
@@ -39,7 +39,7 @@ def main():
         page.goto(url_intranet, wait_until="domcontentloaded", timeout=60000)
         page.wait_for_timeout(2000)
 
-        # Clicar només el botó "Acceptar" que sigui visible a la pantalla
+        # Clicar només el botó "Acceptar" que sigui visible
         try:
             page.locator('button:visible:has-text("Acceptar"), a:visible:has-text("Acceptar")').first.click(timeout=5000)
             page.wait_for_timeout(1000)
@@ -52,11 +52,8 @@ def main():
         page.locator('button:visible:has-text("Entreu"), button[type="submit"]:visible').first.click()
         page.wait_for_timeout(5000)
 
-        # 2. Baixar per la pàgina i clicar l'enllaç VISIBLE "Disponible semanal"
-        page.evaluate("window.scrollTo(0, document.body.scrollHeight)")
-        page.wait_for_timeout(1500)
-
-        boto_pdf = page.locator('a:visible:has-text("Disponible")').first
+        # 2. Buscar qualsevol element visible que contingui "Disponible" i descarregar el PDF
+        boto_pdf = page.locator('text=/Disponible/i >> visible=true').first
         boto_pdf.scroll_into_view_if_needed()
 
         with page.expect_download(timeout=30000) as download_info:
