@@ -34,23 +34,29 @@ def main():
         context = browser.new_context()
         page = context.new_page()
 
-        # 1. Iniciar sessió a la intranet de Corma
+        # 1. Iniciar sessió a través d'"Accés Clients"
         page.goto("https://corma.es", wait_until="networkidle")
-        
-        # Si hi ha botó d'iniciar sessió a la barra superior, el clica
-        if page.locator('a:has-text("Iniciar sessió"), a:has-text("Accedir"), .user-info a').count() > 0:
-            page.locator('a:has-text("Iniciar sessió"), a:has-text("Accedir"), .user-info a').first.click()
-            page.wait_for_load_state("networkidle")
-
-        # Omplir correu i contrasenya buscant qualsevol camp d'email/text i password visible
-        page.locator('input[type="email"], input[name*="email"], input[name*="user"]').first.fill(CORMA_USER)
-        page.locator('input[type="password"]').first.fill(CORMA_PASS)
-        page.locator('button[type="submit"], input[type="submit"]').first.click()
+        page.locator('a:has-text("Accés Clients"), a:has-text("El meu compte")').first.click()
         page.wait_for_load_state("networkidle")
 
-        # 2. Descarregar el PDF "Disponible setmanal"
-        with page.expect_download() as download_info:
-            page.click('text="Disponible setmanal"')
+        page.locator('input[type="email"], input[name="email"]').first.fill(CORMA_USER)
+        page.locator('input[type="password"]').first.fill(CORMA_PASS)
+        page.locator('button[type="submit"]').first.click()
+        page.wait_for_load_state("networkidle")
+
+        # Assegurar que som dins la intranet
+        if "/intranet/" not in page.url:
+            page.goto("https://corma.es", wait_until="networkidle")
+
+        # 2. Baixar i fer clic a "Disponible semanal" (a la columna esquerra)
+        page.evaluate("window.scrollTo(0, document.body.scrollHeight)")
+        page.wait_for_timeout(1500)
+
+        boto_pdf = page.locator('a:has-text("Disponible")').first
+        boto_pdf.scroll_into_view_if_needed()
+
+        with page.expect_download(timeout=30000) as download_info:
+            boto_pdf.click()
         download = download_info.value
         download.save_as(pdf_path)
 
