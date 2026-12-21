@@ -59,49 +59,35 @@ def main():
         form.locator('button[type="submit"], input[type="submit"]').first.click()
         page.wait_for_timeout(5000)
 
-        # 2. Diagnòstic i clic a "Disponible semanal"
-        print("URL actual després de login:", page.url)
+        # 2. Clicar "Disponible semanal" i descarregar el PDF mitjançant context.request
         boto_pdf = page.locator('text=/Disponible/i >> visible=true').first
         boto_pdf.scroll_into_view_if_needed()
-        print("HTML del botó trobat:", boto_pdf.evaluate("el => el.outerHTML"))
 
-        pdf_descarregat = False
+        url_pdf_final = None
 
-        def guardar_resposta_pdf(response):
-            nonlocal pdf_descarregat
+        def detectar_url_pdf(response):
+            nonlocal url_pdf_final
             url_r = response.url
             ct = response.headers.get("content-type", "").lower()
-            if any(k in url_r.lower() for k in ["pdf", "disponible", "export", "print", "download"]) or "pdf" in ct:
-                print(f"Resposta detectada: {url_r} | Type: {ct} | Status: {response.status}")
-            if ("application/pdf" in ct or ".pdf" in url_r.lower() or "octet-stream" in ct) and not pdf_descarregat:
-                try:
-                    dades = response.body()
-                    if dades and len(dades) > 1000:
-                        with open(pdf_path, "wb") as f:
-                            f.write(dades)
-                        pdf_descarregat = True
-                except Exception as err:
-                    print("Error llegint cos resposta:", err)
+            if ("servepdf" in url_r.lower() or "application/pdf" in ct) and response.status == 200:
+                url_pdf_final = url_r
 
-        page.on("response", guardar_resposta_pdf)
-        context.on("page", lambda nova_p: nova_p.on("response", guardar_resposta_pdf))
+        page.on("response", detectar_url_pdf)
+        boto_pdf.click(force=True)
 
-        try:
-            with page.expect_download(timeout=35000) as download_info:
-                boto_pdf.click(force=True)
-            download = download_info.value
-            print("Descàrrega capturada:", download.suggested_filename)
-            download.save_as(pdf_path)
-            pdf_descarregat = True
-        except Exception as e:
-            print("Avís expect_download:", e)
-            for _ in range(20):
-                if pdf_descarregat:
-                    break
-                page.wait_for_timeout(1000)
+        # Esperar fins a 30 segons a que el servidor de Corma generi l'enllaç servePdf
+        for _ in range(30):
+            if url_pdf_final:
+                break
+            page.wait_for_timeout(1000)
 
-        if not pdf_descarregat or not os.path.exists(pdf_path):
-            raise RuntimeError("No s'ha pogut capturar el PDF després de clicar Disponible semanal.")
+        if not url_pdf_final:
+            raise RuntimeError("No s'ha detectat la URL del PDF servePdf.")
+
+        # Descarregar directament el PDF fent servir les galetes de sessió del context
+        resposta_pdf = context.request.get(url_pdf_final, timeout=60000)
+        with open(pdf_path, "wb") as f:
+            f.write(resposta_pdf.body())
 
         # 3. Extreure dades del PDF
         categoria_actual = "GENERAL"
