@@ -35,10 +35,17 @@ def main():
         page = context.new_page()
 
         # 1. Iniciar sessió a la intranet de Corma
-        page.goto("https://corma.es")
-        page.fill('input[name="email"]', CORMA_USER)
-        page.fill('input[name="password"]', CORMA_PASS)
-        page.click('button[type="submit"]')
+        page.goto("https://corma.es", wait_until="networkidle")
+        
+        # Si hi ha botó d'iniciar sessió a la barra superior, el clica
+        if page.locator('a:has-text("Iniciar sessió"), a:has-text("Accedir"), .user-info a').count() > 0:
+            page.locator('a:has-text("Iniciar sessió"), a:has-text("Accedir"), .user-info a').first.click()
+            page.wait_for_load_state("networkidle")
+
+        # Omplir correu i contrasenya buscant qualsevol camp d'email/text i password visible
+        page.locator('input[type="email"], input[name*="email"], input[name*="user"]').first.fill(CORMA_USER)
+        page.locator('input[type="password"]').first.fill(CORMA_PASS)
+        page.locator('button[type="submit"], input[type="submit"]').first.click()
         page.wait_for_load_state("networkidle")
 
         # 2. Descarregar el PDF "Disponible setmanal"
