@@ -60,23 +60,29 @@ def main():
         page.wait_for_timeout(5000)
 
         # 2. Clicar "Disponible semanal" i descarregar el PDF mitjançant context.request
+        page.wait_for_timeout(2000)
         boto_pdf = page.locator('text=/Disponible/i >> visible=true').first
         boto_pdf.scroll_into_view_if_needed()
 
         url_pdf_final = None
 
-        def detectar_url_pdf(response):
+        def detectar_peticio_pdf(req):
             nonlocal url_pdf_final
-            url_r = response.url
-            ct = response.headers.get("content-type", "").lower()
-            if ("servepdf" in url_r.lower() or "application/pdf" in ct) and response.status == 200:
-                url_pdf_final = url_r
+            if "servepdf" in req.url.lower():
+                url_pdf_final = req.url
 
-        page.on("response", detectar_url_pdf)
-        boto_pdf.click(force=True)
+        def detectar_resposta_pdf(res):
+            nonlocal url_pdf_final
+            ct = res.headers.get("content-type", "").lower()
+            if "servepdf" in res.url.lower() or "application/pdf" in ct:
+                url_pdf_final = res.url
 
-        # Esperar fins a 30 segons a que el servidor de Corma generi l'enllaç servePdf
-        for _ in range(30):
+        page.on("request", detectar_peticio_pdf)
+        page.on("response", detectar_resposta_pdf)
+        boto_pdf.click()
+
+        # Esperar fins a 60 segons a que el servidor de Corma generi l'enllaç servePdf
+        for _ in range(60):
             if url_pdf_final:
                 break
             page.wait_for_timeout(1000)
