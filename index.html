@@ -647,7 +647,7 @@
       `✅ _Confirmo la comanda amb pagament a l'entrega després de revisar el producte a la porta._`;
 
     const telefon = atob(TELEFON_B64);
-    const url = `https://wa.me{telefon}?text=${encodeURIComponent(missatge)}`;
+    const url = "https://wa.me" + telefon + "?text=" + encodeURIComponent(missatge);
     window.open(url, "_blank");
   }
 
