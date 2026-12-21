@@ -35,7 +35,7 @@ def main():
         page = context.new_page()
 
         # 1. Anar directament a la intranet en català
-        url_intranet = "https://corma.es" + "intranet/ca/"
+        url_intranet = "https://corma.es" + "/intranet/ca/"
         page.goto(url_intranet, wait_until="domcontentloaded", timeout=60000)
         page.wait_for_timeout(2000)
 
@@ -120,7 +120,7 @@ def main():
                 unics.append(prod)
 
         # 4. Cercar imatge i nom comú per EAN a Corma
-        url_base_cerca = "https://corma.es" + "intranet/ca/cercar?controller=search&s="
+        url_base_cerca = "https://corma.es" + "/intranet/ca/cercar?controller=search&s="
         for prod in unics:
             try:
                 page.goto(url_base_cerca + prod["ean"], wait_until="domcontentloaded", timeout=15000)
