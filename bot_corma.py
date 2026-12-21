@@ -9,7 +9,6 @@ CORMA_USER = os.environ.get("CORMA_USER")
 CORMA_PASS = os.environ.get("CORMA_PASS")
 
 def calcular_pvp(preu_cost):
-    # Fórmula estàndard viver: cost * 2.1 - 2.8 + arrodoniment a .50 o .90 €
     if preu_cost < 1.0:
         pvp = preu_cost * 2.8
     elif preu_cost < 5.0:
@@ -29,13 +28,13 @@ def main():
     pdf_path = "data/disponible.pdf"
     productes = []
 
-        with sync_playwright() as p:
+    with sync_playwright() as p:
         browser = p.chromium.launch(headless=True)
         context = browser.new_context(locale="ca-ES", viewport={"width": 1440, "height": 900})
         page = context.new_page()
 
         # 1. Anar directament a la intranet en català
-        url_intranet = "https://www.corma.es" + "/intranet/ca/"
+        url_intranet = "https://corma.es" + "/intranet/ca/"
         page.goto(url_intranet, wait_until="domcontentloaded", timeout=60000)
         page.wait_for_timeout(2000)
 
@@ -82,7 +81,6 @@ def main():
                         categoria_actual = linia_neta
                         continue
                     
-                    # Buscar línies amb EAN de 13 dígits i preus en €
                     match_ean = re.search(r'\b(84\d{11})\b', linia_neta)
                     match_preus = re.findall(r'(\d+,\d{2})\s*€', linia_neta)
                     
@@ -91,12 +89,10 @@ def main():
                         cost = float(match_preus[0].replace(",", "."))
                         pvp = calcular_pvp(cost)
                         
-                        # Separar nom botànic i codi/format
                         abans_ean = linia_neta[:match_ean.start()].strip()
                         parts = re.split(r'\s+(?=[A-Z0-9]{4,6}\s)', abans_ean, maxsplit=1)
                         nom_botanic = parts[0].strip()
                         detall = parts[1].strip() if len(parts) > 1 else ""
-                        # Netejar columna volum (ex. 8x4x5) del final del detall
                         detall = re.sub(r'\s+\d+x\d+x\d+$', '', detall)
 
                         productes.append({
@@ -110,7 +106,6 @@ def main():
                             "nom_comu": ""
                         })
 
-        # Eliminar duplicats per EAN mantenint la primera categoria
         vistos = set()
         unics = []
         for prod in productes:
