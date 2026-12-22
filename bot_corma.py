@@ -1,192 +1,129 @@
 import os
-import re
 import json
-import glob
-import math
-import pandas as pd
 from playwright.sync_api import sync_playwright
 
-os.makedirs("data", exist_ok=True)
 os.makedirs("img/plantes", exist_ok=True)
-os.makedirs("tmp_corma", exist_ok=True)
 
 CORMA_USER = os.environ.get("CORMA_USER", "")
 CORMA_PASS = os.environ.get("CORMA_PASS", "")
 
-BASE_INTRANET = "https://corma.es" + "/intranet/ca"
+URL_PUBLICA = "https://corma.es" + "/ca/"
+URL_CERCA_BASE = "https://corma.es" + "/intranet/ca/cercar?controller=search&s="
 
-def calcular_pvp(preu_base):
-    try:
-        val = float(str(preu_base).replace(",", ".").replace("€", "").strip())
-        if val <= 0:
-            return 0.0
-        pvp = val * 2.1
-        return round(math.ceil(pvp * 10) / 10, 2)
-    except Exception:
-        return 0.0
+def iniciar_sessio(page):
+    print("1. Accedint a Corma i iniciant sessió de client...")
+    page.goto(URL_PUBLICA, wait_until="domcontentloaded", timeout=60000)
+    page.wait_for_timeout(2000)
 
-def netejar_text(val):
-    if pd.isna(val):
-        return ""
-    return re.sub(r"\s+", " ", str(val)).strip()
+    # Clicar el botó "Accés Clients" si és visible
+    btn_acces = page.query_selector("a:has-text('Accés Clients'), .user-info a")
+    if btn_acces:
+        btn_acces.click()
+        page.wait_for_timeout(2000)
 
-def processar_excel_corma(ruta_excel):
-    df = pd.read_excel(ruta_excel, header=None)
-    productes = []
-    categoria_actual = "SELECCIÓ DE VIVER"
+    page.wait_for_selector("input[name='email']", timeout=30000)
+    page.fill("input[name='email']", CORMA_USER)
+    page.fill("input[name='password']", CORMA_PASS)
+    page.click("button#submit-login, button[type='submit']")
+    page.wait_for_timeout(4000)
+    print("   Sessió iniciada correctament.")
 
-    for _, fila in df.iterrows():
-        valors = [netejar_text(x) for x in fila.tolist()]
-        no_buits = [v for v in valors if v != ""]
-        if not no_buits:
-            continue
-
-        if len(no_buits) == 1 and len(no_buits[0]) > 4 and not re.match(r"^\d{8,14}$", no_buits[0]):
-            possible_cat = no_buits[0].upper()
-            if not any(k in possible_cat for k in ["TARIFA", "CORMA", "PREU", "PÀGINA", "TOTAL"]):
-                categoria_actual = possible_cat
-            continue
-
-        ean = ""
-        idx_ean = -1
-        for idx, v in enumerate(valors):
-            if re.match(r"^\d{8,14}$", v):
-                ean = v
-                idx_ean = idx
-                break
-
-        if not ean:
-            continue
-
-        resta = [v for i, v in enumerate(valors) if i > idx_ean and v != ""]
-        if len(resta) < 2:
-            continue
-
-        nom_botanic = resta[0]
-        preu_base = 0.0
-        detalls = []
-
-        for item in resta[1:]:
-            if re.match(r"^\d+([.,]\d{1,2})?\s*€?$", item):
-                p = calcular_pvp(item)
-                if p > 0:
-                    preu_base = p
-            else:
-                detalls.append(item)
-
-        if preu_base <= 0 or len(nom_botanic) < 3:
-            continue
-
-        detall_str = " • ".join(detalls[:2]) if detalls else "Format de viver"
-        productes.append({
-            "ean": ean,
-            "categoria": categoria_actual,
-            "nom_botanic": nom_botanic,
-            "nom_comu": "",
-            "detall": detall_str,
-            "pvp": preu_base,
-            "imatge": ""
-        })
-
-    return productes
-
-def descarregar_foto_planta(page, ean, codi_curt):
+def obtenir_dades_fitxa(page, ean):
     ruta_local = "img/plantes/" + str(ean) + ".jpg"
-    if os.path.exists(ruta_local) and os.path.getsize(ruta_local) > 2000:
-        return ruta_local
+    ja_te_foto = os.path.exists(ruta_local) and os.path.getsize(ruta_local) > 2000
 
-    for terme in [ean, codi_curt]:
-        if not terme or len(str(terme)) < 4:
-            continue
-        try:
-            url_cerca = BASE_INTRANET + "/cerca?controller=search&s=" + str(terme)
-            page.goto(url_cerca, wait_until="domcontentloaded", timeout=20000)
-            img_el = page.query_selector(".product-thumbnail img, .thumbnail-container img, .product-cover img")
-            if img_el:
-                src = img_el.get_attribute("data-full-size-image-url") or img_el.get_attribute("src")
-                if src and "no-picture" not in src and "default" not in src:
-                    resp = page.request.get(src, timeout=20000)
+    try:
+        page.goto(URL_CERCA_BASE + str(ean), wait_until="domcontentloaded", timeout=20000)
+        # Esperem que carregui el resultat de cerca
+        targeta = page.query_selector(".product-miniature, .product-container, article")
+        if not targeta:
+            return (ruta_local if ja_te_foto else ""), ""
+
+        # Intentar extreure el nom comú en català (ex. "Ciclamen de Pèrsia")
+        nom_comu = ""
+        sub_el = targeta.query_selector("p, .product-description-short, small")
+        if sub_el:
+            txt = sub_el.inner_text().strip()
+            if " - " in txt:
+                nom_comu = txt.split(" - ")[0].strip()
+
+        # Descarregar la imatge si encara no la tenim
+        if not ja_te_foto:
+            imgs = targeta.query_selector_all("img")
+            for img in imgs:
+                src = img.get_attribute("data-full-size-image-url") or img.get_attribute("src") or ""
+                if src and not any(k in src.lower() for k in ["no-picture", "default", "logo", "icon", "svg"]):
+                    resp = page.request.get(src, timeout=15000)
                     if resp.ok:
                         dades = resp.body()
-                        if len(dades) > 2000:
+                        if len(dades) > 2500:
                             with open(ruta_local, "wb") as f:
                                 f.write(dades)
-                            return ruta_local
-        except Exception:
-            continue
-    return ""
+                            ja_te_foto = True
+                            break
+
+        return (ruta_local if ja_te_foto else ""), nom_comu
+    except Exception:
+        return (ruta_local if ja_te_foto else ""), ""
 
 def executar():
     if not CORMA_USER or not CORMA_PASS:
         print("AVÍS: Falten CORMA_USER o CORMA_PASS als Secrets de GitHub.")
         return
 
+    ruta_json = "data/cataleg.json"
+    if not os.path.exists(ruta_json):
+        print("ERROR: No s'ha trobat data/cataleg.json")
+        return
+
+    with open(ruta_json, "r", encoding="utf-8") as f:
+        cataleg = json.load(f)
+
+    print("S'han carregat " + str(len(cataleg)) + " plantes de data/cataleg.json.")
+
     with sync_playwright() as p:
         browser = p.chromium.launch(headless=True)
-        context = browser.new_context(accept_downloads=True)
+        context = browser.new_context()
         page = context.new_page()
 
-        print("1. Iniciant sessió a la intranet de Corma...")
-        url_login = BASE_INTRANET + "/inici-sessio"
-        page.goto(url_login, wait_until="domcontentloaded", timeout=60000)
-        page.wait_for_selector("input[name='email']", timeout=30000)
-        page.fill("input[name='email']", CORMA_USER)
-        page.fill("input[name='password']", CORMA_PASS)
-        page.click("button#submit-login, button[type='submit']")
-        page.wait_for_timeout(4000)
+        iniciar_sessio(page)
 
-        print("2. Cercant l'arxiu Excel de tarifa setmanal...")
-        url_home = BASE_INTRANET + "/"
-        page.goto(url_home, wait_until="domcontentloaded", timeout=60000)
-        page.wait_for_timeout(3000)
+        amb_foto = 0
+        # Processem fins a 450 plantes noves per execució per mantenir el temps curt (les que ja tenen foto passen al vol)
+        consultes_fetes = 0
 
-        ruta_excel = ""
-        enllacos = page.query_selector_all("a[href*='.xls'], a[href*='tarifa'], a[href*='disponible']")
-        for enllac in enllacos:
-            href = (enllac.get_attribute("href") or "").lower()
-            text = (enllac.inner_text() or "").lower()
-            if ".xls" in href or "excel" in text or "tarifa" in text:
-                try:
-                    with page.expect_download(timeout=25000) as download_info:
-                        enllac.click()
-                    download = download_info.value
-                    ruta_excel = os.path.join("tmp_corma", download.suggested_filename)
-                    download.save_as(ruta_excel)
-                    print("   Tarifa descarregada: " + ruta_excel)
-                    break
-                except Exception:
-                    continue
-
-        if not ruta_excel:
-            locals_xls = glob.glob("*.xlsx") + glob.glob("data/*.xlsx")
-            if locals_xls:
-                ruta_excel = locals_xls[0]
-                print("   Usant Excel local trobat: " + ruta_excel)
-
-        if not ruta_excel:
-            print("ERROR: No s'ha pogut localitzar l'arxiu Excel de tarifa.")
-            browser.close()
-            return
-
-        print("3. Processant plantes i calculant PVP...")
-        cataleg = processar_excel_corma(ruta_excel)
-        print("   S'han llegit " + str(len(cataleg)) + " plantes del catàleg.")
-
-        print("4. Descarregant fotografies reals de les plantes...")
-        fotos_noves = 0
         for idx, prod in enumerate(cataleg):
-            codi_curt = prod["detall"].split(" ")[0] if prod["detall"] else ""
-            ruta_foto = descarregar_foto_planta(page, prod["ean"], codi_curt)
+            ean = prod.get("ean", "")
+            if not ean:
+                continue
+
+            ruta_local = "img/plantes/" + str(ean) + ".jpg"
+            if os.path.exists(ruta_local) and os.path.getsize(ruta_local) > 2000:
+                prod["imatge"] = ruta_local
+                amb_foto += 1
+                continue
+
+            if consultes_fetes >= 450:
+                continue
+
+            ruta_foto, nom_comu = obtenir_dades_fitxa(page, ean)
+            consultes_fetes += 1
+
             if ruta_foto:
                 prod["imatge"] = ruta_foto
-                fotos_noves += 1
-            if (idx + 1) % 50 == 0:
-                print("   Revisades " + str(idx + 1) + "/" + str(len(cataleg)) + " plantes (" + str(fotos_noves) + " amb foto)...")
+                amb_foto += 1
+            if nom_comu and not prod.get("nom_comu"):
+                prod["nom_comu"] = nom_comu
 
-        with open("data/cataleg.json", "w", encoding="utf-8") as f:
+            if consultes_fetes % 50 == 0:
+                print("   Consultades " + str(consultes_fetes) + " fitxes noves (" + str(amb_foto) + " fotos en total)...")
+                with open(ruta_json, "w", encoding="utf-8") as f:
+                    json.dump(cataleg, f, ensure_ascii=False, indent=2)
+
+        with open(ruta_json, "w", encoding="utf-8") as f:
             json.dump(cataleg, f, ensure_ascii=False, indent=2)
 
-        print("5. Procés finalitzat! Guardades " + str(len(cataleg)) + " plantes (" + str(fotos_noves) + " amb imatge) a data/cataleg.json.")
+        print("Procés completat! Total plantes amb foto al catàleg: " + str(amb_foto) + " / " + str(len(cataleg)))
         browser.close()
 
 if __name__ == "__main__":
