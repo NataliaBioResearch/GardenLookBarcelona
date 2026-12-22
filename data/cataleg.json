@@ -80,22 +80,22 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282923548",
-    "categoria": "SUGGERIMENTS",
-    "nom_botanic": "ACALYPHA REPTANS",
-    "detall": "ACREP 18 Penjador",
-    "cost": 5.51,
-    "pvp": 11.9,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
     "ean": "8429282606045",
     "categoria": "SUGGERIMENTS",
     "nom_botanic": "ACALYPHA REPTANS",
     "detall": "ACREP 15,5x15,5-2,5L Mediterrània",
     "cost": 5.39,
     "pvp": 11.5,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282923548",
+    "categoria": "SUGGERIMENTS",
+    "nom_botanic": "ACALYPHA REPTANS",
+    "detall": "ACREP 18 Penjador",
+    "cost": 5.51,
+    "pvp": 11.9,
     "imatge": "",
     "nom_comu": ""
   },
@@ -110,22 +110,22 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282406829",
-    "categoria": "SUGGERIMENTS",
-    "nom_botanic": "ALLIUM SCHOENOPRASUM",
-    "detall": "CIBUL 13",
-    "cost": 1.3,
-    "pvp": 3.5,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
     "ean": "8429282406836",
     "categoria": "SUGGERIMENTS",
     "nom_botanic": "ALLIUM SCHOENOPRASUM",
     "detall": "CIBUL 10,5",
     "cost": 0.74,
     "pvp": 2.5,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282406829",
+    "categoria": "SUGGERIMENTS",
+    "nom_botanic": "ALLIUM SCHOENOPRASUM",
+    "detall": "CIBUL 13",
+    "cost": 1.3,
+    "pvp": 3.5,
     "imatge": "",
     "nom_comu": ""
   },
@@ -240,16 +240,6 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282857324",
-    "categoria": "SUGGERIMENTS",
-    "nom_botanic": "BOUGAINVILLEA SP.",
-    "detall": "BOUGA 2,5L 3canya/tut.60",
-    "cost": 7.2,
-    "pvp": 15.5,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
     "ean": "8429282425790",
     "categoria": "SUGGERIMENTS",
     "nom_botanic": "BOUGAINVILLEA SP.",
@@ -270,12 +260,12 @@
     "nom_comu": ""
   },
   {
-    "ean": "8447125506901",
+    "ean": "8429282857324",
     "categoria": "SUGGERIMENTS",
-    "nom_botanic": "Bouquet",
-    "detall": "5BOUQ Bouquet eucaliptus petit E",
-    "cost": 8.5,
-    "pvp": 17.9,
+    "nom_botanic": "BOUGAINVILLEA SP.",
+    "detall": "BOUGA 2,5L 3canya/tut.60",
+    "cost": 7.2,
+    "pvp": 15.5,
     "imatge": "",
     "nom_comu": ""
   },
@@ -286,6 +276,16 @@
     "detall": "5BOUQ Bouquet eucaliptus gran E",
     "cost": 15.5,
     "pvp": 32.9,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8447125506901",
+    "categoria": "SUGGERIMENTS",
+    "nom_botanic": "Bouquet",
+    "detall": "5BOUQ Bouquet eucaliptus petit E",
+    "cost": 8.5,
+    "pvp": 17.9,
     "imatge": "",
     "nom_comu": ""
   },
@@ -380,6 +380,16 @@
     "nom_comu": ""
   },
   {
+    "ean": "8429282009761",
+    "categoria": "SUGGERIMENTS",
+    "nom_botanic": "CESTRUM NOCTURNUM",
+    "detall": "CENOC 17",
+    "cost": 2.85,
+    "pvp": 6.9,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
     "ean": "8429282477157",
     "categoria": "SUGGERIMENTS",
     "nom_botanic": "CISTUS X PURPUREUS",
@@ -390,22 +400,22 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282895784",
-    "categoria": "SUGGERIMENTS",
-    "nom_botanic": "CITRUS",
-    "detall": "LIMON LLIMO 25 Limonero Eureka E",
-    "cost": 17.95,
-    "pvp": 37.9,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
     "ean": "8429282487521",
     "categoria": "SUGGERIMENTS",
     "nom_botanic": "CITRUS",
     "detall": "LIMON LLIMO 5L TT Copa 90 E",
     "cost": 21.95,
     "pvp": 46.5,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282895784",
+    "categoria": "SUGGERIMENTS",
+    "nom_botanic": "CITRUS",
+    "detall": "LIMON LLIMO 25 Limonero Eureka E",
+    "cost": 17.95,
+    "pvp": 37.9,
     "imatge": "",
     "nom_comu": ""
   },
@@ -470,6 +480,16 @@
     "nom_comu": ""
   },
   {
+    "ean": "8447125506765",
+    "categoria": "SUGGERIMENTS",
+    "nom_botanic": "Corona",
+    "detall": "5CORO Corona Nadal 50 cm nordmanniana E",
+    "cost": 23.45,
+    "pvp": 49.5,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
     "ean": "8447125506741",
     "categoria": "SUGGERIMENTS",
     "nom_botanic": "Corona",
@@ -490,26 +510,6 @@
     "nom_comu": ""
   },
   {
-    "ean": "8447125506765",
-    "categoria": "SUGGERIMENTS",
-    "nom_botanic": "Corona",
-    "detall": "5CORO Corona Nadal 50 cm nordmanniana E",
-    "cost": 23.45,
-    "pvp": 49.5,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8429282827822",
-    "categoria": "SUGGERIMENTS",
-    "nom_botanic": "CRASAS MIX",
-    "detall": "CRAMX 15 Penjador",
-    "cost": 5.38,
-    "pvp": 11.5,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
     "ean": "8447125062537",
     "categoria": "SUGGERIMENTS",
     "nom_botanic": "CRASAS MIX",
@@ -520,62 +520,12 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282830327",
+    "ean": "8429282827822",
     "categoria": "SUGGERIMENTS",
-    "nom_botanic": "CRASSULA SP",
-    "detall": "CRASU 17",
-    "cost": 4.11,
-    "pvp": 9.9,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8447125332432",
-    "categoria": "SUGGERIMENTS",
-    "nom_botanic": "CRASSULA SP",
-    "detall": "CRASU Decor.Fang Navidad 12cms E",
-    "cost": 6.64,
-    "pvp": 13.9,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8447125332456",
-    "categoria": "SUGGERIMENTS",
-    "nom_botanic": "CRASSULA SP",
-    "detall": "CRASU Decor. Navidad Pizarra + pie E",
-    "cost": 6.58,
-    "pvp": 13.9,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8429282645792",
-    "categoria": "SUGGERIMENTS",
-    "nom_botanic": "CRASSULA SP",
-    "detall": "CRASU 5L",
-    "cost": 10.5,
-    "pvp": 22.5,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8447125332517",
-    "categoria": "SUGGERIMENTS",
-    "nom_botanic": "CRASSULA SP",
-    "detall": "CRASU Decor.Fusta Penjador Estrella Nadal",
-    "cost": 5.27,
+    "nom_botanic": "CRASAS MIX",
+    "detall": "CRAMX 15 Penjador",
+    "cost": 5.38,
     "pvp": 11.5,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8429282976605",
-    "categoria": "SUGGERIMENTS",
-    "nom_botanic": "CRASSULA SP",
-    "detall": "CRASU 5,5 Pot Cover E",
-    "cost": 0.65,
-    "pvp": 1.9,
     "imatge": "",
     "nom_comu": ""
   },
@@ -620,16 +570,6 @@
     "nom_comu": ""
   },
   {
-    "ean": "8447125193132",
-    "categoria": "SUGGERIMENTS",
-    "nom_botanic": "CRASSULA SP",
-    "detall": "CRASU 13 Pot Cover",
-    "cost": 2.75,
-    "pvp": 6.9,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
     "ean": "8429282553271",
     "categoria": "SUGGERIMENTS",
     "nom_botanic": "CRASSULA SP",
@@ -640,72 +580,72 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282858499",
+    "ean": "8429282976605",
     "categoria": "SUGGERIMENTS",
-    "nom_botanic": "CYCLAMEN PERSICUM",
-    "detall": "CYCLA 35 Centre-Terrina",
-    "cost": 20.6,
-    "pvp": 43.5,
+    "nom_botanic": "CRASSULA SP",
+    "detall": "CRASU 5,5 Pot Cover E",
+    "cost": 0.65,
+    "pvp": 1.9,
     "imatge": "",
     "nom_comu": ""
   },
   {
-    "ean": "8447125007217",
+    "ean": "8429282830327",
     "categoria": "SUGGERIMENTS",
-    "nom_botanic": "CYCLAMEN PERSICUM",
-    "detall": "CYCLA 13 Dijx©",
-    "cost": 2.59,
-    "pvp": 6.5,
+    "nom_botanic": "CRASSULA SP",
+    "detall": "CRASU 17",
+    "cost": 4.11,
+    "pvp": 9.9,
     "imatge": "",
     "nom_comu": ""
   },
   {
-    "ean": "8447125141249",
+    "ean": "8429282645792",
     "categoria": "SUGGERIMENTS",
-    "nom_botanic": "CYCLAMEN PERSICUM",
-    "detall": "CYCLA 13 Petit Moulin",
-    "cost": 2.59,
-    "pvp": 6.5,
+    "nom_botanic": "CRASSULA SP",
+    "detall": "CRASU 5L",
+    "cost": 10.5,
+    "pvp": 22.5,
     "imatge": "",
     "nom_comu": ""
   },
   {
-    "ean": "8429282446641",
+    "ean": "8447125332432",
     "categoria": "SUGGERIMENTS",
-    "nom_botanic": "CYCLAMEN PERSICUM",
-    "detall": "CYCLA 22 Centre-Terrina",
-    "cost": 4.8,
-    "pvp": 11.9,
+    "nom_botanic": "CRASSULA SP",
+    "detall": "CRASU Decor.Fang Navidad 12cms E",
+    "cost": 6.64,
+    "pvp": 13.9,
     "imatge": "",
     "nom_comu": ""
   },
   {
-    "ean": "8429282729928",
+    "ean": "8447125193132",
     "categoria": "SUGGERIMENTS",
-    "nom_botanic": "CYCLAMEN PERSICUM",
-    "detall": "CYCLA 13 MC Indiaka",
-    "cost": 2.59,
-    "pvp": 6.5,
+    "nom_botanic": "CRASSULA SP",
+    "detall": "CRASU 13 Pot Cover",
+    "cost": 2.75,
+    "pvp": 6.9,
     "imatge": "",
     "nom_comu": ""
   },
   {
-    "ean": "8447125194757",
+    "ean": "8447125332456",
     "categoria": "SUGGERIMENTS",
-    "nom_botanic": "CYCLAMEN PERSICUM",
-    "detall": "CYCLA 13 MC Illusia©",
-    "cost": 2.59,
-    "pvp": 6.5,
+    "nom_botanic": "CRASSULA SP",
+    "detall": "CRASU Decor. Navidad Pizarra + pie E",
+    "cost": 6.58,
+    "pvp": 13.9,
     "imatge": "",
     "nom_comu": ""
   },
   {
-    "ean": "8429282102288",
+    "ean": "8447125332517",
     "categoria": "SUGGERIMENTS",
-    "nom_botanic": "CYCLAMEN PERSICUM",
-    "detall": "CYCLA 25 Centre-Terrina",
-    "cost": 6.75,
-    "pvp": 14.5,
+    "nom_botanic": "CRASSULA SP",
+    "detall": "CRASU Decor.Fusta Penjador Estrella Nadal",
+    "cost": 5.27,
+    "pvp": 11.5,
     "imatge": "",
     "nom_comu": ""
   },
@@ -730,6 +670,76 @@
     "nom_comu": ""
   },
   {
+    "ean": "8447125141249",
+    "categoria": "SUGGERIMENTS",
+    "nom_botanic": "CYCLAMEN PERSICUM",
+    "detall": "CYCLA 13 Petit Moulin",
+    "cost": 2.59,
+    "pvp": 6.5,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282729928",
+    "categoria": "SUGGERIMENTS",
+    "nom_botanic": "CYCLAMEN PERSICUM",
+    "detall": "CYCLA 13 MC Indiaka",
+    "cost": 2.59,
+    "pvp": 6.5,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282858499",
+    "categoria": "SUGGERIMENTS",
+    "nom_botanic": "CYCLAMEN PERSICUM",
+    "detall": "CYCLA 35 Centre-Terrina",
+    "cost": 20.6,
+    "pvp": 43.5,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8447125007217",
+    "categoria": "SUGGERIMENTS",
+    "nom_botanic": "CYCLAMEN PERSICUM",
+    "detall": "CYCLA 13 Dijx©",
+    "cost": 2.59,
+    "pvp": 6.5,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282446641",
+    "categoria": "SUGGERIMENTS",
+    "nom_botanic": "CYCLAMEN PERSICUM",
+    "detall": "CYCLA 22 Centre-Terrina",
+    "cost": 4.8,
+    "pvp": 11.9,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8447125194757",
+    "categoria": "SUGGERIMENTS",
+    "nom_botanic": "CYCLAMEN PERSICUM",
+    "detall": "CYCLA 13 MC Illusia©",
+    "cost": 2.59,
+    "pvp": 6.5,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282102288",
+    "categoria": "SUGGERIMENTS",
+    "nom_botanic": "CYCLAMEN PERSICUM",
+    "detall": "CYCLA 25 Centre-Terrina",
+    "cost": 6.75,
+    "pvp": 14.5,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
     "ean": "8429282942884",
     "categoria": "SUGGERIMENTS",
     "nom_botanic": "CYCLAMEN PERSICUM 'MINI'",
@@ -750,22 +760,22 @@
     "nom_comu": ""
   },
   {
-    "ean": "8447125095269",
-    "categoria": "SUGGERIMENTS",
-    "nom_botanic": "DIANTHUS CARYOPHYLLUS 'MINI'",
-    "detall": "TELNE 13 MC Diadeur ©",
-    "cost": 1.9,
-    "pvp": 4.9,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
     "ean": "8429282529726",
     "categoria": "SUGGERIMENTS",
     "nom_botanic": "DIANTHUS CARYOPHYLLUS 'MINI'",
     "detall": "TELNE 13 MC E",
     "cost": 1.81,
     "pvp": 4.5,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8447125095269",
+    "categoria": "SUGGERIMENTS",
+    "nom_botanic": "DIANTHUS CARYOPHYLLUS 'MINI'",
+    "detall": "TELNE 13 MC Diadeur ©",
+    "cost": 1.9,
+    "pvp": 4.9,
     "imatge": "",
     "nom_comu": ""
   },
@@ -860,16 +870,6 @@
     "nom_comu": ""
   },
   {
-    "ean": "8447125506635",
-    "categoria": "SUGGERIMENTS",
-    "nom_botanic": "Eucalyptus gunnii",
-    "detall": "5EUCG Eucaliptus gunny “baby blue” tenyit",
-    "cost": 7.65,
-    "pvp": 16.5,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
     "ean": "8447125500206",
     "categoria": "SUGGERIMENTS",
     "nom_botanic": "Eucalyptus gunnii",
@@ -896,6 +896,26 @@
     "detall": "5EUCG Eucaliptus gunny “baby blue” tenyit",
     "cost": 7.65,
     "pvp": 16.5,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8447125506635",
+    "categoria": "SUGGERIMENTS",
+    "nom_botanic": "Eucalyptus gunnii",
+    "detall": "5EUCG Eucaliptus gunny “baby blue” tenyit",
+    "cost": 7.65,
+    "pvp": 16.5,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8447125500176",
+    "categoria": "SUGGERIMENTS",
+    "nom_botanic": "Eucalyptus spp.",
+    "detall": "5EUCS Eucaliptus bola 5 poms E",
+    "cost": 20.75,
+    "pvp": 43.9,
     "imatge": "",
     "nom_comu": ""
   },
@@ -936,16 +956,6 @@
     "detall": "5EUCS Eucaliptus cinerea natural E",
     "cost": 5.75,
     "pvp": 12.5,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8447125500176",
-    "categoria": "SUGGERIMENTS",
-    "nom_botanic": "Eucalyptus spp.",
-    "detall": "5EUCS Eucaliptus bola 5 poms E",
-    "cost": 20.75,
-    "pvp": 43.9,
     "imatge": "",
     "nom_comu": ""
   },
@@ -1010,56 +1020,6 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282210372",
-    "categoria": "SUGGERIMENTS",
-    "nom_botanic": "EUPHORBIA PULCHERRIMA",
-    "detall": "POMIX 10,5",
-    "cost": 1.75,
-    "pvp": 4.5,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8429282210426",
-    "categoria": "SUGGERIMENTS",
-    "nom_botanic": "EUPHORBIA PULCHERRIMA",
-    "detall": "POMIX 3,5L",
-    "cost": 7.85,
-    "pvp": 16.9,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8429282487507",
-    "categoria": "SUGGERIMENTS",
-    "nom_botanic": "EUPHORBIA PULCHERRIMA",
-    "detall": "PONSE 10,5 Uniflora",
-    "cost": 1.36,
-    "pvp": 3.5,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8429282045738",
-    "categoria": "SUGGERIMENTS",
-    "nom_botanic": "EUPHORBIA PULCHERRIMA",
-    "detall": "PONSE 6L Copa creu 60/70 Bola 40/45",
-    "cost": 17.95,
-    "pvp": 37.9,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8429282210457",
-    "categoria": "SUGGERIMENTS",
-    "nom_botanic": "EUPHORBIA PULCHERRIMA",
-    "detall": "POMIX 25 Centre-Terrina",
-    "cost": 11.66,
-    "pvp": 24.9,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
     "ean": "8429282045714",
     "categoria": "SUGGERIMENTS",
     "nom_botanic": "EUPHORBIA PULCHERRIMA",
@@ -1076,6 +1036,56 @@
     "detall": "PONSE 20 Centre-Terrina",
     "cost": 6.55,
     "pvp": 13.9,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282487507",
+    "categoria": "SUGGERIMENTS",
+    "nom_botanic": "EUPHORBIA PULCHERRIMA",
+    "detall": "PONSE 10,5 Uniflora",
+    "cost": 1.36,
+    "pvp": 3.5,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282210426",
+    "categoria": "SUGGERIMENTS",
+    "nom_botanic": "EUPHORBIA PULCHERRIMA",
+    "detall": "POMIX 3,5L",
+    "cost": 7.85,
+    "pvp": 16.9,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282210372",
+    "categoria": "SUGGERIMENTS",
+    "nom_botanic": "EUPHORBIA PULCHERRIMA",
+    "detall": "POMIX 10,5",
+    "cost": 1.75,
+    "pvp": 4.5,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282210457",
+    "categoria": "SUGGERIMENTS",
+    "nom_botanic": "EUPHORBIA PULCHERRIMA",
+    "detall": "POMIX 25 Centre-Terrina",
+    "cost": 11.66,
+    "pvp": 24.9,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282045738",
+    "categoria": "SUGGERIMENTS",
+    "nom_botanic": "EUPHORBIA PULCHERRIMA",
+    "detall": "PONSE 6L Copa creu 60/70 Bola 40/45",
+    "cost": 17.95,
+    "pvp": 37.9,
     "imatge": "",
     "nom_comu": ""
   },
@@ -1200,22 +1210,22 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282009006",
-    "categoria": "SUGGERIMENTS",
-    "nom_botanic": "GAZANIA X HYBRIDA 'GRANDIFLORA'",
-    "detall": "GAZAN 13",
-    "cost": 1.7,
-    "pvp": 4.5,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
     "ean": "8429282009112",
     "categoria": "SUGGERIMENTS",
     "nom_botanic": "GAZANIA X HYBRIDA 'GRANDIFLORA'",
     "detall": "GAZAN 10,5",
     "cost": 0.87,
     "pvp": 2.5,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282009006",
+    "categoria": "SUGGERIMENTS",
+    "nom_botanic": "GAZANIA X HYBRIDA 'GRANDIFLORA'",
+    "detall": "GAZAN 13",
+    "cost": 1.7,
+    "pvp": 4.5,
     "imatge": "",
     "nom_comu": ""
   },
@@ -1280,22 +1290,22 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282139765",
-    "categoria": "SUGGERIMENTS",
-    "nom_botanic": "HOWEA FORSTERIANA",
-    "detall": "KENTI 18 Alç.100/125 E",
-    "cost": 26.27,
-    "pvp": 55.5,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
     "ean": "8429282538575",
     "categoria": "SUGGERIMENTS",
     "nom_botanic": "HOWEA FORSTERIANA",
     "detall": "KENTI 22 Alt.180/200 E",
     "cost": 47.35,
     "pvp": 99.5,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282139765",
+    "categoria": "SUGGERIMENTS",
+    "nom_botanic": "HOWEA FORSTERIANA",
+    "detall": "KENTI 18 Alç.100/125 E",
+    "cost": 26.27,
+    "pvp": 55.5,
     "imatge": "",
     "nom_comu": ""
   },
@@ -1320,22 +1330,22 @@
     "nom_comu": ""
   },
   {
-    "ean": "8447125500237",
-    "categoria": "SUGGERIMENTS",
-    "nom_botanic": "Ilex verticillata",
-    "detall": "5ILEX Ilex 50 cm H",
-    "cost": 12.5,
-    "pvp": 26.5,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
     "ean": "8447125500220",
     "categoria": "SUGGERIMENTS",
     "nom_botanic": "Ilex verticillata",
     "detall": "5ILEX Ilex 40 cm H",
     "cost": 8.5,
     "pvp": 17.9,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8447125500237",
+    "categoria": "SUGGERIMENTS",
+    "nom_botanic": "Ilex verticillata",
+    "detall": "5ILEX Ilex 50 cm H",
+    "cost": 12.5,
+    "pvp": 26.5,
     "imatge": "",
     "nom_comu": ""
   },
@@ -1376,16 +1386,6 @@
     "detall": "LADEV 5L",
     "cost": 4.54,
     "pvp": 10.9,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8429282087110",
-    "categoria": "SUGGERIMENTS",
-    "nom_botanic": "LAVANDULA DENTATA VAR.CANDICANS",
-    "detall": "LADEN 10,5 E",
-    "cost": 0.76,
-    "pvp": 2.5,
     "imatge": "",
     "nom_comu": ""
   },
@@ -1440,22 +1440,22 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282413438",
-    "categoria": "SUGGERIMENTS",
-    "nom_botanic": "MONSTERA DELICIOSA",
-    "detall": "MOSTE 14 E",
-    "cost": 6.12,
-    "pvp": 12.9,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
     "ean": "8429282539879",
     "categoria": "SUGGERIMENTS",
     "nom_botanic": "MONSTERA DELICIOSA",
     "detall": "MOSTE 17 E",
     "cost": 7.4,
     "pvp": 15.9,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282413438",
+    "categoria": "SUGGERIMENTS",
+    "nom_botanic": "MONSTERA DELICIOSA",
+    "detall": "MOSTE 14 E",
+    "cost": 6.12,
+    "pvp": 12.9,
     "imatge": "",
     "nom_comu": ""
   },
@@ -1510,22 +1510,22 @@
     "nom_comu": ""
   },
   {
-    "ean": "8447125506819",
-    "categoria": "SUGGERIMENTS",
-    "nom_botanic": "Musgo",
-    "detall": "5MUSG Caixa molsa verda E",
-    "cost": 5.9,
-    "pvp": 12.5,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
     "ean": "8447125506826",
     "categoria": "SUGGERIMENTS",
     "nom_botanic": "Musgo",
     "detall": "5MUSG Caixa molsa blanca E",
     "cost": 7.3,
     "pvp": 15.5,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8447125506819",
+    "categoria": "SUGGERIMENTS",
+    "nom_botanic": "Musgo",
+    "detall": "5MUSG Caixa molsa verda E",
+    "cost": 5.9,
+    "pvp": 12.5,
     "imatge": "",
     "nom_comu": ""
   },
@@ -1650,22 +1650,22 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282606663",
-    "categoria": "SUGGERIMENTS",
-    "nom_botanic": "PETROSELINUM CRISPUM",
-    "detall": "PEREJ 13",
-    "cost": 1.3,
-    "pvp": 3.5,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
     "ean": "8429282406904",
     "categoria": "SUGGERIMENTS",
     "nom_botanic": "PETROSELINUM CRISPUM",
     "detall": "PEREJ 10,5",
     "cost": 0.74,
     "pvp": 2.5,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282606663",
+    "categoria": "SUGGERIMENTS",
+    "nom_botanic": "PETROSELINUM CRISPUM",
+    "detall": "PEREJ 13",
+    "cost": 1.3,
+    "pvp": 3.5,
     "imatge": "",
     "nom_comu": ""
   },
@@ -1860,22 +1860,22 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282761638",
-    "categoria": "SUGGERIMENTS",
-    "nom_botanic": "SOLENOSTEMON HYBRIDA SCUTELLARIOIDES",
-    "detall": "COLHY 26 Penjador",
-    "cost": 6.3,
-    "pvp": 13.5,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
     "ean": "8429282070105",
     "categoria": "SUGGERIMENTS",
     "nom_botanic": "SOLENOSTEMON HYBRIDA SCUTELLARIOIDES",
     "detall": "COLHY 13",
     "cost": 2.49,
     "pvp": 5.9,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282761638",
+    "categoria": "SUGGERIMENTS",
+    "nom_botanic": "SOLENOSTEMON HYBRIDA SCUTELLARIOIDES",
+    "detall": "COLHY 26 Penjador",
+    "cost": 6.3,
+    "pvp": 13.5,
     "imatge": "",
     "nom_comu": ""
   },
@@ -1920,6 +1920,26 @@
     "nom_comu": ""
   },
   {
+    "ean": "8429282401343",
+    "categoria": "SUGGERIMENTS",
+    "nom_botanic": "THYMUS VULGARIS 'COMPACTUS'",
+    "detall": "FARIG 13",
+    "cost": 1.3,
+    "pvp": 3.5,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282248726",
+    "categoria": "SUGGERIMENTS",
+    "nom_botanic": "THYMUS VULGARIS 'COMPACTUS'",
+    "detall": "FARIG 25 Centre-Terrina",
+    "cost": 6.1,
+    "pvp": 12.9,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
     "ean": "8429282045240",
     "categoria": "SUGGERIMENTS",
     "nom_botanic": "THYMUS VULGARIS 'COMPACTUS'",
@@ -1940,26 +1960,6 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282248726",
-    "categoria": "SUGGERIMENTS",
-    "nom_botanic": "THYMUS VULGARIS 'COMPACTUS'",
-    "detall": "FARIG 25 Centre-Terrina",
-    "cost": 6.1,
-    "pvp": 12.9,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8429282401343",
-    "categoria": "SUGGERIMENTS",
-    "nom_botanic": "THYMUS VULGARIS 'COMPACTUS'",
-    "detall": "FARIG 13",
-    "cost": 1.3,
-    "pvp": 3.5,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
     "ean": "8429282088599",
     "categoria": "SUGGERIMENTS",
     "nom_botanic": "THYMUS X CITRIODORUS 'AUREOVARIEGATA'",
@@ -1970,22 +1970,22 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282633577",
-    "categoria": "SUGGERIMENTS",
-    "nom_botanic": "TILLANDSIA SP.",
-    "detall": "TILAN A dojo Prese.nº10",
-    "cost": 11.25,
-    "pvp": 23.9,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
     "ean": "8429282859373",
     "categoria": "SUGGERIMENTS",
     "nom_botanic": "TILLANDSIA SP.",
     "detall": "TILAN Bolsa Nature 10x6x22",
     "cost": 3.15,
     "pvp": 7.9,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282633577",
+    "categoria": "SUGGERIMENTS",
+    "nom_botanic": "TILLANDSIA SP.",
+    "detall": "TILAN A dojo Prese.nº10",
+    "cost": 11.25,
+    "pvp": 23.9,
     "imatge": "",
     "nom_comu": ""
   },
@@ -2050,12 +2050,12 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282469664",
+    "ean": "8447125192210",
     "categoria": "SUGGERIMENTS",
     "nom_botanic": "VIOLA CORNUTA",
-    "detall": "VICOR 20 Centre-Terrina",
-    "cost": 2.99,
-    "pvp": 7.5,
+    "detall": "VICOR 13 Tricolor",
+    "cost": 1.56,
+    "pvp": 3.9,
     "imatge": "",
     "nom_comu": ""
   },
@@ -2070,22 +2070,22 @@
     "nom_comu": ""
   },
   {
+    "ean": "8429282469664",
+    "categoria": "SUGGERIMENTS",
+    "nom_botanic": "VIOLA CORNUTA",
+    "detall": "VICOR 20 Centre-Terrina",
+    "cost": 2.99,
+    "pvp": 7.5,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
     "ean": "8429282458194",
     "categoria": "SUGGERIMENTS",
     "nom_botanic": "VIOLA CORNUTA",
     "detall": "VICOR 18 MC Penjador",
     "cost": 3.98,
     "pvp": 9.9,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8447125192210",
-    "categoria": "SUGGERIMENTS",
-    "nom_botanic": "VIOLA CORNUTA",
-    "detall": "VICOR 13 Tricolor",
-    "cost": 1.56,
-    "pvp": 3.9,
     "imatge": "",
     "nom_comu": ""
   },
@@ -2170,22 +2170,22 @@
     "nom_comu": ""
   },
   {
+    "ean": "8429282006029",
+    "categoria": "PLANTA TEMPORADA",
+    "nom_botanic": "BELLIS PERENNIS",
+    "detall": "BELLI 10,5",
+    "cost": 0.69,
+    "pvp": 1.9,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
     "ean": "8447125136276",
     "categoria": "PLANTA TEMPORADA",
     "nom_botanic": "BELLIS PERENNIS",
     "detall": "BELLI FLORAPACK 6 Red E",
     "cost": 2.97,
     "pvp": 7.5,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8429282028977",
-    "categoria": "PLANTA TEMPORADA",
-    "nom_botanic": "BELLIS PERENNIS",
-    "detall": "BELLI 10,5 E",
-    "cost": 0.69,
-    "pvp": 1.9,
     "imatge": "",
     "nom_comu": ""
   },
@@ -2260,22 +2260,22 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282009266",
-    "categoria": "PLANTA TEMPORADA",
-    "nom_botanic": "FUCHSIA X HYBRIDA",
-    "detall": "FUCSI 18 Penjador",
-    "cost": 5.37,
-    "pvp": 11.5,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
     "ean": "8429282459320",
     "categoria": "PLANTA TEMPORADA",
     "nom_botanic": "FUCHSIA X HYBRIDA",
     "detall": "FUCSI 14 MC",
     "cost": 2.85,
     "pvp": 6.9,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282009266",
+    "categoria": "PLANTA TEMPORADA",
+    "nom_botanic": "FUCHSIA X HYBRIDA",
+    "detall": "FUCSI 18 Penjador",
+    "cost": 5.37,
+    "pvp": 11.5,
     "imatge": "",
     "nom_comu": ""
   },
@@ -2290,6 +2290,16 @@
     "nom_comu": ""
   },
   {
+    "ean": "8429282751981",
+    "categoria": "PLANTA TEMPORADA",
+    "nom_botanic": "LEUCANTHEMUM PALUDOSUM",
+    "detall": "CRYPE 13",
+    "cost": 1.59,
+    "pvp": 3.9,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
     "ean": "8429282003615",
     "categoria": "PLANTA TEMPORADA",
     "nom_botanic": "LEUCANTHEMUM PALUDOSUM",
@@ -2300,12 +2310,12 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282751981",
+    "ean": "8429282001475",
     "categoria": "PLANTA TEMPORADA",
-    "nom_botanic": "LEUCANTHEMUM PALUDOSUM",
-    "detall": "CRYPE 13",
-    "cost": 1.59,
-    "pvp": 3.9,
+    "nom_botanic": "LOBULARIA MARITIMA",
+    "detall": "ALISU 10,5",
+    "cost": 0.77,
+    "pvp": 2.5,
     "imatge": "",
     "nom_comu": ""
   },
@@ -2340,16 +2350,6 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282909177",
-    "categoria": "PLANTA TEMPORADA",
-    "nom_botanic": "PELARGONIUM GRAVEOLENS",
-    "detall": "PEGRA 3L Malva Rosa E",
-    "cost": 4.99,
-    "pvp": 11.9,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
     "ean": "8429282035586",
     "categoria": "PLANTA TEMPORADA",
     "nom_botanic": "PELARGONIUM GRAVEOLENS",
@@ -2360,12 +2360,32 @@
     "nom_comu": ""
   },
   {
+    "ean": "8429282909177",
+    "categoria": "PLANTA TEMPORADA",
+    "nom_botanic": "PELARGONIUM GRAVEOLENS",
+    "detall": "PEGRA 3L Malva Rosa E",
+    "cost": 4.99,
+    "pvp": 11.9,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
     "ean": "8447125272219",
     "categoria": "PLANTA TEMPORADA",
     "nom_botanic": "PELARGONIUM GRAVEOLENS",
     "detall": "PEGRA 3L Pink Capitatum E",
     "cost": 5.53,
     "pvp": 11.9,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282480430",
+    "categoria": "PLANTA TEMPORADA",
+    "nom_botanic": "PLECTRANTHUS AUSTRALIS",
+    "detall": "DINER 13 MC",
+    "cost": 2.29,
+    "pvp": 5.9,
     "imatge": "",
     "nom_comu": ""
   },
@@ -2390,12 +2410,12 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282480430",
+    "ean": "8429282012020",
     "categoria": "PLANTA TEMPORADA",
-    "nom_botanic": "PLECTRANTHUS AUSTRALIS",
-    "detall": "DINER 13 MC",
-    "cost": 2.29,
-    "pvp": 5.9,
+    "nom_botanic": "PLECTRANTHUS FORSTERI 'MARGINATUS'",
+    "detall": "PLECT 10,5",
+    "cost": 1.39,
+    "pvp": 3.5,
     "imatge": "",
     "nom_comu": ""
   },
@@ -2404,6 +2424,16 @@
     "categoria": "PLANTA TEMPORADA",
     "nom_botanic": "PLECTRANTHUS FORSTERI 'MARGINATUS'",
     "detall": "PLECT 13 MC",
+    "cost": 2.29,
+    "pvp": 5.9,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282039638",
+    "categoria": "PLANTA TEMPORADA",
+    "nom_botanic": "PLECTRANTHUS FORSTERI 'MARGINATUS'",
+    "detall": "PLECT 13 Penjador",
     "cost": 2.29,
     "pvp": 5.9,
     "imatge": "",
@@ -2420,32 +2450,12 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282039638",
-    "categoria": "PLANTA TEMPORADA",
-    "nom_botanic": "PLECTRANTHUS FORSTERI 'MARGINATUS'",
-    "detall": "PLECT 13 Penjador",
-    "cost": 2.29,
-    "pvp": 5.9,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
     "ean": "8429282480461",
     "categoria": "PLANTA TEMPORADA",
     "nom_botanic": "PLECTRANTHUS FORSTERI 'MARGINATUS'",
     "detall": "PLECT 18 MC Penjador",
     "cost": 5.79,
     "pvp": 12.5,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8429282012020",
-    "categoria": "PLANTA TEMPORADA",
-    "nom_botanic": "PLECTRANTHUS FORSTERI 'MARGINATUS'",
-    "detall": "PLECT 10,5",
-    "cost": 1.39,
-    "pvp": 3.5,
     "imatge": "",
     "nom_comu": ""
   },
@@ -2460,21 +2470,21 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282816635",
-    "categoria": "PLANTA TEMPORADA",
-    "nom_botanic": "SALVIA FARINACEA",
-    "detall": "SAFAR 13",
-    "cost": 1.97,
-    "pvp": 4.9,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
     "ean": "8429282815737",
     "categoria": "PLANTA TEMPORADA",
     "nom_botanic": "SALVIA FARINACEA",
     "detall": "SAFAR 13 'Misty'",
     "cost": 2.01,
+    "pvp": 4.9,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282816635",
+    "categoria": "PLANTA TEMPORADA",
+    "nom_botanic": "SALVIA FARINACEA",
+    "detall": "SAFAR 13",
+    "cost": 1.97,
     "pvp": 4.9,
     "imatge": "",
     "nom_comu": ""
@@ -2550,21 +2560,21 @@
     "nom_comu": ""
   },
   {
-    "ean": "8447125136153",
-    "categoria": "PLANTA TEMPORADA",
-    "nom_botanic": "VIOLA X WITROCKIANA",
-    "detall": "PENSA FLORAPACK 6 Yellow Blotch E",
-    "cost": 2.97,
-    "pvp": 7.5,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
     "ean": "8429282511837",
     "categoria": "PLANTA TEMPORADA",
     "nom_botanic": "VIOLA X WITROCKIANA",
     "detall": "PENSA 20 Centre-Terrina",
     "cost": 2.99,
+    "pvp": 7.5,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8447125136153",
+    "categoria": "PLANTA TEMPORADA",
+    "nom_botanic": "VIOLA X WITROCKIANA",
+    "detall": "PENSA FLORAPACK 6 Yellow Blotch E",
+    "cost": 2.97,
     "pvp": 7.5,
     "imatge": "",
     "nom_comu": ""
@@ -2640,6 +2650,16 @@
     "nom_comu": ""
   },
   {
+    "ean": "8429282375613",
+    "categoria": "PLANTA TEMPORADA",
+    "nom_botanic": "AGAPANTHUS AFRICANUS",
+    "detall": "AGAPA 14x14-2L MC",
+    "cost": 3.2,
+    "pvp": 7.9,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
     "ean": "8429282477300",
     "categoria": "PLANTA TEMPORADA",
     "nom_botanic": "AGAPANTHUS AFRICANUS",
@@ -2656,16 +2676,6 @@
     "detall": "AGAPA 4L",
     "cost": 6.8,
     "pvp": 14.5,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8429282375613",
-    "categoria": "PLANTA TEMPORADA",
-    "nom_botanic": "AGAPANTHUS AFRICANUS",
-    "detall": "AGAPA 14x14-2L MC",
-    "cost": 3.2,
-    "pvp": 7.9,
     "imatge": "",
     "nom_comu": ""
   },
@@ -2720,16 +2730,6 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282660153",
-    "categoria": "PLANTA TEMPORADA",
-    "nom_botanic": "ASPARAGUS SPRENGERI",
-    "detall": "ASPAS 13",
-    "cost": 2.2,
-    "pvp": 5.5,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
     "ean": "8429282972591",
     "categoria": "PLANTA TEMPORADA",
     "nom_botanic": "ASPARAGUS SPRENGERI",
@@ -2746,6 +2746,16 @@
     "detall": "ASPAS 22 Penjador E",
     "cost": 6.75,
     "pvp": 14.5,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282660153",
+    "categoria": "PLANTA TEMPORADA",
+    "nom_botanic": "ASPARAGUS SPRENGERI",
+    "detall": "ASPAS 13",
+    "cost": 2.2,
+    "pvp": 5.5,
     "imatge": "",
     "nom_comu": ""
   },
@@ -2820,22 +2830,22 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282455179",
-    "categoria": "PLANTA TEMPORADA",
-    "nom_botanic": "BULBINE FRUTESCENS",
-    "detall": "BUFRU 16",
-    "cost": 2.5,
-    "pvp": 6.5,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
     "ean": "8429282765131",
     "categoria": "PLANTA TEMPORADA",
     "nom_botanic": "BULBINE FRUTESCENS",
     "detall": "BUFRU 2,5L E",
     "cost": 3.44,
     "pvp": 8.5,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282455179",
+    "categoria": "PLANTA TEMPORADA",
+    "nom_botanic": "BULBINE FRUTESCENS",
+    "detall": "BUFRU 16",
+    "cost": 2.5,
+    "pvp": 6.5,
     "imatge": "",
     "nom_comu": ""
   },
@@ -3030,22 +3040,22 @@
     "nom_comu": ""
   },
   {
-    "ean": "8447125287213",
-    "categoria": "PLANTA TEMPORADA",
-    "nom_botanic": "CHLOROPHYTUM COMOSUM 'MILKYWAY'",
-    "detall": "CINTA Jard.40",
-    "cost": 5.25,
-    "pvp": 11.5,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
     "ean": "8429282191091",
     "categoria": "PLANTA TEMPORADA",
     "nom_botanic": "CHLOROPHYTUM COMOSUM 'MILKYWAY'",
     "detall": "CINTA 15 Penjador E",
     "cost": 3.86,
     "pvp": 9.5,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8447125287213",
+    "categoria": "PLANTA TEMPORADA",
+    "nom_botanic": "CHLOROPHYTUM COMOSUM 'MILKYWAY'",
+    "detall": "CINTA Jard.40",
+    "cost": 5.25,
+    "pvp": 11.5,
     "imatge": "",
     "nom_comu": ""
   },
@@ -3060,16 +3070,6 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282016080",
-    "categoria": "PLANTA TEMPORADA",
-    "nom_botanic": "CLIVIA MINIATA",
-    "detall": "CLIVI 13 H",
-    "cost": 7.15,
-    "pvp": 15.5,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
     "ean": "8429282145018",
     "categoria": "PLANTA TEMPORADA",
     "nom_botanic": "CLIVIA MINIATA",
@@ -3080,11 +3080,11 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282355882",
+    "ean": "8429282016080",
     "categoria": "PLANTA TEMPORADA",
-    "nom_botanic": "CONVOLVULUS CNEORUM",
-    "detall": "CONEO 5L",
-    "cost": 7.34,
+    "nom_botanic": "CLIVIA MINIATA",
+    "detall": "CLIVI 13 H",
+    "cost": 7.15,
     "pvp": 15.5,
     "imatge": "",
     "nom_comu": ""
@@ -3100,12 +3100,12 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282963520",
+    "ean": "8429282355882",
     "categoria": "PLANTA TEMPORADA",
-    "nom_botanic": "CONVOLVULUS SABATIUS",
-    "detall": "CONSA 18 Penjador",
-    "cost": 5.65,
-    "pvp": 11.9,
+    "nom_botanic": "CONVOLVULUS CNEORUM",
+    "detall": "CONEO 5L",
+    "cost": 7.34,
+    "pvp": 15.5,
     "imatge": "",
     "nom_comu": ""
   },
@@ -3116,6 +3116,16 @@
     "detall": "CONSA 15,5x15,5-2,5L Mediterrània",
     "cost": 5.17,
     "pvp": 10.9,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282963520",
+    "categoria": "PLANTA TEMPORADA",
+    "nom_botanic": "CONVOLVULUS SABATIUS",
+    "detall": "CONSA 18 Penjador",
+    "cost": 5.65,
+    "pvp": 11.9,
     "imatge": "",
     "nom_comu": ""
   },
@@ -3240,11 +3250,11 @@
     "nom_comu": ""
   },
   {
-    "ean": "8447125159978",
+    "ean": "8447125165160",
     "categoria": "PLANTA TEMPORADA",
     "nom_botanic": "DIETES IRIDIOIDES",
-    "detall": "DIEIR 4L",
-    "cost": 4.49,
+    "detall": "DIEIR 4L 'Milky Way'",
+    "cost": 4.5,
     "pvp": 10.9,
     "imatge": "",
     "nom_comu": ""
@@ -3260,22 +3270,22 @@
     "nom_comu": ""
   },
   {
+    "ean": "8447125159978",
+    "categoria": "PLANTA TEMPORADA",
+    "nom_botanic": "DIETES IRIDIOIDES",
+    "detall": "DIEIR 4L",
+    "cost": 4.49,
+    "pvp": 10.9,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
     "ean": "8447125159961",
     "categoria": "PLANTA TEMPORADA",
     "nom_botanic": "DIETES IRIDIOIDES",
     "detall": "DIEIR 14x14-2L MC",
     "cost": 2.99,
     "pvp": 7.5,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8447125165160",
-    "categoria": "PLANTA TEMPORADA",
-    "nom_botanic": "DIETES IRIDIOIDES",
-    "detall": "DIEIR 4L 'Milky Way'",
-    "cost": 4.5,
-    "pvp": 10.9,
     "imatge": "",
     "nom_comu": ""
   },
@@ -3300,22 +3310,22 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282130014",
-    "categoria": "PLANTA TEMPORADA",
-    "nom_botanic": "DROSANTHEMUM SP",
-    "detall": "DROSP 10,5",
-    "cost": 0.75,
-    "pvp": 2.5,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
     "ean": "8429282459726",
     "categoria": "PLANTA TEMPORADA",
     "nom_botanic": "DROSANTHEMUM SP",
     "detall": "DROSP 16",
     "cost": 2.27,
     "pvp": 5.5,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282130014",
+    "categoria": "PLANTA TEMPORADA",
+    "nom_botanic": "DROSANTHEMUM SP",
+    "detall": "DROSP 10,5",
+    "cost": 0.75,
+    "pvp": 2.5,
     "imatge": "",
     "nom_comu": ""
   },
@@ -3370,16 +3380,6 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282179310",
-    "categoria": "PLANTA TEMPORADA",
-    "nom_botanic": "ERIGERON KARVINSKIANUS 'PROFUSION'",
-    "detall": "ERIGE 13 E",
-    "cost": 2.1,
-    "pvp": 5.5,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
     "ean": "8429282227639",
     "categoria": "PLANTA TEMPORADA",
     "nom_botanic": "ERIGERON KARVINSKIANUS 'PROFUSION'",
@@ -3396,6 +3396,16 @@
     "detall": "ERIGE 10,5",
     "cost": 0.84,
     "pvp": 2.5,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282179310",
+    "categoria": "PLANTA TEMPORADA",
+    "nom_botanic": "ERIGERON KARVINSKIANUS 'PROFUSION'",
+    "detall": "ERIGE 13 E",
+    "cost": 2.1,
+    "pvp": 5.5,
     "imatge": "",
     "nom_comu": ""
   },
@@ -3480,22 +3490,22 @@
     "nom_comu": ""
   },
   {
+    "ean": "8429282273322",
+    "categoria": "PLANTA TEMPORADA",
+    "nom_botanic": "FESTUCA",
+    "detall": "GLAUCA FESTU 14x14-2L MC",
+    "cost": 2.46,
+    "pvp": 5.9,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
     "ean": "8429282119286",
     "categoria": "PLANTA TEMPORADA",
     "nom_botanic": "FESTUCA",
     "detall": "GLAUCA FESTU 10,5 E",
     "cost": 0.87,
     "pvp": 2.5,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8429282303333",
-    "categoria": "PLANTA TEMPORADA",
-    "nom_botanic": "FESTUCA",
-    "detall": "GLAUCA FESTU 13 E",
-    "cost": 2.09,
-    "pvp": 5.5,
     "imatge": "",
     "nom_comu": ""
   },
@@ -3510,12 +3520,12 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282273322",
+    "ean": "8429282303333",
     "categoria": "PLANTA TEMPORADA",
     "nom_botanic": "FESTUCA",
-    "detall": "GLAUCA FESTU 14x14-2L MC",
-    "cost": 2.46,
-    "pvp": 5.9,
+    "detall": "GLAUCA FESTU 13 E",
+    "cost": 2.09,
+    "pvp": 5.5,
     "imatge": "",
     "nom_comu": ""
   },
@@ -3580,6 +3590,16 @@
     "nom_comu": ""
   },
   {
+    "ean": "8447125238499",
+    "categoria": "PLANTA TEMPORADA",
+    "nom_botanic": "HELICHRYSUM THIANSCHANICUM",
+    "detall": "HETRI 14 Bio",
+    "cost": 1.7,
+    "pvp": 4.5,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
     "ean": "8429282606649",
     "categoria": "PLANTA TEMPORADA",
     "nom_botanic": "HELICHRYSUM THIANSCHANICUM",
@@ -3596,16 +3616,6 @@
     "detall": "HETRI 16",
     "cost": 2.46,
     "pvp": 5.9,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8447125238499",
-    "categoria": "PLANTA TEMPORADA",
-    "nom_botanic": "HELICHRYSUM THIANSCHANICUM",
-    "detall": "HETRI 14 Bio",
-    "cost": 1.7,
-    "pvp": 4.5,
     "imatge": "",
     "nom_comu": ""
   },
@@ -3640,22 +3650,22 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282979408",
-    "categoria": "PLANTA TEMPORADA",
-    "nom_botanic": "Hierba para gatos/ Herba per gats",
-    "detall": "GATOS 11x11-1L Petgrass Wheatgrass E",
-    "cost": 1.3,
-    "pvp": 3.5,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
     "ean": "8429282789830",
     "categoria": "PLANTA TEMPORADA",
     "nom_botanic": "Hierba para gatos/ Herba per gats",
     "detall": "GATOS 10,5 Herba Gatos E",
     "cost": 1.17,
     "pvp": 2.9,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282979408",
+    "categoria": "PLANTA TEMPORADA",
+    "nom_botanic": "Hierba para gatos/ Herba per gats",
+    "detall": "GATOS 11x11-1L Petgrass Wheatgrass E",
+    "cost": 1.3,
+    "pvp": 3.5,
     "imatge": "",
     "nom_comu": ""
   },
@@ -3670,6 +3680,16 @@
     "nom_comu": ""
   },
   {
+    "ean": "8429282425479",
+    "categoria": "PLANTA TEMPORADA",
+    "nom_botanic": "IMPERATA CYLINDRICA 'RED BARON'",
+    "detall": "IMPRE 14x14-2L MC",
+    "cost": 3.25,
+    "pvp": 7.9,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
     "ean": "8429282407413",
     "categoria": "PLANTA TEMPORADA",
     "nom_botanic": "IMPERATA CYLINDRICA 'RED BARON'",
@@ -3680,12 +3700,22 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282425479",
+    "ean": "8429282634161",
     "categoria": "PLANTA TEMPORADA",
-    "nom_botanic": "IMPERATA CYLINDRICA 'RED BARON'",
-    "detall": "IMPRE 14x14-2L MC",
-    "cost": 3.25,
-    "pvp": 7.9,
+    "nom_botanic": "IRESINE HERBSTII",
+    "detall": "IREHE 18 MC Penjador",
+    "cost": 5.79,
+    "pvp": 12.5,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282607646",
+    "categoria": "PLANTA TEMPORADA",
+    "nom_botanic": "IRESINE HERBSTII",
+    "detall": "IREHE 13 MC",
+    "cost": 2.29,
+    "pvp": 5.9,
     "imatge": "",
     "nom_comu": ""
   },
@@ -3710,26 +3740,6 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282607646",
-    "categoria": "PLANTA TEMPORADA",
-    "nom_botanic": "IRESINE HERBSTII",
-    "detall": "IREHE 13 MC",
-    "cost": 2.29,
-    "pvp": 5.9,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8429282634161",
-    "categoria": "PLANTA TEMPORADA",
-    "nom_botanic": "IRESINE HERBSTII",
-    "detall": "IREHE 18 MC Penjador",
-    "cost": 5.79,
-    "pvp": 12.5,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
     "ean": "8429282767074",
     "categoria": "PLANTA TEMPORADA",
     "nom_botanic": "IRIS 'HARVEST OF MEMORIES'",
@@ -3750,6 +3760,16 @@
     "nom_comu": ""
   },
   {
+    "ean": "8429282511400",
+    "categoria": "PLANTA TEMPORADA",
+    "nom_botanic": "JUNCUS EFFUSUS",
+    "detall": "JUNEF 4L",
+    "cost": 4.65,
+    "pvp": 11.5,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
     "ean": "8429282614170",
     "categoria": "PLANTA TEMPORADA",
     "nom_botanic": "JUNCUS EFFUSUS",
@@ -3766,16 +3786,6 @@
     "detall": "JUNEF 11x11-1L E",
     "cost": 3.42,
     "pvp": 8.5,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8429282511400",
-    "categoria": "PLANTA TEMPORADA",
-    "nom_botanic": "JUNCUS EFFUSUS",
-    "detall": "JUNEF 4L",
-    "cost": 4.65,
-    "pvp": 11.5,
     "imatge": "",
     "nom_comu": ""
   },
@@ -3820,16 +3830,6 @@
     "nom_comu": ""
   },
   {
-    "ean": "8447125151378",
-    "categoria": "PLANTA TEMPORADA",
-    "nom_botanic": "Lavandula 'Allardi Merlo'",
-    "detall": "LAVAM 14 MC E",
-    "cost": 1.8,
-    "pvp": 4.5,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
     "ean": "8447125179648",
     "categoria": "PLANTA TEMPORADA",
     "nom_botanic": "Lavandula 'Allardi Merlo'",
@@ -3850,22 +3850,12 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282001413",
+    "ean": "8447125151378",
     "categoria": "PLANTA TEMPORADA",
-    "nom_botanic": "LAVANDULA ANGUSTIFOLIA",
-    "detall": "LAOFI 13",
-    "cost": 1.3,
-    "pvp": 3.5,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8429282001352",
-    "categoria": "PLANTA TEMPORADA",
-    "nom_botanic": "LAVANDULA ANGUSTIFOLIA",
-    "detall": "LAOFI 5L",
-    "cost": 4.75,
-    "pvp": 11.5,
+    "nom_botanic": "Lavandula 'Allardi Merlo'",
+    "detall": "LAVAM 14 MC E",
+    "cost": 1.8,
+    "pvp": 4.5,
     "imatge": "",
     "nom_comu": ""
   },
@@ -3880,30 +3870,20 @@
     "nom_comu": ""
   },
   {
-    "ean": "8447125215629",
+    "ean": "8429282001352",
     "categoria": "PLANTA TEMPORADA",
-    "nom_botanic": "LAVANDULA DENTATA VAR.CANDICANS",
-    "detall": "LADEN 25L",
-    "cost": 22.95,
-    "pvp": 48.5,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8429282001956",
-    "categoria": "PLANTA TEMPORADA",
-    "nom_botanic": "LAVANDULA DENTATA VAR.CANDICANS",
-    "detall": "LADEN 5L",
-    "cost": 4.65,
+    "nom_botanic": "LAVANDULA ANGUSTIFOLIA",
+    "detall": "LAOFI 5L",
+    "cost": 4.75,
     "pvp": 11.5,
     "imatge": "",
     "nom_comu": ""
   },
   {
-    "ean": "8429282002014",
+    "ean": "8429282001413",
     "categoria": "PLANTA TEMPORADA",
-    "nom_botanic": "LAVANDULA DENTATA VAR.CANDICANS",
-    "detall": "LADEN 13",
+    "nom_botanic": "LAVANDULA ANGUSTIFOLIA",
+    "detall": "LAOFI 13",
     "cost": 1.3,
     "pvp": 3.5,
     "imatge": "",
@@ -3930,11 +3910,51 @@
     "nom_comu": ""
   },
   {
+    "ean": "8447125215629",
+    "categoria": "PLANTA TEMPORADA",
+    "nom_botanic": "LAVANDULA DENTATA VAR.CANDICANS",
+    "detall": "LADEN 25L",
+    "cost": 22.95,
+    "pvp": 48.5,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282002014",
+    "categoria": "PLANTA TEMPORADA",
+    "nom_botanic": "LAVANDULA DENTATA VAR.CANDICANS",
+    "detall": "LADEN 13",
+    "cost": 1.3,
+    "pvp": 3.5,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282001956",
+    "categoria": "PLANTA TEMPORADA",
+    "nom_botanic": "LAVANDULA DENTATA VAR.CANDICANS",
+    "detall": "LADEN 5L",
+    "cost": 4.65,
+    "pvp": 11.5,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
     "ean": "8429282402722",
     "categoria": "PLANTA TEMPORADA",
     "nom_botanic": "LAVANDULA STOECHAS 'BELLA SERIES'",
     "detall": "LAVBE 13 MC",
     "cost": 2.49,
+    "pvp": 5.9,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282511363",
+    "categoria": "PLANTA TEMPORADA",
+    "nom_botanic": "LEYMUS ARENARIUS 'BLUE DUNE'",
+    "detall": "LEYAR 14x14-2L MC",
+    "cost": 2.46,
     "pvp": 5.9,
     "imatge": "",
     "nom_comu": ""
@@ -3956,16 +3976,6 @@
     "detall": "LEYAR 2L E",
     "cost": 3.03,
     "pvp": 7.5,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8429282511363",
-    "categoria": "PLANTA TEMPORADA",
-    "nom_botanic": "LEYMUS ARENARIUS 'BLUE DUNE'",
-    "detall": "LEYAR 14x14-2L MC",
-    "cost": 2.46,
-    "pvp": 5.9,
     "imatge": "",
     "nom_comu": ""
   },
@@ -4050,16 +4060,6 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282251504",
-    "categoria": "PLANTA TEMPORADA",
-    "nom_botanic": "MENTHA SPICATA",
-    "detall": "MENSP 13 E",
-    "cost": 1.46,
-    "pvp": 3.9,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
     "ean": "8429282735479",
     "categoria": "PLANTA TEMPORADA",
     "nom_botanic": "MENTHA SPICATA",
@@ -4080,12 +4080,12 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282010835",
+    "ean": "8429282251504",
     "categoria": "PLANTA TEMPORADA",
-    "nom_botanic": "MENTHA X PIPERITA",
-    "detall": "MENPI 13",
-    "cost": 1.3,
-    "pvp": 3.5,
+    "nom_botanic": "MENTHA SPICATA",
+    "detall": "MENSP 13 E",
+    "cost": 1.46,
+    "pvp": 3.9,
     "imatge": "",
     "nom_comu": ""
   },
@@ -4095,6 +4095,16 @@
     "nom_botanic": "MENTHA X PIPERITA",
     "detall": "MENPI 13 Bye Hormigas",
     "cost": 1.42,
+    "pvp": 3.5,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282010835",
+    "categoria": "PLANTA TEMPORADA",
+    "nom_botanic": "MENTHA X PIPERITA",
+    "detall": "MENPI 13",
+    "cost": 1.3,
     "pvp": 3.5,
     "imatge": "",
     "nom_comu": ""
@@ -4160,6 +4170,26 @@
     "nom_comu": ""
   },
   {
+    "ean": "8429282923791",
+    "categoria": "PLANTA TEMPORADA",
+    "nom_botanic": "OPHIOPOGON JABURAN",
+    "detall": "OPHIO 14x14-2L MC",
+    "cost": 3.38,
+    "pvp": 8.5,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8447125217531",
+    "categoria": "PLANTA TEMPORADA",
+    "nom_botanic": "OPHIOPOGON JABURAN",
+    "detall": "OPHIO 5L",
+    "cost": 6.5,
+    "pvp": 13.9,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
     "ean": "8447125283529",
     "categoria": "PLANTA TEMPORADA",
     "nom_botanic": "OPHIOPOGON JABURAN",
@@ -4180,40 +4210,10 @@
     "nom_comu": ""
   },
   {
-    "ean": "8447125217531",
-    "categoria": "PLANTA TEMPORADA",
-    "nom_botanic": "OPHIOPOGON JABURAN",
-    "detall": "OPHIO 5L",
-    "cost": 6.5,
-    "pvp": 13.9,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8429282923791",
-    "categoria": "PLANTA TEMPORADA",
-    "nom_botanic": "OPHIOPOGON JABURAN",
-    "detall": "OPHIO 14x14-2L MC",
-    "cost": 3.38,
-    "pvp": 8.5,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
     "ean": "8429282594885",
     "categoria": "PLANTA TEMPORADA",
     "nom_botanic": "OPHIOPOGON JABURAN 'VITATTUS'",
     "detall": "OPHVI 13 E",
-    "cost": 2.92,
-    "pvp": 7.5,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8429282522062",
-    "categoria": "PLANTA TEMPORADA",
-    "nom_botanic": "OPHIOPOGON JAPONICUS",
-    "detall": "OPHJA 13 E",
     "cost": 2.92,
     "pvp": 7.5,
     "imatge": "",
@@ -4226,6 +4226,16 @@
     "detall": "OPHJA 2L E",
     "cost": 4.08,
     "pvp": 9.9,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282522062",
+    "categoria": "PLANTA TEMPORADA",
+    "nom_botanic": "OPHIOPOGON JAPONICUS",
+    "detall": "OPHJA 13 E",
+    "cost": 2.92,
+    "pvp": 7.5,
     "imatge": "",
     "nom_comu": ""
   },
@@ -4300,22 +4310,22 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282320668",
-    "categoria": "PLANTA TEMPORADA",
-    "nom_botanic": "PENNISETUM VILLOSUM",
-    "detall": "PENVI 14x14-2L MC",
-    "cost": 2.46,
-    "pvp": 5.9,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
     "ean": "8429282461880",
     "categoria": "PLANTA TEMPORADA",
     "nom_botanic": "PENNISETUM VILLOSUM",
     "detall": "PENVI 4L",
     "cost": 4.65,
     "pvp": 11.5,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282320668",
+    "categoria": "PLANTA TEMPORADA",
+    "nom_botanic": "PENNISETUM VILLOSUM",
+    "detall": "PENVI 14x14-2L MC",
+    "cost": 2.46,
+    "pvp": 5.9,
     "imatge": "",
     "nom_comu": ""
   },
@@ -4380,6 +4390,16 @@
     "nom_comu": ""
   },
   {
+    "ean": "8429282907425",
+    "categoria": "PLANTA TEMPORADA",
+    "nom_botanic": "PHORMIUM",
+    "detall": "TENAX 'VARIEGATUM' FORVA 7,5L E",
+    "cost": 13.95,
+    "pvp": 29.5,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
     "ean": "8447125090363",
     "categoria": "PLANTA TEMPORADA",
     "nom_botanic": "PHORMIUM",
@@ -4410,16 +4430,6 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282907425",
-    "categoria": "PLANTA TEMPORADA",
-    "nom_botanic": "PHORMIUM",
-    "detall": "TENAX 'VARIEGATUM' FORVA 7,5L E",
-    "cost": 13.95,
-    "pvp": 29.5,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
     "ean": "8429282000065",
     "categoria": "PLANTA TEMPORADA",
     "nom_botanic": "PHYLA NODIFLORA",
@@ -4430,20 +4440,20 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282603525",
+    "ean": "8429282603518",
     "categoria": "PLANTA TEMPORADA",
     "nom_botanic": "PLECTRANTHUS CILIATUS",
-    "detall": "PLECI 13 MC",
+    "detall": "PLECI 13 Penjador",
     "cost": 2.29,
     "pvp": 5.9,
     "imatge": "",
     "nom_comu": ""
   },
   {
-    "ean": "8429282603518",
+    "ean": "8429282603525",
     "categoria": "PLANTA TEMPORADA",
     "nom_botanic": "PLECTRANTHUS CILIATUS",
-    "detall": "PLECI 13 Penjador",
+    "detall": "PLECI 13 MC",
     "cost": 2.29,
     "pvp": 5.9,
     "imatge": "",
@@ -4510,22 +4520,12 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282940484",
+    "ean": "8429282549427",
     "categoria": "PLANTA TEMPORADA",
     "nom_botanic": "ROSMARINUS OFFICINALIS",
-    "detall": "ROMAN 23 MC E",
-    "cost": 6.48,
-    "pvp": 13.9,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8429282012570",
-    "categoria": "PLANTA TEMPORADA",
-    "nom_botanic": "ROSMARINUS OFFICINALIS",
-    "detall": "ROMAN 2,5L",
-    "cost": 2.78,
-    "pvp": 6.9,
+    "detall": "ROMAN 16",
+    "cost": 2.46,
+    "pvp": 5.9,
     "imatge": "",
     "nom_comu": ""
   },
@@ -4536,6 +4536,16 @@
     "detall": "ROMAN 10L E",
     "cost": 12.23,
     "pvp": 25.9,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282940484",
+    "categoria": "PLANTA TEMPORADA",
+    "nom_botanic": "ROSMARINUS OFFICINALIS",
+    "detall": "ROMAN 23 MC E",
+    "cost": 6.48,
+    "pvp": 13.9,
     "imatge": "",
     "nom_comu": ""
   },
@@ -4560,12 +4570,32 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282549427",
+    "ean": "8429282012570",
     "categoria": "PLANTA TEMPORADA",
     "nom_botanic": "ROSMARINUS OFFICINALIS",
-    "detall": "ROMAN 16",
-    "cost": 2.46,
-    "pvp": 5.9,
+    "detall": "ROMAN 2,5L",
+    "cost": 2.78,
+    "pvp": 6.9,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282012327",
+    "categoria": "PLANTA TEMPORADA",
+    "nom_botanic": "ROSMARINUS OFFICINALIS 'PROSTRATUS'",
+    "detall": "PROST 10L",
+    "cost": 11.36,
+    "pvp": 23.9,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282485831",
+    "categoria": "PLANTA TEMPORADA",
+    "nom_botanic": "ROSMARINUS OFFICINALIS 'PROSTRATUS'",
+    "detall": "PROST 14 MC E",
+    "cost": 1.8,
+    "pvp": 4.5,
     "imatge": "",
     "nom_comu": ""
   },
@@ -4580,10 +4610,10 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282139062",
+    "ean": "8429282451744",
     "categoria": "PLANTA TEMPORADA",
     "nom_botanic": "ROSMARINUS OFFICINALIS 'PROSTRATUS'",
-    "detall": "PROST 16 E",
+    "detall": "PROST 2L E",
     "cost": 2.46,
     "pvp": 5.9,
     "imatge": "",
@@ -4600,32 +4630,12 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282451744",
+    "ean": "8429282139062",
     "categoria": "PLANTA TEMPORADA",
     "nom_botanic": "ROSMARINUS OFFICINALIS 'PROSTRATUS'",
-    "detall": "PROST 2L E",
+    "detall": "PROST 16 E",
     "cost": 2.46,
     "pvp": 5.9,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8429282485831",
-    "categoria": "PLANTA TEMPORADA",
-    "nom_botanic": "ROSMARINUS OFFICINALIS 'PROSTRATUS'",
-    "detall": "PROST 14 MC E",
-    "cost": 1.8,
-    "pvp": 4.5,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8429282012327",
-    "categoria": "PLANTA TEMPORADA",
-    "nom_botanic": "ROSMARINUS OFFICINALIS 'PROSTRATUS'",
-    "detall": "PROST 10L",
-    "cost": 11.36,
-    "pvp": 23.9,
     "imatge": "",
     "nom_comu": ""
   },
@@ -4730,22 +4740,22 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282926808",
-    "categoria": "PLANTA TEMPORADA",
-    "nom_botanic": "SENECIO AQUARINE",
-    "detall": "SENAQ 2,5L Dry Paradise",
-    "cost": 4.97,
-    "pvp": 11.9,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
     "ean": "8429282644566",
     "categoria": "PLANTA TEMPORADA",
     "nom_botanic": "SENECIO AQUARINE",
     "detall": "SENAQ 14",
     "cost": 3.65,
     "pvp": 8.9,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282926808",
+    "categoria": "PLANTA TEMPORADA",
+    "nom_botanic": "SENECIO AQUARINE",
+    "detall": "SENAQ 2,5L Dry Paradise",
+    "cost": 4.97,
+    "pvp": 11.9,
     "imatge": "",
     "nom_comu": ""
   },
@@ -4766,16 +4776,6 @@
     "detall": "CIMAR 10,5",
     "cost": 0.7,
     "pvp": 1.9,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8429282762390",
-    "categoria": "PLANTA TEMPORADA",
-    "nom_botanic": "SENECIO CINERARIA 'SILVER DUST'",
-    "detall": "CIMAR 13",
-    "cost": 1.65,
-    "pvp": 3.9,
     "imatge": "",
     "nom_comu": ""
   },
@@ -4870,16 +4870,6 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282460517",
-    "categoria": "PLANTA TEMPORADA",
-    "nom_botanic": "Stipa tenuissima, Nasella tenuissima 'Pony Tails'",
-    "detall": "STITE 4L",
-    "cost": 4.65,
-    "pvp": 11.5,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
     "ean": "8429282459108",
     "categoria": "PLANTA TEMPORADA",
     "nom_botanic": "Stipa tenuissima, Nasella tenuissima 'Pony Tails'",
@@ -4890,12 +4880,12 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282401367",
+    "ean": "8429282460517",
     "categoria": "PLANTA TEMPORADA",
-    "nom_botanic": "THYMUS X CITRIODORUS 'AUREOVARIEGATA'",
-    "detall": "FAAUR 13",
-    "cost": 1.3,
-    "pvp": 3.5,
+    "nom_botanic": "Stipa tenuissima, Nasella tenuissima 'Pony Tails'",
+    "detall": "STITE 4L",
+    "cost": 4.65,
+    "pvp": 11.5,
     "imatge": "",
     "nom_comu": ""
   },
@@ -4906,6 +4896,16 @@
     "detall": "FAAUR 16",
     "cost": 2.46,
     "pvp": 5.9,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282401367",
+    "categoria": "PLANTA TEMPORADA",
+    "nom_botanic": "THYMUS X CITRIODORUS 'AUREOVARIEGATA'",
+    "detall": "FAAUR 13",
+    "cost": 1.3,
+    "pvp": 3.5,
     "imatge": "",
     "nom_comu": ""
   },
@@ -4940,12 +4940,12 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282013829",
+    "ean": "8429282338762",
     "categoria": "PLANTA TEMPORADA",
     "nom_botanic": "TRADESCANTIA ZEBRINA",
-    "detall": "TRADE 10,5",
-    "cost": 1.39,
-    "pvp": 3.5,
+    "detall": "TRADE 18 Penjador",
+    "cost": 5.39,
+    "pvp": 11.5,
     "imatge": "",
     "nom_comu": ""
   },
@@ -4960,12 +4960,12 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282338762",
+    "ean": "8429282013829",
     "categoria": "PLANTA TEMPORADA",
     "nom_botanic": "TRADESCANTIA ZEBRINA",
-    "detall": "TRADE 18 Penjador",
-    "cost": 5.39,
-    "pvp": 11.5,
+    "detall": "TRADE 10,5",
+    "cost": 1.39,
+    "pvp": 3.5,
     "imatge": "",
     "nom_comu": ""
   },
@@ -4990,22 +4990,22 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282923807",
-    "categoria": "PLANTA TEMPORADA",
-    "nom_botanic": "TULBAGHIA VIOLACEA",
-    "detall": "TULBA 5L",
-    "cost": 6.0,
-    "pvp": 12.9,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
     "ean": "8429282376740",
     "categoria": "PLANTA TEMPORADA",
     "nom_botanic": "TULBAGHIA VIOLACEA",
     "detall": "TULBA 14x14-2L MC",
     "cost": 2.88,
     "pvp": 6.9,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282923807",
+    "categoria": "PLANTA TEMPORADA",
+    "nom_botanic": "TULBAGHIA VIOLACEA",
+    "detall": "TULBA 5L",
+    "cost": 6.0,
+    "pvp": 12.9,
     "imatge": "",
     "nom_comu": ""
   },
@@ -5060,22 +5060,22 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282009624",
-    "categoria": "PLANTA TEMPORADA",
-    "nom_botanic": "ZANTEDESCHIA AETHIOPICA",
-    "detall": "CALAS 5L",
-    "cost": 7.62,
-    "pvp": 16.5,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
     "ean": "8429282009617",
     "categoria": "PLANTA TEMPORADA",
     "nom_botanic": "ZANTEDESCHIA AETHIOPICA",
     "detall": "CALAS 3L",
     "cost": 6.18,
     "pvp": 12.9,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282009624",
+    "categoria": "PLANTA TEMPORADA",
+    "nom_botanic": "ZANTEDESCHIA AETHIOPICA",
+    "detall": "CALAS 5L",
+    "cost": 7.62,
+    "pvp": 16.5,
     "imatge": "",
     "nom_comu": ""
   },
@@ -5120,16 +5120,6 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282946011",
-    "categoria": "PLANTA TEMPORADA",
-    "nom_botanic": "CORIANDRUM SATIVUM 'Cilantro'",
-    "detall": "CORSA 14 CIlantre XXL E",
-    "cost": 1.64,
-    "pvp": 3.9,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
     "ean": "8429282406843",
     "categoria": "PLANTA TEMPORADA",
     "nom_botanic": "CORIANDRUM SATIVUM 'Cilantro'",
@@ -5150,12 +5140,12 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282880377",
+    "ean": "8429282946011",
     "categoria": "PLANTA TEMPORADA",
-    "nom_botanic": "CULINARIA MIX",
-    "detall": "CULMI TRIOH! J40 Fresh E",
-    "cost": 7.21,
-    "pvp": 15.5,
+    "nom_botanic": "CORIANDRUM SATIVUM 'Cilantro'",
+    "detall": "CORSA 14 CIlantre XXL E",
+    "cost": 1.64,
+    "pvp": 3.9,
     "imatge": "",
     "nom_comu": ""
   },
@@ -5164,6 +5154,16 @@
     "categoria": "PLANTA TEMPORADA",
     "nom_botanic": "CULINARIA MIX",
     "detall": "CULMI TRIOH! J40 Chef E",
+    "cost": 7.21,
+    "pvp": 15.5,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282880377",
+    "categoria": "PLANTA TEMPORADA",
+    "nom_botanic": "CULINARIA MIX",
+    "detall": "CULMI TRIOH! J40 Fresh E",
     "cost": 7.21,
     "pvp": 15.5,
     "imatge": "",
@@ -5190,26 +5190,6 @@
     "nom_comu": ""
   },
   {
-    "ean": "8447125282133",
-    "categoria": "PLANTA TEMPORADA",
-    "nom_botanic": "MENTHA SP (Sabores)",
-    "detall": "MENSA 14 Menta Spritz E",
-    "cost": 1.68,
-    "pvp": 4.5,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8447125150319",
-    "categoria": "PLANTA TEMPORADA",
-    "nom_botanic": "MENTHA SP (Sabores)",
-    "detall": "MENSA 14 Menta Piña Colada E",
-    "cost": 1.68,
-    "pvp": 4.5,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
     "ean": "8447125096600",
     "categoria": "PLANTA TEMPORADA",
     "nom_botanic": "MENTHA SP (Sabores)",
@@ -5230,6 +5210,16 @@
     "nom_comu": ""
   },
   {
+    "ean": "8447125001376",
+    "categoria": "PLANTA TEMPORADA",
+    "nom_botanic": "MENTHA SP (Sabores)",
+    "detall": "MENSA 14 Menta Mojito E",
+    "cost": 1.68,
+    "pvp": 4.5,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
     "ean": "8447125282140",
     "categoria": "PLANTA TEMPORADA",
     "nom_botanic": "MENTHA SP (Sabores)",
@@ -5240,12 +5230,42 @@
     "nom_comu": ""
   },
   {
-    "ean": "8447125001376",
+    "ean": "8447125150319",
     "categoria": "PLANTA TEMPORADA",
     "nom_botanic": "MENTHA SP (Sabores)",
-    "detall": "MENSA 14 Menta Mojito E",
+    "detall": "MENSA 14 Menta Piña Colada E",
     "cost": 1.68,
     "pvp": 4.5,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8447125282133",
+    "categoria": "PLANTA TEMPORADA",
+    "nom_botanic": "MENTHA SP (Sabores)",
+    "detall": "MENSA 14 Menta Spritz E",
+    "cost": 1.68,
+    "pvp": 4.5,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282010859",
+    "categoria": "PLANTA TEMPORADA",
+    "nom_botanic": "MENTHA SUAVEOLENS",
+    "detall": "MENTA 13",
+    "cost": 1.35,
+    "pvp": 3.5,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282811036",
+    "categoria": "PLANTA TEMPORADA",
+    "nom_botanic": "MENTHA SUAVEOLENS",
+    "detall": "MENTA TRIOH! J40 Mentas E",
+    "cost": 7.21,
+    "pvp": 15.5,
     "imatge": "",
     "nom_comu": ""
   },
@@ -5270,26 +5290,6 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282811036",
-    "categoria": "PLANTA TEMPORADA",
-    "nom_botanic": "MENTHA SUAVEOLENS",
-    "detall": "MENTA TRIOH! J40 Mentas E",
-    "cost": 7.21,
-    "pvp": 15.5,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8429282010859",
-    "categoria": "PLANTA TEMPORADA",
-    "nom_botanic": "MENTHA SUAVEOLENS",
-    "detall": "MENTA 13",
-    "cost": 1.35,
-    "pvp": 3.5,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
     "ean": "8447125237737",
     "categoria": "PLANTA TEMPORADA",
     "nom_botanic": "ORIGANUM VULGARE SSP.",
@@ -5300,12 +5300,12 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282946035",
+    "ean": "8429282785696",
     "categoria": "PLANTA TEMPORADA",
     "nom_botanic": "PETROSELINUM CRISPUM",
-    "detall": "PEREJ 14 Julivert XXL E",
-    "cost": 1.64,
-    "pvp": 3.9,
+    "detall": "PEREJ 10,5 Julivert Nadal E",
+    "cost": 1.04,
+    "pvp": 2.9,
     "imatge": "",
     "nom_comu": ""
   },
@@ -5320,12 +5320,12 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282785696",
+    "ean": "8429282946035",
     "categoria": "PLANTA TEMPORADA",
     "nom_botanic": "PETROSELINUM CRISPUM",
-    "detall": "PEREJ 10,5 Julivert Nadal E",
-    "cost": 1.04,
-    "pvp": 2.9,
+    "detall": "PEREJ 14 Julivert XXL E",
+    "cost": 1.64,
+    "pvp": 3.9,
     "imatge": "",
     "nom_comu": ""
   },
@@ -5360,22 +5360,22 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282401374",
-    "categoria": "PLANTA TEMPORADA",
-    "nom_botanic": "SALVIA OFFICINALIS",
-    "detall": "SALOF 13",
-    "cost": 1.3,
-    "pvp": 3.5,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
     "ean": "8429282549434",
     "categoria": "PLANTA TEMPORADA",
     "nom_botanic": "SALVIA OFFICINALIS",
     "detall": "SALOF 16",
     "cost": 2.46,
     "pvp": 5.9,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282401374",
+    "categoria": "PLANTA TEMPORADA",
+    "nom_botanic": "SALVIA OFFICINALIS",
+    "detall": "SALOF 13",
+    "cost": 1.3,
+    "pvp": 3.5,
     "imatge": "",
     "nom_comu": ""
   },
@@ -5520,16 +5520,6 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282209178",
-    "categoria": "CACTUS I CRASSES",
-    "nom_botanic": "ALOE",
-    "detall": "VERA ALOES 11 ECO",
-    "cost": 2.62,
-    "pvp": 6.5,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
     "ean": "8429282196997",
     "categoria": "CACTUS I CRASSES",
     "nom_botanic": "ALOE",
@@ -5546,6 +5536,16 @@
     "detall": "VERA ALOES 11 Bossa ECO",
     "cost": 2.23,
     "pvp": 5.5,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282209178",
+    "categoria": "CACTUS I CRASSES",
+    "nom_botanic": "ALOE",
+    "detall": "VERA ALOES 11 ECO",
+    "cost": 2.62,
+    "pvp": 6.5,
     "imatge": "",
     "nom_comu": ""
   },
@@ -5570,72 +5570,12 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282469688",
+    "ean": "8447125149610",
     "categoria": "CACTUS I CRASSES",
     "nom_botanic": "CACTUS MIX",
-    "detall": "CACTU 17 Etiqueta E",
-    "cost": 8.55,
-    "pvp": 17.9,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8429282865053",
-    "categoria": "CACTUS I CRASSES",
-    "nom_botanic": "CACTUS MIX",
-    "detall": "CACTU Saf.20 Colors E",
-    "cost": 11.72,
-    "pvp": 24.9,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8429282450136",
-    "categoria": "CACTUS I CRASSES",
-    "nom_botanic": "CACTUS MIX",
-    "detall": "CACTU Saf.12 FLOR ART.8,5 E",
-    "cost": 17.76,
-    "pvp": 37.5,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8447125255731",
-    "categoria": "CACTUS I CRASSES",
-    "nom_botanic": "CACTUS MIX",
-    "detall": "CACTU Saf.08 Injertos 8,5 E",
-    "cost": 22.75,
-    "pvp": 47.9,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8429282865435",
-    "categoria": "CACTUS I CRASSES",
-    "nom_botanic": "CACTUS MIX",
-    "detall": "CACTU Decor.Cristall Lyon lumieres E",
-    "cost": 10.96,
-    "pvp": 23.5,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8429282391309",
-    "categoria": "CACTUS I CRASSES",
-    "nom_botanic": "CACTUS MIX",
-    "detall": "CACTU 13 E",
-    "cost": 3.67,
-    "pvp": 8.9,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8429282865091",
-    "categoria": "CACTUS I CRASSES",
-    "nom_botanic": "CACTUS MIX",
-    "detall": "CACTU Saf.06 (7,5cm) Flor Artificial E",
-    "cost": 7.2,
-    "pvp": 15.5,
+    "detall": "CACTU 10,5 Colección E",
+    "cost": 3.98,
+    "pvp": 9.9,
     "imatge": "",
     "nom_comu": ""
   },
@@ -5660,32 +5600,12 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282469671",
+    "ean": "8429282865053",
     "categoria": "CACTUS I CRASSES",
     "nom_botanic": "CACTUS MIX",
-    "detall": "CACTU 13 Etiqueta E",
-    "cost": 2.86,
-    "pvp": 6.9,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8447125149610",
-    "categoria": "CACTUS I CRASSES",
-    "nom_botanic": "CACTUS MIX",
-    "detall": "CACTU 10,5 Colección E",
-    "cost": 3.98,
-    "pvp": 9.9,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8429282022524",
-    "categoria": "CACTUS I CRASSES",
-    "nom_botanic": "CACTUS MIX",
-    "detall": "CACTU Saf.20 E",
-    "cost": 11.2,
-    "pvp": 23.9,
+    "detall": "CACTU Saf.20 Colors E",
+    "cost": 11.72,
+    "pvp": 24.9,
     "imatge": "",
     "nom_comu": ""
   },
@@ -5730,12 +5650,82 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282865190",
+    "ean": "8429282469688",
     "categoria": "CACTUS I CRASSES",
-    "nom_botanic": "CEREUS PERUVIANUS",
-    "detall": "CERPE Saf.12 8,5 E",
-    "cost": 29.2,
-    "pvp": 61.5,
+    "nom_botanic": "CACTUS MIX",
+    "detall": "CACTU 17 Etiqueta E",
+    "cost": 8.55,
+    "pvp": 17.9,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282865091",
+    "categoria": "CACTUS I CRASSES",
+    "nom_botanic": "CACTUS MIX",
+    "detall": "CACTU Saf.06 (7,5cm) Flor Artificial E",
+    "cost": 7.2,
+    "pvp": 15.5,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282450136",
+    "categoria": "CACTUS I CRASSES",
+    "nom_botanic": "CACTUS MIX",
+    "detall": "CACTU Saf.12 FLOR ART.8,5 E",
+    "cost": 17.76,
+    "pvp": 37.5,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282469671",
+    "categoria": "CACTUS I CRASSES",
+    "nom_botanic": "CACTUS MIX",
+    "detall": "CACTU 13 Etiqueta E",
+    "cost": 2.86,
+    "pvp": 6.9,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8447125255731",
+    "categoria": "CACTUS I CRASSES",
+    "nom_botanic": "CACTUS MIX",
+    "detall": "CACTU Saf.08 Injertos 8,5 E",
+    "cost": 22.75,
+    "pvp": 47.9,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282865435",
+    "categoria": "CACTUS I CRASSES",
+    "nom_botanic": "CACTUS MIX",
+    "detall": "CACTU Decor.Cristall Lyon lumieres E",
+    "cost": 10.96,
+    "pvp": 23.5,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282022524",
+    "categoria": "CACTUS I CRASSES",
+    "nom_botanic": "CACTUS MIX",
+    "detall": "CACTU Saf.20 E",
+    "cost": 11.2,
+    "pvp": 23.9,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282391309",
+    "categoria": "CACTUS I CRASSES",
+    "nom_botanic": "CACTUS MIX",
+    "detall": "CACTU 13 E",
+    "cost": 3.67,
+    "pvp": 8.9,
     "imatge": "",
     "nom_comu": ""
   },
@@ -5746,6 +5736,16 @@
     "detall": "CERPE Saf.20 E",
     "cost": 19.71,
     "pvp": 41.5,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282865190",
+    "categoria": "CACTUS I CRASSES",
+    "nom_botanic": "CEREUS PERUVIANUS",
+    "detall": "CERPE Saf.12 8,5 E",
+    "cost": 29.2,
+    "pvp": 61.5,
     "imatge": "",
     "nom_comu": ""
   },
@@ -5790,6 +5790,26 @@
     "nom_comu": ""
   },
   {
+    "ean": "8429282865145",
+    "categoria": "CACTUS I CRASSES",
+    "nom_botanic": "CRASSA /",
+    "detall": "CACTUS CRACA Saf.30 Zodiaco E",
+    "cost": 28.9,
+    "pvp": 60.9,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8447125150753",
+    "categoria": "CACTUS I CRASSES",
+    "nom_botanic": "CRASSA /",
+    "detall": "CACTUS CRACA Decor.zenc Redondo 13x25 E",
+    "cost": 9.43,
+    "pvp": 19.9,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
     "ean": "8429282865152",
     "categoria": "CACTUS I CRASSES",
     "nom_botanic": "CRASSA /",
@@ -5806,6 +5826,16 @@
     "detall": "CACTUS CRACA Saf.20 E",
     "cost": 11.36,
     "pvp": 23.9,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282467028",
+    "categoria": "CACTUS I CRASSES",
+    "nom_botanic": "CRASSA /",
+    "detall": "CACTUS CRACA Saf.30 B.Color Jack E",
+    "cost": 23.5,
+    "pvp": 49.5,
     "imatge": "",
     "nom_comu": ""
   },
@@ -5850,36 +5880,6 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282467028",
-    "categoria": "CACTUS I CRASSES",
-    "nom_botanic": "CRASSA /",
-    "detall": "CACTUS CRACA Saf.30 B.Color Jack E",
-    "cost": 23.5,
-    "pvp": 49.5,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8447125150753",
-    "categoria": "CACTUS I CRASSES",
-    "nom_botanic": "CRASSA /",
-    "detall": "CACTUS CRACA Decor.zenc Redondo 13x25 E",
-    "cost": 9.43,
-    "pvp": 19.9,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8429282865145",
-    "categoria": "CACTUS I CRASSES",
-    "nom_botanic": "CRASSA /",
-    "detall": "CACTUS CRACA Saf.30 Zodiaco E",
-    "cost": 28.9,
-    "pvp": 60.9,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
     "ean": "8429282929298",
     "categoria": "CACTUS I CRASSES",
     "nom_botanic": "CRASSULA ARBORESCENS 'CURLY GREY'",
@@ -5910,6 +5910,36 @@
     "nom_comu": ""
   },
   {
+    "ean": "8429282279898",
+    "categoria": "CACTUS I CRASSES",
+    "nom_botanic": "CRASSULA SP",
+    "detall": "CRASU 25 Jardin Redondo E",
+    "cost": 12.1,
+    "pvp": 25.5,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282003042",
+    "categoria": "CACTUS I CRASSES",
+    "nom_botanic": "CRASSULA SP",
+    "detall": "CRASU 12",
+    "cost": 2.13,
+    "pvp": 5.5,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282865459",
+    "categoria": "CACTUS I CRASSES",
+    "nom_botanic": "CRASSULA SP",
+    "detall": "CRASU Decor.Fusta Castell dalaquas E",
+    "cost": 9.45,
+    "pvp": 19.9,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
     "ean": "8447125150708",
     "categoria": "CACTUS I CRASSES",
     "nom_botanic": "CRASSULA SP",
@@ -5920,12 +5950,12 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282470332",
+    "ean": "8429282533754",
     "categoria": "CACTUS I CRASSES",
     "nom_botanic": "CRASSULA SP",
-    "detall": "CRASU Decor.Fusta Rocalla Grand.20x20 E",
-    "cost": 7.74,
-    "pvp": 16.5,
+    "detall": "CRASU 22 E",
+    "cost": 6.78,
+    "pvp": 14.5,
     "imatge": "",
     "nom_comu": ""
   },
@@ -5950,36 +5980,6 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282449345",
-    "categoria": "CACTUS I CRASSES",
-    "nom_botanic": "CRASSULA SP",
-    "detall": "CRASU 25 E",
-    "cost": 17.95,
-    "pvp": 37.9,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8429282279881",
-    "categoria": "CACTUS I CRASSES",
-    "nom_botanic": "CRASSULA SP",
-    "detall": "CRASU 20 Centre-Terrina E",
-    "cost": 7.15,
-    "pvp": 15.5,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8429282894312",
-    "categoria": "CACTUS I CRASSES",
-    "nom_botanic": "CRASSULA SP",
-    "detall": "CRASU Decor.ceràmica Bol Diam 19cms E",
-    "cost": 9.73,
-    "pvp": 20.5,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
     "ean": "8429282865633",
     "categoria": "CACTUS I CRASSES",
     "nom_botanic": "CRASSULA SP",
@@ -6000,22 +6000,22 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282280269",
+    "ean": "8429282470332",
     "categoria": "CACTUS I CRASSES",
     "nom_botanic": "CRASSULA SP",
-    "detall": "CRASU Jard.40 E",
-    "cost": 12.85,
-    "pvp": 26.9,
+    "detall": "CRASU Decor.Fusta Rocalla Grand.20x20 E",
+    "cost": 7.74,
+    "pvp": 16.5,
     "imatge": "",
     "nom_comu": ""
   },
   {
-    "ean": "8429282469695",
+    "ean": "8429282894312",
     "categoria": "CACTUS I CRASSES",
     "nom_botanic": "CRASSULA SP",
-    "detall": "CRASU 17 Etiqueta E",
-    "cost": 5.49,
-    "pvp": 11.9,
+    "detall": "CRASU Decor.ceràmica Bol Diam 19cms E",
+    "cost": 9.73,
+    "pvp": 20.5,
     "imatge": "",
     "nom_comu": ""
   },
@@ -6026,16 +6026,6 @@
     "detall": "CRASU 18 Centro Piedra E",
     "cost": 12.12,
     "pvp": 25.9,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8429282279898",
-    "categoria": "CACTUS I CRASSES",
-    "nom_botanic": "CRASSULA SP",
-    "detall": "CRASU 25 Jardin Redondo E",
-    "cost": 12.1,
-    "pvp": 25.5,
     "imatge": "",
     "nom_comu": ""
   },
@@ -6060,32 +6050,42 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282533754",
+    "ean": "8429282449345",
     "categoria": "CACTUS I CRASSES",
     "nom_botanic": "CRASSULA SP",
-    "detall": "CRASU 22 E",
-    "cost": 6.78,
-    "pvp": 14.5,
+    "detall": "CRASU 25 E",
+    "cost": 17.95,
+    "pvp": 37.9,
     "imatge": "",
     "nom_comu": ""
   },
   {
-    "ean": "8429282003042",
+    "ean": "8429282279881",
     "categoria": "CACTUS I CRASSES",
     "nom_botanic": "CRASSULA SP",
-    "detall": "CRASU 12",
-    "cost": 2.13,
-    "pvp": 5.5,
+    "detall": "CRASU 20 Centre-Terrina E",
+    "cost": 7.15,
+    "pvp": 15.5,
     "imatge": "",
     "nom_comu": ""
   },
   {
-    "ean": "8429282865459",
+    "ean": "8429282280269",
     "categoria": "CACTUS I CRASSES",
     "nom_botanic": "CRASSULA SP",
-    "detall": "CRASU Decor.Fusta Castell dalaquas E",
-    "cost": 9.45,
-    "pvp": 19.9,
+    "detall": "CRASU Jard.40 E",
+    "cost": 12.85,
+    "pvp": 26.9,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282469695",
+    "categoria": "CACTUS I CRASSES",
+    "nom_botanic": "CRASSULA SP",
+    "detall": "CRASU 17 Etiqueta E",
+    "cost": 5.49,
+    "pvp": 11.9,
     "imatge": "",
     "nom_comu": ""
   },
@@ -6160,26 +6160,6 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282384356",
-    "categoria": "CACTUS I CRASSES",
-    "nom_botanic": "ECHINOCACTUS GRUSONII",
-    "detall": "ECHGR 25 Bola 25/30 E",
-    "cost": 33.5,
-    "pvp": 70.5,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8429282106194",
-    "categoria": "CACTUS I CRASSES",
-    "nom_botanic": "ECHINOCACTUS GRUSONII",
-    "detall": "ECHGR 50 Bola 45/50 E",
-    "cost": 141.0,
-    "pvp": 296.5,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
     "ean": "8429282724565",
     "categoria": "CACTUS I CRASSES",
     "nom_botanic": "ECHINOCACTUS GRUSONII",
@@ -6206,6 +6186,26 @@
     "detall": "ECHGR 40 Bola 40/45 E",
     "cost": 87.13,
     "pvp": 182.9,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282106194",
+    "categoria": "CACTUS I CRASSES",
+    "nom_botanic": "ECHINOCACTUS GRUSONII",
+    "detall": "ECHGR 50 Bola 45/50 E",
+    "cost": 141.0,
+    "pvp": 296.5,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282384356",
+    "categoria": "CACTUS I CRASSES",
+    "nom_botanic": "ECHINOCACTUS GRUSONII",
+    "detall": "ECHGR 25 Bola 25/30 E",
+    "cost": 33.5,
+    "pvp": 70.5,
     "imatge": "",
     "nom_comu": ""
   },
@@ -6390,22 +6390,22 @@
     "nom_comu": ""
   },
   {
-    "ean": "8447125255823",
-    "categoria": "CACTUS I CRASSES",
-    "nom_botanic": "TILLANDSIA SP.",
-    "detall": "TILAN Decor.Fusta Tronc Tallat E",
-    "cost": 3.9,
-    "pvp": 9.5,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
     "ean": "8429282333002",
     "categoria": "CACTUS I CRASSES",
     "nom_botanic": "TILLANDSIA SP.",
     "detall": "TILAN A dojo Prese.nº2",
     "cost": 3.05,
     "pvp": 7.5,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8447125255823",
+    "categoria": "CACTUS I CRASSES",
+    "nom_botanic": "TILLANDSIA SP.",
+    "detall": "TILAN Decor.Fusta Tronc Tallat E",
+    "cost": 3.9,
+    "pvp": 9.5,
     "imatge": "",
     "nom_comu": ""
   },
@@ -6430,6 +6430,26 @@
     "nom_comu": ""
   },
   {
+    "ean": "8429282893339",
+    "categoria": "CACTUS I CRASSES",
+    "nom_botanic": "YUCCA ROSTRATA",
+    "detall": "YUCRO 18L E",
+    "cost": 28.9,
+    "pvp": 60.9,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282461163",
+    "categoria": "CACTUS I CRASSES",
+    "nom_botanic": "YUCCA ROSTRATA",
+    "detall": "YUCRO 10L E",
+    "cost": 21.95,
+    "pvp": 46.5,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
     "ean": "8447125278952",
     "categoria": "CACTUS I CRASSES",
     "nom_botanic": "YUCCA ROSTRATA",
@@ -6446,26 +6466,6 @@
     "detall": "YUCRO 55 Tr. 80/90 E",
     "cost": 299.0,
     "pvp": 627.9,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8429282461163",
-    "categoria": "CACTUS I CRASSES",
-    "nom_botanic": "YUCCA ROSTRATA",
-    "detall": "YUCRO 10L E",
-    "cost": 21.95,
-    "pvp": 46.5,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8429282893339",
-    "categoria": "CACTUS I CRASSES",
-    "nom_botanic": "YUCCA ROSTRATA",
-    "detall": "YUCRO 18L E",
-    "cost": 28.9,
-    "pvp": 60.9,
     "imatge": "",
     "nom_comu": ""
   },
@@ -6490,42 +6490,22 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282073472",
-    "categoria": "ENFILADISSA",
-    "nom_botanic": "BOUGAINVILLEA SP.",
-    "detall": "BOUGA 10L 3canya/tut.150",
-    "cost": 28.11,
-    "pvp": 59.5,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8429282000409",
-    "categoria": "ENFILADISSA",
-    "nom_botanic": "BOUGAINVILLEA SP.",
-    "detall": "BOUGA 5L 3canya/tut.120",
-    "cost": 14.41,
-    "pvp": 30.5,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8429282005985",
-    "categoria": "ENFILADISSA",
-    "nom_botanic": "BOUGAINVILLEA SP.",
-    "detall": "BOUGA 13 1canya/tut.60",
-    "cost": 1.93,
-    "pvp": 4.9,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
     "ean": "8447125185809",
     "categoria": "ENFILADISSA",
     "nom_botanic": "BOUGAINVILLEA SP.",
     "detall": "BOUGA 20 Anella 75 Sange E",
     "cost": 11.65,
     "pvp": 24.9,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8447125140860",
+    "categoria": "ENFILADISSA",
+    "nom_botanic": "BOUGAINVILLEA SP.",
+    "detall": "BOUGA 14 MC Pant.35 Sange E",
+    "cost": 6.65,
+    "pvp": 13.9,
     "imatge": "",
     "nom_comu": ""
   },
@@ -6550,12 +6530,42 @@
     "nom_comu": ""
   },
   {
-    "ean": "8447125140860",
+    "ean": "8429282000409",
     "categoria": "ENFILADISSA",
     "nom_botanic": "BOUGAINVILLEA SP.",
-    "detall": "BOUGA 14 MC Pant.35 Sange E",
-    "cost": 6.65,
-    "pvp": 13.9,
+    "detall": "BOUGA 5L 3canya/tut.120",
+    "cost": 14.41,
+    "pvp": 30.5,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282005985",
+    "categoria": "ENFILADISSA",
+    "nom_botanic": "BOUGAINVILLEA SP.",
+    "detall": "BOUGA 13 1canya/tut.60",
+    "cost": 1.93,
+    "pvp": 4.9,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282073472",
+    "categoria": "ENFILADISSA",
+    "nom_botanic": "BOUGAINVILLEA SP.",
+    "detall": "BOUGA 10L 3canya/tut.150",
+    "cost": 28.11,
+    "pvp": 59.5,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282736087",
+    "categoria": "ENFILADISSA",
+    "nom_botanic": "FICUS",
+    "detall": "PUMILA FIREP 2,5L E",
+    "cost": 4.48,
+    "pvp": 10.9,
     "imatge": "",
     "nom_comu": ""
   },
@@ -6590,16 +6600,6 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282736087",
-    "categoria": "ENFILADISSA",
-    "nom_botanic": "FICUS",
-    "detall": "PUMILA FIREP 2,5L E",
-    "cost": 4.48,
-    "pvp": 10.9,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
     "ean": "8429282868160",
     "categoria": "ENFILADISSA",
     "nom_botanic": "HARDENBERGIA VIOLACEA",
@@ -6630,22 +6630,22 @@
     "nom_comu": ""
   },
   {
-    "ean": "8447125180118",
-    "categoria": "ENFILADISSA",
-    "nom_botanic": "Hedera helix 'Algeriensis'",
-    "detall": "HEDAL 4L 1canya/tut.180 E",
-    "cost": 8.74,
-    "pvp": 18.5,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
     "ean": "8447125209499",
     "categoria": "ENFILADISSA",
     "nom_botanic": "Hedera helix 'Algeriensis'",
     "detall": "HEDAL 2,5L E",
     "cost": 4.37,
     "pvp": 10.9,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8447125180118",
+    "categoria": "ENFILADISSA",
+    "nom_botanic": "Hedera helix 'Algeriensis'",
+    "detall": "HEDAL 4L 1canya/tut.180 E",
+    "cost": 8.74,
+    "pvp": 18.5,
     "imatge": "",
     "nom_comu": ""
   },
@@ -6750,6 +6750,16 @@
     "nom_comu": ""
   },
   {
+    "ean": "8429282425653",
+    "categoria": "ENFILADISSA",
+    "nom_botanic": "LONICERA JAPONICA",
+    "detall": "MASEL 11x11-2L 1 canya/tut.75",
+    "cost": 4.15,
+    "pvp": 9.9,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
     "ean": "8447125346040",
     "categoria": "ENFILADISSA",
     "nom_botanic": "LONICERA JAPONICA",
@@ -6766,16 +6776,6 @@
     "detall": "MASEL 5L 3canya/tut.120",
     "cost": 9.25,
     "pvp": 19.5,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8429282425653",
-    "categoria": "ENFILADISSA",
-    "nom_botanic": "LONICERA JAPONICA",
-    "detall": "MASEL 11x11-2L 1 canya/tut.75",
-    "cost": 4.15,
-    "pvp": 9.9,
     "imatge": "",
     "nom_comu": ""
   },
@@ -6800,22 +6800,22 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282181245",
-    "categoria": "ENFILADISSA",
-    "nom_botanic": "PASSIFLORA CAERULEA",
-    "detall": "PASSI 5L 3canya/tut.120",
-    "cost": 10.55,
-    "pvp": 22.5,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
     "ean": "8429282425738",
     "categoria": "ENFILADISSA",
     "nom_botanic": "PASSIFLORA CAERULEA",
     "detall": "PASSI 11x11-2L 1 canya/tut.75",
     "cost": 4.15,
     "pvp": 9.9,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282181245",
+    "categoria": "ENFILADISSA",
+    "nom_botanic": "PASSIFLORA CAERULEA",
+    "detall": "PASSI 5L 3canya/tut.120",
+    "cost": 10.55,
+    "pvp": 22.5,
     "imatge": "",
     "nom_comu": ""
   },
@@ -6860,21 +6860,11 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282448164",
-    "categoria": "ENFILADISSA",
-    "nom_botanic": "ROSAL HYBRIDA CLIMBING",
-    "detall": "ROSAT 4L 1canya/tut.180/200 E",
-    "cost": 11.95,
-    "pvp": 25.5,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
     "ean": "8429282454462",
     "categoria": "ENFILADISSA",
     "nom_botanic": "ROSAL HYBRIDA CLIMBING",
     "detall": "ROSAT 4L Espat.90 E",
-    "cost": 14.35,
+    "cost": 14.45,
     "pvp": 30.5,
     "imatge": "",
     "nom_comu": ""
@@ -6884,8 +6874,18 @@
     "categoria": "ENFILADISSA",
     "nom_botanic": "ROSAL HYBRIDA CLIMBING",
     "detall": "ROSAT 4L Espat.90 'Pierre de Ronsard' E",
-    "cost": 14.35,
+    "cost": 14.45,
     "pvp": 30.5,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282448164",
+    "categoria": "ENFILADISSA",
+    "nom_botanic": "ROSAL HYBRIDA CLIMBING",
+    "detall": "ROSAT 4L 1canya/tut.180/200 E",
+    "cost": 11.95,
+    "pvp": 25.5,
     "imatge": "",
     "nom_comu": ""
   },
@@ -6950,6 +6950,16 @@
     "nom_comu": ""
   },
   {
+    "ean": "8429282071645",
+    "categoria": "ENFILADISSA",
+    "nom_botanic": "TRACHELOSPERMUM JASMINOIDES",
+    "detall": "TRACI 5L 1canya/tut.180/200 E",
+    "cost": 11.95,
+    "pvp": 25.5,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
     "ean": "8429282425837",
     "categoria": "ENFILADISSA",
     "nom_botanic": "TRACHELOSPERMUM JASMINOIDES",
@@ -6960,12 +6970,12 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282071645",
+    "ean": "8429282117015",
     "categoria": "ENFILADISSA",
     "nom_botanic": "TRACHELOSPERMUM JASMINOIDES",
-    "detall": "TRACI 5L 1canya/tut.180/200 E",
-    "cost": 11.95,
-    "pvp": 25.5,
+    "detall": "TRACI 5L 3canya/tut.120",
+    "cost": 12.75,
+    "pvp": 26.9,
     "imatge": "",
     "nom_comu": ""
   },
@@ -6990,12 +7000,12 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282117015",
+    "ean": "8447125282577",
     "categoria": "ENFILADISSA",
-    "nom_botanic": "TRACHELOSPERMUM JASMINOIDES",
-    "detall": "TRACI 5L 3canya/tut.120",
-    "cost": 12.75,
-    "pvp": 26.9,
+    "nom_botanic": "WISTERIA FLORIBUNDA 'Rosea'",
+    "detall": "WIFRO 5L 1canya/tut.100/120 E",
+    "cost": 16.3,
+    "pvp": 34.5,
     "imatge": "",
     "nom_comu": ""
   },
@@ -7010,30 +7020,10 @@
     "nom_comu": ""
   },
   {
-    "ean": "8447125282577",
-    "categoria": "ENFILADISSA",
-    "nom_botanic": "WISTERIA FLORIBUNDA 'Rosea'",
-    "detall": "WIFRO 5L 1canya/tut.100/120 E",
-    "cost": 16.3,
-    "pvp": 34.5,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
     "ean": "8447125258596",
     "categoria": "ENFILADISSA",
     "nom_botanic": "WISTERIA FLORIBUNDA 'VIOLACEA'",
     "detall": "WIFVI 5L 1canya/tut.100/120 E",
-    "cost": 16.3,
-    "pvp": 34.5,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8447125258589",
-    "categoria": "ENFILADISSA",
-    "nom_botanic": "WISTERIA FLORIBUNDA",
-    "detall": "ALBA WIFLO 5L 1canya/tut.100/120 E",
     "cost": 16.3,
     "pvp": 34.5,
     "imatge": "",
@@ -7046,6 +7036,16 @@
     "detall": "ALBA WIFLO 2L 1canya/tut.40 E",
     "cost": 8.09,
     "pvp": 16.9,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8447125258589",
+    "categoria": "ENFILADISSA",
+    "nom_botanic": "WISTERIA FLORIBUNDA",
+    "detall": "ALBA WIFLO 5L 1canya/tut.100/120 E",
+    "cost": 16.3,
+    "pvp": 34.5,
     "imatge": "",
     "nom_comu": ""
   },
@@ -7090,186 +7090,6 @@
     "nom_comu": ""
   },
   {
-    "ean": "8447125150944",
-    "categoria": "ARBUSTIVA",
-    "nom_botanic": "ACER MIX",
-    "detall": "ACEMI 7,5L E",
-    "cost": 29.13,
-    "pvp": 61.5,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8429282595233",
-    "categoria": "ARBUSTIVA",
-    "nom_botanic": "ACER PALMATUM",
-    "detall": "ACPAL 4L E",
-    "cost": 9.22,
-    "pvp": 19.5,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8429282610561",
-    "categoria": "ARBUSTIVA",
-    "nom_botanic": "ACER PALMATUM",
-    "detall": "ACPAL 20L E",
-    "cost": 23.95,
-    "pvp": 50.5,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8429282957468",
-    "categoria": "ARBUSTIVA",
-    "nom_botanic": "ACER PALMATUM 'ATROPURPUREA'",
-    "detall": "ACEAT 15L E",
-    "cost": 46.24,
-    "pvp": 97.5,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8429282646492",
-    "categoria": "ARBUSTIVA",
-    "nom_botanic": "ACER PALMATUM 'ATROPURPUREA'",
-    "detall": "ACEAT 7,5L E",
-    "cost": 28.9,
-    "pvp": 60.9,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8429282925023",
-    "categoria": "ARBUSTIVA",
-    "nom_botanic": "ACER PALMATUM 'BI HOO'",
-    "detall": "ACEBI 7,5L E",
-    "cost": 28.9,
-    "pvp": 60.9,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8429282882470",
-    "categoria": "ARBUSTIVA",
-    "nom_botanic": "ACER PALMATUM 'JORDAN'",
-    "detall": "ACEJO 7,5L E",
-    "cost": 28.9,
-    "pvp": 60.9,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8429282927836",
-    "categoria": "ARBUSTIVA",
-    "nom_botanic": "ACER PALMATUM 'JORDAN'",
-    "detall": "ACEJO 3L E",
-    "cost": 17.05,
-    "pvp": 35.9,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8447125156717",
-    "categoria": "ARBUSTIVA",
-    "nom_botanic": "ACER PALMATUM 'KATSURA'",
-    "detall": "ACKAT 15L E",
-    "cost": 46.24,
-    "pvp": 97.5,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8429282646522",
-    "categoria": "ARBUSTIVA",
-    "nom_botanic": "ACER PALMATUM 'KATSURA'",
-    "detall": "ACKAT 3L E",
-    "cost": 17.05,
-    "pvp": 35.9,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8429282610578",
-    "categoria": "ARBUSTIVA",
-    "nom_botanic": "ACER PALMATUM 'KATSURA'",
-    "detall": "ACKAT 7,5L E",
-    "cost": 29.33,
-    "pvp": 61.9,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8429282942785",
-    "categoria": "ARBUSTIVA",
-    "nom_botanic": "ACER PALMATUM 'ORANGEOLA'",
-    "detall": "ACEOR 3L E",
-    "cost": 17.05,
-    "pvp": 35.9,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8429282931987",
-    "categoria": "ARBUSTIVA",
-    "nom_botanic": "ACER PALMATUM 'ORIDONO NISHIKI'",
-    "detall": "ACEON 3L E",
-    "cost": 17.05,
-    "pvp": 35.9,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8429282882401",
-    "categoria": "ARBUSTIVA",
-    "nom_botanic": "ACER PALMATUM 'OSAKAZUKI'",
-    "detall": "ACEOS 3L E",
-    "cost": 17.05,
-    "pvp": 35.9,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8429282882395",
-    "categoria": "ARBUSTIVA",
-    "nom_botanic": "ACER PALMATUM 'PIXIE'",
-    "detall": "ACPPI 3L E",
-    "cost": 17.05,
-    "pvp": 35.9,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8429282654015",
-    "categoria": "ARBUSTIVA",
-    "nom_botanic": "ACER PALMATUM 'PIXIE'",
-    "detall": "ACPPI 7,5L E",
-    "cost": 28.9,
-    "pvp": 60.9,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8429282646539",
-    "categoria": "ARBUSTIVA",
-    "nom_botanic": "ACER PALMATUM 'SANGO-KAKU-",
-    "detall": "ACEKA 3L E",
-    "cost": 17.05,
-    "pvp": 35.9,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8429282646546",
-    "categoria": "ARBUSTIVA",
-    "nom_botanic": "ACER PALMATUM 'SANGO-KAKU-",
-    "detall": "ACEKA 7,5L E",
-    "cost": 28.9,
-    "pvp": 60.9,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
     "ean": "8429282650284",
     "categoria": "ARBUSTIVA",
     "nom_botanic": "ACER PALMATUM 'SEIRYU'",
@@ -7280,22 +7100,12 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282646553",
+    "ean": "8429282957482",
     "categoria": "ARBUSTIVA",
-    "nom_botanic": "ACER PALMATUM 'SHAINE'",
-    "detall": "ACPSH 3L E",
-    "cost": 17.05,
-    "pvp": 35.9,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8429282646560",
-    "categoria": "ARBUSTIVA",
-    "nom_botanic": "ACER PALMATUM 'SHAINE'",
-    "detall": "ACPSH 7,5L E",
-    "cost": 28.9,
-    "pvp": 60.9,
+    "nom_botanic": "Acer palmatum 'Skeeter's Broom'",
+    "detall": "ACPSK 15L E",
+    "cost": 46.24,
+    "pvp": 97.5,
     "imatge": "",
     "nom_comu": ""
   },
@@ -7316,36 +7126,6 @@
     "detall": "ACPSK 7,5L E",
     "cost": 28.9,
     "pvp": 60.9,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8429282957482",
-    "categoria": "ARBUSTIVA",
-    "nom_botanic": "Acer palmatum 'Skeeter's Broom'",
-    "detall": "ACPSK 15L E",
-    "cost": 46.24,
-    "pvp": 97.5,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8429282978227",
-    "categoria": "ARBUSTIVA",
-    "nom_botanic": "ACER PALMATUM TROPENBURG",
-    "detall": "ACETR 7,5L E",
-    "cost": 28.9,
-    "pvp": 60.9,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8429282932007",
-    "categoria": "ARBUSTIVA",
-    "nom_botanic": "ACER PALMATUM TROPENBURG",
-    "detall": "ACETR 3L E",
-    "cost": 17.05,
-    "pvp": 35.9,
     "imatge": "",
     "nom_comu": ""
   },
@@ -7410,42 +7190,12 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282347061",
+    "ean": "8429282527920",
     "categoria": "ARBUSTIVA",
     "nom_botanic": "AUCUBA JAPONICA 'CROTONIFOLIA'",
-    "detall": "CUBAN 18L Alç. 60/80 E",
-    "cost": 29.11,
-    "pvp": 61.5,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8429282008269",
-    "categoria": "ARBUSTIVA",
-    "nom_botanic": "AUCUBA JAPONICA 'CROTONIFOLIA'",
-    "detall": "CUBAN 10L Alç. 40/60 E",
-    "cost": 15.03,
-    "pvp": 31.9,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8429282056796",
-    "categoria": "ARBUSTIVA",
-    "nom_botanic": "AUCUBA JAPONICA 'CROTONIFOLIA'",
-    "detall": "CUBAN 5L E",
-    "cost": 11.6,
-    "pvp": 24.5,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8429282965906",
-    "categoria": "ARBUSTIVA",
-    "nom_botanic": "AUCUBA JAPONICA 'CROTONIFOLIA'",
-    "detall": "CUBAN 30L E",
-    "cost": 38.45,
-    "pvp": 80.9,
+    "detall": "CUBAN 10L E",
+    "cost": 15.73,
+    "pvp": 33.5,
     "imatge": "",
     "nom_comu": ""
   },
@@ -7460,16 +7210,6 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282527920",
-    "categoria": "ARBUSTIVA",
-    "nom_botanic": "AUCUBA JAPONICA 'CROTONIFOLIA'",
-    "detall": "CUBAN 10L E",
-    "cost": 15.73,
-    "pvp": 33.5,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
     "ean": "8429282039614",
     "categoria": "ARBUSTIVA",
     "nom_botanic": "AUCUBA JAPONICA 'CROTONIFOLIA'",
@@ -7480,12 +7220,42 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282878824",
+    "ean": "8429282008269",
     "categoria": "ARBUSTIVA",
-    "nom_botanic": "BEAUCARNEA RECURVATA 'PONY'",
-    "detall": "BEARE Tarrina Tro.60 E",
-    "cost": 25.95,
-    "pvp": 54.9,
+    "nom_botanic": "AUCUBA JAPONICA 'CROTONIFOLIA'",
+    "detall": "CUBAN 10L Alç. 40/60 E",
+    "cost": 15.03,
+    "pvp": 31.9,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282347061",
+    "categoria": "ARBUSTIVA",
+    "nom_botanic": "AUCUBA JAPONICA 'CROTONIFOLIA'",
+    "detall": "CUBAN 18L Alç. 60/80 E",
+    "cost": 29.11,
+    "pvp": 61.5,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282965906",
+    "categoria": "ARBUSTIVA",
+    "nom_botanic": "AUCUBA JAPONICA 'CROTONIFOLIA'",
+    "detall": "CUBAN 30L E",
+    "cost": 38.45,
+    "pvp": 80.9,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282056796",
+    "categoria": "ARBUSTIVA",
+    "nom_botanic": "AUCUBA JAPONICA 'CROTONIFOLIA'",
+    "detall": "CUBAN 5L E",
+    "cost": 11.6,
+    "pvp": 24.5,
     "imatge": "",
     "nom_comu": ""
   },
@@ -7496,6 +7266,16 @@
     "detall": "BEARE Tarrina Tro.45 E",
     "cost": 19.95,
     "pvp": 41.9,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282878824",
+    "categoria": "ARBUSTIVA",
+    "nom_botanic": "BEAUCARNEA RECURVATA 'PONY'",
+    "detall": "BEARE Tarrina Tro.60 E",
+    "cost": 25.95,
+    "pvp": 54.9,
     "imatge": "",
     "nom_comu": ""
   },
@@ -7520,6 +7300,16 @@
     "nom_comu": ""
   },
   {
+    "ean": "8429282878985",
+    "categoria": "ARBUSTIVA",
+    "nom_botanic": "BERBERIS X OTTAWENSIS 'SUPERBA'",
+    "detall": "BERSU 7,5L E",
+    "cost": 13.01,
+    "pvp": 27.5,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
     "ean": "8447125296956",
     "categoria": "ARBUSTIVA",
     "nom_botanic": "BERBERIS X OTTAWENSIS 'SUPERBA'",
@@ -7540,12 +7330,12 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282878985",
+    "ean": "8429282071546",
     "categoria": "ARBUSTIVA",
-    "nom_botanic": "BERBERIS X OTTAWENSIS 'SUPERBA'",
-    "detall": "BERSU 7,5L E",
-    "cost": 13.01,
-    "pvp": 27.5,
+    "nom_botanic": "BUXUS MICROPHYLLA 'FAULKNER'",
+    "detall": "BUXFA 3L Alt.30/40 E",
+    "cost": 4.55,
+    "pvp": 10.9,
     "imatge": "",
     "nom_comu": ""
   },
@@ -7556,16 +7346,6 @@
     "detall": "BUXFA 9x9 Godet E",
     "cost": 1.19,
     "pvp": 2.9,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8429282071546",
-    "categoria": "ARBUSTIVA",
-    "nom_botanic": "BUXUS MICROPHYLLA 'FAULKNER'",
-    "detall": "BUXFA 3L Alt.30/40 E",
-    "cost": 4.55,
-    "pvp": 10.9,
     "imatge": "",
     "nom_comu": ""
   },
@@ -7610,16 +7390,6 @@
     "nom_comu": ""
   },
   {
-    "ean": "8447125009396",
-    "categoria": "ARBUSTIVA",
-    "nom_botanic": "CALLISTEMON CITRINUS 'SPLENDENS'",
-    "detall": "CALCI 30L E",
-    "cost": 55.77,
-    "pvp": 117.5,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
     "ean": "8429282087486",
     "categoria": "ARBUSTIVA",
     "nom_botanic": "CALLISTEMON CITRINUS 'SPLENDENS'",
@@ -7630,22 +7400,22 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282477119",
+    "ean": "8447125009396",
     "categoria": "ARBUSTIVA",
-    "nom_botanic": "CALLISTEMON",
-    "detall": "LAEVIS CALLI 15,5x15,5-2,5L Mediterrània",
-    "cost": 5.57,
-    "pvp": 11.9,
+    "nom_botanic": "CALLISTEMON CITRINUS 'SPLENDENS'",
+    "detall": "CALCI 30L E",
+    "cost": 55.77,
+    "pvp": 117.5,
     "imatge": "",
     "nom_comu": ""
   },
   {
-    "ean": "8429282856686",
+    "ean": "8429282540714",
     "categoria": "ARBUSTIVA",
     "nom_botanic": "CALLISTEMON",
-    "detall": "LAEVIS CALLI 7,5L Mediterránia",
-    "cost": 8.86,
-    "pvp": 18.9,
+    "detall": "LAEVIS CALLI 15L E",
+    "cost": 20.95,
+    "pvp": 43.9,
     "imatge": "",
     "nom_comu": ""
   },
@@ -7660,12 +7430,22 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282540714",
+    "ean": "8429282856686",
     "categoria": "ARBUSTIVA",
     "nom_botanic": "CALLISTEMON",
-    "detall": "LAEVIS CALLI 15L E",
-    "cost": 20.95,
-    "pvp": 43.9,
+    "detall": "LAEVIS CALLI 7,5L Mediterránia",
+    "cost": 8.86,
+    "pvp": 18.9,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282477119",
+    "categoria": "ARBUSTIVA",
+    "nom_botanic": "CALLISTEMON",
+    "detall": "LAEVIS CALLI 15,5x15,5-2,5L Mediterrània",
+    "cost": 5.57,
+    "pvp": 11.9,
     "imatge": "",
     "nom_comu": ""
   },
@@ -7850,22 +7630,22 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282879005",
-    "categoria": "ARBUSTIVA",
-    "nom_botanic": "CORYLUS AVELLANA",
-    "detall": "CORAV 5L E",
-    "cost": 9.48,
-    "pvp": 19.9,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
     "ean": "8429282867453",
     "categoria": "ARBUSTIVA",
     "nom_botanic": "CORYLUS AVELLANA",
     "detall": "CORAV 10L Avellano Negreta E",
     "cost": 19.66,
     "pvp": 41.5,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282879005",
+    "categoria": "ARBUSTIVA",
+    "nom_botanic": "CORYLUS AVELLANA",
+    "detall": "CORAV 5L E",
+    "cost": 9.48,
+    "pvp": 19.9,
     "imatge": "",
     "nom_comu": ""
   },
@@ -8030,6 +7810,16 @@
     "nom_comu": ""
   },
   {
+    "ean": "8429282871788",
+    "categoria": "ARBUSTIVA",
+    "nom_botanic": "Elaeagnus x ebbingei 'Compacta'",
+    "detall": "ELECO 15L E",
+    "cost": 21.67,
+    "pvp": 45.9,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
     "ean": "8429282824883",
     "categoria": "ARBUSTIVA",
     "nom_botanic": "Elaeagnus x ebbingei 'Compacta'",
@@ -8050,12 +7840,12 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282871788",
+    "ean": "8447125263040",
     "categoria": "ARBUSTIVA",
-    "nom_botanic": "Elaeagnus x ebbingei 'Compacta'",
-    "detall": "ELECO 15L E",
-    "cost": 21.67,
-    "pvp": 45.9,
+    "nom_botanic": "ELAEAGNUS X EBBINGEI 'VIVELEG'",
+    "detall": "ELAVI 30L E",
+    "cost": 39.5,
+    "pvp": 82.9,
     "imatge": "",
     "nom_comu": ""
   },
@@ -8070,22 +7860,22 @@
     "nom_comu": ""
   },
   {
-    "ean": "8447125263040",
-    "categoria": "ARBUSTIVA",
-    "nom_botanic": "ELAEAGNUS X EBBINGEI 'VIVELEG'",
-    "detall": "ELAVI 30L E",
-    "cost": 39.5,
-    "pvp": 82.9,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
     "ean": "8429282578236",
     "categoria": "ARBUSTIVA",
     "nom_botanic": "EREMOPHILA",
     "detall": "NIVEA ERENI 15,5x15,5-2,5L Mediterrània",
     "cost": 5.45,
     "pvp": 11.5,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282508684",
+    "categoria": "ARBUSTIVA",
+    "nom_botanic": "ESCALLONIA 'IVEYI'",
+    "detall": "ESCIV 5L Test color",
+    "cost": 7.62,
+    "pvp": 16.5,
     "imatge": "",
     "nom_comu": ""
   },
@@ -8110,16 +7900,6 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282508684",
-    "categoria": "ARBUSTIVA",
-    "nom_botanic": "ESCALLONIA 'IVEYI'",
-    "detall": "ESCIV 5L Test color",
-    "cost": 7.62,
-    "pvp": 16.5,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
     "ean": "8429282117312",
     "categoria": "ARBUSTIVA",
     "nom_botanic": "ESCALLONIA 'RED DREAM'",
@@ -8140,6 +7920,16 @@
     "nom_comu": ""
   },
   {
+    "ean": "8429282033766",
+    "categoria": "ARBUSTIVA",
+    "nom_botanic": "ESCALLONIA",
+    "detall": "RUBRA VAR. MACRANTHA ESCAL 3L E",
+    "cost": 4.55,
+    "pvp": 10.9,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
     "ean": "8429282009532",
     "categoria": "ARBUSTIVA",
     "nom_botanic": "ESCALLONIA",
@@ -8156,16 +7946,6 @@
     "detall": "RUBRA VAR. MACRANTHA ESCAL 5L",
     "cost": 6.95,
     "pvp": 14.9,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8429282033766",
-    "categoria": "ARBUSTIVA",
-    "nom_botanic": "ESCALLONIA",
-    "detall": "RUBRA VAR. MACRANTHA ESCAL 3L E",
-    "cost": 4.55,
-    "pvp": 10.9,
     "imatge": "",
     "nom_comu": ""
   },
@@ -8210,16 +7990,6 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282016738",
-    "categoria": "ARBUSTIVA",
-    "nom_botanic": "EUONYMUS JAPONICUS 'AUREOMARGINATUS'",
-    "detall": "EUAUR 5L E",
-    "cost": 7.9,
-    "pvp": 16.9,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
     "ean": "8429282179273",
     "categoria": "ARBUSTIVA",
     "nom_botanic": "EUONYMUS JAPONICUS 'AUREOMARGINATUS'",
@@ -8230,22 +8000,12 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282657825",
+    "ean": "8429282016738",
     "categoria": "ARBUSTIVA",
-    "nom_botanic": "EUONYMUS JAPONICUS 'Benkomasaki' (Erecta)",
-    "detall": "EUJBE 5L E",
+    "nom_botanic": "EUONYMUS JAPONICUS 'AUREOMARGINATUS'",
+    "detall": "EUAUR 5L E",
     "cost": 7.9,
     "pvp": 16.9,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8429282657832",
-    "categoria": "ARBUSTIVA",
-    "nom_botanic": "EUONYMUS JAPONICUS 'Benkomasaki' (Erecta)",
-    "detall": "EUJBE 10L E",
-    "cost": 15.83,
-    "pvp": 33.5,
     "imatge": "",
     "nom_comu": ""
   },
@@ -8270,12 +8030,22 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282776229",
+    "ean": "8429282657825",
     "categoria": "ARBUSTIVA",
-    "nom_botanic": "EUONYMUS JAPONICUS 'BRAVO'",
-    "detall": "EUBRA 2,5L",
-    "cost": 4.09,
-    "pvp": 9.9,
+    "nom_botanic": "EUONYMUS JAPONICUS 'Benkomasaki' (Erecta)",
+    "detall": "EUJBE 5L E",
+    "cost": 7.9,
+    "pvp": 16.9,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282657832",
+    "categoria": "ARBUSTIVA",
+    "nom_botanic": "EUONYMUS JAPONICUS 'Benkomasaki' (Erecta)",
+    "detall": "EUJBE 10L E",
+    "cost": 15.83,
+    "pvp": 33.5,
     "imatge": "",
     "nom_comu": ""
   },
@@ -8290,10 +8060,10 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282006388",
+    "ean": "8429282776229",
     "categoria": "ARBUSTIVA",
-    "nom_botanic": "EUONYMUS JAPONICUS 'COMPACTUS",
-    "detall": "EUVAR 2,5L",
+    "nom_botanic": "EUONYMUS JAPONICUS 'BRAVO'",
+    "detall": "EUBRA 2,5L",
     "cost": 4.09,
     "pvp": 9.9,
     "imatge": "",
@@ -8310,12 +8080,12 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282514852",
+    "ean": "8429282006388",
     "categoria": "ARBUSTIVA",
-    "nom_botanic": "EUONYMUS JAPONICUS 'COMPACTUS'",
-    "detall": "EUVIR 5L Test color",
-    "cost": 7.62,
-    "pvp": 16.5,
+    "nom_botanic": "EUONYMUS JAPONICUS 'COMPACTUS",
+    "detall": "EUVAR 2,5L",
+    "cost": 4.09,
+    "pvp": 9.9,
     "imatge": "",
     "nom_comu": ""
   },
@@ -8326,6 +8096,16 @@
     "detall": "EUVIR 10L",
     "cost": 15.7,
     "pvp": 32.9,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282514852",
+    "categoria": "ARBUSTIVA",
+    "nom_botanic": "EUONYMUS JAPONICUS 'COMPACTUS'",
+    "detall": "EUVIR 5L Test color",
+    "cost": 7.62,
+    "pvp": 16.5,
     "imatge": "",
     "nom_comu": ""
   },
@@ -8400,22 +8180,22 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282000683",
-    "categoria": "ARBUSTIVA",
-    "nom_botanic": "FATSIA JAPONICA",
-    "detall": "ARALI 5L",
-    "cost": 5.82,
-    "pvp": 12.5,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
     "ean": "8429282945786",
     "categoria": "ARBUSTIVA",
     "nom_botanic": "FATSIA JAPONICA",
     "detall": "ARALI 10L",
     "cost": 11.72,
     "pvp": 24.9,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282000683",
+    "categoria": "ARBUSTIVA",
+    "nom_botanic": "FATSIA JAPONICA",
+    "detall": "ARALI 5L",
+    "cost": 5.82,
+    "pvp": 12.5,
     "imatge": "",
     "nom_comu": ""
   },
@@ -8620,22 +8400,22 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282654497",
-    "categoria": "ARBUSTIVA",
-    "nom_botanic": "Lagerstroemia indica 'Red Imperator'",
-    "detall": "LAIRE 7,5L E",
-    "cost": 14.95,
-    "pvp": 31.5,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
     "ean": "8429282654480",
     "categoria": "ARBUSTIVA",
     "nom_botanic": "Lagerstroemia indica 'Red Imperator'",
     "detall": "LAIRE 3L E",
     "cost": 5.65,
     "pvp": 11.9,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282654497",
+    "categoria": "ARBUSTIVA",
+    "nom_botanic": "Lagerstroemia indica 'Red Imperator'",
+    "detall": "LAIRE 7,5L E",
+    "cost": 14.95,
+    "pvp": 31.5,
     "imatge": "",
     "nom_comu": ""
   },
@@ -8690,32 +8470,22 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282765773",
-    "categoria": "ARBUSTIVA",
-    "nom_botanic": "LAURUS NOBILIS",
-    "detall": "LAURE 30L Alt.175/+cm E",
-    "cost": 40.76,
-    "pvp": 85.9,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8429282598944",
-    "categoria": "ARBUSTIVA",
-    "nom_botanic": "LAURUS NOBILIS",
-    "detall": "LAURE 11x11-2L Laurel E",
-    "cost": 5.1,
-    "pvp": 10.9,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
     "ean": "8429282226823",
     "categoria": "ARBUSTIVA",
     "nom_botanic": "LAURUS NOBILIS",
     "detall": "LAURE 18L Alç. 150/175 E",
     "cost": 28.75,
     "pvp": 60.5,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282765773",
+    "categoria": "ARBUSTIVA",
+    "nom_botanic": "LAURUS NOBILIS",
+    "detall": "LAURE 30L Alt.175/+cm E",
+    "cost": 40.76,
+    "pvp": 85.9,
     "imatge": "",
     "nom_comu": ""
   },
@@ -8730,22 +8500,22 @@
     "nom_comu": ""
   },
   {
+    "ean": "8429282598944",
+    "categoria": "ARBUSTIVA",
+    "nom_botanic": "LAURUS NOBILIS",
+    "detall": "LAURE 11x11-2L Laurel E",
+    "cost": 5.1,
+    "pvp": 10.9,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
     "ean": "8429282097218",
     "categoria": "ARBUSTIVA",
     "nom_botanic": "LIGUSTRUM DELAVAYANUM",
     "detall": "LIGJO 18L Copa creu 90/120 Bola 40/45 E",
     "cost": 37.26,
     "pvp": 78.5,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8429282138843",
-    "categoria": "ARBUSTIVA",
-    "nom_botanic": "LIGUSTRUM JAPONICUM",
-    "detall": "LIGJA 3L E",
-    "cost": 4.75,
-    "pvp": 11.5,
     "imatge": "",
     "nom_comu": ""
   },
@@ -8760,12 +8530,12 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282513718",
+    "ean": "8429282138843",
     "categoria": "ARBUSTIVA",
-    "nom_botanic": "LIGUSTRUM JAPONICUM 'TEXANUM'",
-    "detall": "LIGTE 5L Test color",
-    "cost": 7.48,
-    "pvp": 15.9,
+    "nom_botanic": "LIGUSTRUM JAPONICUM",
+    "detall": "LIGJA 3L E",
+    "cost": 4.75,
+    "pvp": 11.5,
     "imatge": "",
     "nom_comu": ""
   },
@@ -8800,22 +8570,22 @@
     "nom_comu": ""
   },
   {
+    "ean": "8429282513718",
+    "categoria": "ARBUSTIVA",
+    "nom_botanic": "LIGUSTRUM JAPONICUM 'TEXANUM'",
+    "detall": "LIGTE 5L Test color",
+    "cost": 7.48,
+    "pvp": 15.9,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
     "ean": "8429282138904",
     "categoria": "ARBUSTIVA",
     "nom_botanic": "LIGUSTRUM OVALIFOLIUM 'AUREUM'",
     "detall": "LIVAR 15 E",
     "cost": 2.43,
     "pvp": 5.9,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8429282094668",
-    "categoria": "ARBUSTIVA",
-    "nom_botanic": "LONICERA PILEATA",
-    "detall": "LONPI 3L E",
-    "cost": 4.55,
-    "pvp": 10.9,
     "imatge": "",
     "nom_comu": ""
   },
@@ -8830,22 +8600,22 @@
     "nom_comu": ""
   },
   {
+    "ean": "8429282094668",
+    "categoria": "ARBUSTIVA",
+    "nom_botanic": "LONICERA PILEATA",
+    "detall": "LONPI 3L E",
+    "cost": 4.55,
+    "pvp": 10.9,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
     "ean": "8429282877551",
     "categoria": "ARBUSTIVA",
     "nom_botanic": "Loropetalum chinense 'Fire Dance'",
     "detall": "LOCFI 10L E",
     "cost": 15.73,
     "pvp": 33.5,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8447125283475",
-    "categoria": "ARBUSTIVA",
-    "nom_botanic": "MAHONIA CONFUSA 'Nara Hiri'",
-    "detall": "MACNA 5L E",
-    "cost": 9.32,
-    "pvp": 19.9,
     "imatge": "",
     "nom_comu": ""
   },
@@ -8860,12 +8630,32 @@
     "nom_comu": ""
   },
   {
+    "ean": "8447125283475",
+    "categoria": "ARBUSTIVA",
+    "nom_botanic": "MAHONIA CONFUSA 'Nara Hiri'",
+    "detall": "MACNA 5L E",
+    "cost": 9.32,
+    "pvp": 19.9,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
     "ean": "8447125121715",
     "categoria": "ARBUSTIVA",
     "nom_botanic": "Mahonia eurybracteata 'Soft caress'©",
     "detall": "MAHSO 3L",
     "cost": 8.95,
     "pvp": 18.9,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282259142",
+    "categoria": "ARBUSTIVA",
+    "nom_botanic": "MAHONIA X",
+    "detall": "MEDIA 'CHARITY' MAHCH 5L E",
+    "cost": 8.25,
+    "pvp": 17.5,
     "imatge": "",
     "nom_comu": ""
   },
@@ -8890,12 +8680,12 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282259142",
+    "ean": "8429282649783",
     "categoria": "ARBUSTIVA",
     "nom_botanic": "MAHONIA X",
-    "detall": "MEDIA 'CHARITY' MAHCH 5L E",
-    "cost": 8.25,
-    "pvp": 17.5,
+    "detall": "MEDIA 'WINTER SUN' MAHWI 7,5L E",
+    "cost": 13.77,
+    "pvp": 28.9,
     "imatge": "",
     "nom_comu": ""
   },
@@ -8906,16 +8696,6 @@
     "detall": "MEDIA 'WINTER SUN' MAHWI 3L",
     "cost": 5.25,
     "pvp": 11.5,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8429282649783",
-    "categoria": "ARBUSTIVA",
-    "nom_botanic": "MAHONIA X",
-    "detall": "MEDIA 'WINTER SUN' MAHWI 7,5L E",
-    "cost": 13.77,
-    "pvp": 28.9,
     "imatge": "",
     "nom_comu": ""
   },
@@ -8980,16 +8760,6 @@
     "nom_comu": ""
   },
   {
-    "ean": "8447125271120",
-    "categoria": "ARBUSTIVA",
-    "nom_botanic": "MYRTUS COMMUNIS SSP 'TARENTINA'",
-    "detall": "MIRTO 10L E",
-    "cost": 15.73,
-    "pvp": 33.5,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
     "ean": "8429282060939",
     "categoria": "ARBUSTIVA",
     "nom_botanic": "MYRTUS COMMUNIS SSP 'TARENTINA'",
@@ -9000,22 +8770,12 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282965876",
+    "ean": "8447125271120",
     "categoria": "ARBUSTIVA",
-    "nom_botanic": "NANDINA DOMESTICA",
-    "detall": "NANDI 15L E",
-    "cost": 23.29,
-    "pvp": 48.9,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8429282310553",
-    "categoria": "ARBUSTIVA",
-    "nom_botanic": "NANDINA DOMESTICA",
-    "detall": "NANDI 5L E",
-    "cost": 8.15,
-    "pvp": 17.5,
+    "nom_botanic": "MYRTUS COMMUNIS SSP 'TARENTINA'",
+    "detall": "MIRTO 10L E",
+    "cost": 15.73,
+    "pvp": 33.5,
     "imatge": "",
     "nom_comu": ""
   },
@@ -9030,12 +8790,22 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282818653",
+    "ean": "8429282310553",
     "categoria": "ARBUSTIVA",
-    "nom_botanic": "NANDINA DOMESTICA 'Gulf Stream'",
-    "detall": "NADGU 2,5L",
-    "cost": 5.0,
-    "pvp": 10.9,
+    "nom_botanic": "NANDINA DOMESTICA",
+    "detall": "NANDI 5L E",
+    "cost": 8.15,
+    "pvp": 17.5,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282965876",
+    "categoria": "ARBUSTIVA",
+    "nom_botanic": "NANDINA DOMESTICA",
+    "detall": "NANDI 15L E",
+    "cost": 23.29,
+    "pvp": 48.9,
     "imatge": "",
     "nom_comu": ""
   },
@@ -9060,32 +8830,22 @@
     "nom_comu": ""
   },
   {
+    "ean": "8429282818653",
+    "categoria": "ARBUSTIVA",
+    "nom_botanic": "NANDINA DOMESTICA 'Gulf Stream'",
+    "detall": "NADGU 2,5L",
+    "cost": 5.0,
+    "pvp": 10.9,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
     "ean": "8447125105609",
     "categoria": "ARBUSTIVA",
     "nom_botanic": "NANDINA DOMESTICA 'MOONBAY'",
     "detall": "NADMO 5L",
     "cost": 10.1,
     "pvp": 21.5,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8429282818646",
-    "categoria": "ARBUSTIVA",
-    "nom_botanic": "NANDINA DOMESTICA 'OBSESSED SEIKA'©",
-    "detall": "NANOB 2,5L",
-    "cost": 6.25,
-    "pvp": 13.5,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8429282581212",
-    "categoria": "ARBUSTIVA",
-    "nom_botanic": "NANDINA DOMESTICA 'OBSESSED SEIKA'©",
-    "detall": "NANOB 10L",
-    "cost": 16.43,
-    "pvp": 34.9,
     "imatge": "",
     "nom_comu": ""
   },
@@ -9110,12 +8870,22 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282925016",
+    "ean": "8429282818646",
     "categoria": "ARBUSTIVA",
-    "nom_botanic": "NANDINA DOMESTICA",
-    "detall": "BLUSH PINK NADBL 7,5L E",
-    "cost": 13.95,
-    "pvp": 29.5,
+    "nom_botanic": "NANDINA DOMESTICA 'OBSESSED SEIKA'©",
+    "detall": "NANOB 2,5L",
+    "cost": 6.25,
+    "pvp": 13.5,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282581212",
+    "categoria": "ARBUSTIVA",
+    "nom_botanic": "NANDINA DOMESTICA 'OBSESSED SEIKA'©",
+    "detall": "NANOB 10L",
+    "cost": 16.43,
+    "pvp": 34.9,
     "imatge": "",
     "nom_comu": ""
   },
@@ -9126,6 +8896,16 @@
     "detall": "BLUSH PINK NADBL 2,5L",
     "cost": 6.8,
     "pvp": 14.5,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282925016",
+    "categoria": "ARBUSTIVA",
+    "nom_botanic": "NANDINA DOMESTICA",
+    "detall": "BLUSH PINK NADBL 7,5L E",
+    "cost": 13.95,
+    "pvp": 29.5,
     "imatge": "",
     "nom_comu": ""
   },
@@ -9150,22 +8930,22 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282493584",
-    "categoria": "ARBUSTIVA",
-    "nom_botanic": "NERIUM OLEANDER",
-    "detall": "BALAD 10L Tricolor",
-    "cost": 9.17,
-    "pvp": 19.5,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
     "ean": "8429282004971",
     "categoria": "ARBUSTIVA",
     "nom_botanic": "NERIUM OLEANDER",
     "detall": "BALAD 13 Alt.50/70 2-3 Ramas",
     "cost": 1.39,
     "pvp": 3.5,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282493584",
+    "categoria": "ARBUSTIVA",
+    "nom_botanic": "NERIUM OLEANDER",
+    "detall": "BALAD 10L Tricolor",
+    "cost": 9.17,
+    "pvp": 19.5,
     "imatge": "",
     "nom_comu": ""
   },
@@ -9210,6 +8990,26 @@
     "nom_comu": ""
   },
   {
+    "ean": "8447125194450",
+    "categoria": "ARBUSTIVA",
+    "nom_botanic": "PHILLYREA ANGUSTIFOLIA",
+    "detall": "PHYAN 15L E",
+    "cost": 25.62,
+    "pvp": 53.9,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282824951",
+    "categoria": "ARBUSTIVA",
+    "nom_botanic": "PHILLYREA ANGUSTIFOLIA",
+    "detall": "PHYAN 18L Alç.125/150 E",
+    "cost": 29.11,
+    "pvp": 61.5,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
     "ean": "8429282182884",
     "categoria": "ARBUSTIVA",
     "nom_botanic": "PHILLYREA ANGUSTIFOLIA",
@@ -9240,22 +9040,12 @@
     "nom_comu": ""
   },
   {
-    "ean": "8447125194450",
+    "ean": "8447125311482",
     "categoria": "ARBUSTIVA",
-    "nom_botanic": "PHILLYREA ANGUSTIFOLIA",
-    "detall": "PHYAN 15L E",
-    "cost": 25.62,
-    "pvp": 53.9,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8429282824951",
-    "categoria": "ARBUSTIVA",
-    "nom_botanic": "PHILLYREA ANGUSTIFOLIA",
-    "detall": "PHYAN 18L Alç.125/150 E",
-    "cost": 29.11,
-    "pvp": 61.5,
+    "nom_botanic": "PHOTINIA SERRATIFOLIA",
+    "detall": "PHOSE 5L",
+    "cost": 6.78,
+    "pvp": 14.5,
     "imatge": "",
     "nom_comu": ""
   },
@@ -9270,26 +9060,6 @@
     "nom_comu": ""
   },
   {
-    "ean": "8447125311482",
-    "categoria": "ARBUSTIVA",
-    "nom_botanic": "PHOTINIA SERRATIFOLIA",
-    "detall": "PHOSE 5L",
-    "cost": 6.78,
-    "pvp": 14.5,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8447125103704",
-    "categoria": "ARBUSTIVA",
-    "nom_botanic": "PHOTINIA X FRASERI 'Carre Rouge'",
-    "detall": "PHOCA 15L E",
-    "cost": 25.62,
-    "pvp": 53.9,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
     "ean": "8429282639821",
     "categoria": "ARBUSTIVA",
     "nom_botanic": "PHOTINIA X FRASERI 'Carre Rouge'",
@@ -9300,22 +9070,12 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282271021",
+    "ean": "8447125103704",
     "categoria": "ARBUSTIVA",
-    "nom_botanic": "PHOTINIA X FRASERI 'Little Red Robin'",
-    "detall": "PHOLI 10L Alç. 60/80",
-    "cost": 13.1,
-    "pvp": 27.9,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8429282525452",
-    "categoria": "ARBUSTIVA",
-    "nom_botanic": "PHOTINIA X FRASERI 'Little Red Robin'",
-    "detall": "PHOLI 5L E",
-    "cost": 8.68,
-    "pvp": 18.5,
+    "nom_botanic": "PHOTINIA X FRASERI 'Carre Rouge'",
+    "detall": "PHOCA 15L E",
+    "cost": 25.62,
+    "pvp": 53.9,
     "imatge": "",
     "nom_comu": ""
   },
@@ -9340,12 +9100,42 @@
     "nom_comu": ""
   },
   {
+    "ean": "8429282525452",
+    "categoria": "ARBUSTIVA",
+    "nom_botanic": "PHOTINIA X FRASERI 'Little Red Robin'",
+    "detall": "PHOLI 5L E",
+    "cost": 8.68,
+    "pvp": 18.5,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282271021",
+    "categoria": "ARBUSTIVA",
+    "nom_botanic": "PHOTINIA X FRASERI 'Little Red Robin'",
+    "detall": "PHOLI 10L Alç. 60/80",
+    "cost": 13.1,
+    "pvp": 27.9,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
     "ean": "8429282909245",
     "categoria": "ARBUSTIVA",
     "nom_botanic": "PHOTINIA X FRASERI 'RED LIGHT'",
     "detall": "PHORL 5L",
     "cost": 7.2,
     "pvp": 15.5,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282923586",
+    "categoria": "ARBUSTIVA",
+    "nom_botanic": "PHOTINIA X FRASERI 'RED ROBIN'",
+    "detall": "PHOTI 15L E",
+    "cost": 21.55,
+    "pvp": 45.5,
     "imatge": "",
     "nom_comu": ""
   },
@@ -9370,42 +9160,12 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282923586",
-    "categoria": "ARBUSTIVA",
-    "nom_botanic": "PHOTINIA X FRASERI 'RED ROBIN'",
-    "detall": "PHOTI 15L E",
-    "cost": 21.55,
-    "pvp": 45.5,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
     "ean": "8447125192449",
     "categoria": "ARBUSTIVA",
     "nom_botanic": "PHYLLIREA ANGUSTIFOLIA ROSMARINIFOLIA",
     "detall": "PHYAR 2,5L",
     "cost": 5.35,
     "pvp": 11.5,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8429282937255",
-    "categoria": "ARBUSTIVA",
-    "nom_botanic": "PHYLLOSTACHYS",
-    "detall": "AUREA BAMBU 30L Alç. 200/250 E",
-    "cost": 32.64,
-    "pvp": 68.9,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8429282296680",
-    "categoria": "ARBUSTIVA",
-    "nom_botanic": "PHYLLOSTACHYS",
-    "detall": "AUREA BAMBU 10L Alç.125/150 E",
-    "cost": 15.66,
-    "pvp": 32.9,
     "imatge": "",
     "nom_comu": ""
   },
@@ -9420,12 +9180,42 @@
     "nom_comu": ""
   },
   {
+    "ean": "8429282296680",
+    "categoria": "ARBUSTIVA",
+    "nom_botanic": "PHYLLOSTACHYS",
+    "detall": "AUREA BAMBU 10L Alç.125/150 E",
+    "cost": 15.66,
+    "pvp": 32.9,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282937255",
+    "categoria": "ARBUSTIVA",
+    "nom_botanic": "PHYLLOSTACHYS",
+    "detall": "AUREA BAMBU 30L Alç. 200/250 E",
+    "cost": 32.64,
+    "pvp": 68.9,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
     "ean": "8429282433412",
     "categoria": "ARBUSTIVA",
     "nom_botanic": "PHYLLOSTACHYS BISSETII",
     "detall": "PHYBI 10L Alç.125/150 E",
     "cost": 21.39,
     "pvp": 44.9,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282856785",
+    "categoria": "ARBUSTIVA",
+    "nom_botanic": "PISTACIA LENTISCUS",
+    "detall": "PISTA 15,5x15,5-2,5L Mediterrània",
+    "cost": 5.34,
+    "pvp": 11.5,
     "imatge": "",
     "nom_comu": ""
   },
@@ -9456,16 +9246,6 @@
     "detall": "PISTA 10 L E",
     "cost": 13.1,
     "pvp": 27.9,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8429282856785",
-    "categoria": "ARBUSTIVA",
-    "nom_botanic": "PISTACIA LENTISCUS",
-    "detall": "PISTA 15,5x15,5-2,5L Mediterrània",
-    "cost": 5.34,
-    "pvp": 11.5,
     "imatge": "",
     "nom_comu": ""
   },
@@ -9620,16 +9400,6 @@
     "nom_comu": ""
   },
   {
-    "ean": "8447125244063",
-    "categoria": "ARBUSTIVA",
-    "nom_botanic": "RIBES",
-    "detall": "NIGRUM (Grosellero negro) GRONE 10,5 Grosella Negra E",
-    "cost": 2.65,
-    "pvp": 6.5,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
     "ean": "8429282598975",
     "categoria": "ARBUSTIVA",
     "nom_botanic": "RIBES",
@@ -9640,22 +9410,22 @@
     "nom_comu": ""
   },
   {
+    "ean": "8447125244063",
+    "categoria": "ARBUSTIVA",
+    "nom_botanic": "RIBES",
+    "detall": "NIGRUM (Grosellero negro) GRONE 10,5 Grosella Negra E",
+    "cost": 2.65,
+    "pvp": 6.5,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
     "ean": "8429282654350",
     "categoria": "ARBUSTIVA",
     "nom_botanic": "Ribes rubrum 'Jonkheer van Tets'",
     "detall": "RIRJO 14x14-2L 3canya/tut.40/60 E",
     "cost": 5.2,
     "pvp": 10.9,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8447125244070",
-    "categoria": "ARBUSTIVA",
-    "nom_botanic": "RIBES",
-    "detall": "RUBRUM (Grosellero rojo) GRORO 10,5 Grosella Vermella E",
-    "cost": 3.6,
-    "pvp": 8.9,
     "imatge": "",
     "nom_comu": ""
   },
@@ -9676,6 +9446,16 @@
     "detall": "RUBRUM (Grosellero rojo) GRORO 11x11-2L Grosella Vermella E",
     "cost": 5.1,
     "pvp": 10.9,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8447125244070",
+    "categoria": "ARBUSTIVA",
+    "nom_botanic": "RIBES",
+    "detall": "RUBRUM (Grosellero rojo) GRORO 10,5 Grosella Vermella E",
+    "cost": 3.6,
+    "pvp": 8.9,
     "imatge": "",
     "nom_comu": ""
   },
@@ -9790,6 +9570,16 @@
     "nom_comu": ""
   },
   {
+    "ean": "8447125346095",
+    "categoria": "ARBUSTIVA",
+    "nom_botanic": "ROSA KNOCKOUT",
+    "detall": "ROSKN 1,5L White E",
+    "cost": 4.08,
+    "pvp": 9.9,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
     "ean": "8447125346088",
     "categoria": "ARBUSTIVA",
     "nom_botanic": "ROSA KNOCKOUT",
@@ -9810,20 +9600,30 @@
     "nom_comu": ""
   },
   {
-    "ean": "8447125346095",
-    "categoria": "ARBUSTIVA",
-    "nom_botanic": "ROSA KNOCKOUT",
-    "detall": "ROSKN 1,5L White E",
-    "cost": 4.08,
-    "pvp": 9.9,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
     "ean": "8429282654763",
     "categoria": "ARBUSTIVA",
     "nom_botanic": "Rosa rugosa 'Roseraie de l'Haye'",
     "detall": "RORRO 3L E",
+    "cost": 4.8,
+    "pvp": 11.9,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282580277",
+    "categoria": "ARBUSTIVA",
+    "nom_botanic": "ROSAL HYBRIDA (FLOR GRANDE)",
+    "detall": "ROSAL 11x11-2L Etiqueta NOCHE AZUL E",
+    "cost": 4.8,
+    "pvp": 11.9,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282580291",
+    "categoria": "ARBUSTIVA",
+    "nom_botanic": "ROSAL HYBRIDA (FLOR GRANDE)",
+    "detall": "ROSAL 11x11-2L Etiqueta ADOLF HORSTMAN E",
     "cost": 4.8,
     "pvp": 11.9,
     "imatge": "",
@@ -9884,26 +9684,6 @@
     "categoria": "ARBUSTIVA",
     "nom_botanic": "ROSAL HYBRIDA (FLOR GRANDE)",
     "detall": "ROSAL 11x11-2L Etiqueta Chrysler Imperial E",
-    "cost": 4.8,
-    "pvp": 11.9,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8429282580277",
-    "categoria": "ARBUSTIVA",
-    "nom_botanic": "ROSAL HYBRIDA (FLOR GRANDE)",
-    "detall": "ROSAL 11x11-2L Etiqueta NOCHE AZUL E",
-    "cost": 4.8,
-    "pvp": 11.9,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8429282580291",
-    "categoria": "ARBUSTIVA",
-    "nom_botanic": "ROSAL HYBRIDA (FLOR GRANDE)",
-    "detall": "ROSAL 11x11-2L Etiqueta ADOLF HORSTMAN E",
     "cost": 4.8,
     "pvp": 11.9,
     "imatge": "",
@@ -10010,6 +9790,26 @@
     "nom_comu": ""
   },
   {
+    "ean": "8447125002519",
+    "categoria": "ARBUSTIVA",
+    "nom_botanic": "STRELITZIA AUGUSTA (-ALBA)",
+    "detall": "STREL 10L Alç. 200/225 E",
+    "cost": 24.38,
+    "pvp": 51.5,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282847271",
+    "categoria": "ARBUSTIVA",
+    "nom_botanic": "STRELITZIA AUGUSTA (-ALBA)",
+    "detall": "STREL 32 Alt.175/+cm E",
+    "cost": 46.65,
+    "pvp": 97.9,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
     "ean": "8447125211850",
     "categoria": "ARBUSTIVA",
     "nom_botanic": "STRELITZIA AUGUSTA (-ALBA)",
@@ -10040,32 +9840,22 @@
     "nom_comu": ""
   },
   {
-    "ean": "8447125002519",
-    "categoria": "ARBUSTIVA",
-    "nom_botanic": "STRELITZIA AUGUSTA (-ALBA)",
-    "detall": "STREL 10L Alç. 200/225 E",
-    "cost": 24.38,
-    "pvp": 51.5,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8429282847271",
-    "categoria": "ARBUSTIVA",
-    "nom_botanic": "STRELITZIA AUGUSTA (-ALBA)",
-    "detall": "STREL 32 Alt.175/+cm E",
-    "cost": 46.65,
-    "pvp": 97.9,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
     "ean": "8429282726002",
     "categoria": "ARBUSTIVA",
     "nom_botanic": "STRELITZIA NICOLAI",
     "detall": "STNIC 30L Alt.180/200",
     "cost": 54.0,
     "pvp": 113.5,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8447125165979",
+    "categoria": "ARBUSTIVA",
+    "nom_botanic": "STRELITZIA REGINAE",
+    "detall": "STERL 7L E",
+    "cost": 19.2,
+    "pvp": 40.5,
     "imatge": "",
     "nom_comu": ""
   },
@@ -10090,12 +9880,12 @@
     "nom_comu": ""
   },
   {
-    "ean": "8447125165979",
+    "ean": "8429282492617",
     "categoria": "ARBUSTIVA",
-    "nom_botanic": "STRELITZIA REGINAE",
-    "detall": "STERL 7L E",
-    "cost": 19.2,
-    "pvp": 40.5,
+    "nom_botanic": "SYRINGA VULGARIS",
+    "detall": "SYRIN 2L E",
+    "cost": 5.9,
+    "pvp": 12.5,
     "imatge": "",
     "nom_comu": ""
   },
@@ -10106,16 +9896,6 @@
     "detall": "SYRIN 7,5L E",
     "cost": 12.14,
     "pvp": 25.9,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8429282492617",
-    "categoria": "ARBUSTIVA",
-    "nom_botanic": "SYRINGA VULGARIS",
-    "detall": "SYRIN 2L E",
-    "cost": 5.9,
-    "pvp": 12.5,
     "imatge": "",
     "nom_comu": ""
   },
@@ -10140,6 +9920,16 @@
     "nom_comu": ""
   },
   {
+    "ean": "8429282405327",
+    "categoria": "ARBUSTIVA",
+    "nom_botanic": "SYZYGIUM PANICULATUM 'NEWPORT'",
+    "detall": "EUGNE 5L",
+    "cost": 6.8,
+    "pvp": 14.5,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
     "ean": "8429282856488",
     "categoria": "ARBUSTIVA",
     "nom_botanic": "SYZYGIUM PANICULATUM 'NEWPORT'",
@@ -10156,26 +9946,6 @@
     "detall": "EUGNE 8 Godet E",
     "cost": 2.04,
     "pvp": 4.9,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8429282405327",
-    "categoria": "ARBUSTIVA",
-    "nom_botanic": "SYZYGIUM PANICULATUM 'NEWPORT'",
-    "detall": "EUGNE 5L",
-    "cost": 6.8,
-    "pvp": 14.5,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8429282076275",
-    "categoria": "ARBUSTIVA",
-    "nom_botanic": "TAMARIX GALLICA",
-    "detall": "TAMAR 10L Alç. 150/175 E",
-    "cost": 14.2,
-    "pvp": 29.9,
     "imatge": "",
     "nom_comu": ""
   },
@@ -10200,6 +9970,16 @@
     "nom_comu": ""
   },
   {
+    "ean": "8429282076275",
+    "categoria": "ARBUSTIVA",
+    "nom_botanic": "TAMARIX GALLICA",
+    "detall": "TAMAR 10L Alç. 150/175 E",
+    "cost": 14.2,
+    "pvp": 29.9,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
     "ean": "8447125283505",
     "categoria": "ARBUSTIVA",
     "nom_botanic": "TAMARIX ROMOSISSIMA 'RUBRA'",
@@ -10216,6 +9996,16 @@
     "detall": "MEDANA TAYME 11x11-2L Tayberry Medana E",
     "cost": 5.1,
     "pvp": 10.9,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282021602",
+    "categoria": "ARBUSTIVA",
+    "nom_botanic": "TEUCRIUM FRUTICANS",
+    "detall": "TEUCR 5L Bola 25/30",
+    "cost": 7.93,
+    "pvp": 16.9,
     "imatge": "",
     "nom_comu": ""
   },
@@ -10246,16 +10036,6 @@
     "detall": "TEUCR 5L E",
     "cost": 8.15,
     "pvp": 17.5,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8429282021602",
-    "categoria": "ARBUSTIVA",
-    "nom_botanic": "TEUCRIUM FRUTICANS",
-    "detall": "TEUCR 5L Bola 25/30",
-    "cost": 7.93,
-    "pvp": 16.9,
     "imatge": "",
     "nom_comu": ""
   },
@@ -10330,16 +10110,6 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282315190",
-    "categoria": "ARBUSTIVA",
-    "nom_botanic": "VIBURNUM ODORATISSIMUM (LUCIDUM)",
-    "detall": "VIOLU 15L E",
-    "cost": 21.55,
-    "pvp": 45.5,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
     "ean": "8429282381423",
     "categoria": "ARBUSTIVA",
     "nom_botanic": "VIBURNUM ODORATISSIMUM (LUCIDUM)",
@@ -10350,12 +10120,32 @@
     "nom_comu": ""
   },
   {
+    "ean": "8429282315190",
+    "categoria": "ARBUSTIVA",
+    "nom_botanic": "VIBURNUM ODORATISSIMUM (LUCIDUM)",
+    "detall": "VIOLU 15L E",
+    "cost": 21.55,
+    "pvp": 45.5,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
     "ean": "8429282654930",
     "categoria": "ARBUSTIVA",
     "nom_botanic": "Viburnum opulus 'Roseum'",
     "detall": "VIORO 7,5L E",
     "cost": 14.45,
     "pvp": 30.5,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282139093",
+    "categoria": "ARBUSTIVA",
+    "nom_botanic": "VIBURNUM",
+    "detall": "TINUS VIBTI 15L E",
+    "cost": 20.67,
+    "pvp": 43.5,
     "imatge": "",
     "nom_comu": ""
   },
@@ -10390,22 +10180,12 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282139093",
+    "ean": "8447125346453",
     "categoria": "ARBUSTIVA",
     "nom_botanic": "VIBURNUM",
-    "detall": "TINUS VIBTI 15L E",
-    "cost": 20.67,
-    "pvp": 43.5,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8429282079375",
-    "categoria": "ARBUSTIVA",
-    "nom_botanic": "VIBURNUM",
-    "detall": "TINUS 'EVE PRICE' VIBEV 3L E",
-    "cost": 5.2,
-    "pvp": 10.9,
+    "detall": "TINUS 'EVE PRICE' VIBEV 2L E",
+    "cost": 3.96,
+    "pvp": 9.9,
     "imatge": "",
     "nom_comu": ""
   },
@@ -10420,12 +10200,12 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282488801",
+    "ean": "8429282079375",
     "categoria": "ARBUSTIVA",
     "nom_botanic": "VIBURNUM",
-    "detall": "TINUS 'EVE PRICE' VIBEV 5L Test color",
-    "cost": 7.54,
-    "pvp": 15.9,
+    "detall": "TINUS 'EVE PRICE' VIBEV 3L E",
+    "cost": 5.2,
+    "pvp": 10.9,
     "imatge": "",
     "nom_comu": ""
   },
@@ -10440,12 +10220,12 @@
     "nom_comu": ""
   },
   {
-    "ean": "8447125346453",
+    "ean": "8429282488801",
     "categoria": "ARBUSTIVA",
     "nom_botanic": "VIBURNUM",
-    "detall": "TINUS 'EVE PRICE' VIBEV 2L E",
-    "cost": 3.96,
-    "pvp": 9.9,
+    "detall": "TINUS 'EVE PRICE' VIBEV 5L Test color",
+    "cost": 7.54,
+    "pvp": 15.9,
     "imatge": "",
     "nom_comu": ""
   },
@@ -10550,12 +10330,12 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282400391",
+    "ean": "8429282867378",
     "categoria": "ARBUSTIVA",
     "nom_botanic": "WESTRINGIA FRUTICOSA 'JERVIS GEM'",
-    "detall": "WESJE 10L E",
-    "cost": 15.73,
-    "pvp": 33.5,
+    "detall": "WESJE 15,5x15,5-2,5L Mediterrània",
+    "cost": 5.13,
+    "pvp": 10.9,
     "imatge": "",
     "nom_comu": ""
   },
@@ -10570,12 +10350,12 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282867378",
+    "ean": "8429282400391",
     "categoria": "ARBUSTIVA",
     "nom_botanic": "WESTRINGIA FRUTICOSA 'JERVIS GEM'",
-    "detall": "WESJE 15,5x15,5-2,5L Mediterrània",
-    "cost": 5.13,
-    "pvp": 10.9,
+    "detall": "WESJE 10L E",
+    "cost": 15.73,
+    "pvp": 33.5,
     "imatge": "",
     "nom_comu": ""
   },
@@ -10610,22 +10390,22 @@
     "nom_comu": ""
   },
   {
-    "ean": "8447125334641",
-    "categoria": "ARBUSTIVA",
-    "nom_botanic": "CEDRUS DEODARA",
-    "detall": "CEDEO 15L E",
-    "cost": 40.78,
-    "pvp": 85.9,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
     "ean": "8429282056000",
     "categoria": "ARBUSTIVA",
     "nom_botanic": "CEDRUS DEODARA",
     "detall": "CEDEO 10L E",
     "cost": 22.95,
     "pvp": 48.5,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8447125334641",
+    "categoria": "ARBUSTIVA",
+    "nom_botanic": "CEDRUS DEODARA",
+    "detall": "CEDEO 15L E",
+    "cost": 40.78,
+    "pvp": 85.9,
     "imatge": "",
     "nom_comu": ""
   },
@@ -10690,12 +10470,12 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282550478",
+    "ean": "8429282348426",
     "categoria": "ARBUSTIVA",
     "nom_botanic": "CUPRESSUS SEMPERVIRENS 'TOTEM'",
-    "detall": "CUPTO 12L Alç.125/150 E",
-    "cost": 22.13,
-    "pvp": 46.9,
+    "detall": "CUPTO 30L Alç. 200/250 E",
+    "cost": 52.4,
+    "pvp": 110.5,
     "imatge": "",
     "nom_comu": ""
   },
@@ -10710,22 +10490,22 @@
     "nom_comu": ""
   },
   {
+    "ean": "8429282550478",
+    "categoria": "ARBUSTIVA",
+    "nom_botanic": "CUPRESSUS SEMPERVIRENS 'TOTEM'",
+    "detall": "CUPTO 12L Alç.125/150 E",
+    "cost": 22.13,
+    "pvp": 46.9,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
     "ean": "8447125114243",
     "categoria": "ARBUSTIVA",
     "nom_botanic": "CUPRESSUS SEMPERVIRENS 'TOTEM'",
     "detall": "CUPTO 25L Alç. 150/175 E",
     "cost": 34.68,
     "pvp": 72.9,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8429282348426",
-    "categoria": "ARBUSTIVA",
-    "nom_botanic": "CUPRESSUS SEMPERVIRENS 'TOTEM'",
-    "detall": "CUPTO 30L Alç. 200/250 E",
-    "cost": 52.4,
-    "pvp": 110.5,
     "imatge": "",
     "nom_comu": ""
   },
@@ -10780,22 +10560,22 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282027017",
-    "categoria": "ARBUSTIVA",
-    "nom_botanic": "JUNIPERUS HORIZONTALIS 'PRINCE OF WALES'",
-    "detall": "JUPRI 3L E",
-    "cost": 4.65,
-    "pvp": 11.5,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
     "ean": "8429282079122",
     "categoria": "ARBUSTIVA",
     "nom_botanic": "JUNIPERUS HORIZONTALIS 'PRINCE OF WALES'",
     "detall": "JUPRI 10L Alç. 40/60 E",
     "cost": 13.97,
     "pvp": 29.5,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282027017",
+    "categoria": "ARBUSTIVA",
+    "nom_botanic": "JUNIPERUS HORIZONTALIS 'PRINCE OF WALES'",
+    "detall": "JUPRI 3L E",
+    "cost": 4.65,
+    "pvp": 11.5,
     "imatge": "",
     "nom_comu": ""
   },
@@ -10830,22 +10610,22 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282652127",
-    "categoria": "ARBUSTIVA",
-    "nom_botanic": "JUNIPERUS SQUAMATA 'BLUE STAR'",
-    "detall": "JUNBL 7,5L E",
-    "cost": 13.3,
-    "pvp": 27.9,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
     "ean": "8429282027109",
     "categoria": "ARBUSTIVA",
     "nom_botanic": "JUNIPERUS SQUAMATA 'BLUE STAR'",
     "detall": "JUNBL 3L E",
     "cost": 6.38,
     "pvp": 13.5,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282652127",
+    "categoria": "ARBUSTIVA",
+    "nom_botanic": "JUNIPERUS SQUAMATA 'BLUE STAR'",
+    "detall": "JUNBL 7,5L E",
+    "cost": 13.3,
+    "pvp": 27.9,
     "imatge": "",
     "nom_comu": ""
   },
@@ -10910,12 +10690,12 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282652066",
+    "ean": "8429282027031",
     "categoria": "ARBUSTIVA",
     "nom_botanic": "JUNIPERUS X PFITZERIANA 'MINT JULEP'",
-    "detall": "JUNJU 10L E",
-    "cost": 13.44,
-    "pvp": 28.5,
+    "detall": "JUNJU 3L E",
+    "cost": 4.65,
+    "pvp": 11.5,
     "imatge": "",
     "nom_comu": ""
   },
@@ -10930,12 +10710,12 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282027031",
+    "ean": "8429282652066",
     "categoria": "ARBUSTIVA",
     "nom_botanic": "JUNIPERUS X PFITZERIANA 'MINT JULEP'",
-    "detall": "JUNJU 3L E",
-    "cost": 4.65,
-    "pvp": 11.5,
+    "detall": "JUNJU 10L E",
+    "cost": 13.44,
+    "pvp": 28.5,
     "imatge": "",
     "nom_comu": ""
   },
@@ -10960,22 +10740,22 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282027062",
-    "categoria": "ARBUSTIVA",
-    "nom_botanic": "JUNIPERUS X VIRGINIANA 'HETZ' (Media Hetzii)",
-    "detall": "JUNHE 3L E",
-    "cost": 4.65,
-    "pvp": 11.5,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
     "ean": "8429282652011",
     "categoria": "ARBUSTIVA",
     "nom_botanic": "JUNIPERUS X VIRGINIANA 'HETZ' (Media Hetzii)",
     "detall": "JUNHE 10L E",
     "cost": 13.44,
     "pvp": 28.5,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282027062",
+    "categoria": "ARBUSTIVA",
+    "nom_botanic": "JUNIPERUS X VIRGINIANA 'HETZ' (Media Hetzii)",
+    "detall": "JUNHE 3L E",
+    "cost": 4.65,
+    "pvp": 11.5,
     "imatge": "",
     "nom_comu": ""
   },
@@ -11000,22 +10780,22 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282175206",
-    "categoria": "ARBUSTIVA",
-    "nom_botanic": "PICEA",
-    "detall": "GLAUCA 'CONICA' PICOE 30L Alç.100/125 E",
-    "cost": 46.58,
-    "pvp": 97.9,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
     "ean": "8429282914454",
     "categoria": "ARBUSTIVA",
     "nom_botanic": "PICEA",
     "detall": "GLAUCA 'CONICA' PICOE 12L E",
     "cost": 24.95,
     "pvp": 52.5,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282175206",
+    "categoria": "ARBUSTIVA",
+    "nom_botanic": "PICEA",
+    "detall": "GLAUCA 'CONICA' PICOE 30L Alç.100/125 E",
+    "cost": 46.58,
+    "pvp": 97.9,
     "imatge": "",
     "nom_comu": ""
   },
@@ -11070,16 +10850,6 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282929083",
-    "categoria": "ARBUSTIVA",
-    "nom_botanic": "PINUS",
-    "detall": "PINEA PINUS 30L Alç.125/150 12/14 E",
-    "cost": 52.4,
-    "pvp": 110.5,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
     "ean": "8429282937217",
     "categoria": "ARBUSTIVA",
     "nom_botanic": "PINUS",
@@ -11096,6 +10866,16 @@
     "detall": "PINEA PINUS 70L 16/18 E",
     "cost": 86.7,
     "pvp": 182.5,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282929083",
+    "categoria": "ARBUSTIVA",
+    "nom_botanic": "PINUS",
+    "detall": "PINEA PINUS 30L Alç.125/150 12/14 E",
+    "cost": 52.4,
+    "pvp": 110.5,
     "imatge": "",
     "nom_comu": ""
   },
@@ -11120,22 +10900,22 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282252327",
-    "categoria": "ARBUSTIVA",
-    "nom_botanic": "TAXUS BACCATA",
-    "detall": "TABAC 50L Alç. 150/175 E",
-    "cost": 109.82,
-    "pvp": 230.9,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
     "ean": "8429282652998",
     "categoria": "ARBUSTIVA",
     "nom_botanic": "TAXUS BACCATA",
     "detall": "TABAC 3L E",
     "cost": 6.6,
     "pvp": 13.9,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282252327",
+    "categoria": "ARBUSTIVA",
+    "nom_botanic": "TAXUS BACCATA",
+    "detall": "TABAC 50L Alç. 150/175 E",
+    "cost": 109.82,
+    "pvp": 230.9,
     "imatge": "",
     "nom_comu": ""
   },
@@ -11170,16 +10950,6 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282557583",
-    "categoria": "ARBUSTIVA",
-    "nom_botanic": "THUJA OCCIDENTALIS 'DANICA AUREA'",
-    "detall": "TUDAA 4L E",
-    "cost": 6.35,
-    "pvp": 13.5,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
     "ean": "8429282856600",
     "categoria": "ARBUSTIVA",
     "nom_botanic": "THUJA OCCIDENTALIS 'DANICA AUREA'",
@@ -11190,12 +10960,12 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282653209",
+    "ean": "8429282557583",
     "categoria": "ARBUSTIVA",
-    "nom_botanic": "THUJA OCCIDENTALIS 'Golden Smaragd'",
-    "detall": "TUGOS 10L E",
-    "cost": 13.77,
-    "pvp": 28.9,
+    "nom_botanic": "THUJA OCCIDENTALIS 'DANICA AUREA'",
+    "detall": "TUDAA 4L E",
+    "cost": 6.35,
+    "pvp": 13.5,
     "imatge": "",
     "nom_comu": ""
   },
@@ -11210,30 +10980,10 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282856617",
+    "ean": "8429282653209",
     "categoria": "ARBUSTIVA",
-    "nom_botanic": "THUJA OCCIDENTALIS 'SMARAGD'",
-    "detall": "TUESM 15L Alç.125/150 E",
-    "cost": 27.54,
-    "pvp": 57.9,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8429282026232",
-    "categoria": "ARBUSTIVA",
-    "nom_botanic": "THUJA OCCIDENTALIS 'SMARAGD'",
-    "detall": "TUESM 18L Alç.100/125 E",
-    "cost": 24.45,
-    "pvp": 51.5,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8429282653124",
-    "categoria": "ARBUSTIVA",
-    "nom_botanic": "THUJA OCCIDENTALIS 'SMARAGD'",
-    "detall": "TUESM 10L E",
+    "nom_botanic": "THUJA OCCIDENTALIS 'Golden Smaragd'",
+    "detall": "TUGOS 10L E",
     "cost": 13.77,
     "pvp": 28.9,
     "imatge": "",
@@ -11250,12 +11000,32 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282653223",
+    "ean": "8429282856617",
     "categoria": "ARBUSTIVA",
-    "nom_botanic": "THUJA OCCIDENTALIS 'TINY TIM'",
-    "detall": "TUTIM 3L E",
-    "cost": 4.95,
-    "pvp": 11.9,
+    "nom_botanic": "THUJA OCCIDENTALIS 'SMARAGD'",
+    "detall": "TUESM 15L Alç.125/150 E",
+    "cost": 27.54,
+    "pvp": 57.9,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282653124",
+    "categoria": "ARBUSTIVA",
+    "nom_botanic": "THUJA OCCIDENTALIS 'SMARAGD'",
+    "detall": "TUESM 10L E",
+    "cost": 13.77,
+    "pvp": 28.9,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282026232",
+    "categoria": "ARBUSTIVA",
+    "nom_botanic": "THUJA OCCIDENTALIS 'SMARAGD'",
+    "detall": "TUESM 18L Alç.100/125 E",
+    "cost": 24.45,
+    "pvp": 51.5,
     "imatge": "",
     "nom_comu": ""
   },
@@ -11270,12 +11040,12 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282019982",
+    "ean": "8429282653223",
     "categoria": "ARBUSTIVA",
-    "nom_botanic": "THUJA ORIENTALIS 'AUREA NANA' (THUJA O.)",
-    "detall": "TUAUR 3L Alç.fins 40 E",
-    "cost": 4.55,
-    "pvp": 10.9,
+    "nom_botanic": "THUJA OCCIDENTALIS 'TINY TIM'",
+    "detall": "TUTIM 3L E",
+    "cost": 4.95,
+    "pvp": 11.9,
     "imatge": "",
     "nom_comu": ""
   },
@@ -11290,52 +11060,12 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282018107",
+    "ean": "8429282019982",
     "categoria": "ARBUSTIVA",
-    "nom_botanic": "X CUPRESSOCYPARIS LEYLANDII",
-    "detall": "LEYLA 10L Alç.125/150 E",
-    "cost": 13.44,
-    "pvp": 28.5,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8429282137853",
-    "categoria": "ARBUSTIVA",
-    "nom_botanic": "X CUPRESSOCYPARIS LEYLANDII",
-    "detall": "LEYLA 15L Alç. 175/200 E",
-    "cost": 23.95,
-    "pvp": 50.5,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8429282413469",
-    "categoria": "ARBUSTIVA",
-    "nom_botanic": "X CUPRESSOCYPARIS LEYLANDII",
-    "detall": "LEYLA 30L Alç. 300/350 E",
-    "cost": 52.95,
-    "pvp": 111.5,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8429282031045",
-    "categoria": "ARBUSTIVA",
-    "nom_botanic": "X CUPRESSOCYPARIS LEYLANDII",
-    "detall": "LEYLA 3L E",
-    "cost": 5.45,
-    "pvp": 11.5,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8447125281648",
-    "categoria": "ARBUSTIVA",
-    "nom_botanic": "X CUPRESSOCYPARIS LEYLANDII",
-    "detall": "LEYLA 4L Alt.120/130 E",
-    "cost": 5.59,
-    "pvp": 11.9,
+    "nom_botanic": "THUJA ORIENTALIS 'AUREA NANA' (THUJA O.)",
+    "detall": "TUAUR 3L Alç.fins 40 E",
+    "cost": 4.55,
+    "pvp": 10.9,
     "imatge": "",
     "nom_comu": ""
   },
@@ -11350,12 +11080,52 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282524967",
-    "categoria": "PALMERES I PALMERIFORMES",
-    "nom_botanic": "CHAMAEROPS HUMILIS",
-    "detall": "CHAHU 5L E",
-    "cost": 12.5,
-    "pvp": 26.5,
+    "ean": "8429282137853",
+    "categoria": "ARBUSTIVA",
+    "nom_botanic": "X CUPRESSOCYPARIS LEYLANDII",
+    "detall": "LEYLA 15L Alç. 175/200 E",
+    "cost": 23.95,
+    "pvp": 50.5,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282031045",
+    "categoria": "ARBUSTIVA",
+    "nom_botanic": "X CUPRESSOCYPARIS LEYLANDII",
+    "detall": "LEYLA 3L E",
+    "cost": 5.45,
+    "pvp": 11.5,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282018107",
+    "categoria": "ARBUSTIVA",
+    "nom_botanic": "X CUPRESSOCYPARIS LEYLANDII",
+    "detall": "LEYLA 10L Alç.125/150 E",
+    "cost": 13.44,
+    "pvp": 28.5,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8447125281648",
+    "categoria": "ARBUSTIVA",
+    "nom_botanic": "X CUPRESSOCYPARIS LEYLANDII",
+    "detall": "LEYLA 4L Alt.120/130 E",
+    "cost": 5.59,
+    "pvp": 11.9,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282413469",
+    "categoria": "ARBUSTIVA",
+    "nom_botanic": "X CUPRESSOCYPARIS LEYLANDII",
+    "detall": "LEYLA 30L Alç. 300/350 E",
+    "cost": 52.95,
+    "pvp": 111.5,
     "imatge": "",
     "nom_comu": ""
   },
@@ -11370,12 +11140,12 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282646331",
+    "ean": "8429282524967",
     "categoria": "PALMERES I PALMERIFORMES",
-    "nom_botanic": "CHAMAEROPS HUMILIS 'Compacta'",
-    "detall": "CHACO 18L E",
-    "cost": 40.76,
-    "pvp": 85.9,
+    "nom_botanic": "CHAMAEROPS HUMILIS",
+    "detall": "CHAHU 5L E",
+    "cost": 12.5,
+    "pvp": 26.5,
     "imatge": "",
     "nom_comu": ""
   },
@@ -11400,62 +11170,12 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282009488",
-    "categoria": "PALMERES I PALMERIFORMES",
-    "nom_botanic": "DRACAENA CONCINNA",
-    "detall": "DRMAR 14 Tro.10/30 E",
-    "cost": 4.97,
-    "pvp": 11.9,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8429282135149",
-    "categoria": "PALMERES I PALMERIFORMES",
-    "nom_botanic": "DRACAENA CONCINNA",
-    "detall": "DRMAR 25 Tro.15/45/75/120 E",
-    "cost": 30.24,
-    "pvp": 63.9,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8429282096938",
-    "categoria": "PALMERES I PALMERIFORMES",
-    "nom_botanic": "DRACAENA CONCINNA",
-    "detall": "DRMAR 22 Tro.15/30/60/90 E",
-    "cost": 19.95,
-    "pvp": 41.9,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8447125299889",
-    "categoria": "PALMERES I PALMERIFORMES",
-    "nom_botanic": "DRACAENA CONCINNA",
-    "detall": "DRMAR 22 Tro.15/30/45/75 E",
-    "cost": 17.9,
-    "pvp": 37.9,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
     "ean": "8429282117206",
     "categoria": "PALMERES I PALMERIFORMES",
     "nom_botanic": "DRACAENA CONCINNA",
     "detall": "DRMAR 16 Tro.15/45 E",
     "cost": 8.2,
     "pvp": 17.5,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8429282432521",
-    "categoria": "PALMERES I PALMERIFORMES",
-    "nom_botanic": "DRACAENA CONCINNA",
-    "detall": "DRMAR 22 Tro.15/45/75 E",
-    "cost": 16.5,
-    "pvp": 34.9,
     "imatge": "",
     "nom_comu": ""
   },
@@ -11480,12 +11200,82 @@
     "nom_comu": ""
   },
   {
+    "ean": "8429282096938",
+    "categoria": "PALMERES I PALMERIFORMES",
+    "nom_botanic": "DRACAENA CONCINNA",
+    "detall": "DRMAR 22 Tro.15/30/60/90 E",
+    "cost": 19.95,
+    "pvp": 41.9,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282135149",
+    "categoria": "PALMERES I PALMERIFORMES",
+    "nom_botanic": "DRACAENA CONCINNA",
+    "detall": "DRMAR 25 Tro.15/45/75/120 E",
+    "cost": 30.24,
+    "pvp": 63.9,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282432521",
+    "categoria": "PALMERES I PALMERIFORMES",
+    "nom_botanic": "DRACAENA CONCINNA",
+    "detall": "DRMAR 22 Tro.15/45/75 E",
+    "cost": 16.5,
+    "pvp": 34.9,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282009488",
+    "categoria": "PALMERES I PALMERIFORMES",
+    "nom_botanic": "DRACAENA CONCINNA",
+    "detall": "DRMAR 14 Tro.10/30 E",
+    "cost": 4.97,
+    "pvp": 11.9,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8447125299889",
+    "categoria": "PALMERES I PALMERIFORMES",
+    "nom_botanic": "DRACAENA CONCINNA",
+    "detall": "DRMAR 22 Tro.15/30/45/75 E",
+    "cost": 17.9,
+    "pvp": 37.9,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
     "ean": "8429282457814",
     "categoria": "PALMERES I PALMERIFORMES",
     "nom_botanic": "DRACAENA DEREMENSIS 'JANET LIND'",
     "detall": "DRAJL 22 Tro.30/60/90 E",
     "cost": 38.95,
     "pvp": 81.9,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282932823",
+    "categoria": "PALMERES I PALMERIFORMES",
+    "nom_botanic": "DRACAENA DEREMENSIS 'JANET LIND'",
+    "detall": "DRAJL 22 Alç. 90 Ramif. E",
+    "cost": 54.8,
+    "pvp": 115.5,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282391941",
+    "categoria": "PALMERES I PALMERIFORMES",
+    "nom_botanic": "DRACAENA DEREMENSIS 'JANET LIND'",
+    "detall": "DRAJL 17 Tro.15/45 E",
+    "cost": 14.05,
+    "pvp": 29.9,
     "imatge": "",
     "nom_comu": ""
   },
@@ -11506,26 +11296,6 @@
     "detall": "DRAJL 20 Tro.15/30/60 E",
     "cost": 21.6,
     "pvp": 45.5,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8429282391941",
-    "categoria": "PALMERES I PALMERIFORMES",
-    "nom_botanic": "DRACAENA DEREMENSIS 'JANET LIND'",
-    "detall": "DRAJL 17 Tro.15/45 E",
-    "cost": 14.05,
-    "pvp": 29.9,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8429282932823",
-    "categoria": "PALMERES I PALMERIFORMES",
-    "nom_botanic": "DRACAENA DEREMENSIS 'JANET LIND'",
-    "detall": "DRAJL 22 Alç. 90 Ramif. E",
-    "cost": 54.8,
-    "pvp": 115.5,
     "imatge": "",
     "nom_comu": ""
   },
@@ -11610,22 +11380,22 @@
     "nom_comu": ""
   },
   {
+    "ean": "8429282208867",
+    "categoria": "PALMERES I PALMERIFORMES",
+    "nom_botanic": "TRACHYCARPUS FORTUNEI",
+    "detall": "TRACH 5L Alç. 60/80 E",
+    "cost": 12.5,
+    "pvp": 26.5,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
     "ean": "8429282665158",
     "categoria": "PALMERES I PALMERIFORMES",
     "nom_botanic": "TRACHYCARPUS FORTUNEI",
     "detall": "TRACH 30L Tr.30/40 E",
     "cost": 46.6,
     "pvp": 97.9,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8429282550935",
-    "categoria": "PALMERES I PALMERIFORMES",
-    "nom_botanic": "TRACHYCARPUS FORTUNEI",
-    "detall": "TRACH 45L Tr. 60/70 E",
-    "cost": 80.92,
-    "pvp": 169.9,
     "imatge": "",
     "nom_comu": ""
   },
@@ -11640,32 +11410,32 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282743771",
-    "categoria": "PALMERES I PALMERIFORMES",
-    "nom_botanic": "TRACHYCARPUS FORTUNEI",
-    "detall": "TRACH 30L Tr. 40/50 E",
-    "cost": 68.75,
-    "pvp": 144.5,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8429282208867",
-    "categoria": "PALMERES I PALMERIFORMES",
-    "nom_botanic": "TRACHYCARPUS FORTUNEI",
-    "detall": "TRACH 5L Alç. 60/80 E",
-    "cost": 12.5,
-    "pvp": 26.5,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
     "ean": "8429282550928",
     "categoria": "PALMERES I PALMERIFORMES",
     "nom_botanic": "TRACHYCARPUS FORTUNEI",
     "detall": "TRACH 18L Tr. 20/30 E",
     "cost": 37.26,
     "pvp": 78.5,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282550935",
+    "categoria": "PALMERES I PALMERIFORMES",
+    "nom_botanic": "TRACHYCARPUS FORTUNEI",
+    "detall": "TRACH 45L Tr. 60/70 E",
+    "cost": 80.92,
+    "pvp": 169.9,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282743771",
+    "categoria": "PALMERES I PALMERIFORMES",
+    "nom_botanic": "TRACHYCARPUS FORTUNEI",
+    "detall": "TRACH 30L Tr. 40/50 E",
+    "cost": 68.75,
+    "pvp": 144.5,
     "imatge": "",
     "nom_comu": ""
   },
@@ -11680,16 +11450,6 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282932793",
-    "categoria": "PALMERES I PALMERIFORMES",
-    "nom_botanic": "YUCCA 'JUMBO'",
-    "detall": "YUCJU 25 Tro.60 E",
-    "cost": 37.8,
-    "pvp": 79.5,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
     "ean": "8429282932816",
     "categoria": "PALMERES I PALMERIFORMES",
     "nom_botanic": "YUCCA 'JUMBO'",
@@ -11700,22 +11460,12 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282114182",
+    "ean": "8429282932793",
     "categoria": "PALMERES I PALMERIFORMES",
-    "nom_botanic": "YUCCA ELEPHANTIPES",
-    "detall": "YUCCA 25 Tro30/60/90/120 E",
-    "cost": 40.75,
-    "pvp": 85.9,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8429282088537",
-    "categoria": "PALMERES I PALMERIFORMES",
-    "nom_botanic": "YUCCA ELEPHANTIPES",
-    "detall": "YUCCA 22 Tro.30/60/90 E",
-    "cost": 21.6,
-    "pvp": 45.5,
+    "nom_botanic": "YUCCA 'JUMBO'",
+    "detall": "YUCJU 25 Tro.60 E",
+    "cost": 37.8,
+    "pvp": 79.5,
     "imatge": "",
     "nom_comu": ""
   },
@@ -11740,6 +11490,26 @@
     "nom_comu": ""
   },
   {
+    "ean": "8429282088537",
+    "categoria": "PALMERES I PALMERIFORMES",
+    "nom_botanic": "YUCCA ELEPHANTIPES",
+    "detall": "YUCCA 22 Tro.30/60/90 E",
+    "cost": 21.6,
+    "pvp": 45.5,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282114182",
+    "categoria": "PALMERES I PALMERIFORMES",
+    "nom_botanic": "YUCCA ELEPHANTIPES",
+    "detall": "YUCCA 25 Tro30/60/90/120 E",
+    "cost": 40.75,
+    "pvp": 85.9,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
     "ean": "8429282936562",
     "categoria": "PALMERES I PALMERIFORMES",
     "nom_botanic": "ALOCASIA CALIDORA",
@@ -11760,22 +11530,22 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282465000",
-    "categoria": "PALMERES I PALMERIFORMES",
-    "nom_botanic": "CYPERUS ALTERNIFOLIUS",
-    "detall": "CYPAL 11x11-1L E",
-    "cost": 3.91,
-    "pvp": 9.5,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
     "ean": "8429282817007",
     "categoria": "PALMERES I PALMERIFORMES",
     "nom_botanic": "CYPERUS ALTERNIFOLIUS",
     "detall": "CYPAL 5L",
     "cost": 10.9,
     "pvp": 22.9,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282465000",
+    "categoria": "PALMERES I PALMERIFORMES",
+    "nom_botanic": "CYPERUS ALTERNIFOLIUS",
+    "detall": "CYPAL 11x11-1L E",
+    "cost": 3.91,
+    "pvp": 9.5,
     "imatge": "",
     "nom_comu": ""
   },
@@ -11870,22 +11640,22 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282016790",
-    "categoria": "FRUITERS",
-    "nom_botanic": "ACCA SELLOWIANA",
-    "detall": "FEIJO 10L E",
-    "cost": 14.2,
-    "pvp": 29.9,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
     "ean": "8429282965845",
     "categoria": "FRUITERS",
     "nom_botanic": "ACCA SELLOWIANA",
     "detall": "FEIJO 30L E",
     "cost": 35.8,
     "pvp": 75.5,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282900556",
+    "categoria": "FRUITERS",
+    "nom_botanic": "ACCA SELLOWIANA",
+    "detall": "FEIJO 18L Copa E",
+    "cost": 52.4,
+    "pvp": 110.5,
     "imatge": "",
     "nom_comu": ""
   },
@@ -11910,12 +11680,12 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282900556",
+    "ean": "8429282016790",
     "categoria": "FRUITERS",
     "nom_botanic": "ACCA SELLOWIANA",
-    "detall": "FEIJO 18L Copa E",
-    "cost": 52.4,
-    "pvp": 110.5,
+    "detall": "FEIJO 10L E",
+    "cost": 14.2,
+    "pvp": 29.9,
     "imatge": "",
     "nom_comu": ""
   },
@@ -12120,62 +11890,12 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282598500",
-    "categoria": "FRUITERS",
-    "nom_botanic": "OLEA EUROPAEA",
-    "detall": "OLIVO 30L Copa creu 130/160 12/14 E",
-    "cost": 46.6,
-    "pvp": 97.9,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8429282768606",
-    "categoria": "FRUITERS",
-    "nom_botanic": "OLEA EUROPAEA",
-    "detall": "OLIVO 18L Copa E",
-    "cost": 34.8,
-    "pvp": 73.5,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8447125205828",
-    "categoria": "FRUITERS",
-    "nom_botanic": "OLEA EUROPAEA",
-    "detall": "OLIVO 25L Piramidal E",
-    "cost": 46.6,
-    "pvp": 97.9,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8429282175114",
-    "categoria": "FRUITERS",
-    "nom_botanic": "OLEA EUROPAEA",
-    "detall": "OLIVO 25 Centre-Terrina E",
-    "cost": 14.04,
-    "pvp": 29.9,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
     "ean": "8447125150906",
     "categoria": "FRUITERS",
     "nom_botanic": "OLEA EUROPAEA",
     "detall": "OLIVO 7,5L Mini Copa Mediterrania E",
     "cost": 16.76,
     "pvp": 35.5,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8429282780882",
-    "categoria": "FRUITERS",
-    "nom_botanic": "OLEA EUROPAEA",
-    "detall": "OLIVO 90 Centre-Terrina E",
-    "cost": 179.5,
-    "pvp": 376.9,
     "imatge": "",
     "nom_comu": ""
   },
@@ -12190,12 +11910,62 @@
     "nom_comu": ""
   },
   {
+    "ean": "8429282780882",
+    "categoria": "FRUITERS",
+    "nom_botanic": "OLEA EUROPAEA",
+    "detall": "OLIVO 90 Centre-Terrina E",
+    "cost": 179.5,
+    "pvp": 376.9,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
     "ean": "8447125254857",
     "categoria": "FRUITERS",
     "nom_botanic": "OLEA EUROPAEA",
     "detall": "OLIVO 25L Bola E",
     "cost": 39.98,
     "pvp": 83.9,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282768606",
+    "categoria": "FRUITERS",
+    "nom_botanic": "OLEA EUROPAEA",
+    "detall": "OLIVO 18L Copa E",
+    "cost": 34.8,
+    "pvp": 73.5,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282175114",
+    "categoria": "FRUITERS",
+    "nom_botanic": "OLEA EUROPAEA",
+    "detall": "OLIVO 25 Centre-Terrina E",
+    "cost": 14.04,
+    "pvp": 29.9,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282598500",
+    "categoria": "FRUITERS",
+    "nom_botanic": "OLEA EUROPAEA",
+    "detall": "OLIVO 30L Copa creu 130/160 12/14 E",
+    "cost": 46.6,
+    "pvp": 97.9,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8447125205828",
+    "categoria": "FRUITERS",
+    "nom_botanic": "OLEA EUROPAEA",
+    "detall": "OLIVO 25L Piramidal E",
+    "cost": 46.6,
+    "pvp": 97.9,
     "imatge": "",
     "nom_comu": ""
   },
@@ -12520,26 +12290,6 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282878954",
-    "categoria": "ARBRES",
-    "nom_botanic": "ACER PALMATUM 'BENI-MAIKO'",
-    "detall": "ACPBE 7,5L E",
-    "cost": 28.9,
-    "pvp": 60.9,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8429282882357",
-    "categoria": "ARBRES",
-    "nom_botanic": "ACER PALMATUM 'BENI-MAIKO'",
-    "detall": "ACPBE 3L E",
-    "cost": 17.05,
-    "pvp": 35.9,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
     "ean": "8429282787225",
     "categoria": "ARBRES",
     "nom_botanic": "CYDONIA OBLONGA 'GIGANTE WRANJA'",
@@ -12600,22 +12350,22 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282243745",
-    "categoria": "ARBRES",
-    "nom_botanic": "FICUS BENJAMINA 'TWILIGHT'",
-    "detall": "FIBTW 22 Alç. 150 E",
-    "cost": 21.38,
-    "pvp": 44.9,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
     "ean": "8447125255403",
     "categoria": "ARBRES",
     "nom_botanic": "FICUS BENJAMINA 'TWILIGHT'",
     "detall": "FIBTW 22 Alt.80 E",
     "cost": 9.95,
     "pvp": 20.9,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282243745",
+    "categoria": "ARBRES",
+    "nom_botanic": "FICUS BENJAMINA 'TWILIGHT'",
+    "detall": "FIBTW 22 Alç. 150 E",
+    "cost": 21.38,
+    "pvp": 44.9,
     "imatge": "",
     "nom_comu": ""
   },
@@ -12630,22 +12380,22 @@
     "nom_comu": ""
   },
   {
-    "ean": "8447125256110",
-    "categoria": "ARBRES",
-    "nom_botanic": "FICUS MICROCARPA-F. NITIDA-F.",
-    "detall": "RETUSA FINIT 110L Bonsai E",
-    "cost": 620.0,
-    "pvp": 1302.5,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
     "ean": "8447125273698",
     "categoria": "ARBRES",
     "nom_botanic": "FICUS MICROCARPA-F. NITIDA-F.",
     "detall": "RETUSA FINIT 25 Bonsai H",
     "cost": 25.73,
     "pvp": 54.5,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8447125256110",
+    "categoria": "ARBRES",
+    "nom_botanic": "FICUS MICROCARPA-F. NITIDA-F.",
+    "detall": "RETUSA FINIT 110L Bonsai E",
+    "cost": 620.0,
+    "pvp": 1302.5,
     "imatge": "",
     "nom_comu": ""
   },
@@ -12680,16 +12430,6 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282941801",
-    "categoria": "ARBRES",
-    "nom_botanic": "MAGNOLIA 'GALAXY'",
-    "detall": "MAGGA 7,5L E",
-    "cost": 17.34,
-    "pvp": 36.5,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
     "ean": "8447125088896",
     "categoria": "ARBRES",
     "nom_botanic": "MAGNOLIA 'GALAXY'",
@@ -12700,32 +12440,12 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282656675",
+    "ean": "8429282941801",
     "categoria": "ARBRES",
-    "nom_botanic": "MAGNOLIA GRANDIFLORA 'GALLISSONIENSIS'",
-    "detall": "MAGNO 12L Alç.100/125 E",
-    "cost": 18.5,
-    "pvp": 38.9,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8429282453700",
-    "categoria": "ARBRES",
-    "nom_botanic": "MAGNOLIA GRANDIFLORA 'GALLISSONIENSIS'",
-    "detall": "MAGNO 70L Alç. 225/250 E",
-    "cost": 251.0,
-    "pvp": 527.5,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8429282399039",
-    "categoria": "ARBRES",
-    "nom_botanic": "MAGNOLIA GRANDIFLORA 'GALLISSONIENSIS'",
-    "detall": "MAGNO 5L E",
-    "cost": 12.72,
-    "pvp": 26.9,
+    "nom_botanic": "MAGNOLIA 'GALAXY'",
+    "detall": "MAGGA 7,5L E",
+    "cost": 17.34,
+    "pvp": 36.5,
     "imatge": "",
     "nom_comu": ""
   },
@@ -12760,12 +12480,32 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282868481",
+    "ean": "8429282656675",
     "categoria": "ARBRES",
-    "nom_botanic": "MAGNOLIA GRANDIFLORA COMPACTA",
-    "detall": "MAGCO 30L Alç. 150/175 E",
-    "cost": 54.75,
-    "pvp": 114.9,
+    "nom_botanic": "MAGNOLIA GRANDIFLORA 'GALLISSONIENSIS'",
+    "detall": "MAGNO 12L Alç.100/125 E",
+    "cost": 18.5,
+    "pvp": 38.9,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282453700",
+    "categoria": "ARBRES",
+    "nom_botanic": "MAGNOLIA GRANDIFLORA 'GALLISSONIENSIS'",
+    "detall": "MAGNO 70L Alç. 225/250 E",
+    "cost": 251.0,
+    "pvp": 527.5,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282399039",
+    "categoria": "ARBRES",
+    "nom_botanic": "MAGNOLIA GRANDIFLORA 'GALLISSONIENSIS'",
+    "detall": "MAGNO 5L E",
+    "cost": 12.72,
+    "pvp": 26.9,
     "imatge": "",
     "nom_comu": ""
   },
@@ -12776,6 +12516,16 @@
     "detall": "MAGCO 15L Alç.100/125 E",
     "cost": 25.62,
     "pvp": 53.9,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282868481",
+    "categoria": "ARBRES",
+    "nom_botanic": "MAGNOLIA GRANDIFLORA COMPACTA",
+    "detall": "MAGCO 30L Alç. 150/175 E",
+    "cost": 54.75,
+    "pvp": 114.9,
     "imatge": "",
     "nom_comu": ""
   },
@@ -12830,26 +12580,6 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282221873",
-    "categoria": "ARBRES",
-    "nom_botanic": "PRUNUS CERASIFERA 'NIGRA'",
-    "detall": "PRUPI 10L Alç.125/150 E",
-    "cost": 14.2,
-    "pvp": 29.9,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8429282308444",
-    "categoria": "ARBRES",
-    "nom_botanic": "PRUNUS CERASIFERA 'NIGRA'",
-    "detall": "PRUPI 15L E",
-    "cost": 27.95,
-    "pvp": 58.9,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
     "ean": "8429282775918",
     "categoria": "ARBRES",
     "nom_botanic": "PRUNUS CERASIFERA 'NIGRA'",
@@ -12870,6 +12600,26 @@
     "nom_comu": ""
   },
   {
+    "ean": "8429282221873",
+    "categoria": "ARBRES",
+    "nom_botanic": "PRUNUS CERASIFERA 'NIGRA'",
+    "detall": "PRUPI 10L Alç.125/150 E",
+    "cost": 14.2,
+    "pvp": 29.9,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282308444",
+    "categoria": "ARBRES",
+    "nom_botanic": "PRUNUS CERASIFERA 'NIGRA'",
+    "detall": "PRUPI 15L E",
+    "cost": 27.95,
+    "pvp": 58.9,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
     "ean": "8429282879166",
     "categoria": "ARBRES",
     "nom_botanic": "QUERCUS",
@@ -12880,22 +12630,22 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282800580",
-    "categoria": "ARBRES",
-    "nom_botanic": "QUERCUS",
-    "detall": "ILEX QUERC 50L Alç. 175/200 E",
-    "cost": 61.27,
-    "pvp": 128.9,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
     "ean": "8429282097188",
     "categoria": "ARBRES",
     "nom_botanic": "QUERCUS",
     "detall": "ILEX QUERC 30L Alç. 150/175 E",
     "cost": 40.76,
     "pvp": 85.9,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282800580",
+    "categoria": "ARBRES",
+    "nom_botanic": "QUERCUS",
+    "detall": "ILEX QUERC 50L Alç. 175/200 E",
+    "cost": 61.27,
+    "pvp": 128.9,
     "imatge": "",
     "nom_comu": ""
   },
@@ -12940,10 +12690,10 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282784903",
+    "ean": "8429282784927",
     "categoria": "ARBRES",
     "nom_botanic": "ALLIUM",
-    "detall": "CEPA ALLCE 10,5 Cebolla Figueras E",
+    "detall": "CEPA ALLCE 10,5 Chalota E",
     "cost": 1.04,
     "pvp": 2.9,
     "imatge": "",
@@ -12960,10 +12710,20 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282784927",
+    "ean": "8429282784903",
     "categoria": "ARBRES",
     "nom_botanic": "ALLIUM",
-    "detall": "CEPA ALLCE 10,5 Chalota E",
+    "detall": "CEPA ALLCE 10,5 Cebolla Figueras E",
+    "cost": 1.04,
+    "pvp": 2.9,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282784910",
+    "categoria": "ARBRES",
+    "nom_botanic": "ALLIUM",
+    "detall": "CEPA ALLCE 10,5 Ceba Babosa E",
     "cost": 1.04,
     "pvp": 2.9,
     "imatge": "",
@@ -12990,30 +12750,10 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282784910",
-    "categoria": "ARBRES",
-    "nom_botanic": "ALLIUM",
-    "detall": "CEPA ALLCE 10,5 Ceba Babosa E",
-    "cost": 1.04,
-    "pvp": 2.9,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
     "ean": "8429282784958",
     "categoria": "ARBRES",
     "nom_botanic": "ALLIUM",
     "detall": "PORRUM ALLPO 10,5 Porro E",
-    "cost": 1.04,
-    "pvp": 2.9,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8429282784965",
-    "categoria": "ARBRES",
-    "nom_botanic": "ALLIUM",
-    "detall": "PORRUM ALLPO 10,5 Porro Nadal E",
     "cost": 1.04,
     "pvp": 2.9,
     "imatge": "",
@@ -13030,10 +12770,10 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282785030",
+    "ean": "8429282784965",
     "categoria": "ARBRES",
-    "nom_botanic": "APIUM GRAVEOLENS",
-    "detall": "APIUM 10,5 Api Nadal E",
+    "nom_botanic": "ALLIUM",
+    "detall": "PORRUM ALLPO 10,5 Porro Nadal E",
     "cost": 1.04,
     "pvp": 2.9,
     "imatge": "",
@@ -13060,22 +12800,22 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282786051",
+    "ean": "8429282785030",
     "categoria": "ARBRES",
-    "nom_botanic": "ASPARAGUS OFFICINALIS",
-    "detall": "ESPAG 10,5 Esparrago E",
+    "nom_botanic": "APIUM GRAVEOLENS",
+    "detall": "APIUM 10,5 Api Nadal E",
     "cost": 1.04,
     "pvp": 2.9,
     "imatge": "",
     "nom_comu": ""
   },
   {
-    "ean": "8429282784774",
+    "ean": "8429282786051",
     "categoria": "ARBRES",
-    "nom_botanic": "BETA VULGARIS (Acelga)",
-    "detall": "ACELG PACK 12 Acelga Groga de Lyon E",
-    "cost": 2.15,
-    "pvp": 5.5,
+    "nom_botanic": "ASPARAGUS OFFICINALIS",
+    "detall": "ESPAG 10,5 Esparrago E",
+    "cost": 1.04,
+    "pvp": 2.9,
     "imatge": "",
     "nom_comu": ""
   },
@@ -13090,16 +12830,6 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282784781",
-    "categoria": "ARBRES",
-    "nom_botanic": "BETA VULGARIS (Acelga)",
-    "detall": "ACELG PACK 12 Bledes Verdes E",
-    "cost": 2.15,
-    "pvp": 5.5,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
     "ean": "8429282784767",
     "categoria": "ARBRES",
     "nom_botanic": "BETA VULGARIS (Acelga)",
@@ -13110,12 +12840,22 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282555879",
+    "ean": "8429282784781",
     "categoria": "ARBRES",
-    "nom_botanic": "BETA VULGARIS (Remolacha)",
-    "detall": "REMOL 10,5 Remolatxa Colors E",
-    "cost": 1.04,
-    "pvp": 2.9,
+    "nom_botanic": "BETA VULGARIS (Acelga)",
+    "detall": "ACELG PACK 12 Bledes Verdes E",
+    "cost": 2.15,
+    "pvp": 5.5,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282784774",
+    "categoria": "ARBRES",
+    "nom_botanic": "BETA VULGARIS (Acelga)",
+    "detall": "ACELG PACK 12 Acelga Groga de Lyon E",
+    "cost": 2.15,
+    "pvp": 5.5,
     "imatge": "",
     "nom_comu": ""
   },
@@ -13130,12 +12870,52 @@
     "nom_comu": ""
   },
   {
+    "ean": "8429282555879",
+    "categoria": "ARBRES",
+    "nom_botanic": "BETA VULGARIS (Remolacha)",
+    "detall": "REMOL 10,5 Remolatxa Colors E",
+    "cost": 1.04,
+    "pvp": 2.9,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282895296",
+    "categoria": "ARBRES",
+    "nom_botanic": "BRASSICA OLERACEA (Coliflor)",
+    "detall": "COLIF 10,5 Coliflor Jaffa E",
+    "cost": 1.04,
+    "pvp": 2.9,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282785252",
+    "categoria": "ARBRES",
+    "nom_botanic": "BRASSICA OLERACEA (Coliflor)",
+    "detall": "COLIF 10,5 Coliflor Verde E",
+    "cost": 1.04,
+    "pvp": 2.9,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
     "ean": "8429282785283",
     "categoria": "ARBRES",
     "nom_botanic": "BRASSICA OLERACEA (Coliflor)",
     "detall": "COLIF 10,5 Coliflor Blanca E",
     "cost": 1.04,
     "pvp": 2.9,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282966941",
+    "categoria": "ARBRES",
+    "nom_botanic": "BRASSICA OLERACEA (Coliflor)",
+    "detall": "COLIF VIP PACK 6 Coliflor Romanesco Navona",
+    "cost": 3.02,
+    "pvp": 7.5,
     "imatge": "",
     "nom_comu": ""
   },
@@ -13160,52 +12940,12 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282895296",
-    "categoria": "ARBRES",
-    "nom_botanic": "BRASSICA OLERACEA (Coliflor)",
-    "detall": "COLIF 10,5 Coliflor Jaffa E",
-    "cost": 1.04,
-    "pvp": 2.9,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
     "ean": "8429282966958",
     "categoria": "ARBRES",
     "nom_botanic": "BRASSICA OLERACEA (Coliflor)",
     "detall": "COLIF VIP PACK 6 Coliflor Verde Trevi F1 E",
     "cost": 3.02,
     "pvp": 7.5,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8429282785252",
-    "categoria": "ARBRES",
-    "nom_botanic": "BRASSICA OLERACEA (Coliflor)",
-    "detall": "COLIF 10,5 Coliflor Verde E",
-    "cost": 1.04,
-    "pvp": 2.9,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8429282966941",
-    "categoria": "ARBRES",
-    "nom_botanic": "BRASSICA OLERACEA (Coliflor)",
-    "detall": "COLIF VIP PACK 6 Coliflor Romanesco Navona",
-    "cost": 3.02,
-    "pvp": 7.5,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8429282785924",
-    "categoria": "ARBRES",
-    "nom_botanic": "BRASSICA OLERACEA VAR. GEMMIFERA",
-    "detall": "COLBR 10,5 Col Bruselas Morada E",
-    "cost": 1.04,
-    "pvp": 2.9,
     "imatge": "",
     "nom_comu": ""
   },
@@ -13230,6 +12970,26 @@
     "nom_comu": ""
   },
   {
+    "ean": "8429282785924",
+    "categoria": "ARBRES",
+    "nom_botanic": "BRASSICA OLERACEA VAR. GEMMIFERA",
+    "detall": "COLBR 10,5 Col Bruselas Morada E",
+    "cost": 1.04,
+    "pvp": 2.9,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282785504",
+    "categoria": "ARBRES",
+    "nom_botanic": "BRASSICA OLERACEA VAR. ITALICA",
+    "detall": "BRAIT 10,5 Brocoli E",
+    "cost": 1.04,
+    "pvp": 2.9,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
     "ean": "8429282785399",
     "categoria": "ARBRES",
     "nom_botanic": "BRASSICA OLERACEA VAR. ITALICA",
@@ -13246,26 +13006,6 @@
     "detall": "BRAIT PACK 6 Brócoli E",
     "cost": 2.15,
     "pvp": 5.5,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8429282785504",
-    "categoria": "ARBRES",
-    "nom_botanic": "BRASSICA OLERACEA VAR. ITALICA",
-    "detall": "BRAIT 10,5 Brocoli E",
-    "cost": 1.04,
-    "pvp": 2.9,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8429282786259",
-    "categoria": "ARBRES",
-    "nom_botanic": "BRASSICA OLERACEA VAR. SABELICA",
-    "detall": "COLKA 10,5 Col Kale E",
-    "cost": 1.04,
-    "pvp": 2.9,
     "imatge": "",
     "nom_comu": ""
   },
@@ -13300,12 +13040,12 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282785979",
+    "ean": "8429282786259",
     "categoria": "ARBRES",
-    "nom_botanic": "BRASSICA OLERACEA VAR.CAPITATA",
-    "detall": "COLCO PACK 6 Col Corazón de Buey E",
-    "cost": 2.15,
-    "pvp": 5.5,
+    "nom_botanic": "BRASSICA OLERACEA VAR. SABELICA",
+    "detall": "COLKA 10,5 Col Kale E",
+    "cost": 1.04,
+    "pvp": 2.9,
     "imatge": "",
     "nom_comu": ""
   },
@@ -13320,10 +13060,10 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282786020",
+    "ean": "8429282785979",
     "categoria": "ARBRES",
     "nom_botanic": "BRASSICA OLERACEA VAR.CAPITATA",
-    "detall": "RUBRA COLOM PACK 6 Col Lombarda E",
+    "detall": "COLCO PACK 6 Col Corazón de Buey E",
     "cost": 2.15,
     "pvp": 5.5,
     "imatge": "",
@@ -13340,10 +13080,10 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282785993",
+    "ean": "8429282786020",
     "categoria": "ARBRES",
-    "nom_botanic": "BRASSICA OLERACEA VAR.SABAUDA",
-    "detall": "COLMI PACK 6 Col Milán E",
+    "nom_botanic": "BRASSICA OLERACEA VAR.CAPITATA",
+    "detall": "RUBRA COLOM PACK 6 Col Lombarda E",
     "cost": 2.15,
     "pvp": 5.5,
     "imatge": "",
@@ -13356,6 +13096,16 @@
     "detall": "COLMI 10,5 Col Milán E",
     "cost": 1.04,
     "pvp": 2.9,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282785993",
+    "categoria": "ARBRES",
+    "nom_botanic": "BRASSICA OLERACEA VAR.SABAUDA",
+    "detall": "COLMI PACK 6 Col Milán E",
+    "cost": 2.15,
+    "pvp": 5.5,
     "imatge": "",
     "nom_comu": ""
   },
@@ -13390,12 +13140,12 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282784842",
+    "ean": "8429282945908",
     "categoria": "ARBRES",
     "nom_botanic": "CYNARA SCOLYMUS var.",
-    "detall": "ALCAC PACK 6 Carxofa E",
-    "cost": 3.07,
-    "pvp": 7.5,
+    "detall": "ALCAC 10,5 Alcachofa Violeta de Romagna E",
+    "cost": 1.04,
+    "pvp": 2.9,
     "imatge": "",
     "nom_comu": ""
   },
@@ -13410,16 +13160,6 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282945908",
-    "categoria": "ARBRES",
-    "nom_botanic": "CYNARA SCOLYMUS var.",
-    "detall": "ALCAC 10,5 Alcachofa Violeta de Romagna E",
-    "cost": 1.04,
-    "pvp": 2.9,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
     "ean": "8429282784859",
     "categoria": "ARBRES",
     "nom_botanic": "CYNARA SCOLYMUS var.",
@@ -13430,12 +13170,22 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282786402",
+    "ean": "8429282784842",
+    "categoria": "ARBRES",
+    "nom_botanic": "CYNARA SCOLYMUS var.",
+    "detall": "ALCAC PACK 6 Carxofa E",
+    "cost": 3.07,
+    "pvp": 7.5,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282785719",
     "categoria": "ARBRES",
     "nom_botanic": "DAUCUS",
-    "detall": "CAROTA ZANAH PACK 12 Pastanaga E",
-    "cost": 2.15,
-    "pvp": 5.5,
+    "detall": "CAROTA ZANAH 10,5 Pastanaga Colors Nadal E",
+    "cost": 1.04,
+    "pvp": 2.9,
     "imatge": "",
     "nom_comu": ""
   },
@@ -13450,12 +13200,12 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282785719",
+    "ean": "8429282786402",
     "categoria": "ARBRES",
     "nom_botanic": "DAUCUS",
-    "detall": "CAROTA ZANAH 10,5 Pastanaga Colors Nadal E",
-    "cost": 1.04,
-    "pvp": 2.9,
+    "detall": "CAROTA ZANAH PACK 12 Pastanaga E",
+    "cost": 2.15,
+    "pvp": 5.5,
     "imatge": "",
     "nom_comu": ""
   },
@@ -13490,12 +13240,12 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282785801",
+    "ean": "8429282785825",
     "categoria": "ARBRES",
     "nom_botanic": "LACTUCA",
-    "detall": "LECHO 10,5 Lechuga Iceberg E",
-    "cost": 1.04,
-    "pvp": 2.9,
+    "detall": "LECHO PACK 12 Lechuga Mixta I E",
+    "cost": 2.15,
+    "pvp": 5.5,
     "imatge": "",
     "nom_comu": ""
   },
@@ -13504,16 +13254,6 @@
     "categoria": "ARBRES",
     "nom_botanic": "LACTUCA",
     "detall": "LECHO PACK 12 Lechuga Mixta II E",
-    "cost": 2.15,
-    "pvp": 5.5,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8429282785825",
-    "categoria": "ARBRES",
-    "nom_botanic": "LACTUCA",
-    "detall": "LECHO PACK 12 Lechuga Mixta I E",
     "cost": 2.15,
     "pvp": 5.5,
     "imatge": "",
@@ -13530,10 +13270,10 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282516887",
+    "ean": "8429282785801",
     "categoria": "ARBRES",
-    "nom_botanic": "LACTUCA (",
-    "detall": "HOJA DE ROBLE) LEROB 10,5 Lechuga Hoja de Roble E",
+    "nom_botanic": "LACTUCA",
+    "detall": "LECHO 10,5 Lechuga Iceberg E",
     "cost": 1.04,
     "pvp": 2.9,
     "imatge": "",
@@ -13546,6 +13286,16 @@
     "detall": "HOJA DE ROBLE) LEROB PACK 12 Lechuga Hoja de Roble E",
     "cost": 2.15,
     "pvp": 5.5,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282516887",
+    "categoria": "ARBRES",
+    "nom_botanic": "LACTUCA (",
+    "detall": "HOJA DE ROBLE) LEROB 10,5 Lechuga Hoja de Roble E",
+    "cost": 1.04,
+    "pvp": 2.9,
     "imatge": "",
     "nom_comu": ""
   },
@@ -13570,16 +13320,6 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282785856",
-    "categoria": "ARBRES",
-    "nom_botanic": "LACTUCA",
-    "detall": "SATIVA (Maravilla) LECRE 10,5 Enciam Maravilla E",
-    "cost": 1.04,
-    "pvp": 2.9,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
     "ean": "8429282785849",
     "categoria": "ARBRES",
     "nom_botanic": "LACTUCA",
@@ -13590,10 +13330,10 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282785870",
+    "ean": "8429282785856",
     "categoria": "ARBRES",
     "nom_botanic": "LACTUCA",
-    "detall": "SATIVA (Romana) LECRO 10,5 Enciam Romana E",
+    "detall": "SATIVA (Maravilla) LECRE 10,5 Enciam Maravilla E",
     "cost": 1.04,
     "pvp": 2.9,
     "imatge": "",
@@ -13610,12 +13350,32 @@
     "nom_comu": ""
   },
   {
+    "ean": "8429282785870",
+    "categoria": "ARBRES",
+    "nom_botanic": "LACTUCA",
+    "detall": "SATIVA (Romana) LECRO 10,5 Enciam Romana E",
+    "cost": 1.04,
+    "pvp": 2.9,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
     "ean": "8429282925474",
     "categoria": "ARBRES",
     "nom_botanic": "LACTUCA",
     "detall": "SATIVA (SALANOVA) LECSA VIP PACK 12 Enciam Salanova Mix II E",
     "cost": 3.0,
     "pvp": 7.5,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282785887",
+    "categoria": "ARBRES",
+    "nom_botanic": "LACTUCA",
+    "detall": "SATIVA (Trocadero) LECTR 10,5 Enciam Trocadero E",
+    "cost": 1.04,
+    "pvp": 2.9,
     "imatge": "",
     "nom_comu": ""
   },
@@ -13630,12 +13390,22 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282785887",
+    "ean": "8429282786136",
     "categoria": "ARBRES",
-    "nom_botanic": "LACTUCA",
-    "detall": "SATIVA (Trocadero) LECTR 10,5 Enciam Trocadero E",
+    "nom_botanic": "PISUM SATIVUM (Guisante)",
+    "detall": "PISSA 10,5 Guisante Mata Alta E",
     "cost": 1.04,
     "pvp": 2.9,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282786099",
+    "categoria": "ARBRES",
+    "nom_botanic": "PISUM SATIVUM (Guisante)",
+    "detall": "PISSA PACK 6 Guisante Mata Baja E",
+    "cost": 2.15,
+    "pvp": 5.5,
     "imatge": "",
     "nom_comu": ""
   },
@@ -13660,30 +13430,20 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282786099",
+    "ean": "8429282785726",
     "categoria": "ARBRES",
-    "nom_botanic": "PISUM SATIVUM (Guisante)",
-    "detall": "PISSA PACK 6 Guisante Mata Baja E",
-    "cost": 2.15,
-    "pvp": 5.5,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8429282786136",
-    "categoria": "ARBRES",
-    "nom_botanic": "PISUM SATIVUM (Guisante)",
-    "detall": "PISSA 10,5 Guisante Mata Alta E",
+    "nom_botanic": "RAPHANUS SATIVUS",
+    "detall": "RAPSA 10,5 Rábano Punta Blanca Navidad E",
     "cost": 1.04,
     "pvp": 2.9,
     "imatge": "",
     "nom_comu": ""
   },
   {
-    "ean": "8429282785726",
+    "ean": "8429282497001",
     "categoria": "ARBRES",
     "nom_botanic": "RAPHANUS SATIVUS",
-    "detall": "RAPSA 10,5 Rábano Punta Blanca Navidad E",
+    "detall": "RAPSA 10,5 Rave.M.Punt.Blanc. E",
     "cost": 1.04,
     "pvp": 2.9,
     "imatge": "",
@@ -13700,6 +13460,16 @@
     "nom_comu": ""
   },
   {
+    "ean": "8429282789342",
+    "categoria": "ARBRES",
+    "nom_botanic": "SPINACIA OLERACEA (Espinaca)",
+    "detall": "ESPIN 10,5 Espinac E",
+    "cost": 1.04,
+    "pvp": 2.9,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
     "ean": "8429282786273",
     "categoria": "ARBRES",
     "nom_botanic": "SPINACIA OLERACEA (Espinaca)",
@@ -13710,12 +13480,12 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282789342",
+    "ean": "8429282785597",
     "categoria": "ARBRES",
-    "nom_botanic": "SPINACIA OLERACEA (Espinaca)",
-    "detall": "ESPIN 10,5 Espinac E",
-    "cost": 1.04,
-    "pvp": 2.9,
+    "nom_botanic": "VALERIANELLA LOCUSTA",
+    "detall": "CANON PACK 6 Canónigo E",
+    "cost": 2.15,
+    "pvp": 5.5,
     "imatge": "",
     "nom_comu": ""
   },
@@ -13730,12 +13500,22 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282785597",
+    "ean": "8447125244148",
     "categoria": "ARBRES",
-    "nom_botanic": "VALERIANELLA LOCUSTA",
-    "detall": "CANON PACK 6 Canónigo E",
+    "nom_botanic": "VICIA",
+    "detall": "FABA VICFA DELIRIUM PACK 6 Faba Karmazyn E",
     "cost": 2.15,
     "pvp": 5.5,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282786150",
+    "categoria": "ARBRES",
+    "nom_botanic": "VICIA",
+    "detall": "FABA VICFA 10,5 Habas E",
+    "cost": 1.04,
+    "pvp": 2.9,
     "imatge": "",
     "nom_comu": ""
   },
@@ -13760,30 +13540,10 @@
     "nom_comu": ""
   },
   {
-    "ean": "8447125244148",
-    "categoria": "ARBRES",
-    "nom_botanic": "VICIA",
-    "detall": "FABA VICFA DELIRIUM PACK 6 Faba Karmazyn E",
-    "cost": 2.15,
-    "pvp": 5.5,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
     "ean": "8447125103438",
     "categoria": "ARBRES",
     "nom_botanic": "VICIA",
     "detall": "FABA VICFA 10,5 Fava Baby E",
-    "cost": 1.04,
-    "pvp": 2.9,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8429282786150",
-    "categoria": "ARBRES",
-    "nom_botanic": "VICIA",
-    "detall": "FABA VICFA 10,5 Habas E",
     "cost": 1.04,
     "pvp": 2.9,
     "imatge": "",
@@ -13810,6 +13570,16 @@
     "nom_comu": ""
   },
   {
+    "ean": "8447125296758",
+    "categoria": "INTERIOR",
+    "nom_botanic": "Alocasia portodora",
+    "detall": "ALOPR 10L E",
+    "cost": 18.5,
+    "pvp": 38.9,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
     "ean": "8447125155321",
     "categoria": "INTERIOR",
     "nom_botanic": "Alocasia portodora",
@@ -13820,11 +13590,11 @@
     "nom_comu": ""
   },
   {
-    "ean": "8447125296758",
+    "ean": "8447125255243",
     "categoria": "INTERIOR",
-    "nom_botanic": "Alocasia portodora",
-    "detall": "ALOPR 10L E",
-    "cost": 18.5,
+    "nom_botanic": "Alocasia regal shield",
+    "detall": "ALORS 24 E",
+    "cost": 18.55,
     "pvp": 38.9,
     "imatge": "",
     "nom_comu": ""
@@ -13840,42 +13610,12 @@
     "nom_comu": ""
   },
   {
-    "ean": "8447125255243",
-    "categoria": "INTERIOR",
-    "nom_botanic": "Alocasia regal shield",
-    "detall": "ALORS 24 E",
-    "cost": 18.55,
-    "pvp": 38.9,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
     "ean": "8429282936517",
     "categoria": "INTERIOR",
     "nom_botanic": "ALOCASIA",
     "detall": "WENTII ALOWE 17 E",
     "cost": 7.65,
     "pvp": 16.5,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8429282963759",
-    "categoria": "INTERIOR",
-    "nom_botanic": "ANTHURIUM ANDRAEANUM",
-    "detall": "ANTHU 12 Royal Pink Champion E",
-    "cost": 6.15,
-    "pvp": 12.9,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8429282963803",
-    "categoria": "INTERIOR",
-    "nom_botanic": "ANTHURIUM ANDRAEANUM",
-    "detall": "ANTHU 14 Royal Pink Champion E",
-    "cost": 7.98,
-    "pvp": 16.9,
     "imatge": "",
     "nom_comu": ""
   },
@@ -13896,6 +13636,26 @@
     "detall": "ANTHU 12 Vermell E",
     "cost": 6.14,
     "pvp": 12.9,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282963759",
+    "categoria": "INTERIOR",
+    "nom_botanic": "ANTHURIUM ANDRAEANUM",
+    "detall": "ANTHU 12 Royal Pink Champion E",
+    "cost": 6.15,
+    "pvp": 12.9,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282963803",
+    "categoria": "INTERIOR",
+    "nom_botanic": "ANTHURIUM ANDRAEANUM",
+    "detall": "ANTHU 14 Royal Pink Champion E",
+    "cost": 7.98,
+    "pvp": 16.9,
     "imatge": "",
     "nom_comu": ""
   },
@@ -13940,16 +13700,6 @@
     "nom_comu": ""
   },
   {
-    "ean": "8429282117237",
-    "categoria": "INTERIOR",
-    "nom_botanic": "EPIPREMNUM",
-    "detall": "AUREUM POTOS 11 E",
-    "cost": 1.96,
-    "pvp": 4.9,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
     "ean": "8429282179235",
     "categoria": "INTERIOR",
     "nom_botanic": "EPIPREMNUM",
@@ -13966,6 +13716,16 @@
     "detall": "AUREUM POTOS 15 Penjador E",
     "cost": 4.63,
     "pvp": 11.5,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282117237",
+    "categoria": "INTERIOR",
+    "nom_botanic": "EPIPREMNUM",
+    "detall": "AUREUM POTOS 11 E",
+    "cost": 1.96,
+    "pvp": 4.9,
     "imatge": "",
     "nom_comu": ""
   },
@@ -13990,16 +13750,6 @@
     "nom_comu": ""
   },
   {
-    "ean": "8447125301636",
-    "categoria": "INTERIOR",
-    "nom_botanic": "MONSTERA DELICIOSA",
-    "detall": "MOSTE 45 2 Anelles 150 cm E",
-    "cost": 127.89,
-    "pvp": 268.9,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
     "ean": "8429282962219",
     "categoria": "INTERIOR",
     "nom_botanic": "MONSTERA DELICIOSA",
@@ -14010,22 +13760,22 @@
     "nom_comu": ""
   },
   {
+    "ean": "8447125301636",
+    "categoria": "INTERIOR",
+    "nom_botanic": "MONSTERA DELICIOSA",
+    "detall": "MOSTE 45 2 Anelles 150 cm E",
+    "cost": 127.89,
+    "pvp": 268.9,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
     "ean": "8447125265501",
     "categoria": "INTERIOR",
     "nom_botanic": "MONSTERA",
     "detall": "MONKEY MONKE 19 MC Centre-Terrina E",
     "cost": 6.5,
     "pvp": 13.9,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8429282373244",
-    "categoria": "INTERIOR",
-    "nom_botanic": "NEPHROLEPIS CORDATA",
-    "detall": "NEPCO 15 Penjador E",
-    "cost": 4.21,
-    "pvp": 10.5,
     "imatge": "",
     "nom_comu": ""
   },
@@ -14046,6 +13796,16 @@
     "detall": "NEPCO 5L E",
     "cost": 11.22,
     "pvp": 23.9,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8429282373244",
+    "categoria": "INTERIOR",
+    "nom_botanic": "NEPHROLEPIS CORDATA",
+    "detall": "NEPCO 15 Penjador E",
+    "cost": 4.21,
+    "pvp": 10.5,
     "imatge": "",
     "nom_comu": ""
   },
@@ -14200,22 +13960,12 @@
     "nom_comu": ""
   },
   {
-    "ean": "8447125255786",
+    "ean": "8447125255984",
     "categoria": "FRUITERS",
     "nom_botanic": "CRASULA /",
-    "detall": "CACTUS COMPOSICIONES CRACO Decor.varis Casa Pen. Petita E",
-    "cost": 8.53,
-    "pvp": 17.9,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8447125255939",
-    "categoria": "FRUITERS",
-    "nom_botanic": "CRASULA /",
-    "detall": "CACTUS COMPOSICIONES CRACO Decor.varis Rattan Petit 12cms E",
-    "cost": 6.82,
-    "pvp": 14.5,
+    "detall": "CACTUS COMPOSICIONES CRACO Decor.zenc Centre 18cms E",
+    "cost": 9.19,
+    "pvp": 19.5,
     "imatge": "",
     "nom_comu": ""
   },
@@ -14226,16 +13976,6 @@
     "detall": "CACTUS COMPOSICIONES CRACO Dec.vímet Colors 15cms E",
     "cost": 8.55,
     "pvp": 17.9,
-    "imatge": "",
-    "nom_comu": ""
-  },
-  {
-    "ean": "8447125255984",
-    "categoria": "FRUITERS",
-    "nom_botanic": "CRASULA /",
-    "detall": "CACTUS COMPOSICIONES CRACO Decor.zenc Centre 18cms E",
-    "cost": 9.19,
-    "pvp": 19.5,
     "imatge": "",
     "nom_comu": ""
   },
@@ -14260,6 +14000,16 @@
     "nom_comu": ""
   },
   {
+    "ean": "8447125255946",
+    "categoria": "FRUITERS",
+    "nom_botanic": "CRASULA /",
+    "detall": "CACTUS COMPOSICIONES CRACO Decor.varis Rattan Gran 14cms E",
+    "cost": 8.17,
+    "pvp": 17.5,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
     "ean": "8447125255878",
     "categoria": "FRUITERS",
     "nom_botanic": "CRASULA /",
@@ -14270,12 +14020,22 @@
     "nom_comu": ""
   },
   {
-    "ean": "8447125255946",
+    "ean": "8447125255786",
     "categoria": "FRUITERS",
     "nom_botanic": "CRASULA /",
-    "detall": "CACTUS COMPOSICIONES CRACO Decor.varis Rattan Gran 14cms E",
-    "cost": 8.17,
-    "pvp": 17.5,
+    "detall": "CACTUS COMPOSICIONES CRACO Decor.varis Casa Pen. Petita E",
+    "cost": 8.53,
+    "pvp": 17.9,
+    "imatge": "",
+    "nom_comu": ""
+  },
+  {
+    "ean": "8447125255939",
+    "categoria": "FRUITERS",
+    "nom_botanic": "CRASULA /",
+    "detall": "CACTUS COMPOSICIONES CRACO Decor.varis Rattan Petit 12cms E",
+    "cost": 6.82,
+    "pvp": 14.5,
     "imatge": "",
     "nom_comu": ""
   },
