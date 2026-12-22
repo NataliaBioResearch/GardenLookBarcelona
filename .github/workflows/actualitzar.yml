@@ -32,6 +32,7 @@ jobs:
           CORMA_USER: ${{ secrets.CORMA_USER }}
           CORMA_PASS: ${{ secrets.CORMA_PASS }}
         run: |
+          [ -f img/plantes ] && rm -f img/plantes
           mkdir -p img/plantes
           python bot_corma.py
 
