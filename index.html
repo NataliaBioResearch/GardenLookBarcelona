@@ -17,7 +17,7 @@
     * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; }
     body { background-color: var(--crema); color: var(--text); line-height: 1.6; }
 
-    /* Capçalera amb Logo */
+    /* Capçalera */
     header {
       background: linear-gradient(135deg, var(--verd-fosc), var(--verd-mig));
       color: var(--blanc);
@@ -33,19 +33,16 @@
       justify-content: space-between;
       gap: 1rem;
     }
-    .marca {
-      display: flex;
-      align-items: center;
-      gap: 1rem;
-    }
+    .marca { display: flex; align-items: center; gap: 1rem; }
     .logo-img {
-  width: 86px;
-  height: 86px;
-  border-radius: 14px;
-  object-fit: cover;
-  border: 2px solid rgba(255,255,255,0.85);
-  background: var(--blanc);
-}
+      width: 84px;
+      height: 84px;
+      border-radius: 14px;
+      object-fit: cover;
+      border: 2px solid rgba(255,255,255,0.85);
+      background: var(--blanc);
+      cursor: zoom-in;
+    }
     .marca h1 { font-size: 1.5rem; letter-spacing: 0.4px; }
     .marca .eslogan { font-size: 0.85rem; font-style: italic; opacity: 0.9; }
     .marca .zona { font-size: 0.8rem; opacity: 0.85; margin-top: 2px; }
@@ -62,7 +59,7 @@
     }
     .btn-ig:hover { background: var(--blanc); color: var(--verd-fosc); }
 
-    /* Navegació enganxada a dalt */
+    /* Navegació */
     nav {
       position: sticky;
       top: 0;
@@ -87,10 +84,7 @@
       font-size: 0.88rem;
       transition: 0.2s;
     }
-    nav button.actiu, nav button:hover {
-      background: var(--verd-fosc);
-      color: var(--blanc);
-    }
+    nav button.actiu, nav button:hover { background: var(--verd-fosc); color: var(--blanc); }
 
     main { max-width: 1150px; margin: 1.5rem auto; padding: 0 1rem 5.5rem; }
     .seccio { display: none; }
@@ -114,29 +108,25 @@
       margin: 2rem 0;
     }
 
-    /* Filtres catàleg */
+    /* Filtres i ordenació */
     .barra-filtres {
       display: flex;
       flex-wrap: wrap;
-      gap: 0.75rem;
-      margin-bottom: 1rem;
+      gap: 0.65rem;
+      margin-bottom: 0.85rem;
     }
     .barra-filtres input, .barra-filtres select {
-      padding: 0.7rem 1rem;
+      padding: 0.68rem 0.95rem;
       border: 1px solid #ccc;
       border-radius: 8px;
-      font-size: 0.95rem;
+      font-size: 0.92rem;
       flex: 1;
-      min-width: 220px;
+      min-width: 190px;
       background: var(--blanc);
     }
-    .comptador-resultats {
-      font-size: 0.85rem;
-      color: #555;
-      margin-bottom: 1rem;
-    }
+    .comptador-resultats { font-size: 0.85rem; color: #555; margin-bottom: 1rem; }
 
-    /* Graella de productes */
+    /* Graella de targetes */
     .graella {
       display: grid;
       grid-template-columns: repeat(auto-fill, minmax(255px, 1fr));
@@ -156,9 +146,10 @@
     .targeta:hover { transform: translateY(-2px); }
     .targeta img {
       width: 100%;
-      height: 195px;
+      height: 205px;
       object-fit: cover;
       background: #eef3ef;
+      cursor: zoom-in;
     }
     .targeta-cos { padding: 1rem; flex: 1; display: flex; flex-direction: column; justify-content: space-between; }
     .etiqueta {
@@ -214,7 +205,26 @@
     .consell-card h4 { color: var(--verd-fosc); margin-bottom: 0.35rem; }
     .carta-b2b p { margin-bottom: 0.95rem; }
 
-    /* Carretó flotant i Modal */
+    /* Notificació Toast */
+    .toast {
+      position: fixed;
+      bottom: 1.25rem;
+      left: 1.25rem;
+      background: var(--verd-fosc);
+      color: var(--blanc);
+      padding: 0.75rem 1.2rem;
+      border-radius: 8px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.25s ease;
+      z-index: 350;
+    }
+    .toast.visible { opacity: 1; }
+
+    /* Carretó i Modals */
     .carreto-flotant {
       position: fixed;
       bottom: 1.25rem;
@@ -230,17 +240,19 @@
       cursor: pointer;
       z-index: 200;
     }
-    .modal {
+    .modal, .visor-img {
       display: none;
       position: fixed;
       inset: 0;
-      background: rgba(0,0,0,0.6);
+      background: rgba(0,0,0,0.75);
       z-index: 300;
       justify-content: center;
       align-items: center;
       padding: 1rem;
     }
-    .modal.obert { display: flex; }
+    .modal.obert, .visor-img.obert { display: flex; }
+    .visor-img { background: rgba(0,0,0,0.9); z-index: 400; cursor: zoom-out; }
+    .visor-img img { max-width: 95vw; max-height: 90vh; border-radius: 10px; object-fit: contain; }
     .modal-contingut {
       background: var(--blanc);
       width: 100%;
@@ -262,16 +274,12 @@
       background: #fffbeb;
       border: 1px solid #fcd34d;
       color: #92400e;
-      padding: 0.6rem;
+      padding: 0.65rem;
       border-radius: 6px;
       font-size: 0.85rem;
       margin-top: 0.75rem;
     }
-    .avis-minim.ok {
-      background: var(--verd-clar);
-      border-color: #86efac;
-      color: var(--verd-fosc);
-    }
+    .avis-minim.ok { background: var(--verd-clar); border-color: #86efac; color: var(--verd-fosc); }
     .form-grup { margin-top: 0.9rem; }
     .form-grup label { display: block; font-weight: 600; margin-bottom: 0.25rem; font-size: 0.88rem; }
     .form-grup input, .form-grup select, .form-grup textarea {
@@ -299,14 +307,14 @@
 <header>
   <div class="header-inner">
     <div class="marca">
-      <img src="img/logo.jpg" alt="Logo Garden Look Barcelona" class="logo-img" />
+      <img src="img/logo.jpg" alt="Logo Garden Look Barcelona" class="logo-img" onclick="ampliarImatge(this.src)" />
       <div>
         <h1>Garden Look Barcelona</h1>
         <p class="eslogan">Atmosphere, design &amp; maintenance</p>
         <p class="zona">🌿 Planta directa de viver del Maresme • Repartiment Barna, Maresme i Girona</p>
       </div>
     </div>
-    <a href="https://instagram.com" target="_blank" class="btn-ig">📸 @gardenlookbarcelona</a>
+    <a href="https://instagram.com" target="_blank" class="btn-ig">📸 Instagram</a>
   </div>
 </header>
 
@@ -319,10 +327,9 @@
 </nav>
 
 <main>
-  <!-- SECCIÓ 1: CATÀLEG SETMANAL -->
   <section id="setmanal" class="seccio activa">
     <div class="banner-estat">
-      <strong>📅 Comandes obertes de dimarts a dilluns:</strong> Tria les teves plantes de la setmana. Recollim al viver i t'ho portem a casa entre dijous i divendres. <strong>Pagament a l'entrega</strong> després de revisar el producte. Comanda mínima recomanada: 150 €.
+      <strong>📅 Comandes obertes de dimarts a dilluns:</strong> Tria les teves plantes de la setmana. Recollim al viver i t'ho portem a casa entre dijous i divendres. <strong>Pagament a l'entrega</strong> després de revisar el producte. <strong>Comanda mínima d'entrega amb transport propi: 150 €</strong>.
     </div>
 
     <div id="avis-tancat" class="banner-tancat" style="display:none;">
@@ -337,6 +344,11 @@
         <select id="filtre-categoria" onchange="filtrarCataleg()">
           <option value="TOTES">Totes les categories</option>
         </select>
+        <select id="ordre-preu" onchange="filtrarCataleg()">
+          <option value="DEFECTE">Ordre del viver</option>
+          <option value="ASC">Preu: de més baix a més alt</option>
+          <option value="DESC">Preu: de més alt a més baix</option>
+        </select>
       </div>
       <p id="comptador-resultats" class="comptador-resultats"></p>
       <div id="graella-productes" class="graella">
@@ -345,15 +357,13 @@
     </div>
   </section>
 
-  <!-- SECCIÓ 2: LOTS PRÈMIUM 150 € -->
   <section id="lots" class="seccio">
     <div class="banner-estat">
-      <strong>✨ Transformació integral en una sola entrega:</strong> Cada lot inclou entre 10 i 18 plantes grans seleccionades directament del viver amb transport VIP inclòs i pagament al rebre-les.
+      <strong>✨ Transformació integral en una sola entrega (150 €):</strong> Cada lot inclou entre 10 i 18 plantes grans seleccionades directament del viver amb transport VIP inclòs i pagament al rebre-les. <em>(Clica sobre qualsevol imatge per ampliar-la)</em>.
     </div>
     <div class="graella" id="graella-lots"></div>
   </section>
 
-  <!-- SECCIÓ 3: HORT URBÀ I LLAVORS SOLIDÀRIES -->
   <section id="hort" class="seccio">
     <div class="banner-estat">
       <strong>👨‍👩‍👧‍👦 Aprenentatge familiar i regal sostenible:</strong> Ideal per a balcons, terrasses, patis, jardins i regals d'aniversari, Nadal o Reis.
@@ -361,7 +371,6 @@
     <div class="graella" id="graella-hort"></div>
   </section>
 
-  <!-- SECCIÓ 4: CONSELLS DE CURA (DEL TEU PDF) -->
   <section id="consells" class="seccio">
     <div class="guia-bloc">
       <h2>🌱 Guia Completa per Cultivar Hortalisses a Casa</h2>
@@ -401,7 +410,6 @@
     </div>
   </section>
 
-  <!-- SECCIÓ 5: COMERÇOS I ENTITATS (B2B) -->
   <section id="empreses" class="seccio">
     <div class="carta-b2b">
       <h2>🏢 Naturalització Urbana per a Comerços, Comunitats i Entitats</h2>
@@ -418,15 +426,18 @@
         <li><strong>Logística pròpia cuidada:</strong> Les plantes viatgen en els nostres vehicles i es lliuren 100% llestes per lluir.</li>
       </ul>
       <p>Per coordinar una comanda única per a la vostra entitat o comerç, podeu afegir qualsevol Lot Prèmium al carretó marcant la modalitat <em>Compra Única Entitat/Empresa</em> o escriure'ns directament:</p>
-      <a href="mailto:gardenlookbarcelona@https://gmail.com" class="btn-afegir" style="display:inline-block; text-decoration:none; margin-top:0.5rem;">✉️ Contactar amb gardenlookbarcelona@gmail.com</a>
+      <a href="mailto:gardenlookbarcelona@gmail.com" class="btn-afegir" style="display:inline-block; text-decoration:none; margin-top:0.5rem;">✉️ Contactar amb gardenlookbarcelona@gmail.com</a>
     </div>
   </section>
 </main>
 
-<!-- BOTÓ FLOTANT CARRETÓ -->
+<div id="toast" class="toast">✅ Producte afegit a la comanda</div>
 <button class="carreto-flotant" onclick="obrirCarreto()">🛒 La meva comanda (<span id="comptador-carreto">0</span>)</button>
 
-<!-- MODAL DEL CARRETÓ -->
+<div id="visor-img" class="visor-img" onclick="this.classList.remove('obert')">
+  <img id="visor-img-gran" src="" alt="Vista ampliada" />
+</div>
+
 <div id="modal-carreto" class="modal">
   <div class="modal-contingut">
     <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:1rem;">
@@ -436,7 +447,7 @@
 
     <div id="llista-carreto"></div>
     <p style="text-align:right; font-size:1.2rem; font-weight:700; margin-top:1rem;">Total estimat: <span id="total-carreto">0,00 €</span></p>
-    <div id="barra-minim" class="avis-minim">Afegeix productes per arribar a la comanda mínima recomanada de 150,00 €.</div>
+    <div id="barra-minim" class="avis-minim">Afegeix productes per arribar a la comanda mínima d'entrega de 150,00 €.</div>
 
     <div class="form-grup">
       <label>Modalitat de comanda</label>
@@ -481,29 +492,26 @@
   const TELEFON_B64 = "MzQ2MDAwMDAwMDA=";
 
   const LOTS_FIXOS = [
-    { ean: "LOT-01", categoria: "LOTS 150€", nom: "Lot Balcó Mediterrani XL", detall: "12-16 plantes grans resistents al sol i baixa demanda hídrica + Transport VIP", pvp: 150.00, imatge: "img/Lots_GardenLookBarcelona.png" },
-    { ean: "LOT-02", categoria: "LOTS 150€", nom: "Lot Aromàtiques Gourmet Pro", detall: "Selecció culinària XXL amb mini llimoner inclòs + Transport VIP", pvp: 150.00, imatge: "img/Lots_GardenLookBarcelona.png" },
-    { ean: "LOT-03", categoria: "LOTS 150€", nom: "Lot Oasi de Cactus i Crasses", detall: "10-18 exemplars escultòrics de baix manteniment + Transport VIP", pvp: 150.00, imatge: "img/Lots_GardenLookBarcelona.png" },
-    { ean: "LOT-04", categoria: "LOTS 150€", nom: "Lot Interior Tropical", detall: "Plantes purificadores de gran port per a salons, oficines i aparadors + Transport VIP", pvp: 150.00, imatge: "img/Lots_GardenLookBarcelona.png" },
-    { ean: "LOT-05", categoria: "LOTS 150€", nom: "Lot Superaliments i Fruits", detall: "Fruits del bosc, cítric nan i planter productiu de temporada + Transport VIP", pvp: 150.00, imatge: "img/Lots_GardenLookBarcelona.png" }
+    { ean: "LOT-01", categoria: "LOTS 150€", nom: "Lot Balcó Mediterrani XL", detall: "12-16 plantes grans resistents al sol i baixa demanda hídrica + Transport VIP", pvp: 150.00, imatge: "img/Lots_GardenLookBarcelona.png", posicio: "left top" },
+    { ean: "LOT-02", categoria: "LOTS 150€", nom: "Lot Aromàtiques Gourmet Pro", detall: "Selecció culinària XXL amb mini llimoner inclòs + Transport VIP", pvp: 150.00, imatge: "img/Lots_GardenLookBarcelona.png", posicio: "center top" },
+    { ean: "LOT-03", categoria: "LOTS 150€", nom: "Lot Oasi de Cactus i Crasses", detall: "10-18 exemplars escultòrics de baix manteniment + Transport VIP", pvp: 150.00, imatge: "img/Lots_GardenLookBarcelona.png", posicio: "right top" },
+    { ean: "LOT-04", categoria: "LOTS 150€", nom: "Lot Interior Tropical", detall: "Plantes purificadores de gran port per a salons, oficines i aparadors + Transport VIP", pvp: 150.00, imatge: "img/Lots_GardenLookBarcelona.png", posicio: "left bottom" },
+    { ean: "LOT-05", categoria: "LOTS 150€", nom: "Lot Superaliments i Fruits", detall: "Fruits del bosc, cítric nan i planter productiu de temporada + Transport VIP", pvp: 150.00, imatge: "img/Lots_GardenLookBarcelona.png", posicio: "right bottom" }
   ];
 
   const PRODUCTES_HORT = [
-    { ean: "CAIXA-6", categoria: "LLAVORS SOLIDÀRIES", nom: "Caixa de 6 Sobres de Llavors + Accessoris", detall: "Inclou instruccions, fibra de coco i tests biodegradables. Tria varietat: Hort urbà, Aromàtiques, Florals o Medicinals. (+3 € enviament opcional)", pvp: 28.50, imatge: "img/Cartell.jpg" },
-    { ean: "CAIXA-12", categoria: "LLAVORS SOLIDÀRIES", nom: "Caixa de 12 Sobres de Llavors + Accessoris", detall: "Edició familiar completa amb guia pas a pas. Tria varietat: Hort urbà, Aromàtiques, Florals o Medicinals. (+3 € enviament opcional)", pvp: 42.00, imatge: "img/Cartell.jpg" },
-    { ean: "SUBS-MENSUAL", categoria: "SUBSCRIPCIÓ FAMILIAR", nom: "Caixeta Mensual Planter d'Hort Urbà", detall: "Rep cada mes el planter de temporada llest per trasplantar al teu balcó o terrassa amb fitxa educativa familiar.", pvp: 24.90, imatge: "img/Subscripció_Lots.jpg" },
-    { ean: "REGAL-ANUAL", categoria: "PACK REGAL", nom: "Subscripció Anual Regal (12 Mesos de Collita)", detall: "El regal perfecte d'aniversari, Nadal o Reis: 12 lliuraments mensuals amb planter i llavors de cada estació + Val Regal personalitzat.", pvp: 260.00, imatge: "img/Subscripció_Lots.jpg" }
+    { ean: "CAIXA-6", categoria: "LLAVORS SOLIDÀRIES", nom: "Caixa de 6 Sobres de Llavors + Accessoris", detall: "Inclou instruccions, fibra de coco i tests biodegradables. Tria varietat: Hort urbà, Aromàtiques, Florals o Medicinals. (+3 € enviament opcional)", pvp: 28.50, imatge: "img/Cartell.jpg", posicio: "center" },
+    { ean: "CAIXA-12", categoria: "LLAVORS SOLIDÀRIES", nom: "Caixa de 12 Sobres de Llavors + Accessoris", detall: "Edició familiar completa amb guia pas a pas. Tria varietat: Hort urbà, Aromàtiques, Florals o Medicinals. (+3 € enviament opcional)", pvp: 42.00, imatge: "img/Cartell.jpg", posicio: "center" },
+    { ean: "SUBS-MENSUAL", categoria: "SUBSCRIPCIÓ FAMILIAR", nom: "Caixeta Mensual Planter d'Hort Urbà", detall: "Rep cada mes el planter de temporada llest per trasplantar al teu balcó o terrassa amb fitxa educativa familiar.", pvp: 24.90, imatge: "img/Subscripció_Lots.jpg", posicio: "top" },
+    { ean: "REGAL-ANUAL", categoria: "PACK REGAL", nom: "Subscripció Anual Regal (12 Mesos de Collita)", detall: "El regal perfecte d'aniversari, Nadal o Reis: 12 lliuraments mensuals amb planter i llavors de cada estació + Val Regal personalitzat.", pvp: 260.00, imatge: "img/Subscripció_Lots.jpg", posicio: "bottom" }
   ];
 
   let catalegSetmanal = [];
-  let carreto = [];
+  let carreto = JSON.parse(localStorage.getItem("gl_carreto") || "[]");
 
-  // Control d'aturada tècnica: Dilluns de 00:00 a 10:00
   function comprovarHorari() {
     const ara = new Date();
-    const dia = ara.getDay();
-    const hora = ara.getHours();
-    if (dia === 1 && hora < 10) {
+    if (ara.getDay() === 1 && ara.getHours() < 10) {
       document.getElementById("avis-tancat").style.display = "block";
       document.getElementById("zona-cataleg").style.display = "none";
     }
@@ -516,24 +524,30 @@
     boto.classList.add('actiu');
   }
 
+  function ampliarImatge(src) {
+    document.getElementById("visor-img-gran").src = src;
+    document.getElementById("visor-img").classList.add("obert");
+  }
+
   function renderitzarTargetes(llista, contenidorId) {
     const contenidor = document.getElementById(contenidorId);
     if (contenidorId === "graella-productes") {
-      document.getElementById("comptador-resultats").textContent = "Mostrant " + llista.length + " plantes disponibles aquesta setmana";
+      document.getElementById("comptador-resultats").textContent = "Mostrant " + llista.length + " plantes disponibles aquesta setmana (clica qualsevol foto per ampliar-la)";
     }
     if (!llista.length) {
       contenidor.innerHTML = "<p>No s'han trobat plantes amb aquest filtre.</p>";
       return;
     }
-    const imgDefecte = "img/Cartell.jpg";
+    const imgDefecte = "img/logo.jpg";
     contenidor.innerHTML = llista.map(p => {
       const nomMostrar = p.nom_comu || p.nom || p.nom_botanic;
       const subtitol = p.nom_comu ? p.nom_botanic + " • " + p.detall : p.detall;
       const img = p.imatge || imgDefecte;
+      const pos = p.posicio || "center";
       const obj = JSON.stringify({ ean: p.ean, nom: nomMostrar, pvp: p.pvp }).replace(/"/g, '&quot;');
       return `
         <article class="targeta">
-          <img src="${img}" alt="${nomMostrar}" loading="lazy" onerror="this.src='${imgDefecte}'" />
+          <img src="${img}" alt="${nomMostrar}" loading="lazy" style="object-position: ${pos};" onclick="ampliarImatge(this.src)" onerror="this.src='${imgDefecte}'" />
           <div class="targeta-cos">
             <div>
               <span class="etiqueta">${p.categoria}</span>
@@ -553,6 +567,7 @@
   async function carregarCataleg() {
     renderitzarTargetes(LOTS_FIXOS, "graella-lots");
     renderitzarTargetes(PRODUCTES_HORT, "graella-hort");
+    actualitzarCarretoUI();
     try {
       const res = await fetch("data/cataleg.json");
       if (!res.ok) throw new Error("Encara no generat");
@@ -576,19 +591,34 @@
   function filtrarCataleg() {
     const text = document.getElementById("cercador").value.toLowerCase();
     const cat = document.getElementById("filtre-categoria").value;
-    const filtrats = catalegSetmanal.filter(p => {
+    const ordre = document.getElementById("ordre-preu").value;
+
+    let filtrats = catalegSetmanal.filter(p => {
       const coincideixCat = cat === "TOTES" || p.categoria === cat;
       const totText = (p.nom_botanic + " " + p.nom_comu + " " + p.detall).toLowerCase();
       return coincideixCat && totText.includes(text);
     });
+
+    if (ordre === "ASC") filtrats = [...filtrats].sort((a, b) => a.pvp - b.pvp);
+    if (ordre === "DESC") filtrats = [...filtrats].sort((a, b) => b.pvp - a.pvp);
+
     renderitzarTargetes(filtrats, "graella-productes");
+  }
+
+  function mostrarToast(text) {
+    const t = document.getElementById("toast");
+    t.textContent = text;
+    t.classList.add("visible");
+    setTimeout(() => t.classList.remove("visible"), 2200);
   }
 
   function afegirCarreto(prod) {
     const existent = carreto.find(i => i.ean === prod.ean);
     if (existent) existent.quantitat++;
     else carreto.push({ ...prod, quantitat: 1 });
+    localStorage.setItem("gl_carreto", JSON.stringify(carreto));
     actualitzarCarretoUI();
+    mostrarToast("✅ Afegit: " + prod.nom);
   }
 
   function canviarQuantitat(ean, delta) {
@@ -596,6 +626,7 @@
     if (idx === -1) return;
     carreto[idx].quantitat += delta;
     if (carreto[idx].quantitat <= 0) carreto.splice(idx, 1);
+    localStorage.setItem("gl_carreto", JSON.stringify(carreto));
     actualitzarCarretoUI();
   }
 
@@ -610,7 +641,7 @@
       llista.innerHTML = "<p>Encara no has afegit cap planta o lot.</p>";
       document.getElementById("total-carreto").textContent = "0,00 €";
       barraMinim.className = "avis-minim";
-      barraMinim.textContent = "Afegeix productes per arribar a la comanda mínima recomanada de 150,00 €.";
+      barraMinim.textContent = "Afegeix productes per arribar a la comanda mínima d'entrega de 150,00 €.";
       return;
     }
 
@@ -632,13 +663,15 @@
     }).join('');
     document.getElementById("total-carreto").textContent = suma.toFixed(2).replace('.', ',') + " €";
 
-    if (suma >= 150) {
+    const nomesLlavors = carreto.every(i => i.ean.startsWith("CAIXA-") || i.ean === "SUBS-MENSUAL");
+
+    if (suma >= 150 || nomesLlavors) {
       barraMinim.className = "avis-minim ok";
-      barraMinim.textContent = "✅ Has superat la comanda mínima de 150,00 €! Ja pots tramitar l'enviament.";
+      barraMinim.textContent = "✅ Comanda llesta per tramitar! (Transport propi inclòs a partir de 150 € o enviament de llavors/subscripció).";
     } else {
       const falta = (150 - suma).toFixed(2).replace('.', ',');
       barraMinim.className = "avis-minim";
-      barraMinim.textContent = "Et falten " + falta + " € per arribar a la comanda mínima recomanada de 150,00 €.";
+      barraMinim.textContent = "Et falten " + falta + " € per arribar a la comanda mínima d'entrega amb transport propi de 150,00 €.";
     }
   }
 
@@ -652,6 +685,7 @@
   }
 
   function enviarPerWhatsApp() {
+    function enviarPerWhatsApp() {
     if (!carreto.length) return alert("Afegeix almenys un producte al carretó.");
     const nom = document.getElementById("client-nom").value.trim();
     const adreca = document.getElementById("client-adreca").value.trim();
@@ -688,4 +722,3 @@
 </script>
 </body>
 </html>
-
