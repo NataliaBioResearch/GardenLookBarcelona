@@ -128,31 +128,36 @@ def obtenir_dades_fitxa(page, ean):
     ja_te_foto = os.path.exists(ruta_local) and os.path.getsize(ruta_local) > 2000
 
     try:
-        page.goto(URL_CERCA_BASE + str(ean), wait_until="domcontentloaded", timeout=12000)
-        targeta = page.query_selector(".product-miniature, .product-container, article")
-        if not targeta:
-            return (ruta_local if ja_te_foto else ""), ""
+        page.goto(URL_CERCA_BASE + str(ean), wait_until="domcontentloaded", timeout=15000)
+        page.wait_for_timeout(1200)
 
         nom_comu = ""
-        sub_el = targeta.query_selector("p, .product-description-short, small")
-        if sub_el:
-            txt = sub_el.inner_text().strip()
-            if " - " in txt:
-                nom_comu = txt.split(" - ")[0].strip()
+        # Busquem el nom comú si apareix a la fitxa (ex. "Ciclamen de Pèrsia - CYCLA 14")
+        text_pagina = page.inner_text("body")
+        for linia in text_pagina.split("\n"):
+            if " - " in linia and any(c.isdigit() for c in linia) and len(linia) < 65:
+                nom_comu = linia.split(" - ")[0].strip()
+                break
 
         if not ja_te_foto:
-            imgs = targeta.query_selector_all("img")
+            # Revisem totes les imatges carregades a la pàgina de resultats
+            imgs = page.query_selector_all("img")
             for img in imgs:
                 src = img.get_attribute("data-full-size-image-url") or img.get_attribute("src") or ""
-                if src and not any(k in src.lower() for k in ["no-picture", "default", "logo", "icon", "svg"]):
-                    resp = page.request.get(src, timeout=12000)
-                    if resp.ok:
-                        dades = resp.body()
-                        if len(dades) > 2500:
-                            with open(ruta_local, "wb") as f:
-                                f.write(dades)
-                            ja_te_foto = True
-                            break
+                src_lower = src.lower()
+                # Filtrem només imatges reals de producte (descartant logos, icones, banners i sense foto)
+                if src and ("/img/p/" in src_lower or "corma.es" in src_lower):
+                    if not any(k in src_lower for k in ["no-picture", "default", "logo", "icon", "svg", "banner", "conf.png", "megamenu"]):
+                        if src.startswith("/"):
+                            src = "https://corma.es" + src
+                        resp = page.request.get(src, timeout=12000)
+                        if resp.ok:
+                            dades = resp.body()
+                            if len(dades) > 3000:
+                                with open(ruta_local, "wb") as f:
+                                    f.write(dades)
+                                ja_te_foto = True
+                                break
 
         return (ruta_local if ja_te_foto else ""), nom_comu
     except Exception:
