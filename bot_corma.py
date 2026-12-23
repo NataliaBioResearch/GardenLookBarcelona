@@ -110,7 +110,8 @@ def iniciar_sessio(page):
     page.goto(URL_PUBLICA, wait_until="domcontentloaded", timeout=60000)
     page.wait_for_timeout(1500)
 
-    btn_acces = page.query_selector("a:has-text('Accés Clients'), .user-info a")
+    btn_acces = page.query_selector("a:has-text('Acceso Cliente'), a:has-text('Accés Client'), .user-info a")
+
     if btn_acces:
         btn_acces.click()
         page.wait_for_timeout(1500)
@@ -246,13 +247,13 @@ def executar():
             if ruta_foto:
                 prod["imatge"] = ruta_foto
                 amb_foto += 1
+
             if nom_comu and not prod.get("nom_comu"):
                 prod["nom_comu"] = nom_comu
 
-            if noves % 50 == 0:
-                print("   Consultades " + str(noves) + " fitxes noves (" + str(amb_foto) + " fotos llestes)...")
-                with open(ruta_json, "w", encoding="utf-8") as f:
-                    json.dump(cataleg, f, ensure_ascii=False, indent=2)
+            if noves >= 250:
+                print("   Assolit límit segur de 250 consultes per aquesta tanda. Desant progrés...")
+                break
 
         with open(ruta_json, "w", encoding="utf-8") as f:
             json.dump(cataleg, f, ensure_ascii=False, indent=2)
