@@ -15,7 +15,6 @@ def iniciar_sessio(page):
     page.goto(URL_PUBLICA, wait_until="domcontentloaded", timeout=60000)
     page.wait_for_timeout(2000)
 
-    # Clicar el botó "Accés Clients" si és visible
     btn_acces = page.query_selector("a:has-text('Accés Clients'), .user-info a")
     if btn_acces:
         btn_acces.click()
@@ -34,12 +33,10 @@ def obtenir_dades_fitxa(page, ean):
 
     try:
         page.goto(URL_CERCA_BASE + str(ean), wait_until="domcontentloaded", timeout=20000)
-        # Esperem que carregui el resultat de cerca
         targeta = page.query_selector(".product-miniature, .product-container, article")
         if not targeta:
             return (ruta_local if ja_te_foto else ""), ""
 
-        # Intentar extreure el nom comú en català (ex. "Ciclamen de Pèrsia")
         nom_comu = ""
         sub_el = targeta.query_selector("p, .product-description-short, small")
         if sub_el:
@@ -47,7 +44,6 @@ def obtenir_dades_fitxa(page, ean):
             if " - " in txt:
                 nom_comu = txt.split(" - ")[0].strip()
 
-        # Descarregar la imatge si encara no la tenim
         if not ja_te_foto:
             imgs = targeta.query_selector_all("img")
             for img in imgs:
@@ -66,6 +62,20 @@ def obtenir_dades_fitxa(page, ean):
     except Exception:
         return (ruta_local if ja_te_foto else ""), ""
 
+def netejar_fotos_antigues(eans_setmanals):
+    eliminades = 0
+    for arxiu in os.listdir("img/plantes"):
+        if arxiu.endswith(".jpg"):
+            ean_arxiu = arxiu.replace(".jpg", "")
+            if ean_arxiu not in eans_setmanals:
+                try:
+                    os.remove(os.path.join("img/plantes", arxiu))
+                    eliminades += 1
+                except Exception:
+                    pass
+    if eliminades > 0:
+        print("   Netejades " + str(eliminades) + " fotos de setmanes anteriors que ja no estan al catàleg.")
+
 def executar():
     if not CORMA_USER or not CORMA_PASS:
         print("AVÍS: Falten CORMA_USER o CORMA_PASS als Secrets de GitHub.")
@@ -79,7 +89,8 @@ def executar():
     with open(ruta_json, "r", encoding="utf-8") as f:
         cataleg = json.load(f)
 
-    print("S'han carregat " + str(len(cataleg)) + " plantes de data/cataleg.json.")
+    eans_setmanals = set(str(p.get("ean", "")) for p in cataleg if p.get("ean"))
+    print("Processant només les " + str(len(cataleg)) + " plantes del catàleg setmanal vigent...")
 
     with sync_playwright() as p:
         browser = p.chromium.launch(headless=True)
@@ -89,25 +100,21 @@ def executar():
         iniciar_sessio(page)
 
         amb_foto = 0
-        # Processem fins a 450 plantes noves per execució per mantenir el temps curt (les que ja tenen foto passen al vol)
-        consultes_fetes = 0
+        noves_consultes = 0
 
-        for idx, prod in enumerate(cataleg):
-            ean = prod.get("ean", "")
+        for prod in cataleg:
+            ean = str(prod.get("ean", ""))
             if not ean:
                 continue
 
-            ruta_local = "img/plantes/" + str(ean) + ".jpg"
+            ruta_local = "img/plantes/" + ean + ".jpg"
             if os.path.exists(ruta_local) and os.path.getsize(ruta_local) > 2000:
                 prod["imatge"] = ruta_local
                 amb_foto += 1
                 continue
 
-            if consultes_fetes >= 450:
-                continue
-
             ruta_foto, nom_comu = obtenir_dades_fitxa(page, ean)
-            consultes_fetes += 1
+            noves_consultes += 1
 
             if ruta_foto:
                 prod["imatge"] = ruta_foto
@@ -115,15 +122,16 @@ def executar():
             if nom_comu and not prod.get("nom_comu"):
                 prod["nom_comu"] = nom_comu
 
-            if consultes_fetes % 50 == 0:
-                print("   Consultades " + str(consultes_fetes) + " fitxes noves (" + str(amb_foto) + " fotos en total)...")
+            if noves_consultes % 50 == 0:
+                print("   Consultades " + str(noves_consultes) + " fitxes noves (" + str(amb_foto) + " fotos llestes)...")
                 with open(ruta_json, "w", encoding="utf-8") as f:
                     json.dump(cataleg, f, ensure_ascii=False, indent=2)
 
         with open(ruta_json, "w", encoding="utf-8") as f:
             json.dump(cataleg, f, ensure_ascii=False, indent=2)
 
-        print("Procés completat! Total plantes amb foto al catàleg: " + str(amb_foto) + " / " + str(len(cataleg)))
+        netejar_fotos_antigues(eans_setmanals)
+        print("Procés setmanal completat! Plantes amb foto aquesta setmana: " + str(amb_foto) + " / " + str(len(cataleg)))
         browser.close()
 
 if __name__ == "__main__":
