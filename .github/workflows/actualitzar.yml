@@ -2,8 +2,8 @@ name: Actualitzar Catàleg Setmanal
 
 on:
   schedule:
-    # S'executa cada dimarts a les 07:00 UTC (08:00/09:00 hora local)
-    - cron: '0 7 * * 2'
+    # S'executa cada dimarts a les 06:00 UTC (07:00/08:00 hora local)
+    - cron: '0 6 * * 2'
   workflow_dispatch:
 
 permissions:
@@ -12,6 +12,7 @@ permissions:
 jobs:
   actualitzar:
     runs-on: ubuntu-latest
+    timeout-minutes: 60
 
     steps:
       - name: Descarregar repositori
@@ -24,10 +25,10 @@ jobs:
 
       - name: Instal·lar dependències i navegador
         run: |
-          pip install playwright openpyxl pandas beautifulsoup4 requests
+          pip install playwright pdfplumber pandas beautifulsoup4 requests
           playwright install chromium
 
-      - name: Executar robot de Corma (Tarifa i Fotos)
+      - name: Executar robot de Corma (PDF Setmanal i Fotos)
         env:
           CORMA_USER: ${{ secrets.CORMA_USER }}
           CORMA_PASS: ${{ secrets.CORMA_PASS }}
@@ -41,5 +42,5 @@ jobs:
           git config --local user.email "bot@gardenlookbarcelona.com"
           git config --local user.name "GardenLook Bot"
           git add data/cataleg.json img/plantes/
-          git commit -m "Actualització setmanal catàleg i fotos Corma" || exit 0
+          git commit -m "Actualització setmanal catàleg PDF i fotos Corma" || exit 0
           git push
