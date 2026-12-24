@@ -7,7 +7,8 @@
     "cost": 2.36,
     "pvp": 5.9,
     "imatge": "img/plantes/8429282007743.jpg",
-    "nom_comu": "Ciclamen de Pèrsia"
+    "nom_comu": "Ciclamen de Pèrsia",
+    "revisada": true
   },
   {
     "ean": "8429282390210",
@@ -17,7 +18,8 @@
     "cost": 1.0,
     "pvp": 2.5,
     "imatge": "img/plantes/8429282390210.jpg",
-    "nom_comu": "CYCLAMEN PERSICUM..."
+    "nom_comu": "CYCLAMEN PERSICUM...",
+    "revisada": true
   },
   {
     "ean": "8429282003134",
@@ -27,7 +29,8 @@
     "cost": 1.27,
     "pvp": 3.5,
     "imatge": "img/plantes/8429282003134.jpg",
-    "nom_comu": "Margarida de botó..."
+    "nom_comu": "Margarida de botó...",
+    "revisada": true
   },
   {
     "ean": "8429282055294",
@@ -37,7 +40,8 @@
     "cost": 1.73,
     "pvp": 4.5,
     "imatge": "img/plantes/8429282055294.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282007880",
@@ -47,7 +51,8 @@
     "cost": 1.27,
     "pvp": 3.5,
     "imatge": "img/plantes/8429282007880.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282014314",
@@ -57,7 +62,8 @@
     "cost": 0.54,
     "pvp": 1.9,
     "imatge": "img/plantes/8429282014314.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282011450",
@@ -67,7 +73,8 @@
     "cost": 0.53,
     "pvp": 1.9,
     "imatge": "img/plantes/8429282011450.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8447125500084",
@@ -77,7 +84,8 @@
     "cost": 13.05,
     "pvp": 27.5,
     "imatge": "img/plantes/8447125500084.jpg",
-    "nom_comu": "Abies"
+    "nom_comu": "Abies",
+    "revisada": true
   },
   {
     "ean": "8429282606045",
@@ -87,7 +95,8 @@
     "cost": 5.39,
     "pvp": 11.5,
     "imatge": "img/plantes/8429282606045.jpg",
-    "nom_comu": "Acalifa reptant"
+    "nom_comu": "Acalifa reptant",
+    "revisada": true
   },
   {
     "ean": "8429282923548",
@@ -97,7 +106,8 @@
     "cost": 5.51,
     "pvp": 11.9,
     "imatge": "img/plantes/8429282923548.jpg",
-    "nom_comu": "Acalifa reptant"
+    "nom_comu": "Acalifa reptant",
+    "revisada": true
   },
   {
     "ean": "8447125267802",
@@ -107,7 +117,8 @@
     "cost": 3.48,
     "pvp": 8.5,
     "imatge": "img/plantes/8447125267802.jpg",
-    "nom_comu": "AEONIUM UNIQ WHEELS"
+    "nom_comu": "AEONIUM UNIQ WHEELS",
+    "revisada": true
   },
   {
     "ean": "8429282406836",
@@ -117,7 +128,8 @@
     "cost": 0.74,
     "pvp": 2.5,
     "imatge": "img/plantes/8429282406836.jpg",
-    "nom_comu": "Cibulet"
+    "nom_comu": "Cibulet",
+    "revisada": true
   },
   {
     "ean": "8429282406829",
@@ -127,7 +139,8 @@
     "cost": 1.3,
     "pvp": 3.5,
     "imatge": "img/plantes/8429282406829.jpg",
-    "nom_comu": "Cibulet"
+    "nom_comu": "Cibulet",
+    "revisada": true
   },
   {
     "ean": "8429282918865",
@@ -137,7 +150,8 @@
     "cost": 4.03,
     "pvp": 9.9,
     "imatge": "img/plantes/8429282918865.jpg",
-    "nom_comu": "Àloe ver"
+    "nom_comu": "Àloe ver",
+    "revisada": true
   },
   {
     "ean": "8447125173509",
@@ -147,7 +161,8 @@
     "cost": 7.98,
     "pvp": 16.9,
     "imatge": "img/plantes/8447125173509.jpg",
-    "nom_comu": "Flor de flamenc"
+    "nom_comu": "Flor de flamenc",
+    "revisada": true
   },
   {
     "ean": "8429282436369",
@@ -157,7 +172,8 @@
     "cost": 1.9,
     "pvp": 4.9,
     "imatge": "img/plantes/8429282436369.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282048616",
@@ -167,7 +183,8 @@
     "cost": 11.31,
     "pvp": 23.9,
     "imatge": "img/plantes/8429282048616.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282443329",
@@ -177,7 +194,8 @@
     "cost": 3.28,
     "pvp": 7.9,
     "imatge": "img/plantes/8429282443329.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282969638",
@@ -187,7 +205,8 @@
     "cost": 3.95,
     "pvp": 9.9,
     "imatge": "img/plantes/8429282969638.jpg",
-    "nom_comu": "ATRIPLEX..."
+    "nom_comu": "ATRIPLEX...",
+    "revisada": true
   },
   {
     "ean": "8429282767722",
@@ -197,7 +216,8 @@
     "cost": 7.0,
     "pvp": 14.9,
     "imatge": "img/plantes/8429282767722.jpg",
-    "nom_comu": "BEGONIA X..."
+    "nom_comu": "BEGONIA X...",
+    "revisada": true
   },
   {
     "ean": "8429282008542",
@@ -207,7 +227,8 @@
     "cost": 2.89,
     "pvp": 6.9,
     "imatge": "img/plantes/8429282008542.jpg",
-    "nom_comu": "Begònia d'hivern"
+    "nom_comu": "Begònia d'hivern",
+    "revisada": true
   },
   {
     "ean": "8429282767715",
@@ -217,7 +238,8 @@
     "cost": 6.5,
     "pvp": 13.9,
     "imatge": "img/plantes/8429282767715.jpg",
-    "nom_comu": "BEGONIA x HYBRIDA..."
+    "nom_comu": "BEGONIA x HYBRIDA...",
+    "revisada": true
   },
   {
     "ean": "8429282647369",
@@ -227,7 +249,8 @@
     "cost": 0.64,
     "pvp": 1.9,
     "imatge": "img/plantes/8429282647369.jpg",
-    "nom_comu": "BELLIS PERENNIS..."
+    "nom_comu": "BELLIS PERENNIS...",
+    "revisada": true
   },
   {
     "ean": "8429282657993",
@@ -237,7 +260,8 @@
     "cost": 5.45,
     "pvp": 11.5,
     "imatge": "img/plantes/8429282657993.jpg",
-    "nom_comu": "Borènia anisada"
+    "nom_comu": "Borènia anisada",
+    "revisada": true
   },
   {
     "ean": "8429282425790",
@@ -247,7 +271,8 @@
     "cost": 4.52,
     "pvp": 10.9,
     "imatge": "img/plantes/8429282425790.jpg",
-    "nom_comu": "Buganvíl·lia"
+    "nom_comu": "Buganvíl·lia",
+    "revisada": true
   },
   {
     "ean": "8429282086915",
@@ -257,7 +282,8 @@
     "cost": 47.16,
     "pvp": 99.5,
     "imatge": "img/plantes/8429282086915.jpg",
-    "nom_comu": "Buganvíl·lia"
+    "nom_comu": "Buganvíl·lia",
+    "revisada": true
   },
   {
     "ean": "8429282857324",
@@ -267,7 +293,8 @@
     "cost": 7.2,
     "pvp": 15.5,
     "imatge": "img/plantes/8429282857324.jpg",
-    "nom_comu": "Buganvíl·lia"
+    "nom_comu": "Buganvíl·lia",
+    "revisada": true
   },
   {
     "ean": "8447125506925",
@@ -277,7 +304,8 @@
     "cost": 15.5,
     "pvp": 32.9,
     "imatge": "img/plantes/8447125506925.jpg",
-    "nom_comu": "-"
+    "nom_comu": "-",
+    "revisada": true
   },
   {
     "ean": "8447125506901",
@@ -287,7 +315,8 @@
     "cost": 8.5,
     "pvp": 17.9,
     "imatge": "img/plantes/8447125506901.jpg",
-    "nom_comu": "-"
+    "nom_comu": "-",
+    "revisada": true
   },
   {
     "ean": "8429282009099",
@@ -297,7 +326,8 @@
     "cost": 1.45,
     "pvp": 3.9,
     "imatge": "img/plantes/8429282009099.jpg",
-    "nom_comu": "Col ornamental"
+    "nom_comu": "Col ornamental",
+    "revisada": true
   },
   {
     "ean": "8429282645938",
@@ -307,7 +337,8 @@
     "cost": 8.32,
     "pvp": 17.9,
     "imatge": "img/plantes/8429282645938.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282245497",
@@ -317,7 +348,8 @@
     "cost": 17.5,
     "pvp": 36.9,
     "imatge": "img/plantes/8429282245497.jpg",
-    "nom_comu": "Boix"
+    "nom_comu": "Boix",
+    "revisada": true
   },
   {
     "ean": "8429282362361",
@@ -327,7 +359,8 @@
     "cost": 27.9,
     "pvp": 58.9,
     "imatge": "img/plantes/8429282362361.jpg",
-    "nom_comu": "Cactus"
+    "nom_comu": "Cactus",
+    "revisada": true
   },
   {
     "ean": "8429282005978",
@@ -337,7 +370,8 @@
     "cost": 0.72,
     "pvp": 2.5,
     "imatge": "img/plantes/8429282005978.jpg",
-    "nom_comu": "Boixac"
+    "nom_comu": "Boixac",
+    "revisada": true
   },
   {
     "ean": "8429282009631",
@@ -347,7 +381,8 @@
     "cost": 6.56,
     "pvp": 13.9,
     "imatge": "img/plantes/8429282009631.jpg",
-    "nom_comu": "Cal·listèmon carmesí"
+    "nom_comu": "Cal·listèmon carmesí",
+    "revisada": true
   },
   {
     "ean": "8429282009594",
@@ -357,7 +392,8 @@
     "cost": 13.37,
     "pvp": 28.5,
     "imatge": "img/plantes/8429282009594.jpg",
-    "nom_comu": "Cal·listèmon carmesí"
+    "nom_comu": "Cal·listèmon carmesí",
+    "revisada": true
   },
   {
     "ean": "8429282015571",
@@ -367,7 +403,8 @@
     "cost": 9.87,
     "pvp": 20.9,
     "imatge": "img/plantes/8429282015571.jpg",
-    "nom_comu": "Camèlia"
+    "nom_comu": "Camèlia",
+    "revisada": true
   },
   {
     "ean": "8429282477164",
@@ -377,7 +414,8 @@
     "cost": 5.29,
     "pvp": 11.5,
     "imatge": "img/plantes/8429282477164.jpg",
-    "nom_comu": "Ceanot blau reptant"
+    "nom_comu": "Ceanot blau reptant",
+    "revisada": true
   },
   {
     "ean": "8429282009761",
@@ -387,7 +425,8 @@
     "cost": 2.85,
     "pvp": 6.9,
     "imatge": "img/plantes/8429282009761.jpg",
-    "nom_comu": "Cèstrum de nit..."
+    "nom_comu": "Cèstrum de nit...",
+    "revisada": true
   },
   {
     "ean": "8429282477157",
@@ -397,7 +436,8 @@
     "cost": 4.85,
     "pvp": 11.9,
     "imatge": "img/plantes/8429282477157.jpg",
-    "nom_comu": "Estepa de jardí"
+    "nom_comu": "Estepa de jardí",
+    "revisada": true
   },
   {
     "ean": "8429282487521",
@@ -407,7 +447,8 @@
     "cost": 21.95,
     "pvp": 46.5,
     "imatge": "img/plantes/8429282487521.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282895784",
@@ -417,7 +458,8 @@
     "cost": 17.95,
     "pvp": 37.9,
     "imatge": "img/plantes/8429282895784.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8447125149535",
@@ -427,7 +469,8 @@
     "cost": 12.97,
     "pvp": 27.5,
     "imatge": "img/plantes/8447125149535.jpg",
-    "nom_comu": "CODIAEUM..."
+    "nom_comu": "CODIAEUM...",
+    "revisada": true
   },
   {
     "ean": "8429282974304",
@@ -437,7 +480,8 @@
     "cost": 7.95,
     "pvp": 16.9,
     "imatge": "img/plantes/8429282974304.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8447125143755",
@@ -447,7 +491,8 @@
     "cost": 7.99,
     "pvp": 16.9,
     "imatge": "img/plantes/8447125143755.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282553165",
@@ -457,7 +502,8 @@
     "cost": 17.99,
     "pvp": 37.9,
     "imatge": "img/plantes/8429282553165.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282956249",
@@ -467,7 +513,8 @@
     "cost": 16.95,
     "pvp": 35.9,
     "imatge": "img/plantes/8429282956249.jpg",
-    "nom_comu": "COMPOSICIÓ MIX..."
+    "nom_comu": "COMPOSICIÓ MIX...",
+    "revisada": true
   },
   {
     "ean": "8429282922244",
@@ -477,7 +524,8 @@
     "cost": 19.5,
     "pvp": 40.9,
     "imatge": "img/plantes/8429282922244.jpg",
-    "nom_comu": "COMPOSICION..."
+    "nom_comu": "COMPOSICION...",
+    "revisada": true
   },
   {
     "ean": "8447125506765",
@@ -487,7 +535,8 @@
     "cost": 23.45,
     "pvp": 49.5,
     "imatge": "img/plantes/8447125506765.jpg",
-    "nom_comu": "-"
+    "nom_comu": "-",
+    "revisada": true
   },
   {
     "ean": "8447125506741",
@@ -497,7 +546,8 @@
     "cost": 12.65,
     "pvp": 26.9,
     "imatge": "img/plantes/8447125506741.jpg",
-    "nom_comu": "-"
+    "nom_comu": "-",
+    "revisada": true
   },
   {
     "ean": "8447125506758",
@@ -507,7 +557,8 @@
     "cost": 17.15,
     "pvp": 36.5,
     "imatge": "img/plantes/8447125506758.jpg",
-    "nom_comu": "-"
+    "nom_comu": "-",
+    "revisada": true
   },
   {
     "ean": "8447125062537",
@@ -517,7 +568,8 @@
     "cost": 2.15,
     "pvp": 5.5,
     "imatge": "img/plantes/8447125062537.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282827822",
@@ -527,7 +579,8 @@
     "cost": 5.38,
     "pvp": 11.5,
     "imatge": "img/plantes/8429282827822.jpg",
-    "nom_comu": "CRASAS MIX"
+    "nom_comu": "CRASAS MIX",
+    "revisada": true
   },
   {
     "ean": "8447125332425",
@@ -537,7 +590,8 @@
     "cost": 2.88,
     "pvp": 6.9,
     "imatge": "img/plantes/8447125332425.jpg",
-    "nom_comu": "CRASSULA SP"
+    "nom_comu": "CRASSULA SP",
+    "revisada": true
   },
   {
     "ean": "8447125332449",
@@ -547,7 +601,8 @@
     "cost": 7.19,
     "pvp": 15.5,
     "imatge": "img/plantes/8447125332449.jpg",
-    "nom_comu": "CRASSULA SP"
+    "nom_comu": "CRASSULA SP",
+    "revisada": true
   },
   {
     "ean": "8447125332395",
@@ -557,7 +612,8 @@
     "cost": 5.27,
     "pvp": 11.5,
     "imatge": "img/plantes/8447125332395.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8447125332418",
@@ -567,7 +623,8 @@
     "cost": 4.25,
     "pvp": 10.5,
     "imatge": "img/plantes/8447125332418.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282553271",
@@ -577,7 +634,8 @@
     "cost": 1.19,
     "pvp": 2.9,
     "imatge": "img/plantes/8429282553271.jpg",
-    "nom_comu": "CRASSULA SP"
+    "nom_comu": "CRASSULA SP",
+    "revisada": true
   },
   {
     "ean": "8429282976605",
@@ -587,7 +645,8 @@
     "cost": 0.65,
     "pvp": 1.9,
     "imatge": "img/plantes/8429282976605.jpg",
-    "nom_comu": "CRASSULA SP"
+    "nom_comu": "CRASSULA SP",
+    "revisada": true
   },
   {
     "ean": "8429282830327",
@@ -597,7 +656,8 @@
     "cost": 4.11,
     "pvp": 9.9,
     "imatge": "img/plantes/8429282830327.jpg",
-    "nom_comu": "CRASSULA SP"
+    "nom_comu": "CRASSULA SP",
+    "revisada": true
   },
   {
     "ean": "8429282645792",
@@ -607,7 +667,8 @@
     "cost": 10.5,
     "pvp": 22.5,
     "imatge": "img/plantes/8429282645792.jpg",
-    "nom_comu": "CRASSULA SP"
+    "nom_comu": "CRASSULA SP",
+    "revisada": true
   },
   {
     "ean": "8447125332432",
@@ -617,7 +678,8 @@
     "cost": 6.64,
     "pvp": 13.9,
     "imatge": "img/plantes/8447125332432.jpg",
-    "nom_comu": "CRASSULA SP"
+    "nom_comu": "CRASSULA SP",
+    "revisada": true
   },
   {
     "ean": "8447125193132",
@@ -627,7 +689,8 @@
     "cost": 2.75,
     "pvp": 6.9,
     "imatge": "img/plantes/8447125193132.jpg",
-    "nom_comu": "CRASSULA SP"
+    "nom_comu": "CRASSULA SP",
+    "revisada": true
   },
   {
     "ean": "8447125332456",
@@ -637,7 +700,8 @@
     "cost": 6.58,
     "pvp": 13.9,
     "imatge": "img/plantes/8447125332456.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8447125332517",
@@ -647,7 +711,8 @@
     "cost": 5.27,
     "pvp": 11.5,
     "imatge": "img/plantes/8447125332517.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282008948",
@@ -657,7 +722,8 @@
     "cost": 4.15,
     "pvp": 9.9,
     "imatge": "img/plantes/8429282008948.jpg",
-    "nom_comu": "Ciclamen de Pèrsia"
+    "nom_comu": "Ciclamen de Pèrsia",
+    "revisada": true
   },
   {
     "ean": "8447125007200",
@@ -667,7 +733,8 @@
     "cost": 8.65,
     "pvp": 18.5,
     "imatge": "img/plantes/8447125007200.jpg",
-    "nom_comu": "Ciclamen de Pèrsia"
+    "nom_comu": "Ciclamen de Pèrsia",
+    "revisada": true
   },
   {
     "ean": "8447125141249",
@@ -677,7 +744,8 @@
     "cost": 2.59,
     "pvp": 6.5,
     "imatge": "img/plantes/8447125141249.jpg",
-    "nom_comu": "Ciclamen de Pèrsia"
+    "nom_comu": "Ciclamen de Pèrsia",
+    "revisada": true
   },
   {
     "ean": "8429282729928",
@@ -687,7 +755,8 @@
     "cost": 2.59,
     "pvp": 6.5,
     "imatge": "img/plantes/8429282729928.jpg",
-    "nom_comu": "Ciclamen de Pèrsia"
+    "nom_comu": "Ciclamen de Pèrsia",
+    "revisada": true
   },
   {
     "ean": "8429282858499",
@@ -697,7 +766,8 @@
     "cost": 20.6,
     "pvp": 43.5,
     "imatge": "img/plantes/8429282858499.jpg",
-    "nom_comu": "Ciclamen de Pèrsia"
+    "nom_comu": "Ciclamen de Pèrsia",
+    "revisada": true
   },
   {
     "ean": "8447125007217",
@@ -707,7 +777,8 @@
     "cost": 2.59,
     "pvp": 6.5,
     "imatge": "img/plantes/8447125007217.jpg",
-    "nom_comu": "Ciclamen de Pèrsia"
+    "nom_comu": "Ciclamen de Pèrsia",
+    "revisada": true
   },
   {
     "ean": "8429282446641",
@@ -717,7 +788,8 @@
     "cost": 4.8,
     "pvp": 11.9,
     "imatge": "img/plantes/8429282446641.jpg",
-    "nom_comu": "Ciclamen de Pèrsia"
+    "nom_comu": "Ciclamen de Pèrsia",
+    "revisada": true
   },
   {
     "ean": "8447125194757",
@@ -727,7 +799,8 @@
     "cost": 2.59,
     "pvp": 6.5,
     "imatge": "img/plantes/8447125194757.jpg",
-    "nom_comu": "Ciclamen de Pèrsia"
+    "nom_comu": "Ciclamen de Pèrsia",
+    "revisada": true
   },
   {
     "ean": "8429282102288",
@@ -737,7 +810,8 @@
     "cost": 6.75,
     "pvp": 14.5,
     "imatge": "img/plantes/8429282102288.jpg",
-    "nom_comu": "Ciclamen de Pèrsia"
+    "nom_comu": "Ciclamen de Pèrsia",
+    "revisada": true
   },
   {
     "ean": "8429282942884",
@@ -747,7 +821,8 @@
     "cost": 4.2,
     "pvp": 10.5,
     "imatge": "img/plantes/8429282942884.jpg",
-    "nom_comu": "CYCLAMEN PERSICUM..."
+    "nom_comu": "CYCLAMEN PERSICUM...",
+    "revisada": true
   },
   {
     "ean": "8447125093203",
@@ -757,7 +832,8 @@
     "cost": 3.45,
     "pvp": 8.5,
     "imatge": "img/plantes/8447125093203.jpg",
-    "nom_comu": "CYCLAMEN PERSICUM..."
+    "nom_comu": "CYCLAMEN PERSICUM...",
+    "revisada": true
   },
   {
     "ean": "8429282529726",
@@ -767,7 +843,8 @@
     "cost": 1.81,
     "pvp": 4.5,
     "imatge": "img/plantes/8429282529726.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8447125095269",
@@ -777,7 +854,8 @@
     "cost": 1.9,
     "pvp": 4.9,
     "imatge": "img/plantes/8447125095269.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8447125095238",
@@ -787,7 +865,8 @@
     "cost": 1.78,
     "pvp": 4.5,
     "imatge": "img/plantes/8447125095238.jpg",
-    "nom_comu": "DIANTHUS..."
+    "nom_comu": "DIANTHUS...",
+    "revisada": true
   },
   {
     "ean": "8429282771163",
@@ -797,7 +876,8 @@
     "cost": 4.57,
     "pvp": 10.9,
     "imatge": "img/plantes/8429282771163.jpg",
-    "nom_comu": "DICHONDRA..."
+    "nom_comu": "DICHONDRA...",
+    "revisada": true
   },
   {
     "ean": "8429282885013",
@@ -807,7 +887,8 @@
     "cost": 8.4,
     "pvp": 17.9,
     "imatge": "img/plantes/8429282885013.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8447125299858",
@@ -817,7 +898,8 @@
     "cost": 42.89,
     "pvp": 90.5,
     "imatge": "img/plantes/8447125299858.jpg",
-    "nom_comu": "DRACAENA..."
+    "nom_comu": "DRACAENA...",
+    "revisada": true
   },
   {
     "ean": "8447125299810",
@@ -827,7 +909,8 @@
     "cost": 42.89,
     "pvp": 90.5,
     "imatge": "img/plantes/8447125299810.jpg",
-    "nom_comu": "DRACAENA FRAGANS..."
+    "nom_comu": "DRACAENA FRAGANS...",
+    "revisada": true
   },
   {
     "ean": "8447125299841",
@@ -837,7 +920,8 @@
     "cost": 42.89,
     "pvp": 90.5,
     "imatge": "img/plantes/8447125299841.jpg",
-    "nom_comu": "DRACAENA FRAGANS..."
+    "nom_comu": "DRACAENA FRAGANS...",
+    "revisada": true
   },
   {
     "ean": "8429282954276",
@@ -847,7 +931,8 @@
     "cost": 3.48,
     "pvp": 8.5,
     "imatge": "img/plantes/8429282954276.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282559655",
@@ -857,7 +942,8 @@
     "cost": 7.2,
     "pvp": 15.5,
     "imatge": "img/plantes/8429282559655.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282559662",
@@ -867,7 +953,8 @@
     "cost": 7.62,
     "pvp": 16.5,
     "imatge": "img/plantes/8429282559662.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8447125500206",
@@ -877,7 +964,8 @@
     "cost": 5.75,
     "pvp": 12.5,
     "imatge": "img/plantes/8447125500206.jpg",
-    "nom_comu": "Eucalyptus gunnii"
+    "nom_comu": "Eucalyptus gunnii",
+    "revisada": true
   },
   {
     "ean": "8447125506659",
@@ -887,7 +975,8 @@
     "cost": 7.65,
     "pvp": 16.5,
     "imatge": "img/plantes/8447125506659.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8447125506642",
@@ -897,7 +986,8 @@
     "cost": 7.65,
     "pvp": 16.5,
     "imatge": "img/plantes/8447125506642.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8447125506635",
@@ -907,7 +997,8 @@
     "cost": 7.65,
     "pvp": 16.5,
     "imatge": "img/plantes/8447125506635.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8447125500176",
@@ -917,7 +1008,8 @@
     "cost": 20.75,
     "pvp": 43.9,
     "imatge": "img/plantes/8447125500176.jpg",
-    "nom_comu": "Eucalyptus spp."
+    "nom_comu": "Eucalyptus spp.",
+    "revisada": true
   },
   {
     "ean": "8447125506673",
@@ -927,7 +1019,8 @@
     "cost": 7.65,
     "pvp": 16.5,
     "imatge": "img/plantes/8447125506673.jpg",
-    "nom_comu": "Eucalyptus spp."
+    "nom_comu": "Eucalyptus spp.",
+    "revisada": true
   },
   {
     "ean": "8447125506666",
@@ -937,7 +1030,8 @@
     "cost": 7.65,
     "pvp": 16.5,
     "imatge": "img/plantes/8447125506666.jpg",
-    "nom_comu": "Eucalyptus spp."
+    "nom_comu": "Eucalyptus spp.",
+    "revisada": true
   },
   {
     "ean": "8447125506680",
@@ -947,7 +1041,8 @@
     "cost": 7.5,
     "pvp": 15.9,
     "imatge": "img/plantes/8447125506680.jpg",
-    "nom_comu": "Eucalyptus spp."
+    "nom_comu": "Eucalyptus spp.",
+    "revisada": true
   },
   {
     "ean": "8447125500183",
@@ -957,7 +1052,8 @@
     "cost": 5.75,
     "pvp": 12.5,
     "imatge": "img/plantes/8447125500183.jpg",
-    "nom_comu": "Eucalyptus spp."
+    "nom_comu": "Eucalyptus spp.",
+    "revisada": true
   },
   {
     "ean": "8429282817441",
@@ -967,7 +1063,8 @@
     "cost": 7.82,
     "pvp": 16.5,
     "imatge": "img/plantes/8429282817441.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282503054",
@@ -977,7 +1074,8 @@
     "cost": 7.51,
     "pvp": 15.9,
     "imatge": "img/plantes/8429282503054.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282895906",
@@ -987,7 +1085,8 @@
     "cost": 7.59,
     "pvp": 15.9,
     "imatge": "img/plantes/8429282895906.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282534768",
@@ -997,7 +1096,8 @@
     "cost": 7.67,
     "pvp": 16.5,
     "imatge": "img/plantes/8429282534768.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282784262",
@@ -1007,7 +1107,8 @@
     "cost": 7.82,
     "pvp": 16.5,
     "imatge": "img/plantes/8429282784262.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8447125096372",
@@ -1017,7 +1118,8 @@
     "cost": 3.98,
     "pvp": 9.9,
     "imatge": "img/plantes/8447125096372.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282045714",
@@ -1027,7 +1129,8 @@
     "cost": 14.5,
     "pvp": 30.9,
     "imatge": "img/plantes/8429282045714.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282085635",
@@ -1037,7 +1140,8 @@
     "cost": 6.55,
     "pvp": 13.9,
     "imatge": "img/plantes/8429282085635.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282487507",
@@ -1047,7 +1151,8 @@
     "cost": 1.36,
     "pvp": 3.5,
     "imatge": "img/plantes/8429282487507.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282210426",
@@ -1057,7 +1162,8 @@
     "cost": 7.85,
     "pvp": 16.9,
     "imatge": "img/plantes/8429282210426.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282210372",
@@ -1067,7 +1173,8 @@
     "cost": 1.75,
     "pvp": 4.5,
     "imatge": "img/plantes/8429282210372.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282210457",
@@ -1077,7 +1184,8 @@
     "cost": 11.66,
     "pvp": 24.9,
     "imatge": "img/plantes/8429282210457.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282045738",
@@ -1087,7 +1195,8 @@
     "cost": 17.95,
     "pvp": 37.9,
     "imatge": "img/plantes/8429282045738.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282408977",
@@ -1097,7 +1206,8 @@
     "cost": 3.0,
     "pvp": 7.5,
     "imatge": "img/plantes/8429282408977.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8447125177132",
@@ -1107,7 +1217,8 @@
     "cost": 3.6,
     "pvp": 8.9,
     "imatge": "img/plantes/8447125177132.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282004421",
@@ -1117,7 +1228,8 @@
     "cost": 5.55,
     "pvp": 11.9,
     "imatge": "img/plantes/8429282004421.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282254581",
@@ -1127,7 +1239,8 @@
     "cost": 5.55,
     "pvp": 11.9,
     "imatge": "img/plantes/8429282254581.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282931451",
@@ -1137,7 +1250,8 @@
     "cost": 19.97,
     "pvp": 41.9,
     "imatge": "img/plantes/8429282931451.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282020759",
@@ -1147,7 +1261,8 @@
     "cost": 22.8,
     "pvp": 47.9,
     "imatge": "img/plantes/8429282020759.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282931468",
@@ -1157,7 +1272,8 @@
     "cost": 19.97,
     "pvp": 41.9,
     "imatge": "img/plantes/8429282931468.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282931437",
@@ -1167,7 +1283,8 @@
     "cost": 19.97,
     "pvp": 41.9,
     "imatge": "img/plantes/8429282931437.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282931420",
@@ -1177,7 +1294,8 @@
     "cost": 19.97,
     "pvp": 41.9,
     "imatge": "img/plantes/8429282931420.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282931444",
@@ -1187,7 +1305,8 @@
     "cost": 19.97,
     "pvp": 41.9,
     "imatge": "img/plantes/8429282931444.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282931376",
@@ -1197,7 +1316,8 @@
     "cost": 19.97,
     "pvp": 41.9,
     "imatge": "img/plantes/8429282931376.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282436536",
@@ -1207,7 +1327,8 @@
     "cost": 1.5,
     "pvp": 3.9,
     "imatge": "img/plantes/8429282436536.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282009112",
@@ -1217,7 +1338,8 @@
     "cost": 0.87,
     "pvp": 2.5,
     "imatge": "img/plantes/8429282009112.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282009006",
@@ -1227,7 +1349,8 @@
     "cost": 1.7,
     "pvp": 4.5,
     "imatge": "img/plantes/8429282009006.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282865060",
@@ -1237,7 +1360,8 @@
     "cost": 50.8,
     "pvp": 106.9,
     "imatge": "img/plantes/8429282865060.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8447125105593",
@@ -1247,7 +1371,8 @@
     "cost": 3.98,
     "pvp": 9.9,
     "imatge": "img/plantes/8447125105593.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282851414",
@@ -1257,7 +1382,8 @@
     "cost": 0.99,
     "pvp": 2.9,
     "imatge": "img/plantes/8429282851414.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282288517",
@@ -1267,7 +1393,8 @@
     "cost": 3.76,
     "pvp": 9.5,
     "imatge": "img/plantes/8429282288517.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282005503",
@@ -1277,7 +1404,8 @@
     "cost": 6.69,
     "pvp": 14.5,
     "imatge": "img/plantes/8429282005503.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8447125236778",
@@ -1287,7 +1415,8 @@
     "cost": 6.25,
     "pvp": 13.5,
     "imatge": "img/plantes/8447125236778.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282538575",
@@ -1297,7 +1426,8 @@
     "cost": 47.35,
     "pvp": 99.5,
     "imatge": "img/plantes/8429282538575.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282139765",
@@ -1307,7 +1437,8 @@
     "cost": 26.27,
     "pvp": 55.5,
     "imatge": "img/plantes/8429282139765.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282004285",
@@ -1317,7 +1448,8 @@
     "cost": 0.77,
     "pvp": 2.5,
     "imatge": "img/plantes/8429282004285.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282945519",
@@ -1327,7 +1459,8 @@
     "cost": 7.82,
     "pvp": 16.5,
     "imatge": "img/plantes/8429282945519.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8447125500220",
@@ -1337,7 +1470,8 @@
     "cost": 8.5,
     "pvp": 17.9,
     "imatge": "img/plantes/8447125500220.jpg",
-    "nom_comu": "Ilex verticillata"
+    "nom_comu": "Ilex verticillata",
+    "revisada": true
   },
   {
     "ean": "8447125500237",
@@ -1347,7 +1481,8 @@
     "cost": 12.5,
     "pvp": 26.5,
     "imatge": "img/plantes/8447125500237.jpg",
-    "nom_comu": "Ilex verticillata"
+    "nom_comu": "Ilex verticillata",
+    "revisada": true
   },
   {
     "ean": "8429282003998",
@@ -1357,7 +1492,8 @@
     "cost": 9.2,
     "pvp": 19.5,
     "imatge": "img/plantes/8429282003998.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8447125103452",
@@ -1367,7 +1503,8 @@
     "cost": 1.97,
     "pvp": 4.9,
     "imatge": "img/plantes/8447125103452.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8447125202568",
@@ -1377,7 +1514,8 @@
     "cost": 2.5,
     "pvp": 6.5,
     "imatge": "img/plantes/8447125202568.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282867293",
@@ -1387,7 +1525,8 @@
     "cost": 4.54,
     "pvp": 10.9,
     "imatge": "img/plantes/8429282867293.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282405884",
@@ -1397,7 +1536,8 @@
     "cost": 1.73,
     "pvp": 4.5,
     "imatge": "img/plantes/8429282405884.jpg",
-    "nom_comu": "Violer flor doble"
+    "nom_comu": "Violer flor doble",
+    "revisada": true
   },
   {
     "ean": "8429282406874",
@@ -1407,7 +1547,8 @@
     "cost": 0.74,
     "pvp": 2.5,
     "imatge": "img/plantes/8429282406874.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282761874",
@@ -1417,7 +1558,8 @@
     "cost": 2.0,
     "pvp": 4.9,
     "imatge": "img/plantes/8429282761874.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282010842",
@@ -1427,7 +1569,8 @@
     "cost": 0.74,
     "pvp": 2.5,
     "imatge": "img/plantes/8429282010842.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282112492",
@@ -1437,7 +1580,8 @@
     "cost": 1.9,
     "pvp": 4.9,
     "imatge": "img/plantes/8429282112492.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282539879",
@@ -1447,7 +1591,8 @@
     "cost": 7.4,
     "pvp": 15.9,
     "imatge": "img/plantes/8429282539879.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282413438",
@@ -1457,7 +1602,8 @@
     "cost": 6.12,
     "pvp": 12.9,
     "imatge": "img/plantes/8429282413438.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8447125182778",
@@ -1467,7 +1613,8 @@
     "cost": 22.95,
     "pvp": 48.5,
     "imatge": "img/plantes/8447125182778.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282762628",
@@ -1477,7 +1624,8 @@
     "cost": 7.02,
     "pvp": 14.9,
     "imatge": "img/plantes/8429282762628.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8447125506871",
@@ -1487,7 +1635,8 @@
     "cost": 1.79,
     "pvp": 4.5,
     "imatge": "img/plantes/8447125506871.jpg",
-    "nom_comu": "-"
+    "nom_comu": "-",
+    "revisada": true
   },
   {
     "ean": "8447125506895",
@@ -1497,7 +1646,8 @@
     "cost": 18.9,
     "pvp": 39.9,
     "imatge": "img/plantes/8447125506895.jpg",
-    "nom_comu": "-"
+    "nom_comu": "-",
+    "revisada": true
   },
   {
     "ean": "8429282896262",
@@ -1507,7 +1657,8 @@
     "cost": 5.81,
     "pvp": 12.5,
     "imatge": "img/plantes/8429282896262.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8447125506826",
@@ -1517,7 +1668,8 @@
     "cost": 7.3,
     "pvp": 15.5,
     "imatge": "img/plantes/8447125506826.jpg",
-    "nom_comu": "-"
+    "nom_comu": "-",
+    "revisada": true
   },
   {
     "ean": "8447125506819",
@@ -1527,7 +1679,8 @@
     "cost": 5.9,
     "pvp": 12.5,
     "imatge": "img/plantes/8447125506819.jpg",
-    "nom_comu": "-"
+    "nom_comu": "-",
+    "revisada": true
   },
   {
     "ean": "8429282217937",
@@ -1537,7 +1690,8 @@
     "cost": 4.06,
     "pvp": 9.9,
     "imatge": "img/plantes/8429282217937.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282885006",
@@ -1547,7 +1701,8 @@
     "cost": 8.4,
     "pvp": 17.9,
     "imatge": "img/plantes/8429282885006.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282406799",
@@ -1557,7 +1712,8 @@
     "cost": 1.3,
     "pvp": 3.5,
     "imatge": "img/plantes/8429282406799.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282406881",
@@ -1567,7 +1723,8 @@
     "cost": 0.74,
     "pvp": 2.5,
     "imatge": "img/plantes/8429282406881.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8447125095146",
@@ -1577,7 +1734,8 @@
     "cost": 9.75,
     "pvp": 20.9,
     "imatge": "img/plantes/8447125095146.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282092688",
@@ -1587,7 +1745,8 @@
     "cost": 10.55,
     "pvp": 22.5,
     "imatge": "img/plantes/8429282092688.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282519925",
@@ -1597,7 +1756,8 @@
     "cost": 2.28,
     "pvp": 5.9,
     "imatge": "img/plantes/8429282519925.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282811746",
@@ -1607,7 +1767,8 @@
     "cost": 6.15,
     "pvp": 12.9,
     "imatge": "img/plantes/8429282811746.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282812293",
@@ -1617,7 +1778,8 @@
     "cost": 6.15,
     "pvp": 12.9,
     "imatge": "img/plantes/8429282812293.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282007811",
@@ -1627,7 +1789,8 @@
     "cost": 6.32,
     "pvp": 13.5,
     "imatge": "img/plantes/8429282007811.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282321832",
@@ -1637,7 +1800,8 @@
     "cost": 2.46,
     "pvp": 5.9,
     "imatge": "img/plantes/8429282321832.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282818639",
@@ -1647,7 +1811,8 @@
     "cost": 2.1,
     "pvp": 5.5,
     "imatge": "img/plantes/8429282818639.jpg",
-    "nom_comu": "Cinerària dels..."
+    "nom_comu": "Cinerària dels...",
+    "revisada": true
   },
   {
     "ean": "8429282406904",
@@ -1657,7 +1822,8 @@
     "cost": 0.74,
     "pvp": 2.5,
     "imatge": "img/plantes/8429282406904.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282606663",
@@ -1667,7 +1833,8 @@
     "cost": 1.3,
     "pvp": 3.5,
     "imatge": "img/plantes/8429282606663.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282406898",
@@ -1677,7 +1844,8 @@
     "cost": 0.74,
     "pvp": 2.5,
     "imatge": "img/plantes/8429282406898.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282096945",
@@ -1687,7 +1855,8 @@
     "cost": 1.84,
     "pvp": 4.5,
     "imatge": "img/plantes/8429282096945.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282197062",
@@ -1697,7 +1866,8 @@
     "cost": 9.9,
     "pvp": 20.9,
     "imatge": "img/plantes/8429282197062.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282039645",
@@ -1707,7 +1877,8 @@
     "cost": 2.29,
     "pvp": 5.9,
     "imatge": "img/plantes/8429282039645.jpg",
-    "nom_comu": "Planta dels..."
+    "nom_comu": "Planta dels...",
+    "revisada": true
   },
   {
     "ean": "8429282458224",
@@ -1717,7 +1888,8 @@
     "cost": 5.79,
     "pvp": 12.5,
     "imatge": "img/plantes/8429282458224.jpg",
-    "nom_comu": "Planta dels..."
+    "nom_comu": "Planta dels...",
+    "revisada": true
   },
   {
     "ean": "8429282847066",
@@ -1727,7 +1899,8 @@
     "cost": 3.29,
     "pvp": 7.9,
     "imatge": "img/plantes/8429282847066.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282012259",
@@ -1737,7 +1910,8 @@
     "cost": 0.88,
     "pvp": 2.9,
     "imatge": "img/plantes/8429282012259.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282866951",
@@ -1747,7 +1921,8 @@
     "cost": 15.95,
     "pvp": 33.9,
     "imatge": "img/plantes/8429282866951.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8447125500282",
@@ -1757,7 +1932,8 @@
     "cost": 18.6,
     "pvp": 39.5,
     "imatge": "img/plantes/8447125500282.jpg",
-    "nom_comu": "Quercus spp."
+    "nom_comu": "Quercus spp.",
+    "revisada": true
   },
   {
     "ean": "8429282318191",
@@ -1767,7 +1943,8 @@
     "cost": 3.89,
     "pvp": 9.5,
     "imatge": "img/plantes/8429282318191.jpg",
-    "nom_comu": "Azalea de l'Índia"
+    "nom_comu": "Azalea de l'Índia",
+    "revisada": true
   },
   {
     "ean": "8429282026140",
@@ -1777,7 +1954,8 @@
     "cost": 0.76,
     "pvp": 2.5,
     "imatge": "img/plantes/8429282026140.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282248757",
@@ -1787,7 +1965,8 @@
     "cost": 6.1,
     "pvp": 12.9,
     "imatge": "img/plantes/8429282248757.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282040160",
@@ -1797,7 +1976,8 @@
     "cost": 0.74,
     "pvp": 2.5,
     "imatge": "img/plantes/8429282040160.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282501661",
@@ -1807,7 +1987,8 @@
     "cost": 7.03,
     "pvp": 14.9,
     "imatge": "img/plantes/8429282501661.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282026027",
@@ -1817,7 +1998,8 @@
     "cost": 0.76,
     "pvp": 2.5,
     "imatge": "img/plantes/8429282026027.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8447125287718",
@@ -1827,7 +2009,8 @@
     "cost": 2.95,
     "pvp": 7.5,
     "imatge": "img/plantes/8447125287718.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282971372",
@@ -1837,7 +2020,8 @@
     "cost": 7.9,
     "pvp": 16.9,
     "imatge": "img/plantes/8429282971372.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8447125346859",
@@ -1847,7 +2031,8 @@
     "cost": 22.55,
     "pvp": 47.5,
     "imatge": "img/plantes/8447125346859.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282013362",
@@ -1857,7 +2042,8 @@
     "cost": 8.05,
     "pvp": 16.9,
     "imatge": "img/plantes/8429282013362.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282070105",
@@ -1867,7 +2053,8 @@
     "cost": 2.49,
     "pvp": 5.9,
     "imatge": "img/plantes/8429282070105.jpg",
-    "nom_comu": "Còleus"
+    "nom_comu": "Còleus",
+    "revisada": true
   },
   {
     "ean": "8429282761638",
@@ -1877,7 +2064,8 @@
     "cost": 6.3,
     "pvp": 13.5,
     "imatge": "img/plantes/8429282761638.jpg",
-    "nom_comu": "Còleus"
+    "nom_comu": "Còleus",
+    "revisada": true
   },
   {
     "ean": "8429282343124",
@@ -1887,7 +2075,8 @@
     "cost": 5.67,
     "pvp": 11.9,
     "imatge": "img/plantes/8429282343124.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8447125266713",
@@ -1897,7 +2086,8 @@
     "cost": 15.5,
     "pvp": 32.9,
     "imatge": "img/plantes/8447125266713.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282638657",
@@ -1907,7 +2097,8 @@
     "cost": 20.31,
     "pvp": 42.9,
     "imatge": "img/plantes/8429282638657.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282021619",
@@ -1917,7 +2108,8 @@
     "cost": 16.67,
     "pvp": 35.5,
     "imatge": "img/plantes/8429282021619.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282401343",
@@ -1927,7 +2119,8 @@
     "cost": 1.3,
     "pvp": 3.5,
     "imatge": "img/plantes/8429282401343.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282248726",
@@ -1937,7 +2130,8 @@
     "cost": 6.1,
     "pvp": 12.9,
     "imatge": "img/plantes/8429282248726.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282045240",
@@ -1947,7 +2141,8 @@
     "cost": 0.76,
     "pvp": 2.5,
     "imatge": "img/plantes/8429282045240.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282549397",
@@ -1957,7 +2152,8 @@
     "cost": 2.46,
     "pvp": 5.9,
     "imatge": "img/plantes/8429282549397.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282088599",
@@ -1967,7 +2163,8 @@
     "cost": 0.76,
     "pvp": 2.5,
     "imatge": "img/plantes/8429282088599.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282859373",
@@ -1977,7 +2174,8 @@
     "cost": 3.15,
     "pvp": 7.9,
     "imatge": "img/plantes/8429282859373.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282633577",
@@ -1987,7 +2185,8 @@
     "cost": 11.25,
     "pvp": 23.9,
     "imatge": "img/plantes/8429282633577.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282345807",
@@ -1997,7 +2196,8 @@
     "cost": 5.55,
     "pvp": 11.9,
     "imatge": "img/plantes/8429282345807.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282480454",
@@ -2007,7 +2207,8 @@
     "cost": 2.29,
     "pvp": 5.9,
     "imatge": "img/plantes/8429282480454.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282363740",
@@ -2017,7 +2218,8 @@
     "cost": 2.29,
     "pvp": 5.9,
     "imatge": "img/plantes/8429282363740.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282458248",
@@ -2027,7 +2229,8 @@
     "cost": 5.79,
     "pvp": 12.5,
     "imatge": "img/plantes/8429282458248.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282896248",
@@ -2037,7 +2240,8 @@
     "cost": 4.65,
     "pvp": 11.5,
     "imatge": "img/plantes/8429282896248.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282934636",
@@ -2047,7 +2251,8 @@
     "cost": 2.5,
     "pvp": 6.5,
     "imatge": "img/plantes/8429282934636.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8447125192210",
@@ -2057,7 +2262,8 @@
     "cost": 1.56,
     "pvp": 3.9,
     "imatge": "img/plantes/8447125192210.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282817205",
@@ -2067,7 +2273,8 @@
     "cost": 1.45,
     "pvp": 3.9,
     "imatge": "img/plantes/8429282817205.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282469664",
@@ -2077,7 +2284,8 @@
     "cost": 2.99,
     "pvp": 7.5,
     "imatge": "img/plantes/8429282469664.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282458194",
@@ -2087,7 +2295,8 @@
     "cost": 3.98,
     "pvp": 9.9,
     "imatge": "img/plantes/8429282458194.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282931345",
@@ -2097,7 +2306,8 @@
     "cost": 2.98,
     "pvp": 7.5,
     "imatge": "img/plantes/8429282931345.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282518447",
@@ -2107,7 +2317,8 @@
     "cost": 1.79,
     "pvp": 4.5,
     "imatge": "img/plantes/8429282518447.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282892271",
@@ -2117,7 +2328,8 @@
     "cost": 131.8,
     "pvp": 276.9,
     "imatge": "img/plantes/8429282892271.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8447125166143",
@@ -2127,7 +2339,8 @@
     "cost": 27.99,
     "pvp": 58.9,
     "imatge": "img/plantes/8447125166143.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282068515",
@@ -2137,7 +2350,8 @@
     "cost": 22.5,
     "pvp": 47.5,
     "imatge": "img/plantes/8429282068515.jpg",
-    "nom_comu": "Lliri d'aigua"
+    "nom_comu": "Lliri d'aigua",
+    "revisada": true
   },
   {
     "ean": "8429282633874",
@@ -2147,7 +2361,8 @@
     "cost": 2.25,
     "pvp": 5.5,
     "imatge": "img/plantes/8429282633874.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282633966",
@@ -2157,7 +2372,8 @@
     "cost": 2.25,
     "pvp": 5.5,
     "imatge": "img/plantes/8429282633966.jpg",
-    "nom_comu": "Fulles de sang"
+    "nom_comu": "Fulles de sang",
+    "revisada": true
   },
   {
     "ean": "8429282024771",
@@ -2167,7 +2383,8 @@
     "cost": 0.83,
     "pvp": 2.5,
     "imatge": "img/plantes/8429282024771.jpg",
-    "nom_comu": "Conillets"
+    "nom_comu": "Conillets",
+    "revisada": true
   },
   {
     "ean": "8429282006029",
@@ -2177,7 +2394,8 @@
     "cost": 0.69,
     "pvp": 1.9,
     "imatge": "img/plantes/8429282006029.jpg",
-    "nom_comu": "Margaridoia perenne"
+    "nom_comu": "Margaridoia perenne",
+    "revisada": true
   },
   {
     "ean": "8447125136276",
@@ -2187,7 +2405,8 @@
     "cost": 2.97,
     "pvp": 7.5,
     "imatge": "img/plantes/8447125136276.jpg",
-    "nom_comu": "Margaridoia perenne"
+    "nom_comu": "Margaridoia perenne",
+    "revisada": true
   },
   {
     "ean": "8447125155581",
@@ -2197,7 +2416,8 @@
     "cost": 81.97,
     "pvp": 172.5,
     "imatge": "img/plantes/8447125155581.jpg",
-    "nom_comu": "Llimera de Pèrsia"
+    "nom_comu": "Llimera de Pèrsia",
+    "revisada": true
   },
   {
     "ean": "8429282545900",
@@ -2207,7 +2427,8 @@
     "cost": 1.96,
     "pvp": 4.9,
     "imatge": "img/plantes/8429282545900.jpg",
-    "nom_comu": "CYCLAMEN PERSICUM..."
+    "nom_comu": "CYCLAMEN PERSICUM...",
+    "revisada": true
   },
   {
     "ean": "8447125148071",
@@ -2217,7 +2438,8 @@
     "cost": 2.97,
     "pvp": 7.5,
     "imatge": "img/plantes/8447125148071.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282073205",
@@ -2227,7 +2449,8 @@
     "cost": 0.73,
     "pvp": 2.5,
     "imatge": "img/plantes/8429282073205.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282609930",
@@ -2237,7 +2460,8 @@
     "cost": 5.16,
     "pvp": 10.9,
     "imatge": "img/plantes/8429282609930.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282561375",
@@ -2247,7 +2471,8 @@
     "cost": 2.35,
     "pvp": 5.9,
     "imatge": "img/plantes/8429282561375.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282459337",
@@ -2257,7 +2482,8 @@
     "cost": 4.89,
     "pvp": 11.9,
     "imatge": "img/plantes/8429282459337.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282459320",
@@ -2267,7 +2493,8 @@
     "cost": 2.85,
     "pvp": 6.9,
     "imatge": "img/plantes/8429282459320.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282009266",
@@ -2277,7 +2504,8 @@
     "cost": 5.37,
     "pvp": 11.5,
     "imatge": "img/plantes/8429282009266.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282767449",
@@ -2287,7 +2515,8 @@
     "cost": 4.48,
     "pvp": 10.9,
     "imatge": "img/plantes/8429282767449.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282751981",
@@ -2297,7 +2526,8 @@
     "cost": 1.59,
     "pvp": 3.9,
     "imatge": "img/plantes/8429282751981.jpg",
-    "nom_comu": "Margarida xativenca"
+    "nom_comu": "Margarida xativenca",
+    "revisada": true
   },
   {
     "ean": "8429282003615",
@@ -2307,7 +2537,8 @@
     "cost": 0.74,
     "pvp": 2.5,
     "imatge": "img/plantes/8429282003615.jpg",
-    "nom_comu": "Margarida xativenca"
+    "nom_comu": "Margarida xativenca",
+    "revisada": true
   },
   {
     "ean": "8429282001475",
@@ -2317,7 +2548,8 @@
     "cost": 0.77,
     "pvp": 2.5,
     "imatge": "img/plantes/8429282001475.jpg",
-    "nom_comu": "Caps blancs"
+    "nom_comu": "Caps blancs",
+    "revisada": true
   },
   {
     "ean": "8429282406867",
@@ -2327,7 +2559,8 @@
     "cost": 0.74,
     "pvp": 2.5,
     "imatge": "img/plantes/8429282406867.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282952623",
@@ -2337,7 +2570,8 @@
     "cost": 2.39,
     "pvp": 5.9,
     "imatge": "img/plantes/8429282952623.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282549205",
@@ -2347,7 +2581,8 @@
     "cost": 1.65,
     "pvp": 3.9,
     "imatge": "img/plantes/8429282549205.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282035586",
@@ -2357,7 +2592,8 @@
     "cost": 2.78,
     "pvp": 6.9,
     "imatge": "img/plantes/8429282035586.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282909177",
@@ -2367,7 +2603,8 @@
     "cost": 4.99,
     "pvp": 11.9,
     "imatge": "img/plantes/8429282909177.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8447125272219",
@@ -2377,7 +2614,8 @@
     "cost": 5.53,
     "pvp": 11.9,
     "imatge": "img/plantes/8447125272219.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282480430",
@@ -2387,7 +2625,8 @@
     "cost": 2.29,
     "pvp": 5.9,
     "imatge": "img/plantes/8429282480430.jpg",
-    "nom_comu": "Planta dels..."
+    "nom_comu": "Planta dels...",
+    "revisada": true
   },
   {
     "ean": "8429282006715",
@@ -2397,7 +2636,8 @@
     "cost": 1.39,
     "pvp": 3.5,
     "imatge": "img/plantes/8429282006715.jpg",
-    "nom_comu": "Planta dels..."
+    "nom_comu": "Planta dels...",
+    "revisada": true
   },
   {
     "ean": "8429282074011",
@@ -2407,7 +2647,8 @@
     "cost": 5.39,
     "pvp": 11.5,
     "imatge": "img/plantes/8429282074011.jpg",
-    "nom_comu": "Planta dels..."
+    "nom_comu": "Planta dels...",
+    "revisada": true
   },
   {
     "ean": "8429282012020",
@@ -2417,7 +2658,8 @@
     "cost": 1.39,
     "pvp": 3.5,
     "imatge": "img/plantes/8429282012020.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282480447",
@@ -2427,7 +2669,8 @@
     "cost": 2.29,
     "pvp": 5.9,
     "imatge": "img/plantes/8429282480447.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282039638",
@@ -2437,7 +2680,8 @@
     "cost": 2.29,
     "pvp": 5.9,
     "imatge": "img/plantes/8429282039638.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282074028",
@@ -2447,7 +2691,8 @@
     "cost": 5.39,
     "pvp": 11.5,
     "imatge": "img/plantes/8429282074028.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282480461",
@@ -2457,7 +2702,8 @@
     "cost": 5.79,
     "pvp": 12.5,
     "imatge": "img/plantes/8429282480461.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282815744",
@@ -2467,7 +2713,8 @@
     "cost": 3.32,
     "pvp": 7.9,
     "imatge": "img/plantes/8429282815744.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282815737",
@@ -2477,7 +2724,8 @@
     "cost": 2.01,
     "pvp": 4.9,
     "imatge": "img/plantes/8429282815737.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282816635",
@@ -2487,7 +2735,8 @@
     "cost": 1.97,
     "pvp": 4.9,
     "imatge": "img/plantes/8429282816635.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282112676",
@@ -2497,7 +2746,8 @@
     "cost": 0.8,
     "pvp": 2.5,
     "imatge": "img/plantes/8429282112676.jpg",
-    "nom_comu": "Seient de sogra"
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282011368",
@@ -2506,8 +2756,9 @@
     "detall": "PARIE 10,5",
     "cost": 0.69,
     "pvp": 1.9,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282011368.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282113291",
@@ -2516,8 +2767,9 @@
     "detall": "COLHY 25 Centre-Terrina",
     "cost": 7.62,
     "pvp": 16.5,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282113291.jpg",
+    "nom_comu": "Còleus",
+    "revisada": true
   },
   {
     "ean": "8429282630873",
@@ -2526,8 +2778,9 @@
     "detall": "COLHY 3L MC",
     "cost": 4.25,
     "pvp": 10.5,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282630873.jpg",
+    "nom_comu": "Còleus",
+    "revisada": true
   },
   {
     "ean": "8429282816505",
@@ -2536,8 +2789,9 @@
     "detall": "TALTA 2,5L",
     "cost": 3.65,
     "pvp": 8.9,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282816505.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8447125136160",
@@ -2546,8 +2800,9 @@
     "detall": "VICOR FLORAPACK 6 Yellow E",
     "cost": 2.97,
     "pvp": 7.5,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8447125136160.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282509377",
@@ -2556,8 +2811,9 @@
     "detall": "VICOR 13",
     "cost": 1.45,
     "pvp": 3.9,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282509377.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282511837",
@@ -2566,8 +2822,9 @@
     "detall": "PENSA 20 Centre-Terrina",
     "cost": 2.99,
     "pvp": 7.5,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282511837.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8447125136153",
@@ -2576,8 +2833,9 @@
     "detall": "PENSA FLORAPACK 6 Yellow Blotch E",
     "cost": 2.97,
     "pvp": 7.5,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8447125136153.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282464829",
@@ -2586,8 +2844,9 @@
     "detall": "MOLLIS ACANT 10,5 E",
     "cost": 3.42,
     "pvp": 8.5,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282464829.jpg",
+    "nom_comu": "Acant",
+    "revisada": true
   },
   {
     "ean": "8429282872617",
@@ -2596,8 +2855,9 @@
     "detall": "ACGOL 2,5L E",
     "cost": 3.44,
     "pvp": 8.5,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282872617.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282536007",
@@ -2606,8 +2866,9 @@
     "detall": "ACGAR 14x14-2L MC",
     "cost": 2.46,
     "pvp": 5.9,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282536007.jpg",
+    "nom_comu": "Càlam petit",
+    "revisada": true
   },
   {
     "ean": "8429282536014",
@@ -2616,8 +2877,9 @@
     "detall": "ACGOB 14x14-2L MC",
     "cost": 2.46,
     "pvp": 5.9,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282536014.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282618963",
@@ -2626,8 +2888,9 @@
     "detall": "ACOOG 2L E",
     "cost": 3.03,
     "pvp": 7.5,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282618963.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282630774",
@@ -2636,8 +2899,9 @@
     "detall": "AGABA 2L E",
     "cost": 4.08,
     "pvp": 9.9,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282630774.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282646836",
@@ -2646,8 +2910,9 @@
     "detall": "AGATI 2L E",
     "cost": 4.08,
     "pvp": 9.9,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282646836.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282375613",
@@ -2656,8 +2921,9 @@
     "detall": "AGAPA 14x14-2L MC",
     "cost": 3.2,
     "pvp": 7.9,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282375613.jpg",
+    "nom_comu": "Lliri blau africà",
+    "revisada": true
   },
   {
     "ean": "8429282477300",
@@ -2666,8 +2932,9 @@
     "detall": "AGAPA 15,5x15,5-2,5L Mediterrània",
     "cost": 5.95,
     "pvp": 12.9,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282477300.jpg",
+    "nom_comu": "Lliri blau africà",
+    "revisada": true
   },
   {
     "ean": "8429282467639",
@@ -2676,8 +2943,9 @@
     "detall": "AGAPA 4L",
     "cost": 6.8,
     "pvp": 14.5,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282467639.jpg",
+    "nom_comu": "Lliri blau africà",
+    "revisada": true
   },
   {
     "ean": "8429282477225",
@@ -2686,8 +2954,9 @@
     "detall": "AGAAL 15,5x15,5-2,5L Mediterrània",
     "cost": 5.95,
     "pvp": 12.9,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282477225.jpg",
+    "nom_comu": "Flor de l'amor",
+    "revisada": true
   },
   {
     "ean": "8429282936586",
@@ -2696,8 +2965,9 @@
     "detall": "ALOZE 17 E",
     "cost": 8.22,
     "pvp": 17.5,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282936586.jpg",
+    "nom_comu": "Planta zebra",
+    "revisada": true
   },
   {
     "ean": "8429282196362",
@@ -2706,8 +2976,9 @@
     "detall": "ASMEY 2,5L",
     "cost": 6.19,
     "pvp": 12.9,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282196362.jpg",
+    "nom_comu": "Esparreguera de...",
+    "revisada": true
   },
   {
     "ean": "8429282761966",
@@ -2716,8 +2987,9 @@
     "detall": "ASMEY 13",
     "cost": 2.2,
     "pvp": 5.5,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282761966.jpg",
+    "nom_comu": "Esparreguera de...",
+    "revisada": true
   },
   {
     "ean": "8447125327001",
@@ -2726,8 +2998,9 @@
     "detall": "ASPAR 2,5L",
     "cost": 4.02,
     "pvp": 9.9,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8447125327001.jpg",
+    "nom_comu": "Esparreguera fina",
+    "revisada": true
   },
   {
     "ean": "8429282972591",
@@ -2736,8 +3009,9 @@
     "detall": "ASPAS 2,5L",
     "cost": 4.02,
     "pvp": 9.9,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282972591.jpg",
+    "nom_comu": "Esparreguera de...",
+    "revisada": true
   },
   {
     "ean": "8429282757532",
@@ -2746,8 +3020,9 @@
     "detall": "ASPAS 22 Penjador E",
     "cost": 6.75,
     "pvp": 14.5,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282757532.jpg",
+    "nom_comu": "Esparreguera de...",
+    "revisada": true
   },
   {
     "ean": "8429282660153",
@@ -2756,8 +3031,9 @@
     "detall": "ASPAS 13",
     "cost": 2.2,
     "pvp": 5.5,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282660153.jpg",
+    "nom_comu": "Esparreguera de...",
+    "revisada": true
   },
   {
     "ean": "8447125159985",
@@ -2766,8 +3042,9 @@
     "detall": "ASPSC 14x14-2L MC",
     "cost": 3.9,
     "pvp": 9.5,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8447125159985.jpg",
+    "nom_comu": "Llengua de cérvol",
+    "revisada": true
   },
   {
     "ean": "8447125234125",
@@ -2776,8 +3053,9 @@
     "detall": "ATCRE 2,5L E",
     "cost": 3.95,
     "pvp": 9.9,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8447125234125.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282904059",
@@ -2786,8 +3064,9 @@
     "detall": "BALLO 2,5L Dry Paradise",
     "cost": 3.57,
     "pvp": 8.9,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282904059.jpg",
+    "nom_comu": "Fals dictam",
+    "revisada": true
   },
   {
     "ean": "8429282974199",
@@ -2796,8 +3075,9 @@
     "detall": "BERGE 14x14-2L MC E",
     "cost": 2.82,
     "pvp": 6.9,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282974199.jpg",
+    "nom_comu": "Hortènsia...",
+    "revisada": true
   },
   {
     "ean": "8429282871313",
@@ -2806,8 +3086,9 @@
     "detall": "GIBBUM BLECH 22 Penjador E",
     "cost": 7.02,
     "pvp": 14.9,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282871313.jpg",
+    "nom_comu": "Falguera arbòria...",
+    "revisada": true
   },
   {
     "ean": "8429282954443",
@@ -2816,8 +3097,9 @@
     "detall": "BLESP 14x14-2L MC",
     "cost": 3.96,
     "pvp": 9.9,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282954443.jpg",
+    "nom_comu": "BLECHNUM SPICANT",
+    "revisada": true
   },
   {
     "ean": "8447125093944",
@@ -2826,8 +3108,9 @@
     "detall": "BRACH 13",
     "cost": 1.73,
     "pvp": 4.5,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8447125093944.jpg",
+    "nom_comu": "Margarida del Swan",
+    "revisada": true
   },
   {
     "ean": "8429282765131",
@@ -2836,8 +3119,9 @@
     "detall": "BUFRU 2,5L E",
     "cost": 3.44,
     "pvp": 8.5,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282765131.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282455179",
@@ -2846,8 +3130,9 @@
     "detall": "BUFRU 16",
     "cost": 2.5,
     "pvp": 6.5,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282455179.jpg",
+    "nom_comu": "Flor de serp",
+    "revisada": true
   },
   {
     "ean": "8447125218552",
@@ -2856,8 +3141,9 @@
     "detall": "REPENS CALIS 22 Penjador E",
     "cost": 7.35,
     "pvp": 15.5,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8447125218552.jpg",
+    "nom_comu": "Cal·lísia...",
+    "revisada": true
   },
   {
     "ean": "8429282432927",
@@ -2866,8 +3152,9 @@
     "detall": "CAMPA 13",
     "cost": 1.99,
     "pvp": 4.9,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282432927.jpg",
+    "nom_comu": "Campànula de...",
+    "revisada": true
   },
   {
     "ean": "8447125279539",
@@ -2876,8 +3163,9 @@
     "detall": "CATRO 2,5L",
     "cost": 5.95,
     "pvp": 12.9,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8447125279539.jpg",
+    "nom_comu": "CANNA TROPICANA©",
+    "revisada": true
   },
   {
     "ean": "8429282010323",
@@ -2886,8 +3174,9 @@
     "detall": "CANNA 16",
     "cost": 3.8,
     "pvp": 9.5,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282010323.jpg",
+    "nom_comu": "Canya d'Índia...",
+    "revisada": true
   },
   {
     "ean": "8429282644627",
@@ -2896,8 +3185,9 @@
     "detall": "CAFFA 4L",
     "cost": 4.65,
     "pvp": 11.5,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282644627.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282644634",
@@ -2906,8 +3196,9 @@
     "detall": "CAFFA 14x14-2L MC",
     "cost": 2.46,
     "pvp": 5.9,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282644634.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282549922",
@@ -2916,8 +3207,9 @@
     "detall": "CARSO 14x14-2L MC",
     "cost": 2.46,
     "pvp": 5.9,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282549922.jpg",
+    "nom_comu": "Càrex de Solander",
+    "revisada": true
   },
   {
     "ean": "8429282747762",
@@ -2926,8 +3218,9 @@
     "detall": "CAFBL 2L E",
     "cost": 3.41,
     "pvp": 8.5,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282747762.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282549540",
@@ -2936,8 +3229,9 @@
     "detall": "CAFKI 14x14-2L MC",
     "cost": 2.46,
     "pvp": 5.9,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282549540.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282631276",
@@ -2946,8 +3240,9 @@
     "detall": "CARMX 14x14-2L MC",
     "cost": 2.52,
     "pvp": 6.5,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282631276.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282549908",
@@ -2956,8 +3251,9 @@
     "detall": "CAEVE 4L",
     "cost": 4.65,
     "pvp": 11.5,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282549908.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282461620",
@@ -2966,8 +3262,9 @@
     "detall": "CAREV 4L",
     "cost": 4.65,
     "pvp": 11.5,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282461620.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282464874",
@@ -2976,8 +3273,9 @@
     "detall": "CAPEN 11x11-1L E",
     "cost": 3.42,
     "pvp": 8.5,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282464874.jpg",
+    "nom_comu": "Càrex pèndul",
+    "revisada": true
   },
   {
     "ean": "8429282465420",
@@ -2986,8 +3284,9 @@
     "detall": "CARIP 11x11-1L E",
     "cost": 3.42,
     "pvp": 8.5,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282465420.jpg",
+    "nom_comu": "Càrex gran",
+    "revisada": true
   },
   {
     "ean": "8429282461828",
@@ -2996,8 +3295,9 @@
     "detall": "CARTE 4L",
     "cost": 4.65,
     "pvp": 11.5,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282461828.jpg",
+    "nom_comu": "Càrex taronja",
+    "revisada": true
   },
   {
     "ean": "8429282873546",
@@ -3006,8 +3306,9 @@
     "detall": "CENCI 2,5L E",
     "cost": 3.44,
     "pvp": 8.5,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282873546.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282000096",
@@ -3016,8 +3317,9 @@
     "detall": "CERAS 10,5",
     "cost": 0.73,
     "pvp": 2.5,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282000096.jpg",
+    "nom_comu": "Cerasti d'Itàlia",
+    "revisada": true
   },
   {
     "ean": "8429282140402",
@@ -3026,8 +3328,9 @@
     "detall": "CERAT 13 E",
     "cost": 2.4,
     "pvp": 5.9,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282140402.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8447125144691",
@@ -3036,8 +3339,9 @@
     "detall": "CHANI 3L E",
     "cost": 5.21,
     "pvp": 10.9,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8447125144691.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282191091",
@@ -3046,8 +3350,9 @@
     "detall": "CINTA 15 Penjador E",
     "cost": 3.86,
     "pvp": 9.5,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282191091.jpg",
+    "nom_comu": "CHLOROPHYTUM...",
+    "revisada": true
   },
   {
     "ean": "8447125287213",
@@ -3056,8 +3361,9 @@
     "detall": "CINTA Jard.40",
     "cost": 5.25,
     "pvp": 11.5,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8447125287213.jpg",
+    "nom_comu": "CHLOROPHYTUM...",
+    "revisada": true
   },
   {
     "ean": "8429282936401",
@@ -3066,8 +3372,9 @@
     "detall": "LAXUM CHLLA 22 Penjador E",
     "cost": 7.4,
     "pvp": 15.9,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282936401.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282145018",
@@ -3076,8 +3383,9 @@
     "detall": "CLIVI 13 E",
     "cost": 6.31,
     "pvp": 13.5,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282145018.jpg",
+    "nom_comu": "Clívia de flor...",
+    "revisada": true
   },
   {
     "ean": "8429282016080",
@@ -3086,8 +3394,9 @@
     "detall": "CLIVI 13 H",
     "cost": 7.15,
     "pvp": 15.5,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282016080.jpg",
+    "nom_comu": "Clívia de flor...",
+    "revisada": true
   },
   {
     "ean": "8429282178573",
@@ -3096,8 +3405,9 @@
     "detall": "CONEO 23L",
     "cost": 35.5,
     "pvp": 74.9,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282178573.jpg",
+    "nom_comu": "Campanera argentada",
+    "revisada": true
   },
   {
     "ean": "8429282355882",
@@ -3106,8 +3416,9 @@
     "detall": "CONEO 5L",
     "cost": 7.34,
     "pvp": 15.5,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282355882.jpg",
+    "nom_comu": "Campanera argentada",
+    "revisada": true
   },
   {
     "ean": "8429282867385",
@@ -3116,8 +3427,9 @@
     "detall": "CONSA 15,5x15,5-2,5L Mediterrània",
     "cost": 5.17,
     "pvp": 10.9,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282867385.jpg",
+    "nom_comu": "Campanera blava",
+    "revisada": true
   },
   {
     "ean": "8429282963520",
@@ -3126,8 +3438,9 @@
     "detall": "CONSA 18 Penjador",
     "cost": 5.65,
     "pvp": 11.9,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282963520.jpg",
+    "nom_comu": "Campanera blava",
+    "revisada": true
   },
   {
     "ean": "8447125076145",
@@ -3136,8 +3449,9 @@
     "detall": "CRGGO 2,5L",
     "cost": 4.15,
     "pvp": 9.9,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8447125076145.jpg",
+    "nom_comu": "Craspedia globosa...",
+    "revisada": true
   },
   {
     "ean": "8429282452864",
@@ -3146,8 +3460,9 @@
     "detall": "CROSP 14x14-2L MC",
     "cost": 3.1,
     "pvp": 7.5,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282452864.jpg",
+    "nom_comu": "CROCOSMIA SP",
+    "revisada": true
   },
   {
     "ean": "8429282873805",
@@ -3156,8 +3471,9 @@
     "detall": "CYRFA 2,5L E",
     "cost": 4.6,
     "pvp": 11.5,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282873805.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8447125115424",
@@ -3166,8 +3482,9 @@
     "detall": "DESERT DANCERS © DEDDA 18 Penjador",
     "cost": 6.06,
     "pvp": 12.9,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8447125115424.jpg",
+    "nom_comu": "DELOSPERMA DESERT...",
+    "revisada": true
   },
   {
     "ean": "8429282954023",
@@ -3176,8 +3493,9 @@
     "detall": "DIAST 2,5L Dry Paradise",
     "cost": 3.8,
     "pvp": 9.5,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282954023.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282954016",
@@ -3186,8 +3504,9 @@
     "detall": "DIRCO 2,5L Dry Paradise",
     "cost": 3.8,
     "pvp": 9.5,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282954016.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282203046",
@@ -3196,8 +3515,9 @@
     "detall": "DITVA 2,5L Dry Paradise",
     "cost": 5.1,
     "pvp": 10.9,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282203046.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282007439",
@@ -3206,8 +3526,9 @@
     "detall": "DICHO Saf.60",
     "cost": 9.83,
     "pvp": 20.9,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282007439.jpg",
+    "nom_comu": "Orella de ratolí...",
+    "revisada": true
   },
   {
     "ean": "8429282633072",
@@ -3216,8 +3537,9 @@
     "detall": "DICSI 13",
     "cost": 1.8,
     "pvp": 4.5,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282633072.jpg",
+    "nom_comu": "DICHONDRA...",
+    "revisada": true
   },
   {
     "ean": "8429282798672",
@@ -3226,8 +3548,9 @@
     "detall": "DIEBI 5L E",
     "cost": 8.15,
     "pvp": 17.5,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282798672.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282763229",
@@ -3236,8 +3559,9 @@
     "detall": "DIEGR 4L",
     "cost": 4.65,
     "pvp": 11.5,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282763229.jpg",
+    "nom_comu": "Lliri africà de...",
+    "revisada": true
   },
   {
     "ean": "8429282604379",
@@ -3246,8 +3570,9 @@
     "detall": "DIEGR 15,5x15,5-2,5L Mediterrània",
     "cost": 5.27,
     "pvp": 11.5,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282604379.jpg",
+    "nom_comu": "Lliri africà de...",
+    "revisada": true
   },
   {
     "ean": "8447125165160",
@@ -3256,8 +3581,9 @@
     "detall": "DIEIR 4L 'Milky Way'",
     "cost": 4.5,
     "pvp": 10.9,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8447125165160.jpg",
+    "nom_comu": "Lliri africà",
+    "revisada": true
   },
   {
     "ean": "8429282765452",
@@ -3266,8 +3592,9 @@
     "detall": "DIEIR 2,5L E",
     "cost": 4.48,
     "pvp": 10.9,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282765452.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8447125159978",
@@ -3276,8 +3603,9 @@
     "detall": "DIEIR 4L",
     "cost": 4.49,
     "pvp": 10.9,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8447125159978.jpg",
+    "nom_comu": "Lliri africà",
+    "revisada": true
   },
   {
     "ean": "8447125159961",
@@ -3286,8 +3614,9 @@
     "detall": "DIEIR 14x14-2L MC",
     "cost": 2.99,
     "pvp": 7.5,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8447125159961.jpg",
+    "nom_comu": "Lliri africà",
+    "revisada": true
   },
   {
     "ean": "8447125155550",
@@ -3296,8 +3625,9 @@
     "detall": "DIGHA 2,5L",
     "cost": 3.4,
     "pvp": 8.5,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8447125155550.jpg",
+    "nom_comu": "Digitalis pupurea...",
+    "revisada": true
   },
   {
     "ean": "8429282770470",
@@ -3306,8 +3636,9 @@
     "detall": "DORHI 2,5L E",
     "cost": 4.08,
     "pvp": 9.9,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282770470.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282459726",
@@ -3316,8 +3647,9 @@
     "detall": "DROSP 16",
     "cost": 2.27,
     "pvp": 5.5,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282459726.jpg",
+    "nom_comu": "DROSANTHEMUM SP",
+    "revisada": true
   },
   {
     "ean": "8429282130014",
@@ -3326,8 +3658,9 @@
     "detall": "DROSP 10,5",
     "cost": 0.75,
     "pvp": 2.5,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282130014.jpg",
+    "nom_comu": "DROSANTHEMUM SP",
+    "revisada": true
   },
   {
     "ean": "8429282954399",
@@ -3336,8 +3669,9 @@
     "detall": "DRYAF 14x14-2L MC",
     "cost": 3.96,
     "pvp": 9.9,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282954399.jpg",
+    "nom_comu": "Falguera mascle...",
+    "revisada": true
   },
   {
     "ean": "8429282922749",
@@ -3346,8 +3680,9 @@
     "detall": "DRYEC 2,5L E",
     "cost": 4.6,
     "pvp": 11.5,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282922749.jpg",
+    "nom_comu": "DRYOPTERIS...",
+    "revisada": true
   },
   {
     "ean": "8429282954405",
@@ -3356,8 +3691,9 @@
     "detall": "DRYFI 14x14-2L MC",
     "cost": 3.96,
     "pvp": 9.9,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282954405.jpg",
+    "nom_comu": "Falguera mascle",
+    "revisada": true
   },
   {
     "ean": "8429282290183",
@@ -3366,8 +3702,9 @@
     "detall": "ECPUR 14x14-2L MC",
     "cost": 2.62,
     "pvp": 6.5,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282290183.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282465031",
@@ -3376,8 +3713,9 @@
     "detall": "EQUHY 11x11-1L E",
     "cost": 4.87,
     "pvp": 11.9,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282465031.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282227639",
@@ -3386,8 +3724,9 @@
     "detall": "ERIGE 14x14-2L MC",
     "cost": 2.43,
     "pvp": 5.9,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282227639.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282010330",
@@ -3396,8 +3735,9 @@
     "detall": "ERIGE 10,5",
     "cost": 0.84,
     "pvp": 2.5,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282010330.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282179310",
@@ -3406,8 +3746,9 @@
     "detall": "ERIGE 13 E",
     "cost": 2.1,
     "pvp": 5.5,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282179310.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282405440",
@@ -3416,8 +3757,9 @@
     "detall": "EROBI 13 E",
     "cost": 2.62,
     "pvp": 6.5,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282405440.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282865237",
@@ -3426,8 +3768,9 @@
     "detall": "EUMIX 22 E",
     "cost": 10.95,
     "pvp": 22.9,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282865237.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282865220",
@@ -3436,8 +3779,9 @@
     "detall": "EUMIX 18 E",
     "cost": 7.06,
     "pvp": 14.9,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282865220.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8447125270857",
@@ -3446,8 +3790,9 @@
     "detall": "REPENS FALRE 13",
     "cost": 1.99,
     "pvp": 4.9,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8447125270857.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282848490",
@@ -3456,8 +3801,9 @@
     "detall": "LIGUL 3,5L E",
     "cost": 9.79,
     "pvp": 20.9,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282848490.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8447125346026",
@@ -3466,8 +3812,9 @@
     "detall": "FAJGI 6L E",
     "cost": 9.91,
     "pvp": 20.9,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8447125346026.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282828256",
@@ -3476,8 +3823,9 @@
     "detall": "FAJGI 2,5L E",
     "cost": 5.82,
     "pvp": 12.5,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282828256.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282555282",
@@ -3486,8 +3834,9 @@
     "detall": "FARRU 7,5L E",
     "cost": 13.87,
     "pvp": 29.5,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282555282.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282273322",
@@ -3496,8 +3845,9 @@
     "detall": "GLAUCA FESTU 14x14-2L MC",
     "cost": 2.46,
     "pvp": 5.9,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282273322.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282119286",
@@ -3506,8 +3856,9 @@
     "detall": "GLAUCA FESTU 10,5 E",
     "cost": 0.87,
     "pvp": 2.5,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282119286.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282542039",
@@ -3516,8 +3867,9 @@
     "detall": "GLAUCA FESTU 2L E",
     "cost": 2.79,
     "pvp": 6.9,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282542039.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282303333",
@@ -3526,8 +3878,9 @@
     "detall": "GLAUCA FESTU 13 E",
     "cost": 2.09,
     "pvp": 5.5,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282303333.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282511356",
@@ -3536,8 +3889,9 @@
     "detall": "GLAUCA 'FESTINA' FESFE 14x14-2L MC",
     "cost": 2.46,
     "pvp": 5.9,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282511356.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282008689",
@@ -3546,8 +3900,9 @@
     "detall": "RIGENS GAZES 13",
     "cost": 1.5,
     "pvp": 3.9,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282008689.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282460456",
@@ -3556,8 +3911,9 @@
     "detall": "GRAMI 4L",
     "cost": 4.65,
     "pvp": 11.5,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282460456.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282227653",
@@ -3566,8 +3922,9 @@
     "detall": "GRAMI 14x14-2L MC",
     "cost": 2.46,
     "pvp": 5.9,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282227653.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282592904",
@@ -3576,8 +3933,9 @@
     "detall": "HELIT 2L E",
     "cost": 4.05,
     "pvp": 9.9,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282592904.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282762512",
@@ -3586,8 +3944,9 @@
     "detall": "HELIT 2,5L",
     "cost": 3.45,
     "pvp": 8.5,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282762512.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8447125238499",
@@ -3596,8 +3955,9 @@
     "detall": "HETRI 14 Bio",
     "cost": 1.7,
     "pvp": 4.5,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8447125238499.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282606649",
@@ -3606,8 +3966,9 @@
     "detall": "HETRI 13",
     "cost": 1.3,
     "pvp": 3.5,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282606649.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282549250",
@@ -3616,8 +3977,9 @@
     "detall": "HETRI 16",
     "cost": 2.46,
     "pvp": 5.9,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282549250.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8447125088681",
@@ -3626,8 +3988,9 @@
     "detall": "HELPE 5L",
     "cost": 6.97,
     "pvp": 14.9,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8447125088681.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282515095",
@@ -3636,8 +3999,9 @@
     "detall": "HEUMA 13",
     "cost": 2.04,
     "pvp": 4.9,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282515095.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282512964",
@@ -3646,8 +4010,9 @@
     "detall": "HIEPI 13 E",
     "cost": 2.27,
     "pvp": 5.5,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282512964.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282789830",
@@ -3656,8 +4021,9 @@
     "detall": "GATOS 10,5 Herba Gatos E",
     "cost": 1.17,
     "pvp": 2.9,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282789830.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282979408",
@@ -3666,8 +4032,9 @@
     "detall": "GATOS 11x11-1L Petgrass Wheatgrass E",
     "cost": 1.3,
     "pvp": 3.5,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282979408.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282548697",
@@ -3676,8 +4043,9 @@
     "detall": "IMPRE 2L E",
     "cost": 3.75,
     "pvp": 9.5,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282548697.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282425479",
@@ -3686,8 +4054,9 @@
     "detall": "IMPRE 14x14-2L MC",
     "cost": 3.25,
     "pvp": 7.9,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282425479.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282407413",
@@ -3696,8 +4065,9 @@
     "detall": "IMPRE 13 E",
     "cost": 2.62,
     "pvp": 6.5,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282407413.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282634161",
@@ -3706,8 +4076,9 @@
     "detall": "IREHE 18 MC Penjador",
     "cost": 5.79,
     "pvp": 12.5,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282634161.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282607646",
@@ -3716,8 +4087,9 @@
     "detall": "IREHE 13 MC",
     "cost": 2.29,
     "pvp": 5.9,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282607646.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282767050",
@@ -3726,8 +4098,9 @@
     "detall": "IREHE 2,5L E",
     "cost": 4.08,
     "pvp": 9.9,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282767050.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282607639",
@@ -3736,8 +4109,9 @@
     "detall": "IREHE 13 Penjador",
     "cost": 2.29,
     "pvp": 5.9,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282607639.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282767074",
@@ -3746,8 +4120,9 @@
     "detall": "IRISM 2,5L E",
     "cost": 4.48,
     "pvp": 10.9,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282767074.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282619625",
@@ -3756,8 +4131,9 @@
     "detall": "IRISG 14x14-2L MC",
     "cost": 3.4,
     "pvp": 8.5,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282619625.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282511400",
@@ -3766,8 +4142,9 @@
     "detall": "JUNEF 4L",
     "cost": 4.65,
     "pvp": 11.5,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282511400.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282614170",
@@ -3776,8 +4153,9 @@
     "detall": "JUNEF 14x14-2L MC",
     "cost": 2.46,
     "pvp": 5.9,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282614170.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282465062",
@@ -3786,8 +4164,9 @@
     "detall": "JUNEF 11x11-1L E",
     "cost": 3.42,
     "pvp": 8.5,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282465062.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282387289",
@@ -3796,8 +4175,9 @@
     "detall": "JUESP 14x14-2L MC",
     "cost": 2.39,
     "pvp": 5.9,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282387289.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282465093",
@@ -3806,8 +4186,9 @@
     "detall": "JUNIN 11x11-1L E",
     "cost": 3.42,
     "pvp": 8.5,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282465093.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282813207",
@@ -3816,8 +4197,9 @@
     "detall": "UVARIA 'Flamenco' KNUFL 14x14-2L MC",
     "cost": 2.35,
     "pvp": 5.9,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282813207.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282379031",
@@ -3826,8 +4208,9 @@
     "detall": "GLAUCA KOEGL 14x14-2L MC E",
     "cost": 1.73,
     "pvp": 4.5,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282379031.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8447125179648",
@@ -3836,8 +4219,9 @@
     "detall": "LAVAM 2,5L E",
     "cost": 2.77,
     "pvp": 6.9,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8447125179648.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8447125151385",
@@ -3846,8 +4230,9 @@
     "detall": "LAVAM 17 E",
     "cost": 2.82,
     "pvp": 6.9,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8447125151385.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8447125151378",
@@ -3856,8 +4241,9 @@
     "detall": "LAVAM 14 MC E",
     "cost": 1.8,
     "pvp": 4.5,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8447125151378.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282865947",
@@ -3866,8 +4252,9 @@
     "detall": "LAOFI 17 E",
     "cost": 2.82,
     "pvp": 6.9,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282865947.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282001352",
@@ -3876,8 +4263,9 @@
     "detall": "LAOFI 5L",
     "cost": 4.75,
     "pvp": 11.5,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282001352.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282001413",
@@ -3886,8 +4274,9 @@
     "detall": "LAOFI 13",
     "cost": 1.3,
     "pvp": 3.5,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282001413.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282549441",
@@ -3896,8 +4285,9 @@
     "detall": "LADEN 16",
     "cost": 2.46,
     "pvp": 5.9,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282549441.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282449871",
@@ -3906,8 +4296,9 @@
     "detall": "LADEN 2L E",
     "cost": 2.46,
     "pvp": 5.9,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282449871.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8447125215629",
@@ -3916,8 +4307,9 @@
     "detall": "LADEN 25L",
     "cost": 22.95,
     "pvp": 48.5,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8447125215629.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282002014",
@@ -3926,8 +4318,9 @@
     "detall": "LADEN 13",
     "cost": 1.3,
     "pvp": 3.5,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282002014.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282001956",
@@ -3936,8 +4329,9 @@
     "detall": "LADEN 5L",
     "cost": 4.65,
     "pvp": 11.5,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282001956.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282402722",
@@ -3946,8 +4340,9 @@
     "detall": "LAVBE 13 MC",
     "cost": 2.49,
     "pvp": 5.9,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282402722.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282511363",
@@ -3956,8 +4351,9 @@
     "detall": "LEYAR 14x14-2L MC",
     "cost": 2.46,
     "pvp": 5.9,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282511363.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282460494",
@@ -3966,8 +4362,9 @@
     "detall": "LEYAR 4L",
     "cost": 4.65,
     "pvp": 11.5,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282460494.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282651779",
@@ -3976,8 +4373,9 @@
     "detall": "LEYAR 2L E",
     "cost": 3.03,
     "pvp": 7.5,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282651779.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8447125093364",
@@ -3986,8 +4384,9 @@
     "detall": "LILAT 13 E",
     "cost": 2.62,
     "pvp": 6.5,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8447125093364.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282770814",
@@ -3996,8 +4395,9 @@
     "detall": "LIMPE 2,5L E",
     "cost": 4.48,
     "pvp": 10.9,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282770814.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282361135",
@@ -4006,8 +4406,9 @@
     "detall": "LIMSI 5L",
     "cost": 7.15,
     "pvp": 15.5,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282361135.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282294303",
@@ -4016,8 +4417,9 @@
     "detall": "BLUE LIRBI 10,5",
     "cost": 1.94,
     "pvp": 4.9,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282294303.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282522048",
@@ -4026,8 +4428,9 @@
     "detall": "LISSI 13 E",
     "cost": 3.45,
     "pvp": 8.5,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282522048.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282770821",
@@ -4036,8 +4439,9 @@
     "detall": "LOBLA 2,5L E",
     "cost": 3.44,
     "pvp": 8.5,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282770821.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282501821",
@@ -4046,8 +4450,9 @@
     "detall": "LOBER 2L E",
     "cost": 3.03,
     "pvp": 7.5,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282501821.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282465116",
@@ -4056,8 +4461,9 @@
     "detall": "MENAQ 11x11-1L E",
     "cost": 3.02,
     "pvp": 7.5,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282465116.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282735479",
@@ -4066,8 +4472,9 @@
     "detall": "MENSP 3L E",
     "cost": 3.79,
     "pvp": 9.5,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282735479.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8447125276613",
@@ -4076,8 +4483,9 @@
     "detall": "MENSP 14 MC E",
     "cost": 1.8,
     "pvp": 4.5,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8447125276613.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282251504",
@@ -4086,8 +4494,9 @@
     "detall": "MENSP 13 E",
     "cost": 1.46,
     "pvp": 3.9,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282251504.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282512117",
@@ -4096,8 +4505,9 @@
     "detall": "MENPI 13 Bye Hormigas",
     "cost": 1.42,
     "pvp": 3.5,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282512117.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282010835",
@@ -4106,8 +4516,9 @@
     "detall": "MENPI 13",
     "cost": 1.3,
     "pvp": 3.5,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282010835.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282603655",
@@ -4116,8 +4527,9 @@
     "detall": "MISGR 2L E",
     "cost": 3.49,
     "pvp": 8.5,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282603655.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282771156",
@@ -4126,8 +4538,9 @@
     "detall": "MUECO 18 Penjador",
     "cost": 4.74,
     "pvp": 11.5,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282771156.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8447125106057",
@@ -4136,8 +4549,9 @@
     "detall": "NOVA © Flame MUNFL 14x14-2L",
     "cost": 2.25,
     "pvp": 5.5,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8447125106057.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282971570",
@@ -4146,8 +4560,9 @@
     "detall": "NEPCA 11x11-1L Petgrass Catnip E",
     "cost": 1.26,
     "pvp": 3.5,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282971570.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282928628",
@@ -4156,8 +4571,9 @@
     "detall": "NEPCO 7,5L",
     "cost": 12.34,
     "pvp": 25.9,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282928628.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282829703",
@@ -4166,8 +4582,9 @@
     "detall": "NEPMO 18 Penjador",
     "cost": 4.94,
     "pvp": 11.9,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282829703.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282923791",
@@ -4176,8 +4593,9 @@
     "detall": "OPHIO 14x14-2L MC",
     "cost": 3.38,
     "pvp": 8.5,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282923791.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8447125217531",
@@ -4186,8 +4604,9 @@
     "detall": "OPHIO 5L",
     "cost": 6.5,
     "pvp": 13.9,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8447125217531.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8447125283529",
@@ -4196,8 +4615,9 @@
     "detall": "OPHIO 2L E",
     "cost": 4.08,
     "pvp": 9.9,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8447125283529.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282194252",
@@ -4206,8 +4626,9 @@
     "detall": "OPHIO 10,5",
     "cost": 2.25,
     "pvp": 5.5,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282194252.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282594885",
@@ -4216,8 +4637,9 @@
     "detall": "OPHVI 13 E",
     "cost": 2.92,
     "pvp": 7.5,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282594885.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8447125239908",
@@ -4226,8 +4648,9 @@
     "detall": "OPHJA 2L E",
     "cost": 4.08,
     "pvp": 9.9,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8447125239908.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282522062",
@@ -4236,8 +4659,9 @@
     "detall": "OPHJA 13 E",
     "cost": 2.92,
     "pvp": 7.5,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282522062.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282408410",
@@ -4246,8 +4670,9 @@
     "detall": "OPHKY 10,5 E",
     "cost": 2.26,
     "pvp": 5.5,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282408410.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282642951",
@@ -4256,8 +4681,9 @@
     "detall": "OTCHE 15,5x15,5-2,5L Mediterrània",
     "cost": 5.21,
     "pvp": 10.9,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282642951.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282527777",
@@ -4266,8 +4692,9 @@
     "detall": "PATER 3L E",
     "cost": 3.95,
     "pvp": 9.9,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282527777.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8447125159992",
@@ -4276,8 +4703,9 @@
     "detall": "PELRO 14x14-2L MC",
     "cost": 3.9,
     "pvp": 9.5,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8447125159992.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282300776",
@@ -4286,8 +4714,9 @@
     "detall": "PENHA 14x14-2L MC",
     "cost": 2.46,
     "pvp": 5.9,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282300776.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282356124",
@@ -4296,8 +4725,9 @@
     "detall": "PENAL 2L E",
     "cost": 3.03,
     "pvp": 7.5,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282356124.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282348655",
@@ -4306,8 +4736,9 @@
     "detall": "PENRE 2L E",
     "cost": 3.75,
     "pvp": 9.5,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282348655.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282461880",
@@ -4316,8 +4747,9 @@
     "detall": "PENVI 4L",
     "cost": 4.65,
     "pvp": 11.5,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282461880.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282320668",
@@ -4326,8 +4758,9 @@
     "detall": "PENVI 14x14-2L MC",
     "cost": 2.46,
     "pvp": 5.9,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282320668.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282343841",
@@ -4336,8 +4769,9 @@
     "detall": "PENSP 14x14-2L MC",
     "cost": 2.4,
     "pvp": 5.9,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282343841.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282432583",
@@ -4346,8 +4780,9 @@
     "detall": "FORBA 10L Alç. 50/75 E 0xx2",
     "cost": 17.21,
     "pvp": 36.5,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282432583.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282447716",
@@ -4356,8 +4791,9 @@
     "detall": "FORRA 5L",
     "cost": 10.67,
     "pvp": 22.5,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282447716.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282336560",
@@ -4366,8 +4802,9 @@
     "detall": "FORRA 10L",
     "cost": 14.79,
     "pvp": 31.5,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282336560.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8447125093432",
@@ -4376,8 +4813,9 @@
     "detall": "FORSG 2,5L E",
     "cost": 5.82,
     "pvp": 12.5,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8447125093432.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282526527",
@@ -4386,8 +4824,9 @@
     "detall": "TENAX 'ATROPURPUREA' FORAT 3L E",
     "cost": 7.98,
     "pvp": 16.9,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282526527.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282907425",
@@ -4396,8 +4835,9 @@
     "detall": "TENAX 'VARIEGATUM' FORVA 7,5L E",
     "cost": 13.95,
     "pvp": 29.5,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282907425.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8447125090363",
@@ -4406,8 +4846,9 @@
     "detall": "TENAX 'VARIEGATUM' FORVA 5L",
     "cost": 10.75,
     "pvp": 22.9,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8447125090363.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282302961",
@@ -4416,8 +4857,9 @@
     "detall": "TENAX 'VARIEGATUM' FORVA 5L 'Compact'",
     "cost": 10.67,
     "pvp": 22.5,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282302961.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282336515",
@@ -4426,8 +4868,9 @@
     "detall": "TENAX 'VARIEGATUM' FORVA 10L",
     "cost": 14.79,
     "pvp": 31.5,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282336515.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282000065",
@@ -4436,8 +4879,9 @@
     "detall": "LIPIA 10,5",
     "cost": 0.71,
     "pvp": 1.9,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282000065.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282603518",
@@ -4446,8 +4890,9 @@
     "detall": "PLECI 13 Penjador",
     "cost": 2.29,
     "pvp": 5.9,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282603518.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282603525",
@@ -4456,8 +4901,9 @@
     "detall": "PLECI 13 MC",
     "cost": 2.29,
     "pvp": 5.9,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282603525.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282847073",
@@ -4466,8 +4912,9 @@
     "detall": "PLEGO 13 MC",
     "cost": 3.29,
     "pvp": 7.9,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282847073.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282954436",
@@ -4476,8 +4923,9 @@
     "detall": "POLPO 14x14-2L MC",
     "cost": 3.96,
     "pvp": 9.9,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282954436.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282955013",
@@ -4486,8 +4934,9 @@
     "detall": "POLTS 14x14-2L MC",
     "cost": 3.96,
     "pvp": 9.9,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282955013.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282929373",
@@ -4496,8 +4945,9 @@
     "detall": "AFRA PORAF 13",
     "cost": 2.66,
     "pvp": 6.5,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282929373.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282929397",
@@ -4506,8 +4956,9 @@
     "detall": "AFRA VARIEGATA POAVA 13",
     "cost": 2.66,
     "pvp": 6.5,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282929397.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282960444",
@@ -4516,8 +4967,9 @@
     "detall": "AFRA VARIEGATA POAVA 5L",
     "cost": 10.1,
     "pvp": 21.5,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282960444.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282549427",
@@ -4526,8 +4978,9 @@
     "detall": "ROMAN 16",
     "cost": 2.46,
     "pvp": 5.9,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282549427.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282124785",
@@ -4536,8 +4989,9 @@
     "detall": "ROMAN 10L E",
     "cost": 12.23,
     "pvp": 25.9,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282124785.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282940484",
@@ -4546,8 +5000,9 @@
     "detall": "ROMAN 23 MC E",
     "cost": 6.48,
     "pvp": 13.9,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282940484.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282861208",
@@ -4556,8 +5011,9 @@
     "detall": "ROMAN 17 E",
     "cost": 2.82,
     "pvp": 6.9,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282861208.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282012563",
@@ -4566,8 +5022,9 @@
     "detall": "ROMAN 13",
     "cost": 1.3,
     "pvp": 3.5,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282012563.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282012570",
@@ -4576,8 +5033,9 @@
     "detall": "ROMAN 2,5L",
     "cost": 2.78,
     "pvp": 6.9,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282012570.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282012327",
@@ -4586,8 +5044,9 @@
     "detall": "PROST 10L",
     "cost": 11.36,
     "pvp": 23.9,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282012327.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282485831",
@@ -4596,8 +5055,9 @@
     "detall": "PROST 14 MC E",
     "cost": 1.8,
     "pvp": 4.5,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282485831.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282012310",
@@ -4606,8 +5066,9 @@
     "detall": "PROST 5L",
     "cost": 4.65,
     "pvp": 11.5,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282012310.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282451744",
@@ -4616,8 +5077,9 @@
     "detall": "PROST 2L E",
     "cost": 2.46,
     "pvp": 5.9,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282451744.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8447125093241",
@@ -4626,8 +5088,9 @@
     "detall": "PROST 25L",
     "cost": 22.05,
     "pvp": 46.5,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8447125093241.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282139062",
@@ -4636,8 +5099,9 @@
     "detall": "PROST 16 E",
     "cost": 2.46,
     "pvp": 5.9,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282139062.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282936999",
@@ -4646,8 +5110,9 @@
     "detall": "RUSSC 18 Penjador",
     "cost": 5.56,
     "pvp": 11.9,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282936999.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282489884",
@@ -4656,8 +5121,9 @@
     "detall": "SALVA 2,5L",
     "cost": 4.12,
     "pvp": 9.9,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282489884.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282767852",
@@ -4666,8 +5132,9 @@
     "detall": "SAGAL 2,5L E",
     "cost": 3.41,
     "pvp": 8.5,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282767852.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8447125213076",
@@ -4676,8 +5143,9 @@
     "detall": "HEAT HERO BLUE SAHER 5L",
     "cost": 7.15,
     "pvp": 15.5,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8447125213076.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282767869",
@@ -4686,8 +5154,9 @@
     "detall": "SALHO 2,5L E",
     "cost": 3.44,
     "pvp": 8.5,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282767869.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282009945",
@@ -4696,8 +5165,9 @@
     "detall": "AJEDR 10,5",
     "cost": 0.74,
     "pvp": 2.5,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282009945.jpg",
+    "nom_comu": "Sajolida de bosc",
+    "revisada": true
   },
   {
     "ean": "8429282827891",
@@ -4706,8 +5176,9 @@
     "detall": "SEDBU 15 Penjador",
     "cost": 5.35,
     "pvp": 11.5,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282827891.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282459054",
@@ -4716,8 +5187,9 @@
     "detall": "SEDUM 13",
     "cost": 1.27,
     "pvp": 3.5,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282459054.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282810633",
@@ -4726,8 +5198,9 @@
     "detall": "SENMA 14",
     "cost": 3.65,
     "pvp": 8.9,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282810633.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282827938",
@@ -4736,8 +5209,9 @@
     "detall": "SERNE 15 Penjador",
     "cost": 5.35,
     "pvp": 11.5,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282827938.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282644566",
@@ -4746,8 +5220,9 @@
     "detall": "SENAQ 14",
     "cost": 3.65,
     "pvp": 8.9,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282644566.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282926808",
@@ -4756,8 +5231,9 @@
     "detall": "SENAQ 2,5L Dry Paradise",
     "cost": 4.97,
     "pvp": 11.9,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282926808.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282623196",
@@ -4766,8 +5242,9 @@
     "detall": "SENCE 14",
     "cost": 3.65,
     "pvp": 8.9,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282623196.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282004117",
@@ -4776,8 +5253,9 @@
     "detall": "CIMAR 10,5",
     "cost": 0.7,
     "pvp": 1.9,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282004117.jpg",
+    "nom_comu": "Cinerària gris",
+    "revisada": true
   },
   {
     "ean": "8429282636325",
@@ -4786,8 +5264,9 @@
     "detall": "SENCR 14",
     "cost": 3.65,
     "pvp": 8.9,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282636325.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282623189",
@@ -4796,8 +5275,9 @@
     "detall": "SENHI 14",
     "cost": 3.65,
     "pvp": 8.9,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282623189.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282827877",
@@ -4806,8 +5286,9 @@
     "detall": "SENJA 15 Penjador",
     "cost": 5.35,
     "pvp": 11.5,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282827877.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282623172",
@@ -4816,8 +5297,9 @@
     "detall": "SENKI 14",
     "cost": 3.65,
     "pvp": 8.9,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282623172.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282644573",
@@ -4826,8 +5308,9 @@
     "detall": "SENMI 14",
     "cost": 3.65,
     "pvp": 8.9,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282644573.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282909184",
@@ -4836,8 +5319,9 @@
     "detall": "SENRO 16 Penjador E",
     "cost": 7.52,
     "pvp": 15.9,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282909184.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282525643",
@@ -4846,8 +5330,9 @@
     "detall": "STABY 2L E",
     "cost": 3.03,
     "pvp": 7.5,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282525643.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282300790",
@@ -4856,8 +5341,9 @@
     "detall": "STITE 10,5",
     "cost": 0.92,
     "pvp": 2.9,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282300790.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282338465",
@@ -4866,8 +5352,9 @@
     "detall": "STITE 13 E",
     "cost": 2.04,
     "pvp": 4.9,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282338465.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282459108",
@@ -4876,8 +5363,9 @@
     "detall": "STITE 10,5 Sin etiq E",
     "cost": 0.83,
     "pvp": 2.5,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282459108.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282460517",
@@ -4886,8 +5374,9 @@
     "detall": "STITE 4L",
     "cost": 4.65,
     "pvp": 11.5,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282460517.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282549380",
@@ -4896,8 +5385,9 @@
     "detall": "FAAUR 16",
     "cost": 2.46,
     "pvp": 5.9,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282549380.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282401367",
@@ -4906,8 +5396,9 @@
     "detall": "FAAUR 13",
     "cost": 1.3,
     "pvp": 3.5,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282401367.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282762567",
@@ -4916,8 +5407,9 @@
     "detall": "TRPPU 16 Penjador E",
     "cost": 4.29,
     "pvp": 10.5,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282762567.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282735486",
@@ -4926,8 +5418,9 @@
     "detall": "TRPPU 10,5 E",
     "cost": 1.68,
     "pvp": 4.5,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282735486.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282952630",
@@ -4936,8 +5429,9 @@
     "detall": "TRASI 10,5 E",
     "cost": 1.64,
     "pvp": 3.9,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282952630.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282338762",
@@ -4946,8 +5440,9 @@
     "detall": "TRADE 18 Penjador",
     "cost": 5.39,
     "pvp": 11.5,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282338762.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282380570",
@@ -4956,8 +5451,9 @@
     "detall": "TRADE 25 Penjador",
     "cost": 7.89,
     "pvp": 16.9,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282380570.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282013829",
@@ -4966,8 +5462,9 @@
     "detall": "TRADE 10,5",
     "cost": 1.39,
     "pvp": 3.5,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282013829.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282553950",
@@ -4976,8 +5473,9 @@
     "detall": "TRIFR 13 E",
     "cost": 2.27,
     "pvp": 5.5,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282553950.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282850028",
@@ -4986,8 +5484,9 @@
     "detall": "TULBA 2L E",
     "cost": 3.03,
     "pvp": 7.5,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282850028.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282376740",
@@ -4996,8 +5495,9 @@
     "detall": "TULBA 14x14-2L MC",
     "cost": 2.88,
     "pvp": 6.9,
-    "imatge": "",
-    "nom_comu": ""
+    "imatge": "img/plantes/8429282376740.jpg",
+    "nom_comu": "Seient de sogra",
+    "revisada": true
   },
   {
     "ean": "8429282923807",
