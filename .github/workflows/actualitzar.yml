@@ -8,11 +8,12 @@ on:
 
 permissions:
   contents: write
+  actions: write
 
 jobs:
   actualitzar:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 30
 
     steps:
       - name: Descarregar repositori
@@ -28,7 +29,7 @@ jobs:
           pip install playwright pdfplumber pandas beautifulsoup4 requests
           playwright install chromium
 
-      - name: Executar robot de Corma (PDF Setmanal i Fotos)
+      - name: Executar robot de Corma (Fascicle setmanal)
         env:
           CORMA_USER: ${{ secrets.CORMA_USER }}
           CORMA_PASS: ${{ secrets.CORMA_PASS }}
@@ -37,10 +38,22 @@ jobs:
           mkdir -p img/plantes
           python bot_corma.py
 
-      - name: Guardar nou catàleg i fotos a GitHub
+      - name: Guardar progrés i fotos a GitHub
         run: |
           git config --local user.email "bot@gardenlookbarcelona.com"
           git config --local user.name "GardenLook Bot"
-          git add data/cataleg.json img/plantes/
-          git commit -m "Actualització setmanal catàleg PDF i fotos Corma" || exit 0
+          git add data/cataleg.json data/estat_actualitzacio.json img/plantes/
+          git commit -m "Actualització catàleg setmanal (fascicle)" || exit 0
           git push
+
+      - name: Continuar amb el següent fascicle si no ha acabat
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          COMPLETAT=$(python -c "import json; print(json.load(open('data/estat_actualitzacio.json')).get('completat', True))")
+          if [ "$COMPLETAT" = "False" ]; then
+            echo "Encara queden fascicles pendents. Llançant següent bloc..."
+            gh workflow run actualitzar.yml
+          else
+            echo "Tots els fascicles s'han completat al 100%!"
+          fi
