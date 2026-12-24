@@ -11,6 +11,7 @@
   <meta property="og:image" content="img/logo.jpg" />
   <meta property="og:type" content="website" />
   <style>
+    /* # [BLOC 1: VARIABLES DE COLOR I BASE] */
     :root {
       --verd-fosc: #163020;
       --verd-mig: #2c5e3b;
@@ -27,19 +28,7 @@
     html.text-gran { font-size: 18px; }
     body { background-color: var(--crema); color: var(--text); line-height: 1.6; }
 
-    /* Barra superior de progrés de lectura */
-    .barra-progres {
-      position: fixed;
-      top: 0;
-      left: 0;
-      height: 3px;
-      background: linear-gradient(90deg, var(--terra), #e69d73);
-      width: 0%;
-      z-index: 250;
-      transition: width 0.1s ease-out;
-    }
-
-    /* Capçalera amb llum orgànica suau */
+    /* # [BLOC 2: CAPÇALERA I MENÚ DE NAVEGACIÓ] */
     @keyframes llumBotanica {
       0% { background-position: 0% 50%; }
       50% { background-position: 100% 50%; }
@@ -89,7 +78,6 @@
     }
     .btn-ig:hover { background: var(--blanc); color: var(--verd-fosc); }
 
-    /* Navegació */
     nav {
       position: sticky;
       top: 0;
@@ -128,6 +116,7 @@
     }
     .btn-lletra.actiu { background: var(--verd-fosc); color: var(--blanc); }
 
+    /* # [BLOC 3: CONTENIDOR PRINCIPAL, BÀNERS I FILTRES] */
     main { max-width: 1180px; margin: 1.5rem auto; padding: 0 1rem 4rem; }
     .seccio { display: none; }
     .seccio.activa { display: block; animation: fadeIn 0.25s ease; }
@@ -161,45 +150,6 @@
       margin: 2rem 0;
     }
 
-    /* Els més demanats */
-    .bloc-top-vendes {
-      background: linear-gradient(to right, #f3f8f4, #ffffff);
-      border: 1px solid #d4e3d9;
-      border-radius: 12px;
-      padding: 1.1rem 1.2rem;
-      margin-bottom: 1.5rem;
-      box-shadow: 0 2px 8px rgba(0,0,0,0.03);
-    }
-    .bloc-top-vendes h3 { font-family: Georgia, serif; font-size: 1.12rem; color: var(--verd-fosc); margin-bottom: 0.75rem; }
-    .graella-top { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 0.85rem; }
-    .targeta-top {
-      background: var(--blanc);
-      border: 1px solid #e2eae5;
-      border-radius: 10px;
-      padding: 0.75rem;
-      display: flex;
-      align-items: center;
-      gap: 0.75rem;
-      transition: transform 0.15s ease;
-    }
-    .targeta-top:hover { transform: translateY(-2px); border-color: var(--verd-mig); }
-    .targeta-top img { width: 64px; height: 64px; border-radius: 8px; object-fit: cover; cursor: zoom-in; flex-shrink: 0; }
-    .targeta-top-info { flex: 1; min-width: 0; }
-    .badge-top {
-      display: inline-block;
-      background: #fef3c7;
-      color: #92400e;
-      font-size: 0.65rem;
-      font-weight: 700;
-      padding: 0.1rem 0.45rem;
-      border-radius: 4px;
-      text-transform: uppercase;
-      margin-bottom: 2px;
-    }
-    .targeta-top-info h4 { font-size: 0.9rem; color: var(--verd-fosc); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-    .targeta-top-peu { display: flex; justify-content: space-between; align-items: center; margin-top: 0.35rem; }
-
-    /* Assistent d'ubicació i botó Test */
     .assistent-ubicacio {
       background: var(--verd-clar);
       padding: 0.85rem 1rem;
@@ -222,7 +172,6 @@
       font-size: 0.81rem;
       font-weight: 600;
       cursor: pointer;
-      transition: 0.15s;
     }
     .btn-ubicacio.actiu, .btn-ubicacio:hover { background: var(--verd-mig); color: var(--blanc); border-color: var(--verd-mig); }
     .btn-assessor {
@@ -234,7 +183,6 @@
       font-weight: 700;
       font-size: 0.85rem;
       cursor: pointer;
-      box-shadow: 0 3px 10px rgba(22, 48, 32, 0.2);
     }
 
     .barra-filtres { display: flex; flex-wrap: wrap; gap: 0.65rem; margin-bottom: 0.75rem; }
@@ -260,18 +208,18 @@
     .chip-filtre:hover, .chip-filtre.actiu { background: var(--verd-fosc); color: var(--blanc); border-color: var(--verd-fosc); }
     .comptador-resultats { font-size: 0.85rem; color: var(--gris); margin-bottom: 1rem; }
 
-    /* Graella de targetes amb Scroll Reveal i zoom orgànic */
+    /* # [BLOC 4: TARGETES DE PRODUCTES I RETALLS D'IMATGES] */
     .graella {
       display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      grid-template-columns: repeat(auto-fill, minmax(265px, 1fr));
       gap: 1.3rem;
     }
     .revelar {
       opacity: 0;
-      transform: translateY(22px) scale(0.98);
-      transition: opacity 0.55s cubic-bezier(0.22, 1, 0.36, 1), transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+      transform: translateY(18px);
+      transition: opacity 0.45s ease, transform 0.45s ease;
     }
-    .revelar.visible { opacity: 1; transform: translateY(0) scale(1); }
+    .revelar.visible { opacity: 1; transform: translateY(0); }
     .targeta {
       position: relative;
       background: var(--blanc);
@@ -282,7 +230,7 @@
       flex-direction: column;
       justify-content: space-between;
       border: 1px solid #eaece9;
-      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease;
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
     }
     .targeta:hover { transform: translateY(-4px); box-shadow: 0 10px 24px rgba(0,0,0,0.1); }
     .btn-fav {
@@ -313,17 +261,35 @@
       font-weight: 600;
       padding: 0.22rem 0.55rem;
       border-radius: 12px;
-      backdrop-filter: blur(4px);
     }
-    .targeta img {
+    .targeta-img-real {
       width: 100%;
-      height: 210px;
+      height: 220px;
       object-fit: cover;
       background: #eef3ef;
       cursor: zoom-in;
-      transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+      display: block;
     }
-    .targeta:hover img { transform: scale(1.06); }
+    .retall-poster {
+      width: 100%;
+      height: 230px;
+      background-repeat: no-repeat;
+      cursor: zoom-in;
+      border-bottom: 1px solid #eef2ef;
+    }
+    .capcalera-botanica {
+      height: 115px;
+      background: linear-gradient(135deg, #eaf3ed 0%, #d5e6dc 100%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding-top: 14px;
+      border-bottom: 1px solid #e0ebe4;
+    }
+    .capcalera-botanica span.icona { font-size: 2.3rem; line-height: 1; }
+    .capcalera-botanica span.ref { font-size: 0.72rem; color: var(--verd-mig); font-weight: 700; margin-top: 6px; letter-spacing: 0.5px; }
+
     .targeta-cos { padding: 1.1rem; flex: 1; display: flex; flex-direction: column; justify-content: space-between; }
     .etiqueta {
       display: inline-block;
@@ -366,18 +332,9 @@
       border-radius: 8px;
       font-weight: 600;
       cursor: pointer;
-      transition: 0.15s;
     }
     .btn-afegir:hover { background: var(--verd-fosc); }
     .btn-afegir.afegit { background: var(--verd-fosc); transform: scale(0.97); }
-
-    /* Esquelets animats */
-    .skeleton-card { background: var(--blanc); border-radius: 14px; overflow: hidden; border: 1px solid #eaece9; padding-bottom: 1rem; }
-    .skeleton-box { background: linear-gradient(90deg, #eef3ef 25%, #e2ebe5 50%, #eef3ef 75%); background-size: 200% 100%; animation: shimmer 1.4s infinite; }
-    @keyframes shimmer { 0% { background-position: 200% 0; } 100% { background-position: -200% 0; } }
-    .skeleton-img { height: 210px; width: 100%; }
-    .skeleton-line { height: 14px; margin: 12px 16px 0; border-radius: 6px; }
-    .skeleton-line.curta { width: 55%; }
 
     .btn-mes {
       display: block;
@@ -392,20 +349,42 @@
     }
     .btn-mes:hover { background: var(--verd-mig); color: var(--blanc); }
 
-    /* Guia, B2B i Control de Qualitat */
-    .guia-bloc, .carta-b2b, .bloc-qualitat-web {
+    /* # [BLOC 5: ESTILS GUIA D'HORT, COMERÇOS I CONTROL DE QUALITAT] */
+    .guia-bloc, .bloc-comercial, .bloc-qualitat-web {
       background: var(--blanc);
       border-radius: 14px;
       padding: 1.8rem;
       margin-bottom: 1.3rem;
       box-shadow: 0 2px 10px rgba(0,0,0,0.05);
     }
-    .guia-bloc h2, .carta-b2b h2, .capcalera-qualitat h2 { font-family: Georgia, serif; color: var(--verd-fosc); margin-bottom: 0.8rem; }
+    .guia-bloc h2, .bloc-comercial h2, .capcalera-qualitat h2 { font-family: Georgia, serif; color: var(--verd-fosc); margin-bottom: 0.6rem; }
     .guia-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(225px, 1fr)); gap: 1rem; margin-top: 1rem; }
     .consell-card { background: var(--verd-clar); padding: 1.1rem; border-radius: 10px; }
+    .consell-card.destacat { background: #fff9f2; border-left: 4px solid var(--terra); }
     .consell-card.alerta { background: #fef2f2; border-left: 4px solid #dc2626; }
     .consell-card h4 { color: var(--verd-fosc); margin-bottom: 0.35rem; }
-    .carta-b2b p { margin-bottom: 0.95rem; }
+    .pas-trasplantament {
+      display: flex;
+      gap: 0.85rem;
+      align-items: flex-start;
+      background: var(--crema);
+      padding: 0.9rem 1rem;
+      border-radius: 10px;
+      border: 1px solid #e5e8e6;
+    }
+    .num-pas {
+      background: var(--verd-fosc);
+      color: var(--blanc);
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 0.85rem;
+      flex-shrink: 0;
+    }
 
     .capcalera-qualitat { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1rem; margin-bottom: 1.2rem; }
     .graella-ressenyes { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1rem; }
@@ -416,6 +395,7 @@
     .estrella-btn { background: var(--verd-clar); border: 1px solid #bfd4c7; color: var(--verd-fosc); padding: 0.4rem 0.75rem; border-radius: 8px; font-weight: 700; cursor: pointer; }
     .estrella-btn.activa { background: var(--verd-fosc); color: var(--blanc); }
 
+    /* # [BLOC 6: PEU DE PÀGINA, CARRETÓ FLOTANT I MODALS] */
     footer {
       background: var(--verd-fosc);
       color: #d8eadf;
@@ -541,8 +521,6 @@
       nav { justify-content: flex-start; overflow-x: auto; flex-wrap: nowrap; -webkit-overflow-scrolling: touch; scrollbar-width: none; padding: 0.65rem 0.8rem; }
       nav::-webkit-scrollbar { display: none; }
       nav button { flex-shrink: 0; font-size: 0.85rem; }
-      .graella-top { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 0.85rem; padding-bottom: 0.5rem; -webkit-overflow-scrolling: touch; }
-      .targeta-top { min-width: 245px; scroll-snap-align: start; }
       .fila-doble { grid-template-columns: 1fr; }
       .header-inner { justify-content: center; text-align: center; }
       .marca { flex-direction: column; }
@@ -551,8 +529,7 @@
 </head>
 <body>
 
-<div id="barra-progres" class="barra-progres"></div>
-
+<!-- # [BLOC 7: CAPÇALERA VISUAL I MENÚ PRINCIPAL] -->
 <header>
   <div class="header-inner">
     <div class="marca">
@@ -577,10 +554,11 @@
 </nav>
 
 <main>
+  <!-- # [BLOC 8: SECCIÓ 1 - CATÀLEG SETMANAL DE VIVER] -->
   <section id="setmanal" class="seccio activa">
     <div class="banner-estat">
       <strong>📅 Com s'organitzen les comandes setmanals?</strong>
-      <p style="margin-top:4px;">El catàleg està obert <strong>de dimarts a dilluns</strong>. Els <strong>dilluns</strong> realitzem la selecció presencial de les plantes al viver per organitzar les rutes i servir-les agrupades <strong>entre dijous i divendres</strong>.</p>
+      <p style="margin-top:4px;">Els <strong>dilluns</strong> realitzem la selecció presencial de les plantes al viver per organitzar les rutes i servir-les agrupades <strong>entre dijous i divendres</strong>.</p>
       <div class="pildores-info">
         <span class="pildora">🚚 Transport inclòs en comandes ≥ 150 €</span>
         <span class="pildora">🔍 Selecció de qualitat al viver</span>
@@ -595,11 +573,6 @@
     </div>
 
     <div id="zona-cataleg">
-      <div id="bloc-mes-venuts" class="bloc-top-vendes" style="display:none;">
-        <h3>🔥 Els més demanats aquesta setmana</h3>
-        <div id="graella-top-vendes" class="graella-top"></div>
-      </div>
-
       <div class="assistent-ubicacio">
         <div class="grup-ubicacions">
           <span>🧭 Ubicació:</span>
@@ -635,1115 +608,52 @@
       </div>
 
       <p id="comptador-resultats" class="comptador-resultats"></p>
-      <div id="graella-productes" class="graella">
-        <div class="skeleton-card"><div class="skeleton-box skeleton-img"></div><div class="skeleton-box skeleton-line curta"></div><div class="skeleton-box skeleton-line"></div></div>
-        <div class="skeleton-card"><div class="skeleton-box skeleton-img"></div><div class="skeleton-box skeleton-line curta"></div><div class="skeleton-box skeleton-line"></div></div>
-        <div class="skeleton-card"><div class="skeleton-box skeleton-img"></div><div class="skeleton-box skeleton-line curta"></div><div class="skeleton-box skeleton-line"></div></div>
-        <div class="skeleton-card"><div class="skeleton-box skeleton-img"></div><div class="skeleton-box skeleton-line curta"></div><div class="skeleton-box skeleton-line"></div></div>
-      </div>
+      <div id="graella-productes" class="graella"><p>Carregant catàleg setmanal de viver...</p></div>
       <button id="btn-carregar-mes" class="btn-mes" style="display:none;" onclick="carregarMesProductes()">+ Veure més plantes del catàleg</button>
     </div>
   </section>
 
+  <!-- # [BLOC 9: SECCIÓ 2 - LOTS PRÈMIUM 150 €] -->
   <section id="lots" class="seccio">
     <div class="banner-estat">
-      <strong>✨ Transformació integral en una sola entrega (150 € — Transport inclòs):</strong> Cada lot inclou entre 10 i 18 plantes grans seleccionades amb rigor al viver, transport propi VIP inclòs i pagament al rebre-les. <em>(Clica qualsevol imatge per ampliar-la)</em>.
+      <strong>✨ Transformació integral en una sola entrega (150 € — Transport inclòs):</strong> Cada lot inclou entre 10 i 18 plantes grans seleccionades amb rigor al viver, transport propi VIP inclòs i pagament al rebre-les. <em>(Clica qualsevol imatge per ampliar el pòster complet)</em>.
     </div>
     <div class="graella" id="graella-lots"></div>
   </section>
 
+  <!-- # [BLOC 10: SECCIÓ 3 - HORT URBÀ I LLAVORS] -->
   <section id="hort" class="seccio">
     <div class="banner-estat">
-      <strong>👨‍👩‍👧‍👦 Aprenentatge familiar i regal sostenible:</strong> Ideal per a balcons, terrasses, patis, jardins i regals d'aniversari, Nadal o Reis.
+      <strong>👨‍👩‍👧‍👦 Aprenentatge familiar i regal sostenible:</strong> Caixes de llavors amb fibra de coco i tests biodegradables, i subscripció mensual de planter fresc per a balcó o terrassa.
     </div>
     <div class="graella" id="graella-hort"></div>
   </section>
 
+  <!-- # [BLOC 11: SECCIÓ 4 - CONSELLS DE CURA] -->
   <section id="consells" class="seccio">
     <div class="guia-bloc">
       <h2>🌱 Guia Completa per Cultivar Hortalisses a Casa</h2>
       <p>Del planter al trasplantament: tots els secrets per començar amb bon peu amb els nostres sobrets de llavors, fibra de coco i planter biodegradable.</p>
+
+      <h3 style="color:var(--verd-fosc); margin:1.3rem 0 0.5rem; font-size:1.08rem;">Què és un Planter i Per Què és Important?</h3>
+      <p style="font-size:0.9rem; color:var(--gris);">Un planter és un espai preparat per germinar llavors i fer créixer les plàntules fins que estiguin llestes pel trasplantament. Recorda que el moment més delicat és el trasplantament: cal manipular-les amb molta cura per no danyar les arrels joves.</p>
       <div class="guia-grid">
-        <div class="consell-card">
-          <h4>1. Hidratació Prèvia (24-48 h)</h4>
-          <p>Manteniu les llavors en remull entre 24 i 48 hores abans de la sembra per activar el seu metabolisme adormit i augmentar la taxa de germinació.</p>
-        </div>
-        <div class="consell-card">
-          <h4>2. Profunditat i Sembra</h4>
-          <p>Enterreu les llavors entre 3 i 4 vegades la seva mida. Poseu 2 o 3 llavors per alvèol per assegurar l'èxit i etiqueteu sempre què heu plantat i quan.</p>
-        </div>
-        <div class="consell-card">
-          <h4>3. Temperatura i Reg</h4>
-          <p>Manteniu l'ambient entre 16 i 24 °C. Utilitzeu sempre un <strong>polvoritzador</strong> per regar sense arrossegar les llavors minúscules.</p>
-        </div>
-        <div class="consell-card">
-          <h4>4. El Moment del Trasplantament</h4>
-          <p>Entre les setmanes 3 i 6, quan tinguin mínim <strong>2 parelles de fulles vertaderes</strong>. Regueu abans, feu-ho en dies núvols o a la tarda i agafeu sempre per les fulles o la soca, mai per la tija.</p>
-        </div>
+        <div class="consell-card"><h4>📐 Estalvi d'Espai</h4><p>No ocupes espai valuós de producció a l'hort o jardineres mentre les plantes encara són petites.</p></div>
+        <div class="consell-card"><h4>💧 Cura Facilitada</h4><p>Facilita el regat, la vigilància i la cura concentrada de totes les plàntules en un sol lloc protegit.</p></div>
+        <div class="consell-card"><h4>📅 Planificació Òptima</h4><p>Permet avançar les primeres fases de cultiu a casa quan el temps exterior encara no és l'adequat.</p></div>
+        <div class="consell-card"><h4>🏆 Selecció Natural</h4><p>Permet observar-les i triar els millors exemplars i més vigorosos per al trasplantament definitiu.</p></div>
       </div>
-    </div>
 
-    <div class="guia-bloc">
-      <h2>⚠️ Errors Típics a Evitar i Solucions Naturals</h2>
+      <h3 style="color:var(--verd-fosc); margin:1.5rem 0 0.5rem; font-size:1.08rem;">5 Consells Clau per Preparar el Planter</h3>
       <div class="guia-grid">
-        <div class="consell-card alerta">
-          <h4>Excés d'Aigua i Fong Blanc</h4>
-          <p>Comproveu la humitat abans de regar (màxim 4 cops per setmana). Si surt fong blanc superficial, empolvoreu <strong>canyella en pols</strong> o apliqueu una <strong>infusió de camamilla</strong>.</p>
-        </div>
-        <div class="consell-card alerta">
-          <h4>Enfilament de les Plàntules</h4>
-          <p>Passa per falta de llum directa: la planta s'estira massa i es debilita. Apropeu el planter a una finestra ben il·luminada des del primer dia.</p>
-        </div>
+        <div class="consell-card"><h4>1. Profunditat Adequada</h4><p>Enterreu les llavors entre <strong>3 i 4 vegades la seva mida</strong>. Massa superficial o massa profund compromet la germinació.</p></div>
+        <div class="consell-card"><h4>2. Múltiples Llavors</h4><p>Poseu <strong>2 o 3 llavors per alvèol</strong> per assegurar l'èxit. Més endavant podeu aclarir o aprofitar les plàntules.</p></div>
+        <div class="consell-card"><h4>3. Etiquetatge Essencial</h4><p>Marqueu sempre què heu plantat i la data. Sembla obvi, però és molt fàcil d'oblidar i crear confusió!</p></div>
+        <div class="consell-card"><h4>4. Temperatura Ideal</h4><p>Manteniu l'ambient entre <strong>16 i 24 °C</strong> per afavorir una germinació òptima i regular.</p></div>
+        <div class="consell-card"><h4>5. Paciència i Observació</h4><p>Les condicions ambientals poden allargar la germinació. No desanimeu-vos si alguna varietat triga una mica més del previst.</p></div>
       </div>
-    </div>
-  </section>
 
-  <section id="empreses" class="seccio">
-    <div class="carta-b2b">
-      <h2>🏢 Naturalització Urbana per a Comerços, Comunitats i Entitats</h2>
-      <p>Benvolguts,</p>
-      <p>Ens adrecem a la vostra agrupació comercial o entitat per presentar-vos una proposta única de naturalització urbana. Avui dia, la clientela busca experiències de compra més humanes, càlides i sostenibles; un local que respira natura transmet immediatament sensibilitat, confort i proximitat.</p>
-      <p>Des de <strong>Garden Look Barcelona</strong> volem ajudar els comerços i comunitats a transformar el seu espai de cop per un <strong>preu tancat de 150 € per lot (de 10 a 18 plantes grans seleccionades)</strong>, provinents directament de viver propi del Maresme i amb transport VIP a la porta inclòs:</p>
-      <ul style="margin: 0 0 1rem 1.5rem;">
-        <li><strong>Caliu interior i aparadors:</strong> El lot <em>Interior Tropical</em> o l'<em>Oasi de Cactus</em> creen ambients altament estètics i acollidors que conviden a entrar i quedar-se.</li>
-        <li><strong>Entrades i exteriors amb encant:</strong> El lot <em>Aromàtiques Gourmet Pro</em> (amb mini llimoner) o el de <em>Superaliments</em> aporten fragància i identitat local.</li>
-      </ul>
-      <p><strong>La nostra política de transparència i qualitat:</strong></p>
-      <ul style="margin: 0 0 1rem 1.5rem;">
-        <li><strong>Sense pagaments per avançat:</strong> El pagament es realitza exclusivament en el moment del lliurament, després de revisar el producte a la mateixa porta.</li>
-        <li><strong>Garantia de qualitat botànica:</strong> Seleccionem personalment cada exemplar; si una planta no compleix els requisits òptims al viver, no s'inclou ni es cobra.</li>
-      </ul>
-      <p>Per coordinar una comanda única per a la vostra entitat o comerç, podeu afegir qualsevol Lot Prèmium al carretó marcant la modalitat <em>Compra Única Entitat/Empresa</em> o escriure'ns directament:</p>
-      <a href="mailto:gardenlookbarcelona@gmail.com" class="btn-afegir" style="display:inline-block; text-decoration:none; margin-top:0.5rem;">✉️ Contactar amb gardenlookbarcelona@gmail.com</a>
-    </div>
-  </section>
+      <h3 style="color:var(--verd-fosc); margin:1.5rem 0 0.5rem; font-size:1.08rem;">Tècniques de Reg i Hidratació Prèvia</h3>
+      <div class="guia-grid">
 
-  <section class="bloc-qualitat-web revelar">
-    <div class="capcalera-qualitat">
-      <div>
-        <h2>🛡️ Control de Qualitat i Experiències Verificades</h2>
-        <p style="font-size:0.88rem; color:var(--gris);">Només publiquem comentaris contrastats de comandes reals entregades al Maresme, Barcelona i Girona.</p>
-      </div>
-      <button class="btn-assessor" onclick="obrirModalOpinio()">✍️ Valorar la meva entrega (Privat)</button>
-    </div>
-    <div id="graella-ressenyes" class="graella-ressenyes"></div>
-  </section>
-</main>
 
-<footer>
-  <div class="footer-inner">
-    <div>
-      <h4>🌿 Garden Look Barcelona</h4>
-      <p>Atmosphere, design &amp; maintenance. Planta viva seleccionada al Maresme amb logística pròpia.</p>
-      <button class="btn-secundari" style="margin-top:0.75rem; width:auto; padding:0.45rem 0.9rem; font-size:0.82rem;" onclick="consultaRapidaWhatsApp()">💬 Tens dubtes? Pregunta'ns per WhatsApp</button>
-    </div>
-    <div>
-      <h4>🚚 Logística i Entregues</h4>
-      <p>Comandes obertes de dimarts a dilluns. Selecció al viver els dilluns i entregues agrupades dijous i divendres a Barcelona, Maresme i Girona. <strong>Transport inclòs en comandes ≥ 150 €.</strong></p>
-      <p style="margin-top:0.5rem; font-size:0.8rem; opacity:0.85;">📲 <strong>Consell:</strong> Prem <em>"Afegeix a la pantalla d'inici"</em> al teu navegador per tenir el catàleg setmanal com una App al mòbil.</p>
-    </div>
-    <div>
-      <h4>🛡️ Garantia de Qualitat</h4>
-      <p>Totes les comandes estan subjectes a la disponibilitat real i a l'estat sanitari i estètic de la planta en el moment de la selecció al viver. Pagament contra reemborsament.</p>
-    </div>
-  </div>
-</footer>
-
-<div id="toast" class="toast">✅ Producte afegit a la comanda</div>
-<button id="btn-amunt" class="btn-amunt" title="Tornar a dalt" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">↑</button>
-<button class="carreto-flotant" onclick="obrirCarreto()">🛒 La meva comanda (<span id="comptador-carreto">0</span>)</button>
-
-<div id="visor-img" class="visor-img" onclick="this.classList.remove('obert')">
-  <img id="visor-img-gran" src="" alt="Vista ampliada" />
-</div>
-
-<div id="modal-fitxa" class="modal" onclick="if(event.target===this) tancarFitxaBotanica()">
-  <div class="modal-contingut" style="max-width: 460px;">
-    <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.8rem;">
-      <h2 id="fitxa-titol" style="font-family:Georgia, serif; color:var(--verd-fosc); font-size:1.3rem;">🌿 Fitxa de Cura</h2>
-      <button onclick="tancarFitxaBotanica()" style="background:none; border:none; font-size:1.5rem; cursor:pointer;">✕</button>
-    </div>
-    <p id="fitxa-subtitol" style="font-size:0.85rem; color:var(--gris); margin-bottom:1rem;"></p>
-    <div id="fitxa-contingut" style="display:flex; flex-direction:column; gap:0.65rem;"></div>
-  </div>
-</div>
-
-<div id="modal-opinio" class="modal" onclick="if(event.target===this) tancarModalOpinio()">
-  <div class="modal-contingut">
-    <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.75rem;">
-      <h2>📋 Enquesta Privada de Qualitat</h2>
-      <button onclick="tancarModalOpinio()" style="background:none; border:none; font-size:1.5rem; cursor:pointer;">✕</button>
-    </div>
-    <p style="font-size:0.85rem; color:#555; margin-bottom:0.8rem;">
-      La teva opinió <strong>no es publica automàticament</strong>; s'envia directament al nostre equip de qualitat per millorar el servei. Si ens dones permís, la verificarem i l'afegirem a la web.
-    </p>
-    <div class="form-grup">
-      <label>Com valores l'estat i la frescor de les plantes rebudes?</label>
-      <div class="estrelles-selector">
-        <button type="button" class="estrella-btn" onclick="triarNotaQualitat(3, this)">3/5 Correcte</button>
-        <button type="button" class="estrella-btn" onclick="triarNotaQualitat(4, this)">4/5 Molt bé</button>
-        <button type="button" class="estrella-btn activa" onclick="triarNotaQualitat(5, this)">5/5 Excel·lent</button>
-      </div>
-    </div>
-    <div class="form-grup">
-      <label>El teu nom i població (Ex. Anna M. — Mataró) *</label>
-      <input type="text" id="opinio-nom" placeholder="Ex. Anna M. — Mataró" />
-    </div>
-    <div class="form-grup">
-      <label>Què vas demanar? (Ex. Lot Balcó Mediterrani / Plantes setmanals)</label>
-      <input type="text" id="opinio-producte" placeholder="Ex. Lot Interior Tropical" />
-    </div>
-    <div class="form-grup">
-      <label>Explica'ns com ha anat l'entrega i la qualitat de la planta *</label>
-      <textarea id="opinio-text" rows="3" placeholder="Ex. Les plantes van arribar impecables i molt ben protegides..."></textarea>
-    </div>
-    <div class="form-grup" style="display:flex; gap:0.5rem; align-items:flex-start;">
-      <input type="checkbox" id="opinio-permis" style="width:auto; margin-top:4px;" checked />
-      <label for="opinio-permis" style="font-weight:400; font-size:0.84rem;">
-        Autoritzo Garden Look Barcelona a publicar aquest comentari de forma verificada un cop revisat.
-      </label>
-    </div>
-    <button class="btn-whatsapp" onclick="enviarOpinioPrivada()">📩 Enviar valoració al Control de Qualitat</button>
-  </div>
-</div>
-
-<div id="modal-assessor" class="modal" onclick="if(event.target===this) tancarAssessor()">
-  <div class="modal-contingut">
-    <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.5rem;">
-      <h2>🪄 Troba la teva planta ideal</h2>
-      <div>
-        <button class="btn-buidar" onclick="netejarAssessor()" style="margin-right:8px;">🔄 Netejar</button>
-        <button onclick="tancarAssessor()" style="background:none; border:none; font-size:1.5rem; cursor:pointer; vertical-align:middle;">✕</button>
-      </div>
-    </div>
-    <p style="font-size:0.84rem; color:#555; margin-bottom:1rem;">Marca <strong>tantes opcions com vulguis</strong> (i torna-les a clicar per treure-les) per afinar la recomanació:</p>
-
-    <div class="pas-assessor">
-      <h4>1. On anirà o quina finalitat té?</h4>
-      <div class="opcions-assessor">
-        <button class="opcio-btn" data-tag="INTERIOR" onclick="alternarTagAssessor('INTERIOR', this)">🛋️ Interior de casa</button>
-        <button class="opcio-btn" data-tag="EXTERIOR" onclick="alternarTagAssessor('EXTERIOR', this)">☀️ Balcó / Terrassa</button>
-        <button class="opcio-btn" data-tag="PENJANT" onclick="alternarTagAssessor('PENJANT', this)">🪴 Lloc alt / Penjant</button>
-        <button class="opcio-btn" data-tag="REGAL" onclick="alternarTagAssessor('REGAL', this)">🎁 Per fer un regal</button>
-      </div>
-    </div>
-
-    <div class="pas-assessor">
-      <h4>2. Què t'agradaria que destaqués?</h4>
-      <div class="opcions-assessor">
-        <button class="opcio-btn" data-tag="OLOR" onclick="alternarTagAssessor('OLOR', this)">🌿 Bona olor</button>
-        <button class="opcio-btn" data-tag="FLOR" onclick="alternarTagAssessor('FLOR', this)">🌸 Que faci flor</button>
-        <button class="opcio-btn" data-tag="COMESTIBLE" onclick="alternarTagAssessor('COMESTIBLE', this)">🍓 Comestible / Hort</button>
-        <button class="opcio-btn" data-tag="SINGULAR" onclick="alternarTagAssessor('SINGULAR', this)">✨ Poc freqüent / Exòtica</button>
-      </div>
-    </div>
-
-    <div class="pas-assessor">
-      <h4>3. Cura i convivència:</h4>
-      <div class="opcions-assessor">
-        <button class="opcio-btn" data-tag="FACIL" onclick="alternarTagAssessor('FACIL', this)">🛡️ Molt resistent / Poc reg</button>
-        <button class="opcio-btn" data-tag="MITJA" onclick="alternarTagAssessor('MITJA', this)">💧 M'agrada cuidar-les</button>
-        <button class="opcio-btn" data-tag="MASCOTES" onclick="alternarTagAssessor('MASCOTES', this)">🐾 Segura per a gossos/gats</button>
-      </div>
-    </div>
-
-    <h4 id="titol-resultats-assessor" style="color:var(--verd-fosc); margin-top:0.75rem;">🌱 Recomanacions per a tu:</h4>
-    <div id="resultats-assessor" class="resultats-assessor"></div>
-  </div>
-</div>
-
-<div id="modal-carreto" class="modal" onclick="if(event.target===this) tancarCarreto()">
-  <div class="modal-contingut">
-    <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:1rem;">
-      <h2>🛒 Resum de la Comanda</h2>
-      <div>
-        <button class="btn-buidar" onclick="buidarCarreto()" style="margin-right:8px;">🗑️ Buidar</button>
-        <button onclick="tancarCarreto()" style="background:none; border:none; font-size:1.5rem; cursor:pointer; vertical-align:middle;">✕</button>
-      </div>
-    </div>
-
-    <div id="llista-carreto"></div>
-    <p style="text-align:right; font-size:1.2rem; font-weight:700; margin-top:1rem;">Total estimat: <span id="total-carreto">0,00 €</span></p>
-    <div id="barra-minim" class="avis-minim">Afegeix productes per arribar a la comanda mínima de 150,00 € (amb transport inclòs).</div>
-
-    <div id="bloc-suggeriments" class="caixa-suggeriments" style="display:none;">
-      <h4>🌿 Sovint es combinen amb la teva selecció:</h4>
-      <div id="llista-suggeriments" class="llista-suggeriments"></div>
-    </div>
-
-    <div class="avis-qualitat">
-      <strong>🌱 Compromís de qualitat i estoc:</strong> Com que treballem amb planta viva, la comanda definitiva dependrà de les unitats disponibles i de la revisió de qualitat que fem els dilluns al viver. Només s'entreguen i es cobren les plantes que superen els nostres estàndards òptims.
-    </div>
-
-    <div class="fila-doble">
-      <div class="form-grup">
-        <label>Modalitat de comanda</label>
-        <select id="modalitat-comanda">
-          <option value="Comanda Setmanal Particular">Particular - Setmanal</option>
-          <option value="Hort Urbà Familiar / Regal">Subscripció / Regal Hort</option>
-          <option value="Compra Única Empresa / Entitat">Empresa / Comerç / Entitat</option>
-        </select>
-      </div>
-      <div class="form-grup">
-        <label>Zona de repartiment *</label>
-        <select id="client-zona" onchange="actualitzarAvisRuta()">
-          <option value="Maresme">Maresme</option>
-          <option value="Barcelona / Barcelonès">Barcelona / Barcelonès</option>
-          <option value="Girona / La Selva">Girona / La Selva</option>
-        </select>
-        <p id="text-ruta" class="avis-ruta">🚚 Ruta prevista Maresme: Dijous o Divendres</p>
-      </div>
-    </div>
-
-    <div class="form-grup">
-      <label>Nom i Cognoms (o Nom del Comerç/Entitat) *</label>
-      <input type="text" id="client-nom" placeholder="Ex. Maria Puig / Botiga Verd" required />
-    </div>
-
-    <div class="form-grup">
-      <label>Població i Adreça d'entrega *</label>
-      <input type="text" id="client-adreca" placeholder="Ex. Carrer Major 15, Mataró" required />
-    </div>
-
-    <div class="fila-doble">
-      <div class="form-grup">
-        <label>Franja horària preferida</label>
-        <select id="client-franja">
-          <option value="Indiferent (Dijous/Divendres)">Indiferent (Dijous/Divendres)</option>
-          <option value="Matí (9:00 - 14:00)">Matí (9:00 - 14:00)</option>
-          <option value="Tarda (16:00 - 20:00)">Tarda (16:00 - 20:00)</option>
-        </select>
-      </div>
-      <div class="form-grup">
-        <label>Accés per a descàrrega</label>
-        <select id="client-acces">
-          <option value="Peu de carrer / Local">Peu de carrer / Local</option>
-          <option value="Pis amb ascensor">Pis amb ascensor</option>
-          <option value="Escales sense ascensor">Escales sense ascensor</option>
-        </select>
-      </div>
-    </div>
-
-    <div class="caixa-regal">
-      <label style="display:flex; align-items:center; gap:0.5rem; font-weight:600; font-size:0.86rem; cursor:pointer;">
-        <input type="checkbox" id="es-regal" style="width:auto;" onchange="document.getElementById('camps-regal').style.display = this.checked ? 'block' : 'none'" />
-        🎁 És per a regal (inclou Val Regal / targeta personalitzada)
-      </label>
-      <div id="camps-regal" style="display:none; margin-top:0.6rem;">
-        <input type="text" id="regal-per-a" placeholder="Nom de la persona que rep el regal..." style="width:100%; padding:0.55rem; border:1px solid #ccc; border-radius:6px; margin-bottom:0.4rem;" />
-        <input type="text" id="regal-missatge" placeholder="Dedicatòria curta (Ex. Per molts anys! Amb estima...)" style="width:100%; padding:0.55rem; border:1px solid #ccc; border-radius:6px;" />
-      </div>
-    </div>
-
-    <div class="form-grup">
-      <label>Notes o varietats escollides (per a caixes de llavors)</label>
-      <textarea id="client-notes" rows="2" placeholder="Ex. Caixa llavors: Hort urbà i Aromàtiques."></textarea>
-    </div>
-
-    <div class="form-grup" style="display:flex; gap:0.5rem; align-items:flex-start;">
-      <input type="checkbox" id="accepta-compromis" style="width:auto; margin-top:4px;" />
-      <label for="accepta-compromis" style="font-weight:400; font-size:0.84rem;">
-        Confirmo la comanda amb pagament a l'entrega després de revisar les plantes i entenc que l'entrega final depèn de l'estoc i la selecció de qualitat al viver.
-      </label>
-    </div>
-
-    <div class="accions-comanda">
-      <button class="btn-whatsapp" onclick="enviarPerWhatsApp()">📲 Confirmar comanda per WhatsApp</button>
-      <button class="btn-secundari" onclick="imprimirTiquet()">🖨️ Generar tiquet / Guardar en PDF (Empreses i Particulars)</button>
-      <button class="btn-secundari" onclick="copiarComanda()">📋 Copiar resum (per enviar per Instagram o Email)</button>
-    </div>
-
-    <p style="text-align:center; font-size:0.8rem; color:#666; margin-top:0.75rem;">
-      També ens pots escriure a <a href="mailto:gardenlookbarcelona@gmail.com">gardenlookbarcelona@gmail.com</a>
-    </p>
-  </div>
-</div>
-
-<script>
-  const TELEFON_B64 = "MzQ2MDAwMDAwMDA=";
-
-  const RESSENYES_VERIFICADES = [
-    {
-      autor: "Compromís de Qualitat Garden Look",
-      poblacio: "Premià de Dalt (Viver)",
-      producte: "Protocol de Selecció dels Dilluns",
-      text: "Cada exemplar es revisa manualment abans de pujar a la furgoneta. Si una planta no compleix els estàndards de vigor i sanitat, es descarta i no es cobra."
-    }
-  ];
-
-  const LOTS_FIXOS = [
-    { ean: "LOT-01", categoria: "LOTS 150€ • TRANSPORT INCLÒS", nom: "Lot Balcó Mediterrani XL", detall: "12-16 plantes grans resistents al sol i baixa demanda hídrica + Transport VIP inclòs", pvp: 150.00, imatge: "img/Lots_GardenLookBarcelona.png", posicio: "left top" },
-    { ean: "LOT-02", categoria: "LOTS 150€ • TRANSPORT INCLÒS", nom: "Lot Aromàtiques Gourmet Pro", detall: "Selecció culinària XXL amb mini llimoner inclòs + Transport VIP inclòs", pvp: 150.00, imatge: "img/Lots_GardenLookBarcelona.png", posicio: "center top" },
-    { ean: "LOT-03", categoria: "LOTS 150€ • TRANSPORT INCLÒS", nom: "Lot Oasi de Cactus i Crasses", detall: "10-18 exemplars escultòrics de baix manteniment + Transport VIP inclòs", pvp: 150.00, imatge: "img/Lots_GardenLookBarcelona.png", posicio: "right top" },
-    { ean: "LOT-04", categoria: "LOTS 150€ • TRANSPORT INCLÒS", nom: "Lot Interior Tropical", detall: "Plantes purificadores de gran port per a salons, oficines i aparadors + Transport VIP inclòs", pvp: 150.00, imatge: "img/Lots_GardenLookBarcelona.png", posicio: "left bottom" },
-    { ean: "LOT-05", categoria: "LOTS 150€ • TRANSPORT INCLÒS", nom: "Lot Superaliments i Fruits", detall: "Fruits del bosc, cítric nan i planter productiu de temporada + Transport VIP inclòs", pvp: 150.00, imatge: "img/Lots_GardenLookBarcelona.png", posicio: "right bottom" }
-  ];
-
-  const PRODUCTES_HORT = [
-    { ean: "CAIXA-6", categoria: "LLAVORS SOLIDÀRIES", nom: "Caixa de 6 Sobres de Llavors + Accessoris", detall: "Inclou instruccions, fibra de coco i tests biodegradables. Tria varietat: Hort urbà, Aromàtiques, Florals o Medicinals. (+3 € enviament opcional)", pvp: 28.50, imatge: "img/Cartell.jpg", posicio: "center" },
-    { ean: "CAIXA-12", categoria: "LLAVORS SOLIDÀRIES", nom: "Caixa de 12 Sobres de Llavors + Accessoris", detall: "Edició familiar completa amb guia pas a pas. Tria varietat: Hort urbà, Aromàtiques, Florals o Medicinals. (+3 € enviament opcional)", pvp: 42.00, imatge: "img/Cartell.jpg", posicio: "center" },
-    { ean: "SUBS-MENSUAL", categoria: "SUBSCRIPCIÓ FAMILIAR", nom: "Caixeta Mensual Planter d'Hort Urbà", detall: "Rep cada mes el planter de temporada llest per trasplantar al teu balcó o terrassa amb fitxa educativa familiar.", pvp: 24.90, imatge: "img/Subscripció_Lots.jpg", posicio: "top" },
-    { ean: "REGAL-ANUAL", categoria: "PACK REGAL • TRANSPORT INCLÒS", nom: "Subscripció Anual Regal (12 Mesos de Collita)", detall: "El regal perfecte d'aniversari, Nadal o Reis: 12 lliuraments mensuals amb planter i llavors de cada estació + Val Regal personalitzat.", pvp: 260.00, imatge: "img/Subscripció_Lots.jpg", posicio: "bottom" }
-  ];
-
-  let catalegSetmanal = [];
-  let limitsVisibles = 24;
-  let filtreUbicacioActual = "TOT";
-  let nomesFavorits = false;
-  let notaQualitatSeleccionada = 5;
-  let carreto = JSON.parse(localStorage.getItem("gl_carreto") || "[]");
-  let favorits = new Set(JSON.parse(localStorage.getItem("gl_favorits") || "[]"));
-  let tagsAssessor = new Set(["EXTERIOR", "OLOR"]);
-
-  function comprovarHorari() {
-    const ara = new Date();
-    if (ara.getDay() === 1 && ara.getHours() < 10) {
-      document.getElementById("avis-tancat").style.display = "block";
-      document.getElementById("zona-cataleg").style.display = "none";
-    }
-  }
-
-  function alternarMidaLletra(boto) {
-    document.documentElement.classList.toggle("text-gran");
-    boto.classList.toggle("actiu");
-  }
-
-  function mostrarSeccio(id, boto) {
-    document.querySelectorAll('.seccio').forEach(s => s.classList.remove('activa'));
-    document.querySelectorAll('nav button').forEach(b => b.classList.remove('actiu'));
-    const seccio = document.getElementById(id);
-    if (seccio) seccio.classList.add('activa');
-    if (boto) {
-      boto.classList.add('actiu');
-    } else {
-      const btnCorresponent = document.querySelector(`nav button[onclick*="'${id}'"]`);
-      if (btnCorresponent) btnCorresponent.classList.add('actiu');
-    }
-    history.replaceState(null, "", "#" + id);
-    window.scrollTo({ top: 0, behavior: "smooth" });
-  }
-
-  function ampliarImatge(src) {
-    document.getElementById("visor-img-gran").src = src;
-    document.getElementById("visor-img").classList.add("obert");
-  }
-
-  function compartirPlanta(nom, preu) {
-    const text = "🌿 Mira aquesta planta de Garden Look Barcelona: *" + nom + "* (" + preu + " €). La pots veure al seu catàleg aquí: " + window.location.href;
-    const url = "https://wa.me" + "/?text=" + encodeURIComponent(text);
-    window.open(url, "_blank");
-  }
-
-  function consultaRapidaWhatsApp() {
-    const telefon = atob(TELEFON_B64);
-    const msg = "Hola Garden Look Barcelona! 🌿 Estic mirant el vostre catàleg web i voldria fer-vos una consulta abans de fer la comanda.";
-    window.open("https://wa.me" + "/" + telefon + "?text=" + encodeURIComponent(msg), "_blank");
-  }
-
-  function alternarFavorit(ean, boto) {
-    if (favorits.has(ean)) {
-      favorits.delete(ean);
-      boto.textContent = "🤍";
-    } else {
-      favorits.add(ean);
-      boto.textContent = "❤️";
-      mostrarToast("❤️ Guardat als teus favorits");
-    }
-    localStorage.setItem("gl_favorits", JSON.stringify([...favorits]));
-    document.getElementById("comptador-favs").textContent = favorits.size;
-    if (nomesFavorits) filtrarCataleg(false);
-  }
-
-  function formatarDetallViver(detall) {
-    if (!detall) return "";
-    let text = detall;
-    text = text.replace(/\b[MC](\d{1,2})\b/g, "🪴 Test $1 cm");
-    text = text.replace(/\bH(\d{2,3})\b/g, "• 📏 Alçada $1 cm");
-    text = text.replace(/\b(\d{2,3}\/\d{2,3})\b/g, "• 📏 Alçada $1 cm");
-    return text;
-  }
-
-  function esPetFriendly(planta) {
-    const toxiques = [
-      "MONSTERA", "FICUS", "DIEFFENBACHIA", "EUPHORBIA", "ALOE", "LILIUM",
-      "NERIUM", "ANTHURIUM", "SPATHIPHYLLUM", "ZAMIOCULCAS", "SANSEVIERIA",
-      "DRACAENA", "HEDERA", "CYCLAMEN", "KALANCHOE", "PHILODENDRON", "POTHOS", "EPIPREMNUM"
-    ];
-    const nom = ((planta.nom_botanic || "") + " " + (planta.nom || "")).toUpperCase();
-    return !toxiques.some(t => nom.includes(t));
-  }
-
-  function obrirFitxaBotanica(nomPlanta, categoria) {
-    const cat = (categoria + " " + nomPlanta).toUpperCase();
-    let llum = "Llum natural abundant o sol suau de matí.";
-    let reg = "Reg moderat: comprovar que els primers 2 cm de terra estiguin secs.";
-    let fred = "Protegir de gelades intenses per sota de 0 °C.";
-    let truc = "Aportar adob orgànic líquid cada 15 dies a la primavera i l'estiu.";
-
-    if (cat.includes("CACTUS") || cat.includes("CRASS") || cat.includes("BAIX REQUERIMENT")) {
-      llum = "Màxima lluminositat o sol directe (mínim 4-6 hores al dia).";
-      reg = "Molt espaiat: regar només quan el substrat estigui 100% sec (cada 15-20 dies a l'hivern).";
-      fred = "Resistent a la sequera, però evitar la humitat freda prolongada a l'hivern.";
-      truc = "Utilitzar un substrat molt drenant amb grava volcànica o perlita per evitar que es podreixin les arrels.";
-    } else if (cat.includes("INTERIOR")) {
-      llum = "Llum indirecta brillant. Evitar el sol directe d'estiu a través del vidre.";
-      reg = "Reg moderat cada 7-10 dies. Evitar deixar aigua estancada al plat inferior.";
-      fred = "Temperatura ideal entre 16 °C i 26 °C. Allunyar de corrents d'aire fred i radiadors.";
-      truc = "Netejar la pols de les fulles amb un drap humit un cop al mes perquè respirin millor.";
-    } else if (cat.includes("AROMÀTICA")) {
-      llum = "Ple sol (mínim 5-6 hores diàries) per potenciar els olis essencials i l'aroma.";
-      reg = "Reg regular sense entollar (el romaní i la lavanda prefereixen terra més seca; l'alfàbrega i la menta, més humida).";
-      fred = "Molt rústiques i resistents al clima mediterrani tot l'any.";
-      truc = "Pessigar les puntes tendres amb freqüència per estimular que creixi més frondosa.";
-    } else if (cat.includes("TEMPORADA") || cat.includes("FLOR")) {
-      llum = "Exterior molt lluminós o sol suau per mantenir una floració abundant.";
-      reg = "Mantenir el substrat lleugerament humit, regant a primera hora del matí o al capvespre.";
-      fred = "Adaptada a l'estació actual del viver.";
-      truc = "Retirar les flors marcides cada setmana perquè la planta concentri l'energia en nous botons.";
-    }
-
-    document.getElementById("fitxa-titol").textContent = "🌿 " + nomPlanta;
-    document.getElementById("fitxa-subtitol").textContent = "Categoria del viver: " + categoria;
-    document.getElementById("fitxa-contingut").innerHTML = `
-      <div class="consell-card"><strong>☀️ Llum:</strong> ${llum}</div>
-      <div class="consell-card"><strong>💧 Reg:</strong> ${reg}</div>
-      <div class="consell-card"><strong>🌡️ Temperatura:</strong> ${fred}</div>
-      <div class="consell-card" style="background:#fff9f2; border-left:4px solid var(--terra);"><strong>💡 Consell Garden Look:</strong> ${truc}</div>
-    `;
-    document.getElementById("modal-fitxa").classList.add("obert");
-  }
-
-  function tancarFitxaBotanica() {
-    document.getElementById("modal-fitxa").classList.remove("obert");
-  }
-
-  const observadorMoviment = new IntersectionObserver((entrades) => {
-    entrades.forEach((entrada, index) => {
-      if (entrada.isIntersecting) {
-        setTimeout(() => entrada.target.classList.add("visible"), (index % 4) * 70);
-        observadorMoviment.unobserve(entrada.target);
-      }
-    });
-  }, { threshold: 0.08 });
-
-  function activarAnimacions() {
-    document.querySelectorAll(".revelar").forEach(el => observadorMoviment.observe(el));
-  }
-
-  function renderitzarTargetes(llista, contenidorId, esSetmanal) {
-    const contenidor = document.getElementById(contenidorId);
-    if (!llista || !llista.length) {
-      contenidor.innerHTML = "<p>No s'han trobat plantes amb aquest filtre.</p>";
-      return;
-    }
-    const imgDefecte = "img/logo.jpg";
-    contenidor.innerHTML = llista.map(p => {
-      const nomMostrar = p.nom_comu || p.nom || p.nom_botanic;
-      const detallNet = formatarDetallViver(p.detall);
-      const segellMascotes = (esSetmanal && esPetFriendly(p)) ? ' • 🐾 Pet Friendly' : '';
-      const subtitol = (p.nom_comu ? p.nom_botanic + " • " + detallNet : detallNet) + segellMascotes;
-      const img = p.imatge || imgDefecte;
-      const pos = p.posicio || "center";
-      const preuTxt = Number(p.pvp).toFixed(2).replace('.', ',');
-      const obj = JSON.stringify({ ean: p.ean, nom: nomMostrar, pvp: p.pvp }).replace(/"/g, '&quot;');
-      const nomSegur = nomMostrar.replace(/'/g, "\\'");
-      const catSegura = (p.categoria || "").replace(/'/g, "\\'");
-      const badge = esSetmanal ? '<span class="badge-urgencia">⏳ Només fins dilluns</span>' : '';
-      const corIcona = favorits.has(p.ean) ? "❤️" : "🤍";
-      return `
-        <article class="targeta revelar">
-          <button class="btn-fav" title="Guardar a favorits" onclick="alternarFavorit('${p.ean}', this)">${corIcona}</button>
-          ${badge}
-          <img src="${img}" alt="${nomMostrar}" loading="lazy" style="object-position: ${pos};" onclick="ampliarImatge(this.src)" onerror="this.src='${imgDefecte}'" />
-          <div class="targeta-cos">
-            <div>
-              <span class="etiqueta">${p.categoria}</span>
-              <h3>${nomMostrar}</h3>
-              <p class="detall">${subtitol}</p>
-            </div>
-            <div class="peu-targeta">
-              <span class="preu">${preuTxt} €</span>
-              <div class="accions-targeta">
-                <button class="btn-compartir" title="Guia de cura" onclick="obrirFitxaBotanica('${nomSegur}', '${catSegura}')">📖</button>
-                <button class="btn-compartir" title="Compartir per WhatsApp" onclick="compartirPlanta('${nomSegur}', '${preuTxt}')">📤</button>
-                <button class="btn-afegir" onclick="afegirCarreto(${obj}, this)">+ Afegir</button>
-              </div>
-            </div>
-          </div>
-        </article>
-      `;
-    }).join('');
-    activarAnimacions();
-  }
-
-  function renderitzarMesVenuts() {
-    const contenidor = document.getElementById("bloc-mes-venuts");
-    const graella = document.getElementById("graella-top-vendes");
-    if (!catalegSetmanal || !catalegSetmanal.length) return;
-
-    let destacades = catalegSetmanal.filter(p =>
-      p.imatge && (p.categoria.includes("MOTORAS") || p.categoria.includes("SUGGERIMENTS"))
-    );
-    if (destacades.length < 4) {
-      const ambFoto = catalegSetmanal.filter(p => p.imatge && !destacades.includes(p));
-      destacades = [...destacades, ...ambFoto];
-    }
-
-    const seleccio = destacades.slice(0, 4);
-    if (!seleccio.length) return;
-
-    contenidor.style.display = "block";
-    const imgDefecte = "img/logo.jpg";
-
-    graella.innerHTML = seleccio.map((p, idx) => {
-      const nomMostrar = p.nom_comu || p.nom_botanic;
-      const preuTxt = Number(p.pvp).toFixed(2).replace('.', ',');
-      const obj = JSON.stringify({ ean: p.ean, nom: nomMostrar, pvp: p.pvp }).replace(/"/g, '&quot;');
-      return `
-        <div class="targeta-top">
-          <img src="${p.imatge || imgDefecte}" alt="${nomMostrar}" onclick="ampliarImatge(this.src)" onerror="this.src='${imgDefecte}'" />
-          <div class="targeta-top-info">
-            <span class="badge-top">⭐ Top #${idx + 1}</span>
-            <h4 title="${nomMostrar}">${nomMostrar}</h4>
-            <div class="targeta-top-peu">
-              <span style="font-weight:700; color:var(--verd-fosc); font-size:0.95rem;">${preuTxt} €</span>
-              <button class="btn-mini-afegir" onclick="afegirCarreto(${obj}, this)">+ Afegir</button>
-            </div>
-          </div>
-        </div>
-      `;
-    }).join('');
-  }
-
-  async function carregarCataleg() {
-    document.getElementById("comptador-favs").textContent = favorits.size;
-    renderitzarTargetes(LOTS_FIXOS, "graella-lots", false);
-    renderitzarTargetes(PRODUCTES_HORT, "graella-hort", false);
-    renderitzarRessenyesVerificades();
-    actualitzarCarretoUI();
-    try {
-      const versio = new Date().toISOString().slice(0, 10);
-      const res = await fetch("data/cataleg.json?v=" + versio);
-      if (!res.ok) throw new Error("Encara no generat");
-      catalegSetmanal = await res.json();
-
-      const select = document.getElementById("filtre-categoria");
-      const cats = [...new Set(catalegSetmanal.map(p => p.categoria))];
-      cats.forEach(c => {
-        const opt = document.createElement("option");
-        opt.value = c;
-        opt.textContent = c;
-        select.appendChild(opt);
-      });
-      renderitzarMesVenuts();
-      filtrarCataleg(true);
-    } catch (e) {
-      document.getElementById("graella-productes").innerHTML =
-        "<p>El catàleg setmanal s'està actualitzant des del viver. Torna en uns minuts o explora els nostres Lots Prèmium i Caixes d'Hort!</p>";
-    }
-  }
-
-  function filtreUbicacio(tipus, boto) {
-    filtreUbicacioActual = tipus;
-    document.querySelectorAll('.btn-ubicacio').forEach(b => b.classList.remove('actiu'));
-    boto.classList.add('actiu');
-    filtrarCataleg(true);
-  }
-
-  function filtreRapid(paraulaCat, boto) {
-    document.querySelectorAll('.chip-filtre').forEach(b => b.classList.remove('actiu'));
-    if (boto) boto.classList.add('actiu');
-
-    if (paraulaCat === "FAVORITS") {
-      nomesFavorits = true;
-      filtrarCataleg(true);
-      return;
-    }
-
-    nomesFavorits = false;
-    const select = document.getElementById("filtre-categoria");
-    let trobat = "TOTES";
-    if (paraulaCat) {
-      for (let i = 0; i < select.options.length; i++) {
-        if (select.options[i].value.toUpperCase().includes(paraulaCat)) {
-          trobat = select.options[i].value;
-          break;
-        }
-      }
-    }
-    select.value = trobat;
-    filtrarCataleg(true);
-  }
-
-  function filtrarCataleg(reiniciarLimit) {
-    if (reiniciarLimit) limitsVisibles = 24;
-    const text = document.getElementById("cercador").value.toLowerCase();
-    const cat = document.getElementById("filtre-categoria").value;
-    const ordre = document.getElementById("ordre-preu").value;
-
-    let filtrats = catalegSetmanal.filter(p => {
-      if (nomesFavorits && !favorits.has(p.ean)) return false;
-      const catUpper = (p.categoria || "").toUpperCase();
-      const coincideixCat = cat === "TOTES" || p.categoria === cat;
-      const totText = ((p.nom_botanic || "") + " " + (p.nom_comu || "") + " " + (p.detall || "")).toLowerCase();
-
-      let coincideixUbicacio = true;
-      if (filtreUbicacioActual === "SOL") {
-        coincideixUbicacio = ["AROMÀTICA", "CACTUS", "ARBUSTIVA", "BAIX REQUERIMENT", "TEMPORADA"].some(k => catUpper.includes(k));
-      } else if (filtreUbicacioActual === "INTERIOR") {
-        coincideixUbicacio = catUpper.includes("INTERIOR");
-      } else if (filtreUbicacioActual === "RESISTENT") {
-        coincideixUbicacio = ["CACTUS", "BAIX REQUERIMENT", "AROMÀTICA", "GRAMÍNIES"].some(k => catUpper.includes(k));
-      } else if (filtreUbicacioActual === "MASCOTES") {
-        coincideixUbicacio = esPetFriendly(p);
-      }
-
-      return coincideixCat && coincideixUbicacio && totText.includes(text);
-    });
-
-    if (ordre === "ASC") filtrats = [...filtrats].sort((a, b) => a.pvp - b.pvp);
-    if (ordre === "DESC") filtrats = [...filtrats].sort((a, b) => b.pvp - a.pvp);
-
-    const visibles = filtrats.slice(0, limitsVisibles);
-    document.getElementById("comptador-resultats").textContent = "Mostrant " + visibles.length + " de " + filtrats.length + " plantes disponibles (clica qualsevol foto per ampliar-la)";
-    renderitzarTargetes(visibles, "graella-productes", true);
-
-    const btnMes = document.getElementById("btn-carregar-mes");
-    btnMes.style.display = visibles.length < filtrats.length ? "block" : "none";
-  }
-
-  function carregarMesProductes() {
-    limitsVisibles += 24;
-    filtrarCataleg(false);
-  }
-
-  function obrirAssessor() {
-    document.getElementById("modal-assessor").classList.add("obert");
-    sincronitzarBotonsAssessor();
-    calcularRecomanacioAssessor();
-  }
-
-  function tancarAssessor() {
-    document.getElementById("modal-assessor").classList.remove("obert");
-  }
-
-  function netejarAssessor() {
-    tagsAssessor.clear();
-    sincronitzarBotonsAssessor();
-    calcularRecomanacioAssessor();
-  }
-
-  function sincronitzarBotonsAssessor() {
-    document.querySelectorAll('#modal-assessor .opcio-btn').forEach(btn => {
-      const tag = btn.getAttribute('data-tag');
-      if (tagsAssessor.has(tag)) btn.classList.add('seleccionat');
-      else btn.classList.remove('seleccionat');
-    });
-  }
-
-  function alternarTagAssessor(tag, boto) {
-    if (tagsAssessor.has(tag)) {
-      tagsAssessor.delete(tag);
-      boto.classList.remove('seleccionat');
-    } else {
-      tagsAssessor.add(tag);
-      boto.classList.add('seleccionat');
-    }
-    calcularRecomanacioAssessor();
-  }
-
-  function calcularRecomanacioAssessor() {
-    const contenidor = document.getElementById("resultats-assessor");
-    const titol = document.getElementById("titol-resultats-assessor");
-
-    if (tagsAssessor.size === 0) {
-      titol.textContent = "🌱 Marca una o diverses opcions a dalt per veure suggeriments:";
-      contenidor.innerHTML = "";
-      return;
-    }
-
-    titol.textContent = "🌱 Les millors opcions combinant (" + tagsAssessor.size + " criteris):";
-
-    let pool = [...catalegSetmanal];
-    if (tagsAssessor.has("COMESTIBLE")) pool = [...PRODUCTES_HORT, ...pool];
-    if (tagsAssessor.has("REGAL")) pool = [...PRODUCTES_HORT.slice(2), ...LOTS_FIXOS, ...pool];
-
-    const puntuades = pool.map(p => {
-      let punts = 0;
-      const text = ((p.categoria || "") + " " + (p.nom_botanic || "") + " " + (p.nom_comu || "") + " " + (p.nom || "") + " " + (p.detall || "")).toUpperCase();
-
-      if (tagsAssessor.has("INTERIOR") && text.includes("INTERIOR")) punts += 4;
-      if (tagsAssessor.has("EXTERIOR") && (text.includes("AROMÀTICA") || text.includes("TEMPORADA") || text.includes("ARBUSTIVA") || text.includes("CACTUS"))) punts += 3;
-      if (tagsAssessor.has("PENJANT") && (text.includes("ENFILADISSA") || text.includes("PENJ") || text.includes("HEDERA") || text.includes("SENECIO") || text.includes("POTHOS") || text.includes("TRADESCANTIA") || text.includes("CEROPÉGIA"))) punts += 6;
-      if (tagsAssessor.has("REGAL") && (text.includes("REGAL") || text.includes("LOT") || text.includes("ORCHID") || text.includes("ANTHURIUM"))) punts += 5;
-
-      if (tagsAssessor.has("OLOR") && (text.includes("AROMÀTICA") || text.includes("LAVANDULA") || text.includes("ROSMARINUS") || text.includes("JASMIN") || text.includes("MENTHA") || text.includes("THYMUS") || text.includes("CITRUS"))) punts += 5;
-      if (tagsAssessor.has("FLOR") && (text.includes("TEMPORADA") || text.includes("FLOR") || text.includes("CYCLAMEN") || text.includes("HIBISCUS") || text.includes("ROSA") || text.includes("BOUGAINVILLEA"))) punts += 5;
-      if (tagsAssessor.has("COMESTIBLE") && (text.includes("HORT") || text.includes("LLAVORS") || text.includes("FRUIT") || text.includes("FRAGARIA") || text.includes("CITRUS") || text.includes("OLEA") || text.includes("PLANTER"))) punts += 6;
-      if (tagsAssessor.has("SINGULAR") && (text.includes("MOTORAS") || text.includes("SUGGERIMENTS") || text.includes("PALMER") || text.includes("CONÍFER") || text.includes("AQUÀTICA") || text.includes("CACTUS"))) punts += 4;
-
-      if (tagsAssessor.has("FACIL") && (text.includes("CACTUS") || text.includes("BAIX REQUERIMENT") || text.includes("AROMÀTICA") || text.includes("GRAMÍNIES"))) punts += 3;
-      if (tagsAssessor.has("MITJA") && (text.includes("TEMPORADA") || text.includes("INTERIOR") || text.includes("HORT"))) punts += 2;
-
-      if (tagsAssessor.has("MASCOTES")) {
-        if (esPetFriendly(p)) punts += 6;
-        else punts -= 20;
-      }
-
-      if (p.imatge) punts += 1;
-      return { prod: p, punts };
-    });
-
-    const millors = puntuades
-      .sort((a, b) => b.punts - a.punts)
-      .slice(0, 4)
-      .map(x => x.prod);
-
-    const imgDefecte = "img/logo.jpg";
-    contenidor.innerHTML = millors.map(p => {
-      const nomMostrar = p.nom_comu || p.nom || p.nom_botanic;
-      const preuTxt = Number(p.pvp).toFixed(2).replace('.', ',');
-      const obj = JSON.stringify({ ean: p.ean, nom: nomMostrar, pvp: p.pvp }).replace(/"/g, '&quot;');
-      return `
-        <div class="mini-sug">
-          <div>
-            <img src="${p.imatge || imgDefecte}" alt="${nomMostrar}" style="width:100%; height:90px; object-fit:cover; border-radius:6px; margin-bottom:0.4rem;" onerror="this.src='${imgDefecte}'" />
-            <strong>${nomMostrar}</strong>
-            <span style="color:#666; font-size:0.7rem;">${p.categoria}</span>
-          </div>
-          <div class="mini-sug-peu">
-            <span style="font-weight:700; color:var(--verd-fosc);">${preuTxt} €</span>
-            <button class="btn-mini-afegir" onclick="afegirCarreto(${obj}, this)">+ Afegir</button>
-          </div>
-        </div>
-      `;
-    }).join('');
-  }
-
-  function renderitzarRessenyesVerificades() {
-    const contenidor = document.getElementById("graella-ressenyes");
-    if (!contenidor) return;
-    contenidor.innerHTML = RESSENYES_VERIFICADES.map(r => `
-      <article class="targeta-ressenya">
-        <div class="ressenya-cap">
-          <strong>${r.autor} (${r.poblacio})</strong>
-          <span class="segell-verificat">✓ Verificat</span>
-        </div>
-        <p style="font-size:0.78rem; color:var(--verd-mig); font-weight:600; margin-bottom:0.35rem;">🌿 ${r.producte}</p>
-        <p style="color:#2b352e;">"${r.text}"</p>
-      </article>
-    `).join('');
-  }
-
-  function obrirModalOpinio() { document.getElementById("modal-opinio").classList.add("obert"); }
-  function tancarModalOpinio() { document.getElementById("modal-opinio").classList.remove("obert"); }
-
-  function triarNotaQualitat(nota, boto) {
-    notaQualitatSeleccionada = nota;
-    document.querySelectorAll('.estrella-btn').forEach(b => b.classList.remove('activa'));
-    boto.classList.add('activa');
-  }
-
-  function enviarOpinioPrivada() {
-    const nom = document.getElementById("opinio-nom").value.trim();
-    const producte = document.getElementById("opinio-producte").value.trim() || "Comanda Garden Look";
-    const text = document.getElementById("opinio-text").value.trim();
-    const permis = document.getElementById("opinio-permis").checked ? "Sí, autoritza publicació verificada" : "Només ús intern";
-
-    if (!nom || !text) return alert("Si us plau, indica el teu nom/població i el teu comentari.");
-
-    const missatge = "📋 *ENQUESTA PRIVADA DE QUALITAT*\n\n" +
-      "*Client i Població:* " + nom + "\n" +
-      "*Puntuació:* " + notaQualitatSeleccionada + "/5\n" +
-      "*Comanda:* " + producte + "\n" +
-      "*Comentari:* \"" + text + "\"\n" +
-      "*Permís de publicació:* " + permis;
-
-    const telefon = atob(TELEFON_B64);
-    window.open("https://wa.me" + "/" + telefon + "?text=" + encodeURIComponent(missatge), "_blank");
-    tancarModalOpinio();
-  }
-
-  function mostrarToast(text) {
-    const t = document.getElementById("toast");
-    t.textContent = text;
-    t.classList.add("visible");
-    setTimeout(() => t.classList.remove("visible"), 2200);
-  }
-
-  function afegirCarreto(prod, boto) {
-    const existent = carreto.find(i => i.ean === prod.ean);
-    if (existent) existent.quantitat++;
-    else carreto.push({ ...prod, quantitat: 1 });
-    localStorage.setItem("gl_carreto", JSON.stringify(carreto));
-    actualitzarCarretoUI();
-    mostrarToast("✅ Afegit: " + prod.nom);
-    if (boto) {
-      const textOriginal = boto.textContent;
-      boto.classList.add("afegit");
-      boto.textContent = "✓ Afegit";
-      setTimeout(() => {
-        boto.classList.remove("afegit");
-        boto.textContent = textOriginal;
-      }, 900);
-    }
-  }
-
-  function canviarQuantitat(ean, delta) {
-    const idx = carreto.findIndex(i => i.ean === ean);
-    if (idx === -1) return;
-    carreto[idx].quantitat += delta;
-    if (carreto[idx].quantitat <= 0) carreto.splice(idx, 1);
-    localStorage.setItem("gl_carreto", JSON.stringify(carreto));
-    actualitzarCarretoUI();
-  }
-
-  function buidarCarreto() {
-    if (!carreto.length) return;
-    carreto = [];
-    localStorage.setItem("gl_carreto", JSON.stringify(carreto));
-    actualitzarCarretoUI();
-  }
-
-  function actualitzarAvisRuta() {
-    const zona = document.getElementById("client-zona").value;
-    const textRuta = document.getElementById("text-ruta");
-    if (zona.includes("Maresme")) textRuta.textContent = "🚚 Ruta prevista Maresme: Dijous o Divendres";
-    else if (zona.includes("Barcelona")) textRuta.textContent = "🚚 Ruta prevista Barcelona: Dijous";
-    else textRuta.textContent = "🚚 Ruta prevista Girona / La Selva: Divendres";
-  }
-
-  function actualitzarSuggeriments() {
-    const contenidor = document.getElementById("bloc-suggeriments");
-    const graella = document.getElementById("llista-suggeriments");
-
-    if (!carreto.length || !catalegSetmanal.length) {
-      contenidor.style.display = "none";
-      return;
-    }
-
-    const eansAlCarreto = new Set(carreto.map(i => i.ean));
-    const ultimItem = carreto[carreto.length - 1];
-    const prodComplet = catalegSetmanal.find(p => p.ean === ultimItem.ean);
-    let categoriaObjectiu = prodComplet ? prodComplet.categoria : "AROMÀTICA";
-
-    if (ultimItem.ean.startsWith("CAIXA-") || ultimItem.ean === "SUBS-MENSUAL") categoriaObjectiu = "AROMÀTICA";
-
-    let candidates = catalegSetmanal.filter(p =>
-      !eansAlCarreto.has(p.ean) && p.categoria.toUpperCase().includes(categoriaObjectiu.toUpperCase())
-    );
-
-    if (candidates.length < 3) {
-      const extres = catalegSetmanal.filter(p => !eansAlCarreto.has(p.ean));
-      candidates = [...candidates, ...extres];
-    }
-
-    const seleccio = candidates.slice(0, 3);
-    if (!seleccio.length) {
-      contenidor.style.display = "none";
-      return;
-    }
-
-    contenidor.style.display = "block";
-    graella.innerHTML = seleccio.map(p => {
-      const nomMostrar = p.nom_comu || p.nom_botanic;
-      const obj = JSON.stringify({ ean: p.ean, nom: nomMostrar, pvp: p.pvp }).replace(/"/g, '&quot;');
-      return `
-        <div class="mini-sug">
-          <div>
-            <strong>${nomMostrar}</strong>
-            <span style="color:#666; font-size:0.72rem;">${p.categoria}</span>
-          </div>
-          <div class="mini-sug-peu">
-            <span style="font-weight:700; color:var(--verd-fosc);">${Number(p.pvp).toFixed(2).replace('.', ',')} €</span>
-            <button class="btn-mini-afegir" onclick="afegirCarreto(${obj}, this)">+ Afegir</button>
-          </div>
-        </div>
-      `;
-    }).join('');
-  }
-
-  function actualitzarCarretoUI() {
-    const totalUnitats = carreto.reduce((acc, i) => acc + i.quantitat, 0);
-    document.getElementById("comptador-carreto").textContent = totalUnitats;
-
-    const llista = document.getElementById("llista-carreto");
-    const barraMinim = document.getElementById("barra-minim");
-
-    if (!carreto.length) {
-      llista.innerHTML = "<p>Encara no has afegit cap planta o lot.</p>";
-      document.getElementById("total-carreto").textContent = "0,00 €";
-      barraMinim.className = "avis-minim";
-      barraMinim.textContent = "Afegeix productes per arribar a la comanda mínima de 150,00 € (amb transport inclòs).";
-      document.getElementById("bloc-suggeriments").style.display = "none";
-      return;
-    }
-
-    let suma = 0;
-    llista.innerHTML = carreto.map(i => {
-      const subtotal = i.pvp * i.quantitat;
-      suma += subtotal;
-      return `
-        <div class="item-carreto">
-          <div style="flex:1;"><strong>${i.nom}</strong><br><small>${i.pvp.toFixed(2)} € / ut.</small></div>
-          <div>
-            <button onclick="canviarQuantitat('${i.ean}', -1)" style="padding:2px 8px;">-</button>
-            <span style="margin:0 6px; font-weight:700;">${i.quantitat}</span>
-            <button onclick="canviarQuantitat('${i.ean}', 1)" style="padding:2px 8px;">+</button>
-          </div>
-          <div style="width:70px; text-align:right; font-weight:700;">${subtotal.toFixed(2)} €</div>
-        </div>
-      `;
-    }).join('');
-    document.getElementById("total-carreto").textContent = suma.toFixed(2).replace('.', ',') + " €";
-
-    const nomesLlavors = carreto.every(i => i.ean.startsWith("CAIXA-") || i.ean === "SUBS-MENSUAL");
-
-    if (suma >= 150) {
-      barraMinim.className = "avis-minim ok";
-      barraMinim.textContent = "✅ Comanda ≥ 150 €: Transport propi VIP inclòs! Ja pots tramitar l'encàrrec.";
-    } else if (nomesLlavors) {
-      barraMinim.className = "avis-minim ok";
-      barraMinim.textContent = "✅ Enviament de llavors/subscripció llest per tramitar (+3 € enviament opcional).";
-    } else {
-      const falta = (150 - suma).toFixed(2).replace('.', ',');
-      barraMinim.className = "avis-minim";
-      barraMinim.textContent = "Et falten " + falta + " € per arribar a la comanda mínima de 150,00 € (amb transport propi inclòs).";
-    }
-
-    actualitzarSuggeriments();
-  }
-
-  function obrirCarreto() {
-    actualitzarCarretoUI();
-    document.getElementById("modal-carreto").classList.add("obert");
-  }
-
-  function tancarCarreto() {
-    document.getElementById("modal-carreto").classList.remove("obert");
-  }
-
-  function construirMissatgeComanda() {
-    const nom = document.getElementById("client-nom").value.trim() || "(Pendent d'indicar)";
-    const zona = document.getElementById("client-zona").value;
-    const adreca = document.getElementById("client-adreca").value.trim() || "(Pendent d'indicar)";
-    const modalitat = document.getElementById("modalitat-comanda").value;
-    const franja = document.getElementById("client-franja").value;
-    const acces = document.getElementById("client-acces").value;
-    const notes = document.getElementById("client-notes").value.trim();
-
-    const esRegal = document.getElementById("es-regal").checked;
-    const regalPerA = document.getElementById("regal-per-a").value.trim();
-    const regalMsg = document.getElementById("regal-missatge").value.trim();
-
-    let total = 0;
-    const linies = carreto.map(i => {
-      const sub = i.pvp * i.quantitat;
-      total += sub;
-      return "• " + i.quantitat + "x " + i.nom + " (" + i.ean + ") - " + sub.toFixed(2) + " €";
-    }).join("\n");
-
-    const infoTransport = total >= 150 ? "Transport propi inclòs (Comanda ≥ 150 €)" : "Pendent de confirmar condicions d'enviament (< 150 €)";
-    const blocRegal = esRegal ? "\n🎁 *VAL REGAL:* Per a " + (regalPerA || "indicar") + (regalMsg ? " — \"" + regalMsg + "\"" : "") + "\n" : "";
-
-    return "🌿 *NOVA COMANDA - GARDEN LOOK BARCELONA*\n\n" +
-      "*Modalitat:* " + modalitat + "\n" +
-      "*Client:* " + nom + "\n" +
-      "*Zona i Adreça:* [" + zona + "] " + adreca + "\n" +
-      "*Logística:* " + franja + " | " + acces + "\n" +
-      blocRegal +
-      (notes ? "*Notes:* " + notes + "\n" : "") +
-      "\n*Productes:*\n" + linies + "\n\n" +
-      "*TOTAL ESTIMAT:* " + total.toFixed(2) + " € (" + infoTransport + ")\n" +
-      "✅ _Accepto el pagament a l'entrega (dijous/divendres) i entenc que la comanda final depèn de l'estoc i la selecció de qualitat dels dilluns al viver._";
-  }
-
-  function copiarComanda() {
-    if (!carreto.length) return alert("Afegeix almenys un producte al carretó.");
-    const text = construirMissatgeComanda();
-    navigator.clipboard.writeText(text).then(() => {
-      mostrarToast("📋 Resum copiat! Ja el pots enganxar a Instagram o Email");
-    });
-  }
-
-  function imprimirTiquet() {
-    if (!carreto.length) return alert("Afegeix almenys un producte al carretó.");
-    const nom = document.getElementById("client-nom").value.trim() || "Client / Entitat";
-    const zona = document.getElementById("client-zona").value;
-    const adreca = document.getElementById("client-adreca").value.trim() || "A concretar";
-    const modalitat = document.getElementById("modalitat-comanda").value;
-    const franja = document.getElementById("client-franja").value;
-    const acces = document.getElementById("client-acces").value;
-    const esRegal = document.getElementById("es-regal").checked;
-    const regalPerA = document.getElementById("regal-per-a").value.trim();
-    const regalMsg = document.getElementById("regal-missatge").value.trim();
-
-    let total = 0;
-    const files = carreto.map(i => {
-      const sub = i.pvp * i.quantitat;
-      total += sub;
-      return "<tr><td>" + i.quantitat + "</td><td>" + i.nom + " (" + i.ean + ")</td><td style='text-align:right'>" + sub.toFixed(2) + " €</td></tr>";
-    }).join("");
-
-    const finestra = window.open("", "_blank");
-    finestra.document.write(`
-      <html><head><title>Resum Comanda - Garden Look Barcelona</title>
-      <style>body{font-family:sans-serif;padding:2rem;color:#1c241e}table{width:100%;border-collapse:collapse;margin:1.5rem 0}th,td{border-bottom:1px solid #ddd;padding:0.6rem;text-align:left}th{background:#eaf3ed}.regal{background:#fff9f2;border:1px dashed #c87444;padding:1rem;border-radius:8px;margin-top:1rem}</style>
-      </head><body>
-      <h2>🌿 Garden Look Barcelona</h2>
-      <p><em>Atmosphere, design &amp; maintenance</em> • gardenlookbarcelona@gmail.com</p><hr>
-      <p><strong>Client:</strong> ${nom}<br><strong>Zona i Adreça:</strong> [${zona}] ${adreca}<br><strong>Modalitat:</strong> ${modalitat}<br><strong>Logística:</strong> ${franja} (${acces})</p>
-      <table><thead><tr><th>Ut.</th><th>Producte</th><th style="text-align:right">Subtotal</th></tr></thead><tbody>${files}</tbody></table>
-      <h3 style="text-align:right">Total estimat: ${total.toFixed(2)} €</h3>
-      ${esRegal ? `<div class="regal"><strong>🎁 VAL REGAL PERSONALITZAT</strong><br>Per a: ${regalPerA}<br>Dedicatòria: <em>"${regalMsg}"</em></div>` : ''}
-      <p style="font-size:0.85rem;color:#555;margin-top:1.5rem">Condicions: Pagament contra reemborsament després de revisar el producte a l'entrega (dijous/divendres). Subjecte a disponibilitat real i selecció de qualitat dels dilluns al viver.</p>
-      <script>window.print();<\/script></body></html>
-    `);
-    finestra.document.close();
-  }
-
-  function enviarPerWhatsApp() {
-    if (!carreto.length) return alert("Afegeix almenys un producte al carretó.");
-    const nom = document.getElementById("client-nom").value.trim();
-    const adreca = document.getElementById("client-adreca").value.trim();
-    const compromis = document.getElementById("accepta-compromis").checked;
-
-    if (!nom || !adreca) return alert("Si us plau, indica el teu nom i l'adreça d'entrega.");
-    if (!compromis) return alert("Cal marcar la casella de compromís d'entrega, revisió i qualitat al viver.");
-
-    const missatge = construirMissatgeComanda();
-    const telefon = atob(TELEFON_B64);
-    const url = "https://wa.me" + "/" + telefon + "?text=" + encodeURIComponent(missatge);
-    window.open(url, "_blank");
-  }
-
-  window.addEventListener("scroll", () => {
-    const btn = document.getElementById("btn-amunt");
-    if (window.scrollY > 450) btn.classList.add("visible");
-    else btn.classList.remove("visible");
-
-    const alcadaTotal = document.documentElement.scrollHeight - window.innerHeight;
-    const percentatge = alcadaTotal > 0 ? (window.scrollY / alcadaTotal) * 100 : 0;
-    document.getElementById("barra-progres").style.width = percentatge + "%";
-  });
-
-  document.addEventListener("keydown", (e) => {
-    if (e.key === "Escape") {
-      tancarCarreto();
-      tancarAssessor();
-      tancarFitxaBotanica();
-      tancarModalOpinio();
-      document.getElementById("visor-img").classList.remove("obert");
-    }
-  });
-
-  if (window.location.hash) {
-    const seccioInicial = window.location.hash.replace("#", "");
-    if (document.getElementById(seccioInicial)) mostrarSeccio(seccioInicial, null);
-  }
-
-  comprovarHorari();
-  carregarCataleg();
-</script>
-</body>
-</html>
