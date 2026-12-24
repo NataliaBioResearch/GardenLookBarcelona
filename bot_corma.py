@@ -51,20 +51,18 @@ def processar_pdf_corma(ruta_pdf):
     eans_vistos = set()
 
     with pdfplumber.open(ruta_pdf) as pdf:
-        for num_pag, pagina in enumerate(pdf.pages, start=1):
+        for pagina in pdf.pages:
             text_linies = (pagina.extract_text() or "").split("\n")
             for linia in text_linies:
                 l = netejar(linia)
                 if not l:
                     continue
 
-                # Detectar canvi de categoria (ex. AROMÀTICA, INTERIOR, FRUITERS...)
                 l_upper = l.upper()
                 if l_upper in CATEGORIES_VALIDES:
                     categoria_actual = l_upper
                     continue
 
-                # Buscar línies amb EAN de 13 dígits i preu en €
                 m_ean = re.search(r"\b(\d{13})\b", l)
                 m_preus = re.findall(r"(\d+[.,]\d{2})\s*€", l)
 
@@ -77,12 +75,9 @@ def processar_pdf_corma(ruta_pdf):
                     if pvp <= 0:
                         continue
 
-                    # Tot el text abans del volum (ex. 8x4x5) i de l'EAN és Nom Botànic + Codi/Format
                     abans_ean = l[:m_ean.start()].strip()
-                    # Treure el volum final tipus 8x4x5 o 15x4x6
                     abans_ean = re.sub(r"\b\d+x\d+x\d+\b\s*$", "", abans_ean).strip()
 
-                    # Separar el nom botànic del codi curt en majúscules (ex. CYCLA 14, ABNOR 20L...)
                     m_codi = re.search(r"\b([A-Z0-9]{4,6}\s+.*)$", abans_ean)
                     if m_codi and m_codi.start() > 2:
                         nom_botanic = abans_ean[:m_codi.start()].strip()
@@ -111,7 +106,6 @@ def iniciar_sessio(page):
     page.wait_for_timeout(1500)
 
     btn_acces = page.query_selector("a:has-text('Acceso Cliente'), a:has-text('Accés Client'), .user-info a")
-
     if btn_acces:
         btn_acces.click()
         page.wait_for_timeout(1500)
@@ -132,7 +126,6 @@ def obtenir_dades_fitxa(page, ean):
         page.wait_for_timeout(1200)
 
         nom_comu = ""
-        # Busquem el nom comú si apareix a la fitxa (ex. "Ciclamen de Pèrsia - CYCLA 14")
         text_pagina = page.inner_text("body")
         for linia in text_pagina.split("\n"):
             if " - " in linia and any(c.isdigit() for c in linia) and len(linia) < 65:
@@ -140,12 +133,10 @@ def obtenir_dades_fitxa(page, ean):
                 break
 
         if not ja_te_foto:
-            # Revisem totes les imatges carregades a la pàgina de resultats
             imgs = page.query_selector_all("img")
             for img in imgs:
                 src = img.get_attribute("data-full-size-image-url") or img.get_attribute("src") or ""
                 src_lower = src.lower()
-                # Filtrem només imatges reals de producte (descartant logos, icones, banners i sense foto)
                 if src and ("/img/p/" in src_lower or "corma.es" in src_lower):
                     if not any(k in src_lower for k in ["no-picture", "default", "logo", "icon", "svg", "banner", "conf.png", "megamenu"]):
                         if src.startswith("/"):
@@ -184,6 +175,19 @@ def executar():
 
     inici = time.time()
     ruta_pdf = os.path.join("tmp_corma", "cataleg_setmanal.pdf")
+    ruta_json = "data/cataleg.json"
+    ruta_estat = "data/estat_actualitzacio.json"
+
+    # Comprovem si ja estem a mig processar fascicles d'aquesta setmana
+    en_curs = False
+    if os.path.exists(ruta_estat) and os.path.exists(ruta_json):
+        try:
+            with open(ruta_estat, "r", encoding="utf-8") as f:
+                estat_previ = json.load(f)
+            if not estat_previ.get("completat", True):
+                en_curs = True
+        except Exception:
+            pass
 
     with sync_playwright() as p:
         browser = p.chromium.launch(headless=True)
@@ -193,47 +197,55 @@ def executar():
 
         iniciar_sessio(page)
 
-        print("2. Descarregant el PDF del catàleg setmanal...")
-        page.goto(URL_INTRANET, wait_until="domcontentloaded", timeout=60000)
-        page.wait_for_timeout(2000)
-
-        descarregat = False
-        enllacos = page.query_selector_all("a")
-        for enllac in enllacos:
-            href = (enllac.get_attribute("href") or "").lower()
-            text = (enllac.inner_text() or "").lower()
-            if ".pdf" in href or any(par in text for par in ["tarifa", "catàleg", "catalogo", "disponible", "pdf"]):
-                try:
-                    with page.expect_download(timeout=30000) as download_info:
-                        enllac.click()
-                    download = download_info.value
-                    download.save_as(ruta_pdf)
-                    descarregat = True
-                    print("   PDF descarregat correctament.")
-                    break
-                except Exception:
-                    continue
-
         cataleg = []
-        if descarregat and os.path.exists(ruta_pdf):
-            cataleg = processar_pdf_corma(ruta_pdf)
-            print("   Extrets " + str(len(cataleg)) + " articles únics del PDF setmanal.")
-
-        ruta_json = "data/cataleg.json"
-        if not cataleg and os.path.exists(ruta_json):
-            print("   Mantenint dades prèvies de data/cataleg.json...")
+        if en_curs:
+            print("2. Continuant fascicles en curs des de data/cataleg.json...")
             with open(ruta_json, "r", encoding="utf-8") as f:
                 cataleg = json.load(f)
+        else:
+            print("2. Descarregant nou PDF del catàleg setmanal...")
+            page.goto(URL_INTRANET, wait_until="domcontentloaded", timeout=60000)
+            page.wait_for_timeout(2000)
+
+            descarregat = False
+            enllacos = page.query_selector_all("a")
+            for enllac in enllacos:
+                href = (enllac.get_attribute("href") or "").lower()
+                text = (enllac.inner_text() or "").lower()
+                if ".pdf" in href or any(par in text for par in ["tarifa", "catàleg", "catalogo", "disponible", "pdf"]):
+                    try:
+                        with page.expect_download(timeout=30000) as download_info:
+                            enllac.click()
+                        download = download_info.value
+                        download.save_as(ruta_pdf)
+                        descarregat = True
+                        print("   PDF descarregat correctament.")
+                        break
+                    except Exception:
+                        continue
+
+            if descarregat and os.path.exists(ruta_pdf):
+                cataleg = processar_pdf_corma(ruta_pdf)
+                print("   Extrets " + str(len(cataleg)) + " articles únics del PDF setmanal.")
+
+            if not cataleg and os.path.exists(ruta_json):
+                print("   Mantenint dades prèvies de data/cataleg.json...")
+                with open(ruta_json, "r", encoding="utf-8") as f:
+                    cataleg = json.load(f)
 
         if not cataleg:
             print("ERROR: No s'han pogut obtenir dades del PDF.")
             browser.close()
             return
 
-        print("3. Descarregant fotografies per EAN del catàleg setmanal...")
+        print("3. Processant fotografies per fascicles de 250 plantes...")
         eans_setmanals = set(str(prod.get("ean", "")) for prod in cataleg if prod.get("ean"))
+        total_plantes = len(cataleg)
+        FASCICLE_MIDA = 250
+
+        ja_processades = 0
         amb_foto = 0
-        noves = 0
+        noves_en_fascicle = 0
 
         for prod in cataleg:
             ean = str(prod.get("ean", ""))
@@ -243,30 +255,59 @@ def executar():
             ruta_local = "img/plantes/" + ean + ".jpg"
             if os.path.exists(ruta_local) and os.path.getsize(ruta_local) > 2000:
                 prod["imatge"] = ruta_local
+                prod["revisada"] = True
                 amb_foto += 1
+                ja_processades += 1
+                continue
+
+            if prod.get("revisada"):
+                ja_processades += 1
+                continue
+
+            if noves_en_fascicle >= FASCICLE_MIDA:
                 continue
 
             ruta_foto, nom_comu = obtenir_dades_fitxa(page, ean)
-            noves += 1
+            prod["revisada"] = True
+            noves_en_fascicle += 1
+            ja_processades += 1
 
             if ruta_foto:
                 prod["imatge"] = ruta_foto
                 amb_foto += 1
-
             if nom_comu and not prod.get("nom_comu"):
                 prod["nom_comu"] = nom_comu
 
-            if noves >= 250:
-                print("   Assolit límit segur de 250 consultes per aquesta tanda. Desant progrés...")
-                break
+            if noves_en_fascicle % 50 == 0:
+                print("   ... " + str(noves_en_fascicle) + "/" + str(FASCICLE_MIDA) + " del fascicle actual revisades")
 
         with open(ruta_json, "w", encoding="utf-8") as f:
             json.dump(cataleg, f, ensure_ascii=False, indent=2)
 
-        netejar_fotos_antigues(eans_setmanals)
-        print("4. Finalitzat en " + str(int(time.time() - inici)) + "s! Plantes: " + str(len(cataleg)) + " (" + str(amb_foto) + " amb imatge).")
+        pendents = total_plantes - ja_processades
+        num_fascicle = math.ceil(ja_processades / FASCICLE_MIDA)
+        total_fascicles = math.ceil(total_plantes / FASCICLE_MIDA)
+        percentatge = int((ja_processades / total_plantes) * 100) if total_plantes else 100
+
+        estat = {
+            "completat": pendents <= 0,
+            "fascicle_actual": num_fascicle,
+            "total_fascicles": total_fascicles,
+            "processades": ja_processades,
+            "total": total_plantes,
+            "amb_foto": amb_foto,
+            "percentatge": percentatge
+        }
+        with open(ruta_estat, "w", encoding="utf-8") as f:
+            json.dump(estat, f, ensure_ascii=False, indent=2)
+
+        if pendents > 0:
+            print("📦 FASCICLE " + str(num_fascicle) + "/" + str(total_fascicles) + " COMPLETAT (" + str(percentatge) + "%) en " + str(int(time.time() - inici)) + "s. Queden " + str(pendents) + " plantes per al següent fascicle.")
+        else:
+            netejar_fotos_antigues(eans_setmanals)
+            print("🎉 CATÀLEG SETMANAL 100% COMPLETAT en " + str(int(time.time() - inici)) + "s! (" + str(amb_foto) + " plantes amb foto de " + str(total_plantes) + ").")
+
         browser.close()
 
 if __name__ == "__main__":
     executar()
-
