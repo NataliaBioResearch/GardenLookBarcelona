@@ -1087,16 +1087,20 @@
   function esPetFriendly(planta) {
     const noSegures = [
       "MONSTERA", "FICUS", "DIEFFENBACHIA", "EUPHORBIA", "ALOE", "LILIUM",
-      "NERIUM", "ANTHURIUM", "SPATHIPHYLLUM", "ZAMIOCULCAS", "SANSEVIERIA",
+      "NERIUM", "ANTHURIUM", "SPATHIPHYLLUM", "ZAMIOCULCAS",
+      "SANSEVIERIA", "SANSEVIERA", "LLENGUA DE SOGRA",
       "DRACAENA", "HEDERA", "CYCLAMEN", "KALANCHOE", "PHILODENDRON", "POTHOS",
       "EPIPREMNUM", "SCHEFFLERA", "CODIAEUM", "CROTON", "HYDRANGEA",
       "RHODODENDRON", "AZALEA", "SOLANUM", "CAPSICUM", "DATURA", "BRUGMANSIA",
       "OLEANDER", "TAXUS", "BUXUS", "DIGITALIS", "SENECIO", "CRASSULA",
       "ADENIUM", "CLIVIA", "CYCAS", "NARCISSUS", "TULIPA", "IRIS",
-      "ECHINOCACTUS", "OPUNTIA", "MAMMILLARIA", "FEROCACTUS", "CEREUS",
-      "PACHYCEREUS", "ECHINOPSIS", "GYMNOCALYCIUM", "ASTROPHYTUM", "AGAVE", "YUCCA", "CACTUS MIX"
+      "ECHINOCACTUS", "SEIENT DE SOGRA", "OPUNTIA", "MAMMILLARIA", "FEROCACTUS",
+      "CEREUS", "PACHYCEREUS", "ECHINOPSIS", "GYMNOCALYCIUM", "ASTROPHYTUM",
+      "AGAVE", "YUCCA", "CACTUS MIX"
     ];
-    const nom = ((planta.nom_botanic || "") + " " + (planta.nom || "") + " " + (planta.nom_comu || "")).toUpperCase();
+    const nom = normalitzarText(
+      (planta.nom_botanic || "") + " " + (planta.nom || "") + " " + (planta.nom_comu || "")
+    );
     return !noSegures.some(t => nom.includes(t));
   }
 
