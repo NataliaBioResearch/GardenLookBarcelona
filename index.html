@@ -550,6 +550,7 @@
   <button onclick="mostrarSeccio('hort', this)">🥕 Hort Urbà i Llavors</button>
   <button onclick="mostrarSeccio('consells', this)">📖 Consells de Cura</button>
   <button onclick="mostrarSeccio('empreses', this)">🏢 Comerços i Entitats</button>
+  <button onclick="mostrarSeccio('revista', this)">📰 Revista i Guies</button>
   <button class="btn-lletra" title="Augmentar mida de lletra" onclick="alternarMidaLletra(this)">A+</button>
 </nav>
 
@@ -721,6 +722,37 @@
     </div>
   </section>
 
+  <!-- # [BLOC 12B: SECCIÓ 6 - REVISTA BOTÀNICA, CALENDARI I RÀNQUINGS] -->
+  <section id="revista" class="seccio">
+    <div class="banner-estat">
+      <strong>📰 Revista Botànica &amp; Ciència Verda:</strong> Calendari fenològic del Maresme, rànquing de tendències anuals, col·leccions singulars i estudis científics sobre salut i benestar a casa.
+    </div>
+
+    <div class="guia-grid" style="margin-bottom:1.3rem;">
+      <div class="guia-bloc" style="margin-bottom:0;">
+        <h2>📅 Calendari del Pagès i Floració del Mes</h2>
+        <div id="web-calendari" style="margin-top:0.6rem; font-size:0.92rem;">Carregant calendari fenològic...</div>
+      </div>
+
+      <div class="guia-bloc" style="margin-bottom:0;">
+        <h2>📈 Rànquing de Tendències (Enguany vs. Any Passat)</h2>
+        <div id="web-rankings" style="margin-top:0.6rem; font-size:0.9rem;">Carregant rànquing anual...</div>
+      </div>
+    </div>
+
+    <div class="guia-bloc">
+      <h2>🌿 Espècies que no et poden faltar a casa (Guies de Col·leccionista)</h2>
+      <p style="color:var(--gris); font-size:0.9rem; margin-bottom:0.8rem;">Descobreix varietats singulars, plantes de floració contínua, protecció natural antimosquits i biodiversitat per a ocells i papallones.</p>
+      <div id="web-guies" class="guia-grid"></div>
+    </div>
+
+    <div class="guia-bloc">
+      <h2>🔬 Salut Familiar i Ambient Verd (Basat en Estudis de PubMed)</h2>
+      <p style="color:var(--gris); font-size:0.9rem; margin-bottom:0.8rem;">Publicacions científiques recents sobre qualitat de l'aire interior, reducció d'estrès i repel·lents botànics naturals.</p>
+      <div id="web-pubmed" class="guia-grid"></div>
+    </div>
+  </section>
+  
   <!-- # [BLOC 13: CONTROL DE QUALITAT I EXPERIÈNCIES VERIFICADES] -->
   <section class="bloc-qualitat-web revelar">
     <div class="capcalera-qualitat">
@@ -1666,8 +1698,59 @@
     if (document.getElementById(seccioInicial)) mostrarSeccio(seccioInicial, null);
   }
 
+    async function carregarRevistaIGuies() {
+    try {
+      const res = await fetch("data/inteligencia.json?v=" + Date.now());
+      if (!res.ok) return;
+      const d = await res.json();
+
+      if (d.calendari_mes) {
+        document.getElementById("web-calendari").innerHTML =
+          "<p><span class='etiqueta'>" + d.calendari_mes.mes + "</span></p>" +
+          "<p style='margin-bottom:0.5rem;'><strong>🌸 En floració aquest mes:</strong> " + d.calendari_mes.floracio.join(", ") + ".</p>" +
+          "<p style='background:var(--verd-clar); padding:0.75rem; border-radius:8px; color:var(--verd-fosc);'><strong>🧑‍🌾 Tasca recomanada:</strong> " + d.calendari_mes.tasques_pages + "</p>";
+      }
+
+      if (d.rankings_tendencies && d.rankings_tendencies.length) {
+        document.getElementById("web-rankings").innerHTML = d.rankings_tendencies.slice(0, 6).map((r, idx) =>
+          "<div style='padding:0.45rem 0; border-bottom:1px solid #eee; display:flex; justify-content:space-between; align-items:center;'>" +
+            "<span><strong>#" + (idx + 1) + " " + r.planta_o_tema + "</strong></span>" +
+            "<span style='font-size:0.8rem; font-weight:700; color:" + (r.variacio_percentatge >= 0 ? "var(--verd-mig)" : "#9ca3af") + ";'>" +
+              (r.variacio_percentatge >= 0 ? "▲ +" + r.variacio_percentatge + "%" : "● Estable") +
+            "</span>" +
+          "</div>"
+        ).join("");
+      }
+
+      if (d.guies_editorials && d.guies_editorials.length) {
+        document.getElementById("web-guies").innerHTML = d.guies_editorials.map(g =>
+          "<div class='consell-card'>" +
+            "<span class='etiqueta'>" + g.etiqueta + "</span>" +
+            "<h4>" + g.tema + "</h4>" +
+            "<p style='font-size:0.86rem; margin-top:0.35rem;'>" + g.resum + "</p>" +
+          "</div>"
+        ).join("");
+      }
+
+      if (d.estudis_pubmed && d.estudis_pubmed.length) {
+        document.getElementById("web-pubmed").innerHTML = d.estudis_pubmed.map(e =>
+          "<div class='consell-card destacat'>" +
+            "<span class='etiqueta'>Estudi Científic • " + e.revista + "</span>" +
+            "<h4>" + e.idea_article_web + "</h4>" +
+            "<p style='font-size:0.82rem; color:var(--gris); margin:0.35rem 0;'><em>" + e.titol_original + "</em> (" + e.data_publicacio + ")</p>" +
+            "<a href='" + e.enllac + "' target='_blank' style='font-size:0.82rem; font-weight:700; color:var(--verd-fosc);'>📄 Consultar referència a PubMed →</a>" +
+          "</div>"
+        ).join("");
+      } else {
+        document.getElementById("web-pubmed").innerHTML =
+          "<div class='consell-card'><h4>🌿 Ambient domèstic verd i benestar</h4><p style='font-size:0.86rem;'>Diversos estudis clínics demostren que la presència de plantes vives a la llar i a l'oficina redueix el cortisol (estrès), millora la humitat ambiental i afavoreix la concentració familiar.</p></div>";
+      }
+    } catch (err) {}
+  }
+
   comprovarHorari();
   carregarCataleg();
+  carregarRevistaIGuies();
 </script>
 </body>
 </html>
