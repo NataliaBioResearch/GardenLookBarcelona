@@ -289,7 +289,7 @@ def generar_guies_editorials():
             "tema": "Les plantes que semblen pedres (Lithops)",
             "resum": "Suculentes mimètiques de Sud-àfrica. Reg gairebé nul a l'hivern i sol directe suau.",
             "article_complet": "Els Lithops o 'pedres vives' han evolucionat als deserts de Namíbia i Sud-àfrica imitant el color i la textura dels còdols per evitar ser menjats pels animals. Cada planta consta d'un parell de fulles gruixudes fusionades amb una esquerda central per on treu una flor semblant a una margarida blanca o groga a la tardor. Requereixen un substrat 80% mineral (grava volcànica, pumice i sorra gruixuda) i molta llum directa. Regla d'or: mai els reguis a l'hivern ni mentre estan mudant les fulles velles per les noves a la primavera, ja que absorbeixen l'aigua de les fulles antigues i es podririen.",
-            "etiqueta": "Cactus i Rares"
+            "etiqueta": "Cactus i Suculentes Singulars"
         },
         {
             "tema": "Plantes carnívores a casa (Dionaea i Nepenthes)",
