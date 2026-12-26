@@ -42,8 +42,9 @@ jobs:
         run: |
           git config --local user.email "bot@gardenlookbarcelona.com"
           git config --local user.name "GardenLook Bot"
-          git add data/cataleg.json data/estat_actualitzacio.json img/plantes/
-          git commit -m "Actualització catàleg setmanal (fascicle)" || exit 0
+          git add data/ img/plantes/
+          git commit -m "Actualització fascicle catàleg setmanal" || exit 0
+          git pull --rebase origin main || true
           git push
 
       - name: Continuar amb el següent fascicle si no ha acabat
