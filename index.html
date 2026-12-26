@@ -1698,6 +1698,23 @@
     if (document.getElementById(seccioInicial)) mostrarSeccio(seccioInicial, null);
   }
 
+  function cercarGuiaAlCataleg(tema) {
+    const t = tema.toLowerCase();
+    let termeCerca = "";
+
+    if (t.includes("platycerium") || t.includes("banya")) termeCerca = "Platycerium";
+    else if (t.includes("lithops") || t.includes("pedres")) termeCerca = "Lithops";
+    else if (t.includes("carnívores")) termeCerca = "Dionaea";
+    else if (t.includes("orquídies")) termeCerca = "Orchid";
+    else if (t.includes("antimosquits")) termeCerca = "Lavandula";
+    else if (t.includes("ocells")) termeCerca = "Salvia";
+
+    mostrarSeccio('setmanal', null);
+    document.getElementById("filtre-categoria").value = "TOTES";
+    document.getElementById("cercador").value = termeCerca;
+    filtrarCataleg(true);
+  }
+  
     async function carregarRevistaIGuies() {
     try {
       const res = await fetch("data/inteligencia.json?v=" + Date.now());
@@ -1723,6 +1740,17 @@
       }
 
       if (d.guies_editorials && d.guies_editorials.length) {
+        document.getElementById("web-guies").innerHTML = d.guies_editorials.map(g => {
+          const temaSegur = g.tema.replace(/'/g, "\\'");
+          return "<div class='consell-card'>" +
+            "<span class='etiqueta'>" + g.etiqueta + "</span>" +
+            "<h4>" + g.tema + "</h4>" +
+            "<p style='font-size:0.86rem; margin:0.35rem 0 0.75rem;'>" + g.resum + "</p>" +
+            "<button class='btn-secundari' style='padding:0.4rem 0.75rem; font-size:0.82rem;' onclick=\"cercarGuiaAlCataleg('" + temaSegur + "')\">🔍 Cercar al catàleg setmanal</button>" +
+          "</div>";
+        }).join("");
+      }
+
         document.getElementById("web-guies").innerHTML = d.guies_editorials.map(g =>
           "<div class='consell-card'>" +
             "<span class='etiqueta'>" + g.etiqueta + "</span>" +
