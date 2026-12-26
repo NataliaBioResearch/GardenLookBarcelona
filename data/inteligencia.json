@@ -1,5 +1,5 @@
 {
-  "actualitzat": "2026-12-26 08:30",
+  "actualitzat": "2026-12-26 10:59",
   "meta_api_activa": false,
   "calendari_mes": {
     "mes": "Desembre",
@@ -16,31 +16,37 @@
     {
       "tema": "Espècies que no et poden faltar: Banya de cérvol (Platycerium)",
       "resum": "Falguera epífita espectacular per penjar en parets lluminoses. Reg per immersió setmanal i polvorització ambiental.",
+      "article_complet": "El Platycerium bifurcatum, conegut popularment com a banya de cérvol, és una falguera epífita originària de zones tropicals que a la natura creix sobre els troncs dels arbres sense necessitar terra convencional. Té dos tipus de fulles: les basals (arrodonides i marrons, que subjecten la planta i absorbeixen nutrients) i les fèrtils (llargues i bifurcades com banyes). Per cuidar-la a casa, col·loca-la en un espai molt lluminós sense sol directe. El secret del seu èxit és el reg per immersió: submergeix la base en aigua tèbia sense calç durant 15 minuts un cop per setmana a l'estiu (cada 15 dies a l'hivern) i deixa-la escórrer bé abans de tornar-la a penjar.",
       "etiqueta": "Col·leccionisme"
     },
     {
       "tema": "Les plantes que semblen pedres (Lithops)",
       "resum": "Suculentes mimètiques de Sud-àfrica. Reg gairebé nul a l'hivern i sol directe suau.",
-      "etiqueta": "Cactus i Rares"
+      "article_complet": "Els Lithops o 'pedres vives' han evolucionat als deserts de Namíbia i Sud-àfrica imitant el color i la textura dels còdols per evitar ser menjats pels animals. Cada planta consta d'un parell de fulles gruixudes fusionades amb una esquerda central per on treu una flor semblant a una margarida blanca o groga a la tardor. Requereixen un substrat 80% mineral (grava volcànica, pumice i sorra gruixuda) i molta llum directa. Regla d'or: mai els reguis a l'hivern ni mentre estan mudant les fulles velles per les noves a la primavera, ja que absorbeixen l'aigua de les fulles antigues i es podririen.",
+      "etiqueta": "Cactus i Suculentes Singulars"
     },
     {
       "tema": "Plantes carnívores a casa (Dionaea i Nepenthes)",
       "resum": "Regar sempre amb aigua destil·lada o de pluja i substrat de torba rossa sense adobs.",
+      "article_complet": "Les plantes carnívores com la Venus atrapamosques (Dionaea muscipula), les Sarracenia o les Nepenthes penjants viuen en aiguamolls molt pobres en minerals, motiu pel qual obtenen el nitrogen capturant petits insectes. Per mantenir-les sanes a casa cal complir tres normes estrictes: 1) Regar exclusivament amb aigua destil·lada, d'osmosi o de pluja (l'aigua de l'aixeta les mata per acumulació de sals); 2) No fer servir mai adobs ni terra universal, només torba rossa pura barrejada amb perlita; 3) No jugar a tancar les trampes amb el dit, perquè cada fulla té un nombre limitat de tancaments abans d'esgotar-se.",
       "etiqueta": "Singulars"
     },
     {
       "tema": "Orquídies i plantes que floreixen tot l'any",
       "resum": "Phalaenopsis per a interior lluminós; Gaura, Erigeron i Salvia greggii per a balcó mediterrani.",
+      "article_complet": "Si vols color continu durant gairebé els 12 mesos, combina espècies de floració escalonada. A l'interior, l'orquídia Phalaenopsis floreix durant mesos si rep llum indirecta abundant i es rega submergint l'escorça de pi quan les arrels es tornen de color gris platejat. Al balcó o terrassa del Maresme i Barcelona, aposta per la Gaura lindheimeri (flors blanques o rosades de maig a novembre), l'Erigeron karvinskianus (margarides silvestres que entapissen tot l'any) i la Salvia greggii, molt resistent al sol i al vent.",
       "etiqueta": "Floració Contínua"
     },
     {
       "tema": "Plantes antimosquits i antivespes naturals",
       "resum": "Citronella (Pelargonium crispum), Alfàbrega llimona, Lavanda, Romaní i Menta per a sopars a la fresca.",
+      "article_complet": "Els olis essencials volàtils de determinades plantes mediterrànies i aromàtiques emmascaren els receptors olfactius de mosquits i vespes de manera natural. Col·loca jardineres estratègiques prop de finestres, portes i taules d'exterior combinant Pelargonium crispum (gerani llimona o citronella), alfàbrega de fulla fina o llimona, lavanda dentata, romaní i menta. A més de perfumar la terrassa, fregar lleugerament les seves fulles al capvespre allibera el doble d'aroma protectora i et permet tenir herbes fresques per cuinar.",
       "etiqueta": "Protecció Natural"
     },
     {
       "tema": "Plantes d'exterior que atrauen ocells i papallones",
       "resum": "Arboç, Nandina, Pyracantha (baies per a ocells) i Budleia, Lavanda i Salvia (nèctar per a pol·linitzadors).",
+      "article_complet": "Convertir una terrassa o jardí en un petit refugi de biodiversitat urbana ajuda a controlar plagues de forma natural i omple l'espai de vida. Per atraure papallones, abelles solitàries i ocells insectívors com mallerengues i pit-roigs, combina plantes riques en nèctar (Lavanda, Sàlvia, Romaní, Budleia o 'arbust de les papallones') amb arbustos que produeixen baies a la tardor i hivern, com l'Arboç (Arbutus unedo), la Nandina domestica o la Pyracantha. Evita els insecticides químics i deixa un petit plat amb aigua neta i pedres perquè hi puguin beure.",
       "etiqueta": "Biodiversitat"
     }
   ],
@@ -139,6 +145,15 @@
       "font": "Revista / Premsa",
       "categoria": "REVISTA_BLOG",
       "paraula_clau": "Actualitat botànica",
+      "titol": "146 Finques rústiques en venda a Maresme - Fotocasa",
+      "extracte": "Fri, 02 Jun 2017 04:07:56 GMT",
+      "enllac": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNRzZQMGFReHVhVE5mZU5LVG1ISTNiRUVHMWhIblJQeTRmXzJEOHdKbVlrT1VoeUJqbWJzZG1lTG41UFNQWjFCQ3RHMENqUktDREZFZ3Z1eUpYTDloQWkxZkNIMGQtOGVjMHpsTG5KWXl2ZG15dVcxODFjbVd6WFRLZkFONA?oc=5",
+      "data": "2026-12-26"
+    },
+    {
+      "font": "Revista / Premsa",
+      "categoria": "REVISTA_BLOG",
+      "paraula_clau": "Actualitat botànica",
       "titol": "Tendencias en terrazas y jardines 2026: plantas, colores, materiales y más - Revista Interiores",
       "extracte": "Thu, 23 Jul 2026 07:00:00 GMT",
       "enllac": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPX2s3NmJSSTBpZzhHQnI4MVcwY3J0Z2R3Y3pWNG9LTXZEdWppQzN4c3N3ckNQZE5sZ3NxcUZYTXVOdk5GQlJMcE9Qb0FqdnhUYXRjNmZCaXdwdjRJUjQ5blhXR0JSSzBvTlRzTC1uWUV2bnRHWkduemlDajduaXo0WXczRjYwd0wtMmd5ZVlEbEl5ZmFaazdmRWItNmdjZlJiYmtnZ1hiQXBHT1pFNFB3SmJPdGlLMzhwcmNBblVHQ3hxSHktTEY3ZE9sU3BlTVdtcHRPdjU3bnAwS3hEQnV1aXlFWkdSUWJDbE53SW5DZVR5dmNVbnlIVWdjUmx5Vl80M3dwdDRScUtmUmxUN2c?oc=5",
@@ -193,72 +208,72 @@
   "rankings_tendencies": [
     {
       "planta_o_tema": "Romero",
-      "index_actual": 62.2,
-      "index_anterior": 55.5,
+      "index_actual": 62.0,
+      "index_anterior": 55.3,
       "variacio_percentatge": 12.0,
       "tendencia": "PUJA"
     },
     {
-      "planta_o_tema": "Lithops",
-      "index_actual": 0.0,
-      "index_anterior": 0.0,
-      "variacio_percentatge": 3.7,
-      "tendencia": "ESTABLE"
-    },
-    {
-      "planta_o_tema": "Platycerium",
-      "index_actual": 0.0,
-      "index_anterior": 0.0,
-      "variacio_percentatge": 0.0,
-      "tendencia": "ESTABLE"
-    },
-    {
-      "planta_o_tema": "Plantas antimosquitos",
-      "index_actual": 0.0,
-      "index_anterior": 0.0,
-      "variacio_percentatge": 0.0,
-      "tendencia": "ESTABLE"
-    },
-    {
       "planta_o_tema": "Monstera",
-      "index_actual": 15.7,
-      "index_anterior": 15.7,
-      "variacio_percentatge": -0.2,
+      "index_actual": 16.6,
+      "index_anterior": 16.7,
+      "variacio_percentatge": -0.6,
       "tendencia": "ESTABLE"
     },
     {
-      "planta_o_tema": "Cactus",
-      "index_actual": 55.0,
-      "index_anterior": 66.0,
-      "variacio_percentatge": -16.7,
+      "planta_o_tema": "Olivo",
+      "index_actual": 11.6,
+      "index_anterior": 11.9,
+      "variacio_percentatge": -2.8,
+      "tendencia": "ESTABLE"
+    },
+    {
+      "planta_o_tema": "Ficus",
+      "index_actual": 24.0,
+      "index_anterior": 27.0,
+      "variacio_percentatge": -11.0,
       "tendencia": "BAIXA"
     },
     {
-      "planta_o_tema": "Plantas interior",
-      "index_actual": 3.0,
-      "index_anterior": 3.7,
-      "variacio_percentatge": -18.6,
+      "planta_o_tema": "Cactus",
+      "index_actual": 58.9,
+      "index_anterior": 70.2,
+      "variacio_percentatge": -16.1,
+      "tendencia": "BAIXA"
+    },
+    {
+      "planta_o_tema": "Aloe vera",
+      "index_actual": 45.9,
+      "index_anterior": 56.3,
+      "variacio_percentatge": -18.5,
       "tendencia": "BAIXA"
     },
     {
       "planta_o_tema": "Orquidea",
-      "index_actual": 14.3,
-      "index_anterior": 17.7,
-      "variacio_percentatge": -19.4,
+      "index_actual": 15.3,
+      "index_anterior": 19.2,
+      "variacio_percentatge": -20.3,
+      "tendencia": "BAIXA"
+    },
+    {
+      "planta_o_tema": "Jazmin",
+      "index_actual": 5.2,
+      "index_anterior": 6.7,
+      "variacio_percentatge": -22.0,
       "tendencia": "BAIXA"
     },
     {
       "planta_o_tema": "Lavanda",
       "index_actual": 9.9,
       "index_anterior": 12.9,
-      "variacio_percentatge": -23.0,
+      "variacio_percentatge": -23.5,
       "tendencia": "BAIXA"
     },
     {
-      "planta_o_tema": "Huerto urbano",
-      "index_actual": 0.0,
-      "index_anterior": 0.7,
-      "variacio_percentatge": -61.7,
+      "planta_o_tema": "Plantas interior",
+      "index_actual": 3.0,
+      "index_anterior": 4.0,
+      "variacio_percentatge": -25.9,
       "tendencia": "BAIXA"
     }
   ],
@@ -280,45 +295,98 @@
       "enllac": "https://pubmed.ncbi.nlm.nih.gov/43172133/"
     },
     {
-      "pmid": "42995421",
-      "titol_original": "Multidimensional behavioral signatures of Culex quinquefasciatus (Diptera: Culicidae) in response to botanical volatiles reveal divergent patterns of mosquito displacement and behavioral disturbance.",
-      "revista": "J Med Entomol",
-      "data_publicacio": "2026 Nov 6",
-      "idea_article_web": "Plantes repel·lents naturals de mosquits i vespes",
-      "enllac": "https://pubmed.ncbi.nlm.nih.gov/42995421/"
-    },
-    {
-      "pmid": "42244250",
-      "titol_original": "Transcriptional responses of Aedes aegypti chemosensory tissues in response to volatile DEET and citronella oil.",
-      "revista": "Insect Mol Biol",
-      "data_publicacio": "2026 Oct",
-      "idea_article_web": "Plantes repel·lents naturals de mosquits i vespes",
-      "enllac": "https://pubmed.ncbi.nlm.nih.gov/42244250/"
-    },
-    {
       "pmid": "40003451",
       "titol_original": "Home Environment as a Therapeutic Target for Prevention and Treatment of Chronic Diseases: Delivering Restorative Living Spaces, Patient Education and Self-Care by Bridging Biophilic Design, E-Commerce and Digital Health Technologies.",
       "revista": "Int J Environ Res Public Health",
       "data_publicacio": "2025 Feb 5",
       "idea_article_web": "Benestar emocional i reducció d'estrès amb plantes",
       "enllac": "https://pubmed.ncbi.nlm.nih.gov/40003451/"
-    },
-    {
-      "pmid": "35810452",
-      "titol_original": "Rarity begets rarity: Social and environmental drivers of rare organisms in cities.",
-      "revista": "Ecol Appl",
-      "data_publicacio": "2022 Dec",
-      "idea_article_web": "Plantes d'exterior que atrauen ocells i papallones",
-      "enllac": "https://pubmed.ncbi.nlm.nih.gov/35810452/"
-    },
-    {
-      "pmid": "34938491",
-      "titol_original": "Functional diversity and habitat preferences of native grassland plants and ground-dwelling invertebrates in private gardens along an urbanization gradient.",
-      "revista": "Ecol Evol",
-      "data_publicacio": "2021 Dec",
-      "idea_article_web": "Plantes d'exterior que atrauen ocells i papallones",
-      "enllac": "https://pubmed.ncbi.nlm.nih.gov/34938491/"
     }
   ],
-  "licitacions_b2b": []
+  "licitacions_b2b": [
+    {
+      "organisme": "Ajuntament de Calonge i Sant Antoni",
+      "expedient": "És objecte del següent contracte el subministrament de plantes tant aromàtiques com de temporada i el subministrament de gespa en format tepe per a la brigada de jardiners de l'Ajuntament de Calonge i Sant Antoni.",
+      "pressupost": "Consultar plec",
+      "data": "2021-11-10",
+      "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/040b0f5a-aeca-4f08-0f5a-a7f5544a9194/300476398"
+    },
+    {
+      "organisme": "Ajuntament de Calonge i Sant Antoni",
+      "expedient": "És objecte del següent contracte el subministrament de plantes tant aromàtiques com de temporada i el subministrament de gespa en format tepe per a la brigada de jardiners de l'Ajuntament de Calonge i Sant Antoni.",
+      "pressupost": "Consultar plec",
+      "data": "2021-11-10",
+      "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/040b0f5a-aeca-4f08-0f5a-a7f5544a9194/300476398"
+    },
+    {
+      "organisme": "Ferrocarrils de la Generalitat de Catalunya",
+      "expedient": "Servei de Jardineria entorn La Molina",
+      "pressupost": "4950",
+      "data": "2026-12-26",
+      "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/362277a1-dbd7-4b7f-848b-e5e604a95785/300898781"
+    },
+    {
+      "organisme": "Ajuntament de Begur",
+      "expedient": "Licitació per a la contractació dels serveis de jardineria als espacis públics del municipi de Begur",
+      "pressupost": "1563052.22",
+      "data": "2026-08-04",
+      "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/16d6238e-b014-4df6-9b01-67f22be11993/300948794"
+    },
+    {
+      "organisme": "Ajuntament de Sant Feliu de Llobregat",
+      "expedient": "L’objecte del contracte que es proposa efectuar consisteix en l’execució de les obres definides en el «Projecte executiu d’actuacions de millora als polígons del Pla i les Grases», redactat per la UTE ICC-T24 i tramitat en el marc de l’expedient OORD2026000004. Les obres comprenen actuacions de millora de la urbanització, l’accessibilitat, la mobilitat i la seguretat viària, així com de la pavimentació, l’enllumenat, el clavegueram, l’arbrat, la jardineria, el reg i el mobiliari urbà, en diferents àmbits dels polígons industrials del Pla i les Grasses. En concret, s’actua al carrer de Mataró, al carrer de la Constitució, a les rotondes situades a les interseccions del carrer del Comerç amb la carretera de Laureà Miró i del carrer de la Indústria amb el carrer del Pla, així com en diversos punts de la xarxa de clavegueram.",
+      "pressupost": "812588.31",
+      "data": "2026-11-03",
+      "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/92161a92-5284-487e-b1b2-d06e785f61aa/300911995"
+    },
+    {
+      "organisme": "Departament de Salut",
+      "expedient": "Serveis de jardineria als espais exteriors del Laboratori de Salut Pública al carrer del Sol, 15, de Girona",
+      "pressupost": "3500.00",
+      "data": "2018-01-25",
+      "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/c6de4c9e-cbee-2145-8c7d-195818481e88/28613831"
+    },
+    {
+      "organisme": "Ajuntament de Sant Joan de Vilatorrada",
+      "expedient": "subministrament, plantació i manteniment d’arbrat a determinades zones del municipi de Sant Joan de Vilatorrada. Les actuacions es divideixen en 2 blocs:  - Plantació de nou arbrat en zones on hi ha escocells buits, en diversos àmbits vials del municipi de Sant Joan de Vilatorrada, segons el detall que consta a l'expedient. - Servei de reg, durant 12 mesos, del conjunt de l’arbrat plantat. El procés de regat inclou la recollida d’aigua ja sigui dins del municipi de Sant Joan de Vilatorrada o a la depuradora de Manresa, així com l’aplicació a cada arbre. El subministrament de l’aigua el facilitarà l’Ajuntament.",
+      "pressupost": "37182.56",
+      "data": "2026-09-18",
+      "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/d35d0472-8f92-46d7-b334-3e0dba20daa7/300936407"
+    },
+    {
+      "organisme": "Ajuntament de Sabadell",
+      "expedient": "Redacció del projecte, direcció, muntatge i desmuntatge de la decoració nadalenca de diversos espais municipals",
+      "pressupost": "3440",
+      "data": "2026-12-26",
+      "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/e03cc79c-86ff-4287-a816-7bf71d324d5e/300927389"
+    },
+    {
+      "organisme": "Ajuntament de Sabadell",
+      "expedient": "Subministrament d'un elevador de palets adaptable a un camió grua del personal propi de la secció de jardineria, amb ganxo i capacitat de regulació telescòpica",
+      "pressupost": "1656.47",
+      "data": "2026-12-26",
+      "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/e03cc79c-86ff-4287-a816-7bf71d324d5e/300927389"
+    },
+    {
+      "organisme": "Departament de Justícia i Qualitat Democràtica",
+      "expedient": "El Departament de Justícia i Qualitat Democràtica té la necessitat de contractar el subministrament de determinats productes per al taller de jardineria i horticultura que es du a terme a diversos centres educatius de Justícia Juvenil (Montilivi, Til·lers i El Segre), durant l'anualitat 2026.",
+      "pressupost": "11000",
+      "data": "2026-01-23",
+      "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/e8b3bb68-8022-4a82-ba67-c2b2aae77f92/300929301"
+    },
+    {
+      "organisme": "Ajuntament de Deltebre",
+      "expedient": "L’objecte d’aquest contracte és l’execució de les obres del projecte d’urbanització de l’accés al teatre auditori Lo Rialto des del Carrer Leopoldo Segarra. Les obres projectades tenen per objecte l'adaptació i urbanització de parcel·la sud i el lateral oest entre Rialto i carrer Leopoldo Segarra, en la totalitat de la referència cadastral 6604539CF0160S0001LJ, i parcial de 6604524CF0160S0001EJ, dotant d’accessos públics en l’entorn del Rialto. Les obres defineixen demolicions prèvies, enterrat de serveis aeris existents i disposició de reg, enllumenat i evacuació de pluvials. Es defineixen els paviments d’us principalment vianant, jardineria i mobiliari. La descripció de planta aporta una zona de càrrega i descàrrega en moll de logística del teatre adjunt, així com aparcament i accessos.",
+      "pressupost": "233004.89",
+      "data": "2026-11-05",
+      "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/29e7b538-9cb7-499f-80fd-bfb5615fbcc7/300930478"
+    },
+    {
+      "organisme": "Ajuntament de Sabadell",
+      "expedient": "641,642,643/2025 Servei de reparació dels vehicles de l'Ajuntament de Sabadell (turismes, furgonetes, camions, tot terrenys, motocicletes, ciclomotors i bicicletes, inclosos els vehicles elèctrics de qualsevol tipologia), així com de la reparació de la maquinària de jardineria. S'inclou dins d'aquest objecte, el subministrament de tots aquells elements de reposició, recanvis, accessoris i consumibles que siguin necessaris per a portar a terme la reparació dels vehicles i de la maquinària.",
+      "pressupost": "160264.46",
+      "data": "2026-01-13",
+      "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/ef2cfcca-6d3d-4791-95e9-991423ca4b56/300816653"
+    }
+  ]
 }
