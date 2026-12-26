@@ -1708,7 +1708,10 @@
     else if (t.includes("orquídies")) termes = ["orchid", "phalaenopsis", "gaura", "erigeron", "salvia"];
     else if (t.includes("antimosquits")) termes = ["pelargonium", "citronella", "lavandula", "rosmarinus", "mentha", "ocimum"];
     else if (t.includes("ocells")) termes = ["arbutus", "nandina", "pyracantha", "buddleja", "lavandula", "salvia"];
-
+    else if (t.includes("fàcils")) termes = ["epipremnum", "pothos", "zamioculcas", "chlorophytum", "rosmarinus", "lavandula", "teucrium"];
+    else if (t.includes("vent") || t.includes("maresme")) termes = ["teucrium", "westringia", "lavandula", "gaura", "stipa", "rosmarinus", "salvia"];
+    else if (t.includes("salut")) termes = ["spathiphyllum", "nephrolepis", "ficus", "dypsis", "areca", "calathea"];
+    
     mostrarSeccio('setmanal', null);
     document.getElementById("filtre-categoria").value = "TOTES";
     document.getElementById("cercador").value = "";
