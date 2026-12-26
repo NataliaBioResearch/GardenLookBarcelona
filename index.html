@@ -1700,19 +1700,28 @@
 
   function cercarGuiaAlCataleg(tema) {
     const t = tema.toLowerCase();
-    let termeCerca = "";
+    let termes = [];
 
-    if (t.includes("platycerium") || t.includes("banya")) termeCerca = "Platycerium";
-    else if (t.includes("lithops") || t.includes("pedres")) termeCerca = "Lithops";
-    else if (t.includes("carnívores")) termeCerca = "Dionaea";
-    else if (t.includes("orquídies")) termeCerca = "Orchid";
-    else if (t.includes("antimosquits")) termeCerca = "Lavandula";
-    else if (t.includes("ocells")) termeCerca = "Salvia";
+    if (t.includes("platycerium") || t.includes("banya")) termes = ["platycerium", "falguera", "nephrolepis", "asplenium"];
+    else if (t.includes("lithops") || t.includes("pedres")) termes = ["lithops", "cactus", "echeveria", "crassula", "haworthia"];
+    else if (t.includes("carnívores")) termes = ["dionaea", "nepenthes", "sarracenia", "carnivora", "drosera"];
+    else if (t.includes("orquídies")) termes = ["orchid", "phalaenopsis", "gaura", "erigeron", "salvia"];
+    else if (t.includes("antimosquits")) termes = ["pelargonium", "citronella", "lavandula", "rosmarinus", "mentha", "ocimum"];
+    else if (t.includes("ocells")) termes = ["arbutus", "nandina", "pyracantha", "buddleja", "lavandula", "salvia"];
 
     mostrarSeccio('setmanal', null);
     document.getElementById("filtre-categoria").value = "TOTES";
-    document.getElementById("cercador").value = termeCerca;
-    filtrarCataleg(true);
+    document.getElementById("cercador").value = "";
+
+    const filtrats = catalegSetmanal.filter(p => {
+      const tot = ((p.nom_botanic || "") + " " + (p.nom_comu || "") + " " + (p.categoria || "")).toLowerCase();
+      return termes.some(paraula => tot.includes(paraula));
+    });
+
+    const visibles = filtrats.slice(0, limitsVisibles);
+    document.getElementById("comptador-resultats").textContent = "Mostrant " + visibles.length + " de " + filtrats.length + " plantes relacionades amb la guia";
+    renderitzarTargetes(visibles, "graella-productes", true);
+    document.getElementById("btn-carregar-mes").style.display = visibles.length < filtrats.length ? "block" : "none";
   }
   
     async function carregarRevistaIGuies() {
@@ -1746,7 +1755,10 @@
             "<span class='etiqueta'>" + g.etiqueta + "</span>" +
             "<h4>" + g.tema + "</h4>" +
             "<p style='font-size:0.86rem; margin:0.35rem 0 0.75rem;'>" + g.resum + "</p>" +
-            "<button class='btn-secundari' style='padding:0.4rem 0.75rem; font-size:0.82rem;' onclick=\"cercarGuiaAlCataleg('" + temaSegur + "')\">🔍 Cercar al catàleg setmanal</button>" +
+            "<div style='display:flex; flex-wrap:wrap; gap:0.4rem;'>" +
+              "<button class='btn-secundari' style='width:auto; padding:0.4rem 0.75rem; font-size:0.82rem;' onclick=\"cercarGuiaAlCataleg('" + temaSegur + "')\">🔍 Plantes soltes</button>" +
+              "<button class='btn-afegir' style='padding:0.4rem 0.75rem; font-size:0.82rem;' onclick=\"mostrarSeccio('lots', null)\">🏡 Veure Lots 150 €</button>" +
+            "</div>" +
           "</div>";
         }).join("");
       }
