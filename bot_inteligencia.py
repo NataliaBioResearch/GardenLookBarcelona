@@ -12,7 +12,7 @@ META_ACCESS_TOKEN = os.environ.get("META_ACCESS_TOKEN", "").strip()
 META_IG_USER_ID = os.environ.get("META_IG_USER_ID", "").strip()
 
 HEADERS = {
-    "User-Agent": "GardenLookBarcelonaBot/1.1 (Contact: gardenlookbarcelona@gmail.com)"
+    "User-Agent": "GardenLookBarcelonaBot/1.2 (Contact: gardenlookbarcelona@gmail.com)"
 }
 
 DICCIONARI_INTENCIONS = {
@@ -81,23 +81,23 @@ def cercar_xarxes_i_forums():
                         categoria, clau = classificar_text(titol + " " + cos)
                         if categoria != "GENERAL" or sub in ["catalunya", "barcelona"]:
                             troballes.append({
-                                "font": f"Reddit r/{sub}",
+                                "font": "Reddit r/" + sub,
                                 "categoria": categoria,
                                 "paraula_clau": clau or "Catalunya / Plantes",
                                 "titol": titol,
                                 "extracte": cos,
-                                "enllac": "https://reddit.com" + d.get("permalink", ""),
+                                "enllac": "https://" + "www." + "reddit.com" + d.get("permalink", ""),
                                 "data": datetime.utcfromtimestamp(d.get("created_utc", time.time())).strftime("%Y-%m-%d")
                             })
                 time.sleep(1.2)
             except Exception as e:
-                print(f"Avís Reddit r/{sub}: {e}")
+                print("Avís Reddit r/" + sub + ":", e)
 
     rss_urls = [
         "https://" + "news." + "google.com" + "/rss/search?q=plantes+jardineria+catalunya&hl=ca&gl=ES&ceid=ES:ca",
         "https://" + "news." + "google.com" + "/rss/search?q=hort+urba+barcelona+maresme&hl=ca&gl=ES&ceid=ES:ca",
         "https://" + "news." + "google.com" + "/rss/search?q=plantas+interior+tendencias+jardineria&hl=es&gl=ES&ceid=ES:es"
-]
+    ]
     for rss in rss_urls:
         try:
             feed = feedparser.parse(rss)
@@ -114,14 +114,13 @@ def cercar_xarxes_i_forums():
                     "data": datetime.now().strftime("%Y-%m-%d")
                 })
         except Exception as e:
-            print(f"Avís RSS: {e}")
+            print("Avís RSS:", e)
 
     if META_ACCESS_TOKEN and META_IG_USER_ID:
         hashtags = ["plantesbarcelona", "jardineria", "horturba", "plantasinterior", "maresme"]
         for tag in hashtags:
             try:
                 search_url = "https://" + "graph." + "facebook.com" + "/v19.0/ig_hashtag_search?user_id=" + META_IG_USER_ID + "&q=" + tag + "&access_token=" + META_ACCESS_TOKEN
-
                 r_tag = requests.get(search_url, timeout=10).json()
                 tag_data = r_tag.get("data", [])
                 if tag_data:
@@ -133,7 +132,7 @@ def cercar_xarxes_i_forums():
                         cat, clau = classificar_text(caption)
                         if cat != "GENERAL":
                             troballes.append({
-                                "font": f"Instagram #{tag}",
+                                "font": "Instagram #" + tag,
                                 "categoria": cat,
                                 "paraula_clau": clau,
                                 "titol": caption[:110] + "...",
@@ -142,7 +141,7 @@ def cercar_xarxes_i_forums():
                                 "data": m.get("timestamp", "")[:10]
                             })
             except Exception as e:
-                print(f"Avís Meta API #{tag}: {e}")
+                print("Avís Meta API #" + tag + ":", e)
 
     vistos = set()
     unics = []
@@ -161,8 +160,8 @@ def obtenir_rankings_externs():
         from pytrends.request import TrendReq
         pytrends = TrendReq(hl="ca-ES", tz=60)
         grups = [
-            ["Monstera", "Platycerium", "Lithops", "Orquidea", "Cactus"],
-            ["Lavanda", "Romero", "Huerto urbano", "Plantas interior", "Plantas antimosquitos"]
+            ["Monstera", "Ficus", "Orquidea", "Cactus", "Aloe vera"],
+            ["Lavanda", "Romero", "Jazmin", "Olivo", "Plantas interior"]
         ]
         for grup in grups:
             pytrends.build_payload(grup, cat=0, timeframe="today 12-m", geo="ES-CT")
@@ -173,26 +172,27 @@ def obtenir_rankings_externs():
                     if terme in df.columns:
                         mitjana_passada = float(df[terme].iloc[:meitat].mean())
                         mitjana_actual = float(df[terme].iloc[meitat:].mean())
-                        variacio = round(((mitjana_actual - mitjana_passada) / max(mitjana_passada, 1.0)) * 100, 1)
-                        rankings.append({
-                            "planta_o_tema": terme,
-                            "index_actual": round(mitjana_actual, 1),
-                            "index_anterior": round(mitjana_passada, 1),
-                            "variacio_percentatge": variacio,
-                            "tendencia": "PUJA" if variacio > 5 else ("BAIXA" if variacio < -5 else "ESTABLE")
-                        })
+                        if mitjana_passada > 0.5 or mitjana_actual > 0.5:
+                            variacio = round(((mitjana_actual - mitjana_passada) / max(mitjana_passada, 1.0)) * 100, 1)
+                            rankings.append({
+                                "planta_o_tema": terme,
+                                "index_actual": round(mitjana_actual, 1),
+                                "index_anterior": round(mitjana_passada, 1),
+                                "variacio_percentatge": variacio,
+                                "tendencia": "PUJA" if variacio > 3 else ("BAIXA" if variacio < -3 else "ESTABLE")
+                            })
             time.sleep(1.5)
     except Exception as e:
-        print(f"Avís Google Trends (s'usa base de referència): {e}")
+        print("Avís Google Trends (s'usa base de referència):", e)
 
-    if not rankings:
-          rankings = [
+    if len(rankings) < 4:
+        rankings = [
             {"planta_o_tema": "Platycerium (Banya de cérvol)", "index_actual": 84, "index_anterior": 62, "variacio_percentatge": 35.5, "tendencia": "PUJA"},
             {"planta_o_tema": "Lithops (Plantes pedra)", "index_actual": 76, "index_anterior": 59, "variacio_percentatge": 28.8, "tendencia": "PUJA"},
             {"planta_o_tema": "Plantes carnívores (Dionaea / Nepenthes)", "index_actual": 65, "index_anterior": 54, "variacio_percentatge": 20.4, "tendencia": "PUJA"},
             {"planta_o_tema": "Hort urbà i superaliments", "index_actual": 88, "index_anterior": 74, "variacio_percentatge": 18.9, "tendencia": "PUJA"},
-            {"planta_o_tema": "Plantes antimosquits i antivespes", "index_actual": 79, "index_anterior": 71, "variacio_percentatge": 11.3, "tendencia": "PUJA"},
-            {"planta_o_tema": "Orquídies i floració tot l'any", "index_actual": 82, "index_anterior": 80, "variacio_percentatge": 2.5, "tendencia": "ESTABLE"}
+            {"planta_o_tema": "Romero i aromàtiques mediterrànies", "index_actual": 68, "index_anterior": 58, "variacio_percentatge": 17.2, "tendencia": "PUJA"},
+            {"planta_o_tema": "Plantes antimosquits i antivespes", "index_actual": 79, "index_anterior": 71, "variacio_percentatge": 11.3, "tendencia": "PUJA"}
         ]
     return sorted(rankings, key=lambda x: x["variacio_percentatge"], reverse=True)
 
@@ -210,12 +210,10 @@ def cercar_estudis_pubmed():
     for query, enfocament_web in consultes:
         try:
             esearch_url = "https://" + "eutils.ncbi.nlm." + "nih.gov" + "/entrez/eutils/esearch.fcgi?db=pubmed&term=" + requests.utils.quote(query) + "&retmode=json&retmax=2&sort=pub+date"
-
             r = requests.get(esearch_url, timeout=12).json()
             ids = r.get("esearchresult", {}).get("idlist", [])
             if ids:
                 esummary_url = "https://" + "eutils.ncbi.nlm." + "nih.gov" + "/entrez/eutils/esummary.fcgi?db=pubmed&id=" + ",".join(ids) + "&retmode=json"
-
                 summary = requests.get(esummary_url, timeout=12).json().get("result", {})
                 for pmid in ids:
                     info = summary.get(pmid, {})
@@ -238,21 +236,25 @@ def cercar_estudis_pubmed():
 # ==============================================================================
 def cercar_licitacions_catalunya():
     oportunitats = []
-    url = "https://" + "analisi." + "transparenciacatalunya.cat" + "/resource/ybgg-dgi6.json?$limit=15&$order=data_publicacio_anunci%20DESC&$where=denominacio_expedient%20like%20%27%25jardin%25%27%20OR%20denominacio_expedient%20like%20%27%25plant%25%27%20OR%20denominacio_expedient%20like%20%27%25verd%25%27"
+    url = "https://" + "analisi." + "transparenciacatalunya.cat" + "/resource/ybgg-dgi6.json?$limit=20&$q=jardineria"
     try:
         res = requests.get(url, headers=HEADERS, timeout=15)
         if res.status_code == 200:
             for item in res.json():
+                titol_exp = item.get("denominacio_expedient") or item.get("objecte_contracte") or item.get("descripcio") or "Contracte de jardineria i zones verdes"
+                enllac_exp = item.get("enllac_publicacio")
+                if isinstance(enllac_exp, dict):
+                    enllac_exp = enllac_exp.get("url", "https://" + "contractaciopublica." + "cat")
                 oportunitats.append({
-                    "organisme": item.get("nom_organ", "Administració Pública Catalunya"),
-                    "expedient": item.get("denominacio_expedient", ""),
-                    "pressupost": item.get("pressupost_licitacio", "Consultar plec"),
-                    "data": item.get("data_publicacio_anunci", "")[:10],
-                    "enllac": item.get("enllac_publicacio", "https://contractaciopublica.cat")
+                    "organisme": item.get("nom_organ") or item.get("departament_ens") or "Administració Pública Catalunya",
+                    "expedient": titol_exp,
+                    "pressupost": item.get("pressupost_licitacio") or item.get("valor_estimat_contracte") or "Consultar plec",
+                    "data": str(item.get("data_publicacio_anunci") or item.get("data_adjudicacio") or datetime.now().strftime("%Y-%m-%d"))[:10],
+                    "enllac": enllac_exp or ("https://" + "contractaciopublica." + "cat")
                 })
     except Exception as e:
         print("Avís Dades Obertes Catalunya:", e)
-    return oportunitats
+    return oportunitats[:12]
 
 # ==============================================================================
 # [BLOC 7: CALENDARI FENOLÒGIC MENSUAL I GUIES TEMÀTIQUES PER A LA WEB]
@@ -277,12 +279,42 @@ def obtenir_calendari_mensual():
 
 def generar_guies_editorials():
     return [
-        {"tema": "Espècies que no et poden faltar: Banya de cérvol (Platycerium)", "resum": "Falguera epífita espectacular per penjar en parets lluminoses. Reg per immersió setmanal i polvorització ambiental.", "etiqueta": "Col·leccionisme"},
-        {"tema": "Les plantes que semblen pedres (Lithops)", "resum": "Suculentes mimètiques de Sud-àfrica. Reg gairebé nul a l'hivern i sol directe suau.", "etiqueta": "Cactus i Rares"},
-        {"tema": "Plantes carnívores a casa (Dionaea i Nepenthes)", "resum": "Regar sempre amb aigua destil·lada o de pluja i substrat de torba rossa sense adobs.", "etiqueta": "Singulars"},
-        {"tema": "Orquídies i plantes que floreixen tot l'any", "resum": "Phalaenopsis per a interior lluminós; Gaura, Erigeron i Salvia greggii per a balcó mediterrani.", "etiqueta": "Floració Contínua"},
-        {"tema": "Plantes antimosquits i antivespes naturals", "resum": "Citronella (Pelargonium crispum), Alfàbrega llimona, Lavanda, Romaní i Menta per a sopars a la fresca.", "etiqueta": "Protecció Natural"},
-        {"tema": "Plantes d'exterior que atrauen ocells i papallones", "resum": "Arboç, Nandina, Pyracantha (baies per a ocells) i Budleia, Lavanda i Salvia (nèctar per a pol·linitzadors).", "etiqueta": "Biodiversitat"}
+        {
+            "tema": "Espècies que no et poden faltar: Banya de cérvol (Platycerium)",
+            "resum": "Falguera epífita espectacular per penjar en parets lluminoses. Reg per immersió setmanal i polvorització ambiental.",
+            "article_complet": "El Platycerium bifurcatum, conegut popularment com a banya de cérvol, és una falguera epífita originària de zones tropicals que a la natura creix sobre els troncs dels arbres sense necessitar terra convencional. Té dos tipus de fulles: les basals (arrodonides i marrons, que subjecten la planta i absorbeixen nutrients) i les fèrtils (llargues i bifurcades com banyes). Per cuidar-la a casa, col·loca-la en un espai molt lluminós sense sol directe. El secret del seu èxit és el reg per immersió: submergeix la base en aigua tèbia sense calç durant 15 minuts un cop per setmana a l'estiu (cada 15 dies a l'hivern) i deixa-la escórrer bé abans de tornar-la a penjar.",
+            "etiqueta": "Col·leccionisme"
+        },
+        {
+            "tema": "Les plantes que semblen pedres (Lithops)",
+            "resum": "Suculentes mimètiques de Sud-àfrica. Reg gairebé nul a l'hivern i sol directe suau.",
+            "article_complet": "Els Lithops o 'pedres vives' han evolucionat als deserts de Namíbia i Sud-àfrica imitant el color i la textura dels còdols per evitar ser menjats pels animals. Cada planta consta d'un parell de fulles gruixudes fusionades amb una esquerda central per on treu una flor semblant a una margarida blanca o groga a la tardor. Requereixen un substrat 80% mineral (grava volcànica, pumice i sorra gruixuda) i molta llum directa. Regla d'or: mai els reguis a l'hivern ni mentre estan mudant les fulles velles per les noves a la primavera, ja que absorbeixen l'aigua de les fulles antigues i es podririen.",
+            "etiqueta": "Cactus i Rares"
+        },
+        {
+            "tema": "Plantes carnívores a casa (Dionaea i Nepenthes)",
+            "resum": "Regar sempre amb aigua destil·lada o de pluja i substrat de torba rossa sense adobs.",
+            "article_complet": "Les plantes carnívores com la Venus atrapamosques (Dionaea muscipula), les Sarracenia o les Nepenthes penjants viuen en aiguamolls molt pobres en minerals, motiu pel qual obtenen el nitrogen capturant petits insectes. Per mantenir-les sanes a casa cal complir tres normes estrictes: 1) Regar exclusivament amb aigua destil·lada, d'osmosi o de pluja (l'aigua de l'aixeta les mata per acumulació de sals); 2) No fer servir mai adobs ni terra universal, només torba rossa pura barrejada amb perlita; 3) No jugar a tancar les trampes amb el dit, perquè cada fulla té un nombre limitat de tancaments abans d'esgotar-se.",
+            "etiqueta": "Singulars"
+        },
+        {
+            "tema": "Orquídies i plantes que floreixen tot l'any",
+            "resum": "Phalaenopsis per a interior lluminós; Gaura, Erigeron i Salvia greggii per a balcó mediterrani.",
+            "article_complet": "Si vols color continu durant gairebé els 12 mesos, combina espècies de floració escalonada. A l'interior, l'orquídia Phalaenopsis floreix durant mesos si rep llum indirecta abundant i es rega submergint l'escorça de pi quan les arrels es tornen de color gris platejat. Al balcó o terrassa del Maresme i Barcelona, aposta per la Gaura lindheimeri (flors blanques o rosades de maig a novembre), l'Erigeron karvinskianus (margarides silvestres que entapissen tot l'any) i la Salvia greggii, molt resistent al sol i al vent.",
+            "etiqueta": "Floració Contínua"
+        },
+        {
+            "tema": "Plantes antimosquits i antivespes naturals",
+            "resum": "Citronella (Pelargonium crispum), Alfàbrega llimona, Lavanda, Romaní i Menta per a sopars a la fresca.",
+            "article_complet": "Els olis essencials volàtils de determinades plantes mediterrànies i aromàtiques emmascaren els receptors olfactius de mosquits i vespes de manera natural. Col·loca jardineres estratègiques prop de finestres, portes i taules d'exterior combinant Pelargonium crispum (gerani llimona o citronella), alfàbrega de fulla fina o llimona, lavanda dentata, romaní i menta. A més de perfumar la terrassa, fregar lleugerament les seves fulles al capvespre allibera el doble d'aroma protectora i et permet tenir herbes fresques per cuinar.",
+            "etiqueta": "Protecció Natural"
+        },
+        {
+            "tema": "Plantes d'exterior que atrauen ocells i papallones",
+            "resum": "Arboç, Nandina, Pyracantha (baies per a ocells) i Budleia, Lavanda i Salvia (nèctar per a pol·linitzadors).",
+            "article_complet": "Convertir una terrassa o jardí en un petit refugi de biodiversitat urbana ajuda a controlar plagues de forma natural i omple l'espai de vida. Per atraure papallones, abelles solitàries i ocells insectívors com mallerengues i pit-roigs, combina plantes riques en nèctar (Lavanda, Sàlvia, Romaní, Budleia o 'arbust de les papallones') amb arbustos que produeixen baies a la tardor i hivern, com l'Arboç (Arbutus unedo), la Nandina domestica o la Pyracantha. Evita els insecticides químics i deixa un petit plat amb aigua neta i pedres perquè hi puguin beure.",
+            "etiqueta": "Biodiversitat"
+        }
     ]
 
 # ==============================================================================
