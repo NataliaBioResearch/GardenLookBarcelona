@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Centre de Comandament | Garden Look Barcelona</title>
+  <style>
+    :root { --verd: #163020; --verd-mig: #2c5e3b; --clar: #eaf3ed; --crema: #f8f6f0; --terra: #c87444; }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', system-ui, sans-serif; }
+    body { background: var(--crema); color: #1c241e; padding: 1rem; }
+    header { background: var(--verd); color: #fff; padding: 1.2rem 1.5rem; border-radius: 12px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1rem; margin-bottom: 1.2rem; }
+    .tabs { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1.2rem; }
+    .tabs button { background: #fff; border: 1px solid #cbd5ce; color: var(--verd); padding: 0.55rem 1rem; border-radius: 20px; font-weight: 700; cursor: pointer; }
+    .tabs button.actiu { background: var(--verd); color: #fff; }
+    .panell { display: none; }
+    .panell.actiu { display: block; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1rem; }
+    .card { background: #fff; border-radius: 12px; padding: 1.2rem; box-shadow: 0 2px 8px rgba(0,0,0,0.05); border-left: 4px solid var(--verd-mig); }
+    .card.negatiu { border-left-color: #dc2626; background: #fef2f2; }
+    .card.sos { border-left-color: #d97706; background: #fffbeb; }
+    .card.compra { border-left-color: #16a34a; background: #f0fdf4; }
+    .badge { display: inline-block; font-size: 0.72rem; font-weight: 700; padding: 0.2rem 0.55rem; border-radius: 6px; background: var(--clar); color: var(--verd); margin-bottom: 0.4rem; }
+    .btn { background: var(--verd-mig); color: #fff; border: none; padding: 0.45rem 0.85rem; border-radius: 7px; font-size: 0.82rem; font-weight: 600; cursor: pointer; text-decoration: none; display: inline-block; margin-top: 0.5rem; }
+    textarea, input, select { width: 100%; padding: 0.6rem; border: 1px solid #ccc; border-radius: 8px; margin-top: 0.35rem; font-size: 0.9rem; }
+    #bloqueig { position: fixed; inset: 0; background: var(--verd); color: #fff; display: flex; flex-direction: column; align-items: center; justify-content: center; z-index: 999; padding: 1rem; }
+    #bloqueig input { max-width: 280px; margin: 1rem 0; }
+  </style>
+</head>
+<body>
+
+<div id="bloqueig">
+  <h2>🔐 Accés Intern — Garden Look Barcelona</h2>
+  <p style="opacity:0.85; font-size:0.9rem; margin-top:0.4rem;">Tauler d'Intel·ligència, Qualitat i Difusió B2B</p>
+  <input type="password" id="clau-input" placeholder="Contrasenya d'administració" onkeydown="if(event.key==='Enter') comprovarClau()" />
+  <button class="btn" style="background:var(--terra); font-size:1rem; padding:0.65rem 1.5rem;" onclick="comprovarClau()">Entrar al Panell</button>
+</div>
+
+<header>
+  <div>
+    <h1>🌿 Centre de Comandament Garden Look</h1>
+    <p id="info-actualitzacio" style="font-size:0.85rem; opacity:0.9;">Carregant dades d'intel·ligència...</p>
+  </div>
+  <a href="index.html" class="btn" style="background:rgba(255,255,255,0.2);">← Tornar a la Botiga Pública</a>
+</header>
+
+<div class="tabs">
+  <button class="actiu" onclick="obrirTab('radar', this)">📡 Radar Xarxes i Sentiment</button>
+  <button onclick="obrirTab('ciencia', this)">🔬 PubMed, Rànquings i Continguts</button>
+  <button onclick="obrirTab('b2b', this)">🏛️ Licitacions, Subvencions i B2B</button>
+  <button onclick="obrirTab('difusio', this)">📣 Difusió Diària i Qualitat Interna</button>
+</div>
+
+<section id="radar" class="panell actiu">
+  <div style="margin-bottom:1rem; display:flex; flex-wrap:wrap; gap:0.5rem;">
+    <button class="btn" onclick="filtrarRadar('TOT')">Tots</button>
+    <button class="btn" style="background:#dc2626;" onclick="filtrarRadar('ANIM_NEGATIU')">😟 Ànim Negatiu / Frustració</button>
+    <button class="btn" style="background:#d97706;" onclick="filtrarRadar('MALALTIA_SOS')">🩺 Malalties i Plagues</button>
+    <button class="btn" style="background:#16a34a;" onclick="filtrarRadar('COMPRA_CERCA')">🛒 Intenció de Compra</button>
+    <button class="btn" style="background:#2563eb;" onclick="filtrarRadar('REVISTA_BLOG')">📰 Premsa i Blogs</button>
+  </div>
+  <div id="llista-radar" class="grid"></div>
+</section>
+
+<section id="ciencia" class="panell">
+  <div class="grid">
+    <div class="card">
+      <h3>📅 Calendari Fenològic del Mes</h3>
+      <div id="box-calendari" style="margin-top:0.6rem;"></div>
+    </div>
+    <div class="card">
+      <h3>📈 Rànquing de Tendències (Enguany vs. Any Passat)</h3>
+      <div id="box-rankings" style="margin-top:0.6rem;"></div>
+    </div>
+  </div>
+  <h3 style="margin:1.3rem 0 0.7rem;">🔬 Nous Estudis Científics (PubMed) per a Articles</h3>
+  <div id="box-pubmed" class="grid"></div>
+  <h3 style="margin:1.3rem 0 0.7rem;">✍️ Guies Temàtiques i Col·leccions Especials</h3>
+  <div id="box-guies" class="grid"></div>
+</section>
+
+<section id="b2b" class="panell">
+  <div class="card" style="margin-bottom:1rem;">
+    <h3>🏛️ Licitacions i Contractes Públics Detectats a Catalunya</h3>
+    <p style="font-size:0.86rem; color:#555;">Fonts: Portal de Contractació Pública i Dades Obertes de Catalunya.</p>
+  </div>
+  <div id="box-licitacions" class="grid"></div>
+</section>
+
+<section id="difusio" class="panell">
+  <div class="grid">
+    <div class="card">
+      <h3>📣 Generador de Difusió Diària</h3>
+      <label style="font-size:0.85rem; font-weight:700;">Tria el públic objectiu d'avui:</label>
+      <select id="public-difusio" onchange="actualitzarPlantillaDifusio()">
+        <option value="comunitats">🏢 Comunitats de Veïns i Administradors de Finques</option>
+        <option value="escoles">🏫 Escoles, AMPA i Patis Bioclimàtics</option>
+        <option value="comercos">🛍️ Comerços, Restaurants i Hotels (Aparadors Verds)</option>
+        <option value="revistes">📰 Revistes, Blogs de Decoració i Mitjans Locals</option>
+        <option value="fidelitat">💚 Seguiment de Qualitat a Clients (Post-entrega 3 setmanes)</option>
+      </select>
+      <textarea id="text-difusio" rows="8"></textarea>
+      <button class="btn" onclick="copiarDifusio()">📋 Copiar Missatge de Difusió</button>
+    </div>
+
+    <div class="card">
+      <h3>🛡️ Control Intern de Qualitat i Fidelitat</h3>
+      <p style="font-size:0.85rem; color:#555; margin-bottom:0.6rem;">Anota incidències de viver dels dilluns o seguiments de clients (es desa al teu navegador):</p>
+      <input type="text" id="nota-qualitat" placeholder="Ex. Client Mataró: Lot Mediterrani 10/10, demanarà hort al maig" />
+      <button class="btn" onclick="afegirNotaQualitat()">+ Registrar Nota Interna</button>
+      <ul id="llista-notes" style="margin-top:0.8rem; padding-left:1.2rem; font-size:0.86rem;"></ul>
+    </div>
+  </div>
+</section>
+
+<script>
+  const CLAU_ADMIN = "garden2026";
+  let dadesIntel = null;
+
+  function comprovarClau() {
+    if (document.getElementById("clau-input").value === CLAU_ADMIN) {
+      document.getElementById("bloqueig").style.display = "none";
+      localStorage.setItem("gl_admin_ok", "1");
+    } else {
+      alert("Contrasenya incorrecta.");
+    }
+  }
+  if (localStorage.getItem("gl_admin_ok") === "1") {
+    document.getElementById("bloqueig").style.display = "none";
+  }
+
+  function obrirTab(id, btn) {
+    document.querySelectorAll('.panell').forEach(p => p.classList.remove('actiu'));
+    document.querySelectorAll('.tabs button').forEach(b => b.classList.remove('actiu'));
+    document.getElementById(id).classList.add('actiu');
+    btn.classList.add('actiu');
+  }
+
+  async function carregarInteligencia() {
+    try {
+      const res = await fetch("data/inteligencia.json?v=" + Date.now());
+      dadesIntel = await res.json();
+      document.getElementById("info-actualitzacio").textContent =
+        "Última actualització: " + dadesIntel.actualitzat + " | API Meta: " + (dadesIntel.meta_api_activa ? "Activa ✅" : "Pendent de token");
+
+      filtrarRadar("TOT");
+
+      const cal = dadesIntel.calendari_mes;
+      document.getElementById("box-calendari").innerHTML =
+        "<p><strong>Mes:</strong> " + cal.mes + "</p>" +
+        "<p><strong>Floració destacada:</strong> " + cal.floracio.join(", ") + "</p>" +
+        "<p style='margin-top:0.4rem;'><strong>Calendari del pagès:</strong> " + cal.tasques_pages + "</p>";
+
+      document.getElementById("box-rankings").innerHTML = dadesIntel.rankings_tendencies.map(r =>
+        "<div style='padding:0.4rem 0; border-bottom:1px solid #eee; display:flex; justify-content:space-between;'>" +
+          "<span><strong>" + r.planta_o_tema + "</strong></span>" +
+          "<span style='color:" + (r.variacio_percentatge >= 0 ? "#16a34a" : "#dc2626") + "; font-weight:700;'>" +
+            (r.variacio_percentatge >= 0 ? "+" : "") + r.variacio_percentatge + "% (" + r.tendencia + ")" +
+          "</span>" +
+        "</div>"
+      ).join("");
+
+      document.getElementById("box-pubmed").innerHTML = dadesIntel.estudis_pubmed.map(e =>
+        "<div class='card'><span class='badge'>" + e.idea_article_web + "</span><h4>" + e.titol_original + "</h4>" +
+        "<p style='font-size:0.8rem; color:#666; margin-top:0.3rem;'>" + e.revista + " (" + e.data_publicacio + ")</p>" +
+        "<a href='" + e.enllac + "' target='_blank' class='btn'>Llegir estudi a PubMed</a></div>"
+      ).join("");
+
+      document.getElementById("box-guies").innerHTML = (dadesIntel.guies_editorials || []).map(g =>
+        "<div class='card'><span class='badge'>" + g.etiqueta + "</span><h4>" + g.tema + "</h4>" +
+        "<p style='font-size:0.85rem; margin-top:0.3rem;'>" + g.resum + "</p></div>"
+      ).join("");
+
+      document.getElementById("box-licitacions").innerHTML = dadesIntel.licitacions_b2b.length
+        ? dadesIntel.licitacions_b2b.map(l =>
+            "<div class='card'>" +
+              "<span class='badge'>" + l.data + " • " + l.pressupost + " €</span>" +
+              "<h4>" + l.expedient + "</h4>" +
+              "<p style='font-size:0.82rem; color:#555; margin-top:0.3rem;'>" + l.organisme + "</p>" +
+              "<a href='" + l.enllac + "' target='_blank' class='btn'>Veure expedient</a>" +
+            "</div>"
+          ).join("")
+        : "<div class='card'><p>No s'han trobat licitacions noves avui.</p></div>";
+    } catch (e) {
+      document.getElementById("info-actualitzacio").textContent = "Encara no s'ha executat el robot d'intel·ligència. Executa'l des de GitHub Actions.";
+    }
+  }
+
+  function filtrarRadar(cat) {
+    if (!dadesIntel) return;
+    const llista = cat === "TOT" ? dadesIntel.radar_xarxes : dadesIntel.radar_xarxes.filter(x => x.categoria === cat);
+    document.getElementById("llista-radar").innerHTML = llista.map(x => {
+      const classe = x.categoria === "ANIM_NEGATIU" ? "negatiu" : (x.categoria === "MALALTIA_SOS" ? "sos" : (x.categoria === "COMPRA_CERCA" ? "compra" : ""));
+      return "<div class='card " + classe + "'>" +
+        "<span class='badge'>" + x.font + " • " + x.categoria + " (" + x.paraula_clau + ")</span>" +
+        "<h4>" + x.titol + "</h4>" +
+        "<p style='font-size:0.85rem; color:#444; margin-top:0.35rem;'>" + x.extracte + "</p>" +
+        "<a href='" + x.enllac + "' target='_blank' class='btn'>Obrir fil i respondre amb consell</a>" +
+      "</div>";
+    }).join("");
+  }
+
+  const PLANTILLES = {
+    comunitats: "Hola! Som Garden Look Barcelona, especialistes en planta viva directa de viver del Maresme. Preparem Lots Prèmium de 150 € (10-18 plantes grans resistents amb transport VIP inclòs i pagament a l'entrega) ideals per renovar vestíbuls, patis i terrasses comunitàries sense complicacions. Us enviem el catàleg d'aquesta setmana?",
+    escoles: "Bon dia! A Garden Look Barcelona col·laborem amb escoles i AMPA per crear horts escolars i refugis verds amb planter ecològic, caixes de llavors amb fibra de coco i tests biodegradables, amb guia didàctica pas a pas. Us agradaria rebre una proposta adaptada al vostre centre?",
+    comercos: "Hola! Un aparador o terrassa amb planta viva multiplica l'atractiu del vostre local. A Garden Look Barcelona seleccionem els dilluns al viver Lots Prèmium de 150 € (Tropical d'interior, Balcó Mediterrani o Oasi de Cactus) amb entrega directa a la porta i pagament un cop revisat. Us passem les opcions?",
+    revistes: "Hola equip de redacció! Som Garden Look Barcelona, un projecte de selecció botànica del Maresme. Elaborem guies pràctiques basades en estudis científics i calendari fenològic local (plantes purificadores, biodiversitat urbana, col·leccionisme). Ens encantaria col·laborar aportant contingut tècnic per als vostres lectors.",
+    fidelitat: "Hola! Com estan les plantes que et vam entregar fa unes setmanes des de Garden Look Barcelona? 🌿 Recorda que si tens qualsevol dubte de reg o ubicació ens pots escriure aquí mateix. Si estàs content/a amb el resultat, ens ajudaria molt una breu valoració al nostre Control de Qualitat!"
+  };
+
+  function actualitzarPlantillaDifusio() {
+    document.getElementById("text-difusio").value = PLANTILLES[document.getElementById("public-difusio").value];
+  }
+  function copiarDifusio() {
+    navigator.clipboard.writeText(document.getElementById("text-difusio").value).then(() => alert("📋 Missatge copiat!"));
+  }
+
+  function afegirNotaQualitat() {
+    const val = document.getElementById("nota-qualitat").value.trim();
+    if (!val) return;
+    const notes = JSON.parse(localStorage.getItem("gl_notes_admin") || "[]");
+    notes.unshift(new Date().toLocaleDateString() + " — " + val);
+    localStorage.setItem("gl_notes_admin", JSON.stringify(notes));
+    document.getElementById("nota-qualitat").value = "";
+    pintarNotes();
+  }
+  function pintarNotes() {
+    const notes = JSON.parse(localStorage.getItem("gl_notes_admin") || "[]");
+    document.getElementById("llista-notes").innerHTML = notes.map(n => "<li style='margin-bottom:0.4rem;'>" + n + "</li>").join("");
+  }
+
+  actualitzarPlantillaDifusio();
+  pintarNotes();
+  carregarInteligencia();
+</script>
+</body>
+</html>
+
