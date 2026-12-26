@@ -1,0 +1,44 @@
+name: Radar Intel·ligència Botànica i B2B
+
+on:
+  schedule:
+    # S'executa cada dia a les 07:30 UTC (08:30/09:30 hora local)
+    - cron: '30 7 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  inteligencia:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - name: Descarregar repositori
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Instal·lar dependències
+        run: |
+          pip install requests beautifulsoup4 feedparser pytrends
+
+      - name: Executar robot d'intel·ligència botànica i mercat
+        env:
+          META_ACCESS_TOKEN: ${{ secrets.META_ACCESS_TOKEN }}
+          META_IG_USER_ID: ${{ secrets.META_IG_USER_ID }}
+        run: |
+          mkdir -p data
+          python bot_inteligencia.py
+
+      - name: Guardar dades actualitzades a GitHub
+        run: |
+          git config --local user.email "bot@gardenlookbarcelona.com"
+          git config --local user.name "GardenLook Intel Bot"
+          git add data/inteligencia.json
+          git commit -m "Actualització diària radar intel·ligència i rànquings" || exit 0
+          git push
