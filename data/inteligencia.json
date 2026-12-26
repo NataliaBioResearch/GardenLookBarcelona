@@ -1,5 +1,5 @@
 {
-  "actualitzat": "2026-12-26 08:09",
+  "actualitzat": "2026-12-26 08:30",
   "meta_api_activa": false,
   "calendari_mes": {
     "mes": "Desembre",
@@ -193,10 +193,17 @@
   "rankings_tendencies": [
     {
       "planta_o_tema": "Romero",
-      "index_actual": 62.1,
-      "index_anterior": 55.3,
-      "variacio_percentatge": 12.2,
+      "index_actual": 62.2,
+      "index_anterior": 55.5,
+      "variacio_percentatge": 12.0,
       "tendencia": "PUJA"
+    },
+    {
+      "planta_o_tema": "Lithops",
+      "index_actual": 0.0,
+      "index_anterior": 0.0,
+      "variacio_percentatge": 3.7,
+      "tendencia": "ESTABLE"
     },
     {
       "planta_o_tema": "Platycerium",
@@ -206,7 +213,7 @@
       "tendencia": "ESTABLE"
     },
     {
-      "planta_o_tema": "Lithops",
+      "planta_o_tema": "Plantas antimosquitos",
       "index_actual": 0.0,
       "index_anterior": 0.0,
       "variacio_percentatge": 0.0,
@@ -214,51 +221,44 @@
     },
     {
       "planta_o_tema": "Monstera",
-      "index_actual": 16.6,
-      "index_anterior": 16.7,
-      "variacio_percentatge": -0.8,
+      "index_actual": 15.7,
+      "index_anterior": 15.7,
+      "variacio_percentatge": -0.2,
       "tendencia": "ESTABLE"
     },
     {
-      "planta_o_tema": "Plantas antimosquitos",
-      "index_actual": 0.0,
-      "index_anterior": 0.1,
-      "variacio_percentatge": -11.5,
+      "planta_o_tema": "Cactus",
+      "index_actual": 55.0,
+      "index_anterior": 66.0,
+      "variacio_percentatge": -16.7,
       "tendencia": "BAIXA"
     },
     {
-      "planta_o_tema": "Cactus",
-      "index_actual": 58.9,
-      "index_anterior": 70.2,
-      "variacio_percentatge": -16.1,
+      "planta_o_tema": "Plantas interior",
+      "index_actual": 3.0,
+      "index_anterior": 3.7,
+      "variacio_percentatge": -18.6,
       "tendencia": "BAIXA"
     },
     {
       "planta_o_tema": "Orquidea",
-      "index_actual": 15.3,
-      "index_anterior": 19.2,
-      "variacio_percentatge": -20.3,
-      "tendencia": "BAIXA"
-    },
-    {
-      "planta_o_tema": "Huerto urbano",
-      "index_actual": 0.1,
-      "index_anterior": 0.3,
-      "variacio_percentatge": -23.4,
+      "index_actual": 14.3,
+      "index_anterior": 17.7,
+      "variacio_percentatge": -19.4,
       "tendencia": "BAIXA"
     },
     {
       "planta_o_tema": "Lavanda",
       "index_actual": 9.9,
       "index_anterior": 12.9,
-      "variacio_percentatge": -23.5,
+      "variacio_percentatge": -23.0,
       "tendencia": "BAIXA"
     },
     {
-      "planta_o_tema": "Plantas interior",
-      "index_actual": 3.0,
-      "index_anterior": 4.0,
-      "variacio_percentatge": -25.9,
+      "planta_o_tema": "Huerto urbano",
+      "index_actual": 0.0,
+      "index_anterior": 0.7,
+      "variacio_percentatge": -61.7,
       "tendencia": "BAIXA"
     }
   ],
@@ -280,12 +280,44 @@
       "enllac": "https://pubmed.ncbi.nlm.nih.gov/43172133/"
     },
     {
+      "pmid": "42995421",
+      "titol_original": "Multidimensional behavioral signatures of Culex quinquefasciatus (Diptera: Culicidae) in response to botanical volatiles reveal divergent patterns of mosquito displacement and behavioral disturbance.",
+      "revista": "J Med Entomol",
+      "data_publicacio": "2026 Nov 6",
+      "idea_article_web": "Plantes repel·lents naturals de mosquits i vespes",
+      "enllac": "https://pubmed.ncbi.nlm.nih.gov/42995421/"
+    },
+    {
+      "pmid": "42244250",
+      "titol_original": "Transcriptional responses of Aedes aegypti chemosensory tissues in response to volatile DEET and citronella oil.",
+      "revista": "Insect Mol Biol",
+      "data_publicacio": "2026 Oct",
+      "idea_article_web": "Plantes repel·lents naturals de mosquits i vespes",
+      "enllac": "https://pubmed.ncbi.nlm.nih.gov/42244250/"
+    },
+    {
       "pmid": "40003451",
       "titol_original": "Home Environment as a Therapeutic Target for Prevention and Treatment of Chronic Diseases: Delivering Restorative Living Spaces, Patient Education and Self-Care by Bridging Biophilic Design, E-Commerce and Digital Health Technologies.",
       "revista": "Int J Environ Res Public Health",
       "data_publicacio": "2025 Feb 5",
       "idea_article_web": "Benestar emocional i reducció d'estrès amb plantes",
       "enllac": "https://pubmed.ncbi.nlm.nih.gov/40003451/"
+    },
+    {
+      "pmid": "35810452",
+      "titol_original": "Rarity begets rarity: Social and environmental drivers of rare organisms in cities.",
+      "revista": "Ecol Appl",
+      "data_publicacio": "2022 Dec",
+      "idea_article_web": "Plantes d'exterior que atrauen ocells i papallones",
+      "enllac": "https://pubmed.ncbi.nlm.nih.gov/35810452/"
+    },
+    {
+      "pmid": "34938491",
+      "titol_original": "Functional diversity and habitat preferences of native grassland plants and ground-dwelling invertebrates in private gardens along an urbanization gradient.",
+      "revista": "Ecol Evol",
+      "data_publicacio": "2021 Dec",
+      "idea_article_web": "Plantes d'exterior que atrauen ocells i papallones",
+      "enllac": "https://pubmed.ncbi.nlm.nih.gov/34938491/"
     }
   ],
   "licitacions_b2b": []
