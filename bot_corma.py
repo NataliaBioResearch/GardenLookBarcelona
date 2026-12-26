@@ -168,6 +168,29 @@ def netejar_fotos_antigues(eans_setmanals):
     if eliminades > 0:
         print("   Netejades " + str(eliminades) + " fotos de setmanes anteriors.")
 
+def unificar_fotos_mateixa_especie(cataleg):
+    fotos_per_especie = {}
+    for prod in cataleg:
+        img = prod.get("imatge", "")
+        nom = prod.get("nom_botanic", "").strip().upper()
+        parts = nom.split()
+        especie_base = " ".join(parts[:2]) if len(parts) >= 2 else nom
+        if img and os.path.exists(img) and especie_base and especie_base not in fotos_per_especie:
+            fotos_per_especie[especie_base] = img
+
+    reutilitzades = 0
+    for prod in cataleg:
+        if not prod.get("imatge"):
+            nom = prod.get("nom_botanic", "").strip().upper()
+            parts = nom.split()
+            especie_base = " ".join(parts[:2]) if len(parts) >= 2 else nom
+            if especie_base in fotos_per_especie:
+                prod["imatge"] = fotos_per_especie[especie_base]
+                reutilitzades += 1
+
+    if reutilitzades > 0:
+        print("   Unificades " + str(reutilitzades) + " fotos aprofitant imatges de la mateixa espècie.")
+
 def executar():
     if not CORMA_USER or not CORMA_PASS:
         print("AVÍS: Falten CORMA_USER o CORMA_PASS als Secrets de GitHub.")
@@ -280,6 +303,8 @@ def executar():
 
             if noves_en_fascicle % 50 == 0:
                 print("   ... " + str(noves_en_fascicle) + "/" + str(FASCICLE_MIDA) + " del fascicle actual revisades")
+
+        unificar_fotos_mateixa_especie(cataleg)
 
         with open(ruta_json, "w", encoding="utf-8") as f:
             json.dump(cataleg, f, ensure_ascii=False, indent=2)
