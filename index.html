@@ -716,8 +716,6 @@
 
       <div style="display:flex; flex-wrap:wrap; gap:0.75rem;">
         <button class="btn-afegir" onclick="mostrarSeccio('lots', null)">🏡 Veure els 5 Lots de 150 €</button>
-        <div style="display:flex; flex-wrap:wrap; gap:0.75rem;">
-        <button class="btn-afegir" onclick="mostrarSeccio('lots', null)">🏡 Veure els 5 Lots de 150 €</button>
         <button class="btn-whatsapp" style="width:auto; padding:0.65rem 1.25rem; font-size:0.95rem;" onclick="consultaPressupostWhatsApp()">📲 Consultes i pressupostos per WhatsApp</button>
       </div>
     </div>
@@ -1054,7 +1052,7 @@
   function consultaPressupostWhatsApp() {
     const telefon = atob(TELEFON_B64);
     const msg = "Hola Garden Look Barcelona! 🏢🌿 Voldria fer una consulta / demanar pressupost per a un comerç, comunitat o projecte a mida.";
-    window.open("https://wa.me" + telefon + "?text=" + encodeURIComponent(msg), "_blank");
+    window.open("https://wa.me" + "/" + telefon + "?text=" + encodeURIComponent(msg), "_blank");
   }
 
   function alternarFavorit(ean, boto) {
