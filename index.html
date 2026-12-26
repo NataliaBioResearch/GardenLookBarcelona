@@ -1723,6 +1723,12 @@
     renderitzarTargetes(visibles, "graella-productes", true);
     document.getElementById("btn-carregar-mes").style.display = visibles.length < filtrats.length ? "block" : "none";
   }
+
+  function alternarArticleRevista(id) {
+    const el = document.getElementById(id);
+    if (!el) return;
+    el.style.display = el.style.display === "none" ? "block" : "none";
+  }
   
     async function carregarRevistaIGuies() {
     try {
@@ -1749,41 +1755,39 @@
       }
 
       if (d.guies_editorials && d.guies_editorials.length) {
-        document.getElementById("web-guies").innerHTML = d.guies_editorials.map(g => {
+        document.getElementById("web-guies").innerHTML = d.guies_editorials.map((g, i) => {
           const temaSegur = g.tema.replace(/'/g, "\\'");
+          const idArt = "art-guia-" + i;
           return "<div class='consell-card'>" +
             "<span class='etiqueta'>" + g.etiqueta + "</span>" +
             "<h4>" + g.tema + "</h4>" +
-            "<p style='font-size:0.86rem; margin:0.35rem 0 0.75rem;'>" + g.resum + "</p>" +
+            "<p style='font-size:0.86rem; margin:0.35rem 0 0.65rem;'>" + g.resum + "</p>" +
+            (g.article_complet ? "<div id='" + idArt + "' style='display:none; background:var(--crema); padding:0.85rem; border-radius:8px; font-size:0.86rem; line-height:1.55; margin-bottom:0.75rem; border-left:3px solid var(--verd-mig);'>" + g.article_complet + "</div>" : "") +
             "<div style='display:flex; flex-wrap:wrap; gap:0.4rem;'>" +
+              (g.article_complet ? "<button class='btn-secundari' style='width:auto; padding:0.4rem 0.75rem; font-size:0.82rem;' onclick=\"alternarArticleRevista('" + idArt + "')\">📖 Llegir guia completa</button>" : "") +
               "<button class='btn-secundari' style='width:auto; padding:0.4rem 0.75rem; font-size:0.82rem;' onclick=\"cercarGuiaAlCataleg('" + temaSegur + "')\">🔍 Plantes soltes</button>" +
-              "<button class='btn-afegir' style='padding:0.4rem 0.75rem; font-size:0.82rem;' onclick=\"mostrarSeccio('lots', null)\">🏡 Veure Lots 150 €</button>" +
+              "<button class='btn-afegir' style='padding:0.4rem 0.75rem; font-size:0.82rem;' onclick=\"mostrarSeccio('lots', null)\">🏡 Lots 150 €</button>" +
             "</div>" +
           "</div>";
         }).join("");
       }
 
-        document.getElementById("web-guies").innerHTML = d.guies_editorials.map(g =>
-          "<div class='consell-card'>" +
-            "<span class='etiqueta'>" + g.etiqueta + "</span>" +
-            "<h4>" + g.tema + "</h4>" +
-            "<p style='font-size:0.86rem; margin-top:0.35rem;'>" + g.resum + "</p>" +
-          "</div>"
-        ).join("");
-      }
-
       if (d.estudis_pubmed && d.estudis_pubmed.length) {
-        document.getElementById("web-pubmed").innerHTML = d.estudis_pubmed.map(e =>
-          "<div class='consell-card destacat'>" +
+        document.getElementById("web-pubmed").innerHTML = d.estudis_pubmed.map((e, i) => {
+          const idPub = "art-pub-" + i;
+          return "<div class='consell-card destacat'>" +
             "<span class='etiqueta'>Estudi Científic • " + e.revista + "</span>" +
             "<h4>" + e.idea_article_web + "</h4>" +
-            "<p style='font-size:0.82rem; color:var(--gris); margin:0.35rem 0;'><em>" + e.titol_original + "</em> (" + e.data_publicacio + ")</p>" +
-            "<a href='" + e.enllac + "' target='_blank' style='font-size:0.82rem; font-weight:700; color:var(--verd-fosc);'>📄 Consultar referència a PubMed →</a>" +
-          "</div>"
-        ).join("");
-      } else {
-        document.getElementById("web-pubmed").innerHTML =
-          "<div class='consell-card'><h4>🌿 Ambient domèstic verd i benestar</h4><p style='font-size:0.86rem;'>Diversos estudis clínics demostren que la presència de plantes vives a la llar i a l'oficina redueix el cortisol (estrès), millora la humitat ambiental i afavoreix la concentració familiar.</p></div>";
+            "<p style='font-size:0.82rem; color:var(--gris); margin:0.35rem 0 0.65rem;'><em>" + e.titol_original + "</em> (" + e.data_publicacio + ")</p>" +
+            "<div id='" + idPub + "' style='display:none; background:#fff; padding:0.8rem; border-radius:8px; font-size:0.85rem; line-height:1.5; margin-bottom:0.65rem;'>" +
+              "<strong>Com aplicar aquest estudi a casa teva:</strong> La recerca científica publicada a <em>" + e.revista + "</em> confirma l'impacte directe de l'entorn vegetal i els compostos botànics naturals sobre el benestar quotidià. Incorporar plantes vives seleccionades al saló, als dormitoris lluminosos o al balcó ajuda a crear un microclima més saludable i equilibrat per a tota la família." +
+            "</div>" +
+            "<div style='display:flex; flex-wrap:wrap; gap:0.5rem; align-items:center;'>" +
+              "<button class='btn-secundari' style='width:auto; padding:0.35rem 0.7rem; font-size:0.8rem;' onclick=\"alternarArticleRevista('" + idPub + "')\">📖 Resum pràctic</button>" +
+              "<a href='" + e.enllac + "' target='_blank' style='font-size:0.82rem; font-weight:700; color:var(--verd-fosc);'>📄 Estudi original PubMed →</a>" +
+            "</div>" +
+          "</div>";
+        }).join("");
       }
     } catch (err) {}
   }
