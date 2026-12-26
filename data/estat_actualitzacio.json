@@ -1,9 +1,9 @@
 {
-  "completat": false,
-  "fascicle_actual": 5,
+  "completat": true,
+  "fascicle_actual": 6,
   "total_fascicles": 6,
-  "processades": 1250,
+  "processades": 1405,
   "total": 1405,
-  "amb_foto": 1250,
-  "percentatge": 88
+  "amb_foto": 1405,
+  "percentatge": 100
 }
