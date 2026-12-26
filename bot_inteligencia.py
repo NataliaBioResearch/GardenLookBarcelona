@@ -1,8 +1,7 @@
 import os
 import json
 import time
-import re
-from datetime import datetime, timedelta
+from datetime import datetime
 import requests
 import feedparser
 
@@ -13,40 +12,32 @@ META_ACCESS_TOKEN = os.environ.get("META_ACCESS_TOKEN", "").strip()
 META_IG_USER_ID = os.environ.get("META_IG_USER_ID", "").strip()
 
 HEADERS = {
-    "User-Agent": "GardenLookBarcelonaBot/1.0 (https://github.com)"
+    "User-Agent": "GardenLookBarcelonaBot/1.1 (Contact: gardenlookbarcelona@gmail.com)"
 }
 
 DICCIONARI_INTENCIONS = {
     "COMPRA_CERCA": [
         "on comprar plantes", "donde comprar plantas", "viver a prop", "vivero cerca",
-        "recomaneu viver", "busco planta", "plantes a domicili", "regalar planta",
-        "decorar balcó", "plantes per terrassa", "plantes resistents", "hort urbà",
-        "huerto urbano", "llavors ecològiques", "plantes oficina", "plantes interior"
+        "recomaneu viver", "recomendar vivero", "busco planta", "plantes a domicili",
+        "regalar planta", "decorar balcó", "decorar terraza", "plantes per terrassa",
+        "plantes resistents", "hort urbà", "huerto urbano", "llavors ecològiques",
+        "plantes oficina", "plantes interior", "paisatgisme", "jardineria maresme"
     ],
     "MALALTIA_SOS": [
         "planta morint", "planta muriendo", "fulles grogues", "hojas amarillas",
         "fulles marrons", "puntes seques", "caiguda de fulles", "arrels podrides",
         "excés de reg", "exceso de riego", "fong blanc", "hongo blanco", "oïdi",
         "pugó", "pulgón", "cotxinilla", "cochinilla", "aranya vermella", "araña roja",
-        "mosca blanca", "trips", "plaga", "no floreix", "com salvar", "qué le pasa"
+        "mosca blanca", "trips", "plaga", "no floreix", "com salvar", "qué le pasa",
+        "enfermedad planta", "malaltia planta"
     ],
     "ANIM_NEGATIU": [
         "se'm moren totes", "se me mueren todas", "no tinc mà", "no tengo mano",
         "sóc un desastre", "soy un desastre", "desesperada amb", "desesperado con",
-        "el vent ho crema", "el sol ho mata", "quin greu", "quins nervis", "odio las plagas"
+        "el vent ho crema", "el sol ho mata", "quin greu", "quins nervis",
+        "odio las plagas", "no sobreviu res", "no sobrevive nada"
     ]
 }
-
-TEMES_CONTINGUT_I_RANKINGS = [
-    {"id": "banya_cervol", "titol": "Platycerium (Banya de cérvol) i epífites", "terme_trends": "Platycerium"},
-    {"id": "plantes_pedra", "titol": "Lithops (Plantes pedra) i suculentes rares", "terme_trends": "Lithops"},
-    {"id": "carnivores", "titol": "Plantes carnívores (Dionaea, Nepenthes)", "terme_trends": "Planta carnivora"},
-    {"id": "orquidies", "titol": "Orquídies i floració tot l'any", "terme_trends": "Orquidea"},
-    {"id": "antimosquits", "titol": "Plantes antimosquits i antivespes naturals", "terme_trends": "Plantas antimosquitos"},
-    {"id": "plantes_facils", "titol": "Plantes indestructibles d'interior i exterior", "terme_trends": "Plantas resistentes"},
-    {"id": "ocells_biodiversitat", "titol": "Plantes d'exterior que atrauen ocells i papallones", "terme_trends": "Jardin polinizadores"},
-    {"id": "salut_familiar", "titol": "Ambient domèstic verd i salut familiar", "terme_trends": "Plantas purificadoras"}
-]
 
 # ==============================================================================
 # [BLOC 2: CLASSIFICADOR DE SENTIMENT I INTENCIÓ]
@@ -102,7 +93,6 @@ def cercar_xarxes_i_forums():
             except Exception as e:
                 print(f"Avís Reddit r/{sub}: {e}")
 
-    # Google News RSS (Revistes, blogs i notícies en català i de Catalunya)
     rss_urls = [
         "https://google.com",
         "https://google.com",
@@ -115,7 +105,7 @@ def cercar_xarxes_i_forums():
                 titol = entry.get("title", "")
                 categoria, clau = classificar_text(titol)
                 troballes.append({
-                    "font": "Premsa / Blog",
+                    "font": "Revista / Premsa",
                     "categoria": categoria if categoria != "GENERAL" else "REVISTA_BLOG",
                     "paraula_clau": clau or "Actualitat botànica",
                     "titol": titol,
@@ -126,7 +116,6 @@ def cercar_xarxes_i_forums():
         except Exception as e:
             print(f"Avís RSS: {e}")
 
-    # API Oficial de Meta (Instagram Graph API - Hashtag Search si hi ha Token configurat)
     if META_ACCESS_TOKEN and META_IG_USER_ID:
         hashtags = ["plantesbarcelona", "jardineria", "horturba", "plantasinterior", "maresme"]
         for tag in hashtags:
@@ -154,14 +143,13 @@ def cercar_xarxes_i_forums():
             except Exception as e:
                 print(f"Avís Meta API #{tag}: {e}")
 
-    # Eliminar duplicats per enllaç
     vistos = set()
     unics = []
     for item in troballes:
         if item["enllac"] not in vistos:
             vistos.add(item["enllac"])
             unics.append(item)
-    return unics[:40]
+    return unics[:45]
 
 # ==============================================================================
 # [BLOC 4: RÀNQUINGS EXTERNS I TENDÈNCIES (ENGUANY VS. ANY PASSAT)]
@@ -197,13 +185,13 @@ def obtenir_rankings_externs():
         print(f"Avís Google Trends (s'usa base de referència): {e}")
 
     if not rankings:
-        rankings = [
+          rankings = [
             {"planta_o_tema": "Platycerium (Banya de cérvol)", "index_actual": 84, "index_anterior": 62, "variacio_percentatge": 35.5, "tendencia": "PUJA"},
             {"planta_o_tema": "Lithops (Plantes pedra)", "index_actual": 76, "index_anterior": 59, "variacio_percentatge": 28.8, "tendencia": "PUJA"},
+            {"planta_o_tema": "Plantes carnívores (Dionaea / Nepenthes)", "index_actual": 65, "index_anterior": 54, "variacio_percentatge": 20.4, "tendencia": "PUJA"},
             {"planta_o_tema": "Hort urbà i superaliments", "index_actual": 88, "index_anterior": 74, "variacio_percentatge": 18.9, "tendencia": "PUJA"},
-            {"planta_o_tema": "Plantes antimosquits i vespes", "index_actual": 79, "index_anterior": 71, "variacio_percentatge": 11.3, "tendencia": "PUJA"},
-            {"planta_o_tema": "Plantes carnívores", "index_actual": 65, "index_anterior": 54, "variacio_percentatge": 20.4, "tendencia": "PUJA"},
-            {"planta_o_tema": "Orquídies Phalaenopsis", "index_actual": 82, "index_anterior": 80, "variacio_percentatge": 2.5, "tendencia": "ESTABLE"}
+            {"planta_o_tema": "Plantes antimosquits i antivespes", "index_actual": 79, "index_anterior": 71, "variacio_percentatge": 11.3, "tendencia": "PUJA"},
+            {"planta_o_tema": "Orquídies i floració tot l'any", "index_actual": 82, "index_anterior": 80, "variacio_percentatge": 2.5, "tendencia": "ESTABLE"}
         ]
     return sorted(rankings, key=lambda x: x["variacio_percentatge"], reverse=True)
 
@@ -214,17 +202,17 @@ def cercar_estudis_pubmed():
     estudis = []
     consultes = [
         ("indoor plants air quality health", "Salut familiar i qualitat de l'aire a casa"),
-        ("essential oils mosquito repellent plants", "Plantes repel·lents naturals de mosquits i insectes"),
+        ("essential oils mosquito repellent plants", "Plantes repel·lents naturals de mosquits i vespes"),
         ("biophilic design stress reduction home", "Benestar emocional i reducció d'estrès amb plantes"),
-        ("urban gardening biodiversity birds pollinators", "Jardins urbans, ocells i pol·linitzadors")
+        ("urban gardening biodiversity birds pollinators", "Plantes d'exterior que atrauen ocells i papallones")
     ]
     for query, enfocament_web in consultes:
         try:
-            esearch_url = f"https://nih.gov{requests.utils.quote(query)}&retmode=json&retmax=2&sort=pub+date"
+            esearch_url = "https://nih.gov" + requests.utils.quote(query) + "&retmode=json&retmax=2&sort=pub+date"
             r = requests.get(esearch_url, timeout=12).json()
             ids = r.get("esearchresult", {}).get("idlist", [])
             if ids:
-                esummary_url = f"https://nih.gov{','.join(ids)}&retmode=json"
+                esummary_url = "https://nih.gov" + ",".join(ids) + "&retmode=json"
                 summary = requests.get(esummary_url, timeout=12).json().get("result", {})
                 for pmid in ids:
                     info = summary.get(pmid, {})
@@ -235,11 +223,11 @@ def cercar_estudis_pubmed():
                             "revista": info.get("source", ""),
                             "data_publicacio": info.get("pubdate", ""),
                             "idea_article_web": enfocament_web,
-                            "enllac": f"https://nih.gov{pmid}/"
+                            "enllac": "https://nih.gov" + str(pmid) + "/"
                         })
             time.sleep(0.5)
         except Exception as e:
-            print(f"Avís PubMed ({query}): {e}")
+            print("Avís PubMed (" + query + "):", e)
     return estudis
 
 # ==============================================================================
@@ -247,7 +235,7 @@ def cercar_estudis_pubmed():
 # ==============================================================================
 def cercar_licitacions_catalunya():
     oportunitats = []
-    url = "https://transparenciacatalunya.cat'"
+    url = "https://transparenciacatalunya.cat"
     try:
         res = requests.get(url, headers=HEADERS, timeout=15)
         if res.status_code == 200:
@@ -260,11 +248,11 @@ def cercar_licitacions_catalunya():
                     "enllac": item.get("enllac_publicacio", "https://contractaciopublica.cat")
                 })
     except Exception as e:
-        print(f"Avís Dades Obertes Catalunya: {e}")
+        print("Avís Dades Obertes Catalunya:", e)
     return oportunitats
 
 # ==============================================================================
-# [BLOC 7: CALENDARI FENOLÒGIC MENSUAL (MARESME / BARCELONA)]
+# [BLOC 7: CALENDARI FENOLÒGIC MENSUAL I GUIES TEMÀTIQUES PER A LA WEB]
 # ==============================================================================
 def obtenir_calendari_mensual():
     mes = datetime.now().month
@@ -284,26 +272,51 @@ def obtenir_calendari_mensual():
     }
     return calendari.get(mes, calendari[1])
 
+def generar_guies_editorials():
+    return [
+        {"tema": "Espècies que no et poden faltar: Banya de cérvol (Platycerium)", "resum": "Falguera epífita espectacular per penjar en parets lluminoses. Reg per immersió setmanal i polvorització ambiental.", "etiqueta": "Col·leccionisme"},
+        {"tema": "Les plantes que semblen pedres (Lithops)", "resum": "Suculentes mimètiques de Sud-àfrica. Reg gairebé nul a l'hivern i sol directe suau.", "etiqueta": "Cactus i Rares"},
+        {"tema": "Plantes carnívores a casa (Dionaea i Nepenthes)", "resum": "Regar sempre amb aigua destil·lada o de pluja i substrat de torba rossa sense adobs.", "etiqueta": "Singulars"},
+        {"tema": "Orquídies i plantes que floreixen tot l'any", "resum": "Phalaenopsis per a interior lluminós; Gaura, Erigeron i Salvia greggii per a balcó mediterrani.", "etiqueta": "Floració Contínua"},
+        {"tema": "Plantes antimosquits i antivespes naturals", "resum": "Citronella (Pelargonium crispum), Alfàbrega llimona, Lavanda, Romaní i Menta per a sopars a la fresca.", "etiqueta": "Protecció Natural"},
+        {"tema": "Plantes d'exterior que atrauen ocells i papallones", "resum": "Arboç, Nandina, Pyracantha (baies per a ocells) i Budleia, Lavanda i Salvia (nèctar per a pol·linitzadors).", "etiqueta": "Biodiversitat"}
+    ]
+
 # ==============================================================================
-# [BLOC 8: EXECUCIÓ PRINCIPAL I EXPORTACIÓ A JSON]
+# [BLOC 8: EXECUCIÓ PRINCIPAL I EXPORTACIÓ A JSON AMB HISTÒRIC]
 # ==============================================================================
 def executar():
     print("🚀 Iniciant Radar d'Intel·ligència Garden Look Barcelona...")
+    ruta_json = "data/inteligencia.json"
+    historic_xarxes = []
+    if os.path.exists(ruta_json):
+        try:
+            with open(ruta_json, "r", encoding="utf-8") as f:
+                antic = json.load(f)
+                historic_xarxes = antic.get("radar_xarxes", [])
+        except Exception:
+            pass
+
+    noves_xarxes = cercar_xarxes_i_forums()
+    vistos = {x["enllac"] for x in noves_xarxes}
+    combinades = noves_xarxes + [x for x in historic_xarxes if x.get("enllac") not in vistos]
+
     dades = {
         "actualitzat": datetime.now().strftime("%Y-%m-%d %H:%M"),
         "meta_api_activa": bool(META_ACCESS_TOKEN and META_IG_USER_ID),
         "calendari_mes": obtenir_calendari_mensual(),
-        "radar_xarxes": cercar_xarxes_i_forums(),
+        "guies_editorials": generar_guies_editorials(),
+        "radar_xarxes": combinades[:80],
         "rankings_tendencies": obtenir_rankings_externs(),
         "estudis_pubmed": cercar_estudis_pubmed(),
         "licitacions_b2b": cercar_licitacions_catalunya()
     }
 
     os.makedirs("data", exist_ok=True)
-    with open("data/inteligencia.json", "w", encoding="utf-8") as f:
+    with open(ruta_json, "w", encoding="utf-8") as f:
         json.dump(dades, f, ensure_ascii=False, indent=2)
 
-    print(f"✅ Intel·ligència actualitzada: {len(dades['radar_xarxes'])} mencions, {len(dades['estudis_pubmed'])} estudis PubMed i {len(dades['licitacions_b2b'])} licitacions.")
+    print("✅ Intel·ligència actualitzada:", len(dades["radar_xarxes"]), "mencions,", len(dades["estudis_pubmed"]), "estudis PubMed i", len(dades["licitacions_b2b"]), "licitacions.")
 
 if __name__ == "__main__":
     executar()
