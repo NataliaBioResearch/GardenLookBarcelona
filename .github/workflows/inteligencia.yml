@@ -2,7 +2,6 @@ name: Radar Intel·ligència Botànica i B2B
 
 on:
   schedule:
-    # S'executa cada dia a les 07:30 UTC (08:30/09:30 hora local)
     - cron: '30 7 * * *'
   workflow_dispatch:
 
@@ -41,4 +40,5 @@ jobs:
           git config --local user.name "GardenLook Intel Bot"
           git add data/inteligencia.json
           git commit -m "Actualització diària radar intel·ligència i rànquings" || exit 0
+          git pull --rebase origin main || true
           git push
