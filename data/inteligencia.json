@@ -1,0 +1,122 @@
+{
+  "actualitzat": "2026-12-26 07:41",
+  "meta_api_activa": false,
+  "calendari_mes": {
+    "mes": "Desembre",
+    "floracio": [
+      "Poinsettia (Flor de Nadal)",
+      "Cyclamen",
+      "Helleborus",
+      "Ilex",
+      "Schlumbergera"
+    ],
+    "tasques_pages": "Plantes d'interior lluminoses, reg molt espaiat i planificació de regals verds."
+  },
+  "guies_editorials": [
+    {
+      "tema": "Espècies que no et poden faltar: Banya de cérvol (Platycerium)",
+      "resum": "Falguera epífita espectacular per penjar en parets lluminoses. Reg per immersió setmanal i polvorització ambiental.",
+      "etiqueta": "Col·leccionisme"
+    },
+    {
+      "tema": "Les plantes que semblen pedres (Lithops)",
+      "resum": "Suculentes mimètiques de Sud-àfrica. Reg gairebé nul a l'hivern i sol directe suau.",
+      "etiqueta": "Cactus i Rares"
+    },
+    {
+      "tema": "Plantes carnívores a casa (Dionaea i Nepenthes)",
+      "resum": "Regar sempre amb aigua destil·lada o de pluja i substrat de torba rossa sense adobs.",
+      "etiqueta": "Singulars"
+    },
+    {
+      "tema": "Orquídies i plantes que floreixen tot l'any",
+      "resum": "Phalaenopsis per a interior lluminós; Gaura, Erigeron i Salvia greggii per a balcó mediterrani.",
+      "etiqueta": "Floració Contínua"
+    },
+    {
+      "tema": "Plantes antimosquits i antivespes naturals",
+      "resum": "Citronella (Pelargonium crispum), Alfàbrega llimona, Lavanda, Romaní i Menta per a sopars a la fresca.",
+      "etiqueta": "Protecció Natural"
+    },
+    {
+      "tema": "Plantes d'exterior que atrauen ocells i papallones",
+      "resum": "Arboç, Nandina, Pyracantha (baies per a ocells) i Budleia, Lavanda i Salvia (nèctar per a pol·linitzadors).",
+      "etiqueta": "Biodiversitat"
+    }
+  ],
+  "radar_xarxes": [],
+  "rankings_tendencies": [
+    {
+      "planta_o_tema": "Romero",
+      "index_actual": 62.3,
+      "index_anterior": 55.5,
+      "variacio_percentatge": 12.1,
+      "tendencia": "PUJA"
+    },
+    {
+      "planta_o_tema": "Lithops",
+      "index_actual": 0.0,
+      "index_anterior": 0.0,
+      "variacio_percentatge": 3.7,
+      "tendencia": "ESTABLE"
+    },
+    {
+      "planta_o_tema": "Platycerium",
+      "index_actual": 0.0,
+      "index_anterior": 0.0,
+      "variacio_percentatge": 0.0,
+      "tendencia": "ESTABLE"
+    },
+    {
+      "planta_o_tema": "Plantas antimosquitos",
+      "index_actual": 0.0,
+      "index_anterior": 0.0,
+      "variacio_percentatge": 0.0,
+      "tendencia": "ESTABLE"
+    },
+    {
+      "planta_o_tema": "Monstera",
+      "index_actual": 15.7,
+      "index_anterior": 15.7,
+      "variacio_percentatge": -0.4,
+      "tendencia": "ESTABLE"
+    },
+    {
+      "planta_o_tema": "Cactus",
+      "index_actual": 54.9,
+      "index_anterior": 65.9,
+      "variacio_percentatge": -16.7,
+      "tendencia": "BAIXA"
+    },
+    {
+      "planta_o_tema": "Plantas interior",
+      "index_actual": 3.0,
+      "index_anterior": 3.7,
+      "variacio_percentatge": -18.6,
+      "tendencia": "BAIXA"
+    },
+    {
+      "planta_o_tema": "Orquidea",
+      "index_actual": 14.3,
+      "index_anterior": 17.7,
+      "variacio_percentatge": -19.6,
+      "tendencia": "BAIXA"
+    },
+    {
+      "planta_o_tema": "Lavanda",
+      "index_actual": 9.9,
+      "index_anterior": 12.9,
+      "variacio_percentatge": -23.0,
+      "tendencia": "BAIXA"
+    },
+    {
+      "planta_o_tema": "Huerto urbano",
+      "index_actual": 0.0,
+      "index_anterior": 0.7,
+      "variacio_percentatge": -61.7,
+      "tendencia": "BAIXA"
+    }
+  ],
+  "estudis_pubmed": [],
+  "licitacions_b2b": []
+}
