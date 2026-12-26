@@ -236,26 +236,38 @@ def cercar_estudis_pubmed():
 # ==============================================================================
 def cercar_licitacions_catalunya():
     oportunitats = []
-    url = "https://" + "analisi." + "transparenciacatalunya.cat" + "/resource/ybgg-dgi6.json?$limit=20&$q=jardineria"
+    vistos = set()
+    any_actual = str(datetime.now().year)
+    url = "https://" + "analisi." + "transparenciacatalunya.cat" + "/resource/ybgg-dgi6.json?$limit=40&$q=jardineria"
     try:
         res = requests.get(url, headers=HEADERS, timeout=15)
         if res.status_code == 200:
             for item in res.json():
-                titol_exp = item.get("denominacio_expedient") or item.get("objecte_contracte") or item.get("descripcio") or "Contracte de jardineria i zones verdes"
+                data_raw = str(item.get("data_publicacio_anunci") or item.get("data_adjudicacio") or "")[:10]
+                if data_raw and not data_raw.startswith(any_actual):
+                    continue
+
                 enllac_exp = item.get("enllac_publicacio")
                 if isinstance(enllac_exp, dict):
-                    enllac_exp = enllac_exp.get("url", "https://" + "contractaciopublica." + "cat")
+                    enllac_exp = enllac_exp.get("url", "")
+                enllac_final = enllac_exp or ("https://" + "contractaciopublica." + "cat")
+
+                if enllac_final in vistos:
+                    continue
+                vistos.add(enllac_final)
+
+                titol_exp = item.get("denominacio_expedient") or item.get("objecte_contracte") or item.get("descripcio") or "Contracte de jardineria i zones verdes"
                 oportunitats.append({
                     "organisme": item.get("nom_organ") or item.get("departament_ens") or "Administració Pública Catalunya",
                     "expedient": titol_exp,
                     "pressupost": item.get("pressupost_licitacio") or item.get("valor_estimat_contracte") or "Consultar plec",
-                    "data": str(item.get("data_publicacio_anunci") or item.get("data_adjudicacio") or datetime.now().strftime("%Y-%m-%d"))[:10],
-                    "enllac": enllac_exp or ("https://" + "contractaciopublica." + "cat")
+                    "data": data_raw or datetime.now().strftime("%Y-%m-%d"),
+                    "enllac": enllac_final
                 })
     except Exception as e:
         print("Avís Dades Obertes Catalunya:", e)
-    return oportunitats[:12]
-
+    return oportunitats[:15]
+    
 # ==============================================================================
 # [BLOC 7: CALENDARI FENOLÒGIC MENSUAL I GUIES TEMÀTIQUES PER A LA WEB]
 # ==============================================================================
