@@ -93,6 +93,7 @@
       <h3>📣 Generador de Difusió Diària</h3>
       <label style="font-size:0.85rem; font-weight:700;">Tria el públic objectiu d'avui:</label>
       <select id="public-difusio" onchange="actualitzarPlantillaDifusio()">
+        <option value="dimarts">🌿 Dimarts: Obertura de Catàleg Setmanal (Clients i Difusió)</option>
         <option value="comunitats">🏢 Comunitats de Veïns i Administradors de Finques</option>
         <option value="escoles">🏫 Escoles, AMPA i Patis Bioclimàtics</option>
         <option value="comercos">🛍️ Comerços, Restaurants i Hotels (Aparadors Verds)</option>
@@ -201,6 +202,69 @@
   }
 
   const PLANTILLES = {
+    dimarts: "🌿 Bon dia! Ja tenim actualitzat el catàleg setmanal de Garden Look Barcelona!\n\nAhir vam ser al viver del Maresme seleccionant les millors varietats de la setmana. Ja pots consultar totes les plantes disponibles i els nostres 5 Lots Prèmium de 150 € (amb transport propi VIP inclòs) directament a la web:\n👉 https://" + "nataliabioresearch." + "github.io/GardenLookBarcelona/\n\n🚚 Entregues d'aquesta setmana: Dijous i Divendres (Barcelona, Maresme i Girona).\n🤝 Pagament a l'entrega un cop hagis revisat les teves plantes.\n\nTens dubtes sobre quina planta triar? Respon aquest missatge i t'assessorem sense compromís!",
+    comunitats: "Hola! Som Garden Look Barcelona, especialistes en planta viva directa de viver del Maresme. Preparem Lots Prèmium de 150 € (10-18 plantes grans resistents amb transport VIP inclòs i pagament a l'entrega) ideals per renovar vestíbuls, patis i terrasses comunitàries sense complicacions. Us enviem el catàleg d'aquesta setmana?",
+    escoles: "Bon dia! A Garden Look Barcelona col·laborem amb escoles i AMPA per crear horts escolars i refugis verds amb planter ecològic, caixes de llavors amb fibra de coco i tests biodegradables, amb guia didàctica pas a pas. Us agradaria rebre una proposta adaptada al vostre centre?",
+    comercos: "Hola! Un aparador o terrassa amb planta viva multiplica l'atractiu del vostre local. A Garden Look Barcelona seleccionem els dilluns al viver Lots Prèmium de 150 € (Tropical d'interior, Balcó Mediterrani o Oasi de Cactus) amb entrega directa a la porta i pagament un cop revisat. Us passem les opcions?",
+    revistes: "Hola equip de redacció! Som Garden Look Barcelona, un projecte de selecció botànica del Maresme. Elaborem guies pràctiques basades en estudis científics i calendari fenològic local (plantes purificadores, biodiversitat urbana, col·leccionisme). Ens encantaria col·laborar aportant contingut tècnic per als vostres lectors.",
+    fidelitat: "Hola! Com estan les plantes que et vam entregar fa unes setmanes des de Garden Look Barcelona? 🌿 Recorda que si tens qualsevol dubte de reg o ubicació ens pots escriure aquí mateix. Si estàs content/a amb el resultat, ens ajudaria molt una breu valoració al nostre Control de Qualitat!"
+  };
+
+  function actualitzarPlantillaDifusio() {
+    document.getElementById("text-difusio").value = PLANTILLES[document.getElementById("public-difusio").value];
+  }
+  function copiarDifusio() {
+    navigator.clipboard.writeText(document.getElementById("text-difusio").value).then(() => alert("📋 Missatge copiat!"));
+  }
+
+  function afegirNotaQualitat() {
+    const val = document.getElementById("nota-qualitat").value.trim();
+    if (!val) return;
+    const notes = JSON.parse(localStorage.getItem("gl_notes_admin") || "[]");
+    notes.unshift(new Date().toLocaleDateString() + " — " + val);
+    localStorage.setItem("gl_notes_admin", JSON.stringify(notes));
+    document.getElementById("nota-qualitat").value = "";
+    pintarNotes();
+  }
+  function pintarNotes() {
+    const notes = JSON.parse(localStorage.getItem("gl_notes_admin") || "[]");
+    document.getElementById("llista-notes").innerHTML = notes.map(n => "<li style='margin-bottom:0.4rem;'>" + n + "</li>").join("");
+  }
+
+  actualitzarPlantillaDifusio();
+  pintarNotes();
+  carregarInteligencia();
+      document.getElementById("box-licitacions").innerHTML = dadesIntel.licitacions_b2b.length
+        ? dadesIntel.licitacions_b2b.map(l =>
+            "<div class='card'>" +
+              "<span class='badge'>" + l.data + " • " + l.pressupost + " €</span>" +
+              "<h4>" + l.expedient + "</h4>" +
+              "<p style='font-size:0.82rem; color:#555; margin-top:0.3rem;'>" + l.organisme + "</p>" +
+              "<a href='" + l.enllac + "' target='_blank' class='btn'>Veure expedient</a>" +
+            "</div>"
+          ).join("")
+        : "<div class='card'><p>No s'han trobat licitacions noves avui.</p></div>";
+    } catch (e) {
+      document.getElementById("info-actualitzacio").textContent = "Encara no s'ha executat el robot d'intel·ligència. Executa'l des de GitHub Actions.";
+    }
+  }
+
+  function filtrarRadar(cat) {
+    if (!dadesIntel) return;
+    const llista = cat === "TOT" ? dadesIntel.radar_xarxes : dadesIntel.radar_xarxes.filter(x => x.categoria === cat);
+    document.getElementById("llista-radar").innerHTML = llista.map(x => {
+      const classe = x.categoria === "ANIM_NEGATIU" ? "negatiu" : (x.categoria === "MALALTIA_SOS" ? "sos" : (x.categoria === "COMPRA_CERCA" ? "compra" : ""));
+      return "<div class='card " + classe + "'>" +
+        "<span class='badge'>" + x.font + " • " + x.categoria + " (" + x.paraula_clau + ")</span>" +
+        "<h4>" + x.titol + "</h4>" +
+        "<p style='font-size:0.85rem; color:#444; margin-top:0.35rem;'>" + x.extracte + "</p>" +
+        "<a href='" + x.enllac + "' target='_blank' class='btn'>Obrir fil i respondre amb consell</a>" +
+      "</div>";
+    }).join("");
+  }
+
+  const PLANTILLES = {
+    dimarts: "🌿 Bon dia! Ja tenim actualitzat el catàleg setmanal de Garden Look Barcelona!\n\nAhir vam ser al viver del Maresme seleccionant les millors varietats de la setmana. Ja pots consultar totes les plantes disponibles i els nostres 5 Lots Prèmium de 150 € (amb transport propi VIP inclòs) directament a la web:\n👉 https://" + "nataliabioresearch." + "github.io/GardenLookBarcelona/\n\n🚚 Entregues d'aquesta setmana: Dijous i Divendres (Barcelona, Maresme i Girona).\n🤝 Pagament a l'entrega un cop hagis revisat les teves plantes.\n\nTens dubtes sobre quina planta triar? Respon aquest missatge i t'assessorem sense compromís!",
     comunitats: "Hola! Som Garden Look Barcelona, especialistes en planta viva directa de viver del Maresme. Preparem Lots Prèmium de 150 € (10-18 plantes grans resistents amb transport VIP inclòs i pagament a l'entrega) ideals per renovar vestíbuls, patis i terrasses comunitàries sense complicacions. Us enviem el catàleg d'aquesta setmana?",
     escoles: "Bon dia! A Garden Look Barcelona col·laborem amb escoles i AMPA per crear horts escolars i refugis verds amb planter ecològic, caixes de llavors amb fibra de coco i tests biodegradables, amb guia didàctica pas a pas. Us agradaria rebre una proposta adaptada al vostre centre?",
     comercos: "Hola! Un aparador o terrassa amb planta viva multiplica l'atractiu del vostre local. A Garden Look Barcelona seleccionem els dilluns al viver Lots Prèmium de 150 € (Tropical d'interior, Balcó Mediterrani o Oasi de Cactus) amb entrega directa a la porta i pagament un cop revisat. Us passem les opcions?",
@@ -235,4 +299,3 @@
 </script>
 </body>
 </html>
-
