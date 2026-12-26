@@ -70,7 +70,7 @@ def cercar_xarxes_i_forums():
     for sub in subreddits:
         for q in cerques[:2]:
             try:
-                url = f"https://reddit.com{sub}/search.json?q={requests.utils.quote(q)}&restrict_sr=1&sort=new&t=week&limit=8"
+                url = "https://reddit.com" + "/r/" + sub + "/search.json?q=" + requests.utils.quote(q) + "&restrict_sr=1&sort=new&t=week&limit=8"
                 res = requests.get(url, headers=HEADERS, timeout=12)
                 if res.status_code == 200:
                     posts = res.json().get("data", {}).get("children", [])
@@ -94,10 +94,10 @@ def cercar_xarxes_i_forums():
                 print(f"Avís Reddit r/{sub}: {e}")
 
     rss_urls = [
-        "https://google.com",
-        "https://google.com",
-        "https://google.com"
-    ]
+        "https://google.com" + "/rss/search?q=plantes+jardineria+catalunya&hl=ca&gl=ES&ceid=ES:ca",
+        "https://google.com" + "/rss/search?q=hort+urba+barcelona+maresme&hl=ca&gl=ES&ceid=ES:ca",
+        "https://google.com" + "/rss/search?q=plantas+interior+tendencias+jardineria&hl=es&gl=ES&ceid=ES:es"
+]
     for rss in rss_urls:
         try:
             feed = feedparser.parse(rss)
@@ -120,12 +120,12 @@ def cercar_xarxes_i_forums():
         hashtags = ["plantesbarcelona", "jardineria", "horturba", "plantasinterior", "maresme"]
         for tag in hashtags:
             try:
-                search_url = f"https://facebook.com{META_IG_USER_ID}&q={tag}&access_token={META_ACCESS_TOKEN}"
+                search_url = "https://facebook.com" + "/v19.0/ig_hashtag_search?user_id=" + META_IG_USER_ID + "&q=" + tag + "&access_token=" + META_ACCESS_TOKEN
                 r_tag = requests.get(search_url, timeout=10).json()
                 tag_data = r_tag.get("data", [])
                 if tag_data:
                     tag_id = tag_data[0]["id"]
-                    media_url = f"https://facebook.com{tag_id}/recent_media?user_id={META_IG_USER_ID}&fields=id,caption,permalink,timestamp&limit=10&access_token={META_ACCESS_TOKEN}"
+                    media_url = "https://facebook.com" + "/v19.0/" + str(tag_id) + "/recent_media?user_id=" + META_IG_USER_ID + "&fields=id,caption,permalink,timestamp&limit=10&access_token=" + META_ACCESS_TOKEN
                     r_media = requests.get(media_url, timeout=10).json()
                     for m in r_media.get("data", []):
                         caption = m.get("caption", "")
@@ -208,11 +208,11 @@ def cercar_estudis_pubmed():
     ]
     for query, enfocament_web in consultes:
         try:
-            esearch_url = "https://nih.gov" + requests.utils.quote(query) + "&retmode=json&retmax=2&sort=pub+date"
+            esearch_url = "https://nih.gov" + "/entrez/eutils/esearch.fcgi?db=pubmed&term=" + requests.utils.quote(query) + "&retmode=json&retmax=2&sort=pub+date"
             r = requests.get(esearch_url, timeout=12).json()
             ids = r.get("esearchresult", {}).get("idlist", [])
             if ids:
-                esummary_url = "https://nih.gov" + ",".join(ids) + "&retmode=json"
+                esummary_url = "https://nih.gov" + "/entrez/eutils/esummary.fcgi?db=pubmed&id=" + ",".join(ids) + "&retmode=json"
                 summary = requests.get(esummary_url, timeout=12).json().get("result", {})
                 for pmid in ids:
                     info = summary.get(pmid, {})
@@ -223,7 +223,7 @@ def cercar_estudis_pubmed():
                             "revista": info.get("source", ""),
                             "data_publicacio": info.get("pubdate", ""),
                             "idea_article_web": enfocament_web,
-                            "enllac": "https://nih.gov" + str(pmid) + "/"
+                            "enllac": "https://nih.gov" + "/" + str(pmid) + "/"
                         })
             time.sleep(0.5)
         except Exception as e:
@@ -235,7 +235,7 @@ def cercar_estudis_pubmed():
 # ==============================================================================
 def cercar_licitacions_catalunya():
     oportunitats = []
-    url = "https://transparenciacatalunya.cat"
+    url = "https://transparenciacatalunya.cat" + "/resource/ybgg-dgi6.json?$limit=15&$order=data_publicacio_anunci%20DESC&$where=denominacio_expedient%20like%20%27%25jardin%25%27%20OR%20denominacio_expedient%20like%20%27%25plant%25%27%20OR%20denominacio_expedient%20like%20%27%25verd%25%27"
     try:
         res = requests.get(url, headers=HEADERS, timeout=15)
         if res.status_code == 200:
