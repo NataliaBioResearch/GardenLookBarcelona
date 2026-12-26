@@ -238,7 +238,7 @@ def cercar_estudis_pubmed():
 # ==============================================================================
 def cercar_licitacions_catalunya():
     oportunitats = []
-    url = "https://transparenciacatalunya.cat" + "/resource/ybgg-dgi6.json?$limit=15&$order=data_publicacio_anunci%20DESC&$where=denominacio_expedient%20like%20%27%25jardin%25%27%20OR%20denominacio_expedient%20like%20%27%25plant%25%27%20OR%20denominacio_expedient%20like%20%27%25verd%25%27"
+    url = "https://" + "analisi." + "transparenciacatalunya.cat" + "/resource/ybgg-dgi6.json?$limit=15&$order=data_publicacio_anunci%20DESC&$where=denominacio_expedient%20like%20%27%25jardin%25%27%20OR%20denominacio_expedient%20like%20%27%25plant%25%27%20OR%20denominacio_expedient%20like%20%27%25verd%25%27"
     try:
         res = requests.get(url, headers=HEADERS, timeout=15)
         if res.status_code == 200:
