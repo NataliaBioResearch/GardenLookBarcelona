@@ -326,7 +326,26 @@ def generar_guies_editorials():
             "resum": "Arboç, Nandina, Pyracantha (baies per a ocells) i Budleia, Lavanda i Salvia (nèctar per a pol·linitzadors).",
             "article_complet": "Convertir una terrassa o jardí en un petit refugi de biodiversitat urbana ajuda a controlar plagues de forma natural i omple l'espai de vida. Per atraure papallones, abelles solitàries i ocells insectívors com mallerengues i pit-roigs, combina plantes riques en nèctar (Lavanda, Sàlvia, Romaní, Budleia o 'arbust de les papallones') amb arbustos que produeixen baies a la tardor i hivern, com l'Arboç (Arbutus unedo), la Nandina domestica o la Pyracantha. Evita els insecticides químics i deixa un petit plat amb aigua neta i pedres perquè hi puguin beure.",
             "etiqueta": "Biodiversitat"
+        },
+        {
+            "tema": "Les plantes més fàcils de cuidar (Interior i Exterior)",
+            "resum": "Selecció 'tot terreny' per a principiants o segones residències: resisteixen oblits de reg i canvis de llum.",
+            "article_complet": "Si busques plantes agraïdes que sobrevisquin al ritme diari sense exigir atencions constants, aposta per espècies amb reserva d'aigua a les fulles o arrels. A l'interior, el Pothos (Epipremnum), la Zamioculca, la Sansevieria (Llengua de sogra) i les Cintes (Chlorophytum) toleren racons amb llum moderada i agraeixen que deixis assecar el substrat entre regs. A l'exterior, el Romaní, la Lavanda, la Salvia, el Teucrium i l'Agave suporten ple sol, calor intensa i regs espaiats un cop arrelades.",
+            "etiqueta": "Baix Manteniment"
+        },
+        {
+            "tema": "Com preparar un balcó resilient al vent i la brisa marina del Maresme",
+            "resum": "Claus tècniques per evitar que el vent i la salinitat cremin les fulles a primera línia de costa.",
+            "article_complet": "Als balcons i terrasses exposats al vent de garbí o a la brisa salina de Barcelona, el Maresme i la Costa Brava, les fulles tendres es deshidraten ràpidament. El secret és triar espècies mediterrànies amb fulles petites, ceroses o piloses que redueixen l'evaporació: Teucrium fruticans, Westringia fruticosa (romaní australià), Lavandula dentata, Gaura lindheimeri i gramínies com la Stipa tenuissima. Fes servir testos pesants o jardineres ben subjectades, afegeix una capa d'encoixinat (escorça de pi o grava volcànica) per retenir la humitat i rega a primera hora del matí.",
+            "etiqueta": "Mediterrània i Costa"
+        },
+        {
+            "tema": "Ambient domèstic verd i salut familiar a casa",
+            "resum": "Com les plantes vives milloren la humitat ambiental, filtren compostos volàtils i redueixen l'estrès quotidià.",
+            "article_complet": "Diversos estudis científics en disseny biofílic i salut ambiental demostren que conviure amb plantes vives a la llar i a la zona de teletreball redueix els nivells de cortisol (estrès), millora la concentració i regula de manera natural la humitat de l'aire en pisos amb calefacció o aire condicionat. Espècies frondoses com l'Areca, el Spathiphyllum, les falgueres (Nephrolepis) i el Ficus elastica actuen com a reguladors naturals de l'ambient, aportant calma visual i frescor a tota la família.",
+            "etiqueta": "Salut i Interior"
         }
+
     ]
 
 # ==============================================================================
