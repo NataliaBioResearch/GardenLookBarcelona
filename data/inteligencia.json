@@ -1,5 +1,5 @@
 {
-  "actualitzat": "2026-12-26 07:41",
+  "actualitzat": "2026-12-26 08:09",
   "meta_api_activa": false,
   "calendari_mes": {
     "mes": "Desembre",
@@ -44,21 +44,159 @@
       "etiqueta": "Biodiversitat"
     }
   ],
-  "radar_xarxes": [],
+  "radar_xarxes": [
+    {
+      "font": "Revista / Premsa",
+      "categoria": "REVISTA_BLOG",
+      "paraula_clau": "Actualitat botànica",
+      "titol": "FOTOS | La plaça de Catalunya guanyarà color amb una nova jardineria - Diari de Sabadell",
+      "extracte": "Fri, 06 Nov 2026 08:00:00 GMT",
+      "enllac": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOR0tjLURXcjhSNDJqdnVsbXRRTFlfSExCelpZSUlMZzNlQWpxN1M1Ry1KcWxRRWlEa1NMT2hyWGJmV2V6bFhrbnRsdTZRWi12X2gteXkxbzJweVVFM3U0OERyVkxYS2IwYkt2cWJwaUpqZldTMVFJbVl1Y3RJdjA4ZXZpNXJ2WmlNVWhhaQ?oc=5",
+      "data": "2026-12-26"
+    },
+    {
+      "font": "Revista / Premsa",
+      "categoria": "REVISTA_BLOG",
+      "paraula_clau": "Actualitat botànica",
+      "titol": "Fusió catalana de plantes, flors i horticultura domèstica - Diari ARA",
+      "extracte": "Sun, 22 Nov 2026 08:00:00 GMT",
+      "enllac": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcTNIczhVTVktMV9VTnlJZ29NSm5GY0lYdmNkZm82NjIyZm1WWkVqRkRjTHJQejh1RkFzdVM4TVFWdElkb3lEY0x0ZXNVRDNmZWdtWlB4MElYQkZtZ21yTlRva2FUQVVJRWRGNjR6eUpxYUFkTHVKU0NEMXhUYzNPUGlTQkZwN0FtWXBKVGdOZVhUMzhDbUNIYUNfUGpKMEozYkE?oc=5",
+      "data": "2026-12-26"
+    },
+    {
+      "font": "Revista / Premsa",
+      "categoria": "REVISTA_BLOG",
+      "paraula_clau": "Actualitat botànica",
+      "titol": "\"Es venen més plantes, però el comerç no creix per les traves\" - 01 nov 2026 - L'Econòmic",
+      "extracte": "Sun, 01 Nov 2026 07:00:00 GMT",
+      "enllac": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSTlkNHFMaTZUbVd0c2gtVDBlQUV3cllFR2RaS29McGNKdzFCYXRDZXpBOEszVnFscFk1Y1R4VlUyMWVIYXcxd19YU0xnX21uaENzS2xmMzI4UGxXU1F1dFRmb1UxOVlza0VkQ3JEUTlmWWZfYnF2RXpmMnM3Uzc0S2I3ajJydkRldjBDLUs0M0lTRjNHX0dFTTZyNWZ0NkZpU21HVUo1bklFZw?oc=5",
+      "data": "2026-12-26"
+    },
+    {
+      "font": "Revista / Premsa",
+      "categoria": "REVISTA_BLOG",
+      "paraula_clau": "Actualitat botànica",
+      "titol": "Després de Sant Jordi, arriba el millor moment de les flors de primavera - tvmataró",
+      "extracte": "Fri, 24 Apr 2026 07:00:00 GMT",
+      "enllac": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaThpNGNHMkRkXy10cm5FUnBiZlFOcU52Tk92eW9hbDkyX0dJWjlLV1R2ajhtWUVRbVczXzVnQTVJTngxNHFSY1pFVzQ1Vm9aLWI4VnNLR3FrRjJRYTRERVQtUDRXM0toUjdUcnlfUWROYnJMb19yVFAwWVFYM0pTcTlyX282SVpfVXgwUWg0NlQ2V3Y5ejlEYlBsNjNWWUpWblc1dTNWS0g?oc=5",
+      "data": "2026-12-26"
+    },
+    {
+      "font": "Revista / Premsa",
+      "categoria": "REVISTA_BLOG",
+      "paraula_clau": "Actualitat botànica",
+      "titol": "Fronda arriba al Maresme amb un gran centre de jardineria a Cabrera de Mar - Capgròs",
+      "extracte": "Fri, 24 Apr 2026 07:00:00 GMT",
+      "enllac": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQcFJtRE5KVGowREpFTjJwTEFyZm1ucWVpemQzRk5lb2hPazM1TWF6bHZsVnpxWnkxLS1wa2pnZTdNNzRnU1VOR2lrSldvaVdlcmRKRFZzTm9MamNtM1M3Qk4wNVNSNlF3RmtoS0NRYk1QN0s5WDlDTzJLS1dYWFBBNkE5a25RYXlQLUc5bDBxbm50NWlETk43Q1ZnNDVlUkZxMkx3ZG5IZU4xQ2lCbU1RQWxSalVEUVY3Z2dtMG1OZW9NQTRqeWh2aGtNeEjSAdIBQVVfeXFMTktrdUhtWXdBd0ZQd2ZQc1R5aXBkcnpVdXNrT2VmM2dBY2gxYzhIUkphY1pqdGZwcDYzMF9PSDl4MDhvVHVPMWRuZUMwaWVGU1pKUE04R3RLUFU2SFZOcWhvdWNXY0sxd0IxNG5WZU1pUVZOTmc1MURBb1FhWUxqVERKS3ZZMkJfbnVYMjlHUmc4eEIyVS0xVWg1Qm5jODVwOTB1Z1c3U3MyOTlQQVI5SHdNZUl2bktuc0t4ZUkycF9nMGFhY1ZnNHVJcXk4VlR3eUNn?oc=5",
+      "data": "2026-12-26"
+    },
+    {
+      "font": "Revista / Premsa",
+      "categoria": "REVISTA_BLOG",
+      "paraula_clau": "Actualitat botànica",
+      "titol": "El centre de jardineria i decoració natural Fronda obre a Cabrera de Mar el seu primer centre a Catalunya - somGranollers",
+      "extracte": "Tue, 21 Apr 2026 07:00:00 GMT",
+      "enllac": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQNkRjMTl2QlhCWnBla3VDaDd0SGtqdmI2Q1VFN1pMYmJRMVhPMk9aWnlkZzc4SURLdGNBRlQ0Y2Q4UWx4ZW5Dd3Bpal9ZNzY0dnJ0MW9MeS04Ujd3ZFFicUtnQW1ENmZlZTNQdG1TOWI2TjRZZnlnS25QbDFXaFRLOExUVk1FLWRJWGdmZnBGM3BJSGFpeEI5NzhNNXc0TlNlRzRhNkVGOEtGSUZRaTB3VXBFVzdjZHN2dXM2QklIamZnT2dIRFhoU05MZWNtb2NLdTdv?oc=5",
+      "data": "2026-12-26"
+    },
+    {
+      "font": "Revista / Premsa",
+      "categoria": "REVISTA_BLOG",
+      "paraula_clau": "Actualitat botànica",
+      "titol": "El calendario de carreras populares de Barcelona (y alrededores) en 2026 - Runner's World",
+      "extracte": "Wed, 26 Aug 2026 07:00:00 GMT",
+      "enllac": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZjJZU3NhWEFydWF2V3dkZjJ1anFVV18xN0VMRFVIOUNEOUxEV2ZnRS1nMmZPUFJ0Q1NkM055bzk3UVlYMWNmcVhoYkIxbG43WTJGekZhMnExcXdMWmlOaU5hNmlUcXgxbnVmWnlpMldxZ0NGV3hTZXVzY2ozN1dKcUhtakFFVWk3UENSRVo0aGY1dHhYT0UwckE3eUVReWdrRXc5Sw?oc=5",
+      "data": "2026-12-26"
+    },
+    {
+      "font": "Revista / Premsa",
+      "categoria": "COMPRA_CERCA",
+      "paraula_clau": "hort urbà",
+      "titol": "Convocatòria per accedir a les parcel·les de l'hort urbà de Can Cadena - Ajuntament de Barcelona",
+      "extracte": "Tue, 18 Mar 2025 07:00:00 GMT",
+      "enllac": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPYUU1RGVYUXVuZ3NMV0RxV2lwaXdycG51TW9FcHE3SnZ5WW5NY24xWXV1dkt4aHdpVlBsOU1nQ21pNFFpWjk0U1h6bWhlU2ZfMVM0azQ1N3Q2R2VEQkpvbGNGSUhGUHg0UVpGc19PRU1tby1UV2txcG5LSGNEc1I1U0dxODhwcUQwR3pSNzU2ell5R05SWUFSd2ZCanVYdzhNNUVrdkdpb3lJQmxEWlA0NGdpRXBuNVdjOFhOQldaTEIzQ0tRYnJmRmk1MkJTVHNVOWowUU9GeGFqNDhEbXRrY3lyTG9QOXZOczAtbXhoTFNUSmkxVHUxUlhtakRiemlvNndhbGlJSEU3VnBqS0lsQlhITHNtRnRU?oc=5",
+      "data": "2026-12-26"
+    },
+    {
+      "font": "Revista / Premsa",
+      "categoria": "REVISTA_BLOG",
+      "paraula_clau": "Actualitat botànica",
+      "titol": "Els millors restaurants de les comarques de Barcelona - Time Out Barcelona",
+      "extracte": "Thu, 28 Nov 2024 08:00:00 GMT",
+      "enllac": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZXBxS0h0THo0LWw1VkJFSU1oWXhra3FUMnp1MUZKU1p4a01ndThySnVkdmtYSTVSR211eGNyamltWXlvWDRCVW43TmlJS1hVTGdoR0ZROE55X2YtLTFRbm44TjFmXzRyZXZ4b1ZoVkRUTkpBbFdtLWVkbVc0SnFHcF82R01YY1ZOaEhTT19BTXE1T2NuQ241bGkxMXc?oc=5",
+      "data": "2026-12-26"
+    },
+    {
+      "font": "Revista / Premsa",
+      "categoria": "REVISTA_BLOG",
+      "paraula_clau": "Actualitat botànica",
+      "titol": "Per què moren els pins del Maresme? - Betevé",
+      "extracte": "Wed, 29 Mar 2017 07:00:00 GMT",
+      "enllac": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQU0tzNVBMdUxtMUFidWYwRWF6UDROZ1UwS1RHWE9QYmhJVVA3YW1Ud0FsTkpNZHVwWWNndlBGRVFTSTk0V1dvYlNodnZhakl4TWpiM0NZYVI1X2MwbFlHazhFZHR2RUpCUTFJQnM3VTg1Zi1TTEVIR24zNEE4MFZPZDVCLVlPVnZq?oc=5",
+      "data": "2026-12-26"
+    },
+    {
+      "font": "Revista / Premsa",
+      "categoria": "REVISTA_BLOG",
+      "paraula_clau": "Actualitat botànica",
+      "titol": "Tendencias en terrazas y jardines 2026: plantas, colores, materiales y más - Revista Interiores",
+      "extracte": "Thu, 23 Jul 2026 07:00:00 GMT",
+      "enllac": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPX2s3NmJSSTBpZzhHQnI4MVcwY3J0Z2R3Y3pWNG9LTXZEdWppQzN4c3N3ckNQZE5sZ3NxcUZYTXVOdk5GQlJMcE9Qb0FqdnhUYXRjNmZCaXdwdjRJUjQ5blhXR0JSSzBvTlRzTC1uWUV2bnRHWkduemlDajduaXo0WXczRjYwd0wtMmd5ZVlEbEl5ZmFaazdmRWItNmdjZlJiYmtnZ1hiQXBHT1pFNFB3SmJPdGlLMzhwcmNBblVHQ3hxSHktTEY3ZE9sU3BlTVdtcHRPdjU3bnAwS3hEQnV1aXlFWkdSUWJDbE53SW5DZVR5dmNVbnlIVWdjUmx5Vl80M3dwdDRScUtmUmxUN2c?oc=5",
+      "data": "2026-12-26"
+    },
+    {
+      "font": "Revista / Premsa",
+      "categoria": "REVISTA_BLOG",
+      "paraula_clau": "Actualitat botànica",
+      "titol": "Incorporar el color de tendencia de 2027 de Thursd al paisajismo de jardines al aire libre - Thursd",
+      "extracte": "Wed, 11 Nov 2026 08:00:00 GMT",
+      "enllac": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcm1IVG5aVktzYThFUERUemRNQ1FpSC1qTjhYcWU3QXk3d3IzYkdMMTNVMy04WnRZOVo4NW1HN0tZQ05vWTE3QXVxRW5NdW13Ym1YZkZVYjQ0NWdpNUJGTUVyZWpLalVxc3VOMVNLajctNzQ2QU9jMG5yTWVob1Q3UUNPXzUybnF0R1ZvU1dVQQ?oc=5",
+      "data": "2026-12-26"
+    },
+    {
+      "font": "Revista / Premsa",
+      "categoria": "REVISTA_BLOG",
+      "paraula_clau": "Actualitat botànica",
+      "titol": "Tendencias en jardines para 2026, según un paisajista: de las plantas de moda a la distribución perfecta - Arquitectura y Diseño",
+      "extracte": "Mon, 09 Feb 2026 08:00:00 GMT",
+      "enllac": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbGNVYklVZXhjdUFzSTNvZVRsTU5CQWlicW16ZXRzT1pxa1pkb3VxYU9JRXIzRVpPTkVCTXpodzJhRHRPR0UwREZNRmE3MHdDTGFrN0p1M3JTNjdoRE5FV19TaU82d2VEM0VZdUxvVVBnTjdmSHpBdzU3UEN5dFFZZWVaWGdWRm9kSkN2dHZXa1hkX3dHTWg3RzBFemNqVl9qSER2Q0kwN0NOTWhC?oc=5",
+      "data": "2026-12-26"
+    },
+    {
+      "font": "Revista / Premsa",
+      "categoria": "REVISTA_BLOG",
+      "paraula_clau": "Actualitat botànica",
+      "titol": "Las tendencias de 2026 sustituyen las macetas por jardineras elevadas y estructuras que ordenan el espacio vegetal - El Mueble",
+      "extracte": "Thu, 04 Jun 2026 07:00:00 GMT",
+      "enllac": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPRWd0clI2dnQ1ZW9iV0RpazFjeFpVS25GR2ZZRE03OGNxMnkyVmpad0ZQQXhpbnF0Qzg3cGg5bWNqc0ROU3RIYjlwbU9DTjY1NDlqSHJPUXFsZjdxbTdZWGU2MGtmTmxYZjM0OUtTQnFFUVdlLVRCYjBKaEtIQW9IR1I2Z0VHVU8xTndBMnRhcEd6V1J1WGFTajFYMzdjdEhkSEZoNHVWcHBPQXhLaEhnNzNlWXhRVkhaM2dUSWx1UHZBUlNrWjVITEQwdUF2ZVA4ZzBKNjRUaXFVU0Vz?oc=5",
+      "data": "2026-12-26"
+    },
+    {
+      "font": "Revista / Premsa",
+      "categoria": "REVISTA_BLOG",
+      "paraula_clau": "Actualitat botànica",
+      "titol": "5 Plantas de interior perfectas para otoño; descubre los beneficios de tenerlas en casa - El Universal",
+      "extracte": "Fri, 04 Sep 2026 07:00:00 GMT",
+      "enllac": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNMWlCaXU2S1RpRDRZR3Zzb3NwdHliRm80bVpDTF9OUFNCVVppU254UDNtcWtaQnI5TWxjcDlHSXB0ZkJxUzR1cFI0SFBST0owMG9yeG53bER6UWJJRDRZVnlKSjBCTmZPLVRBUzgzeGctZXlaTU9VWDlKbTRteXFmTm5jbmpvbHBTODd2S0xSeGNXOG9PMkhyb1BtZlhXQzRVcmpKRXNMa0pVYWZOV3l3bklGeHdDRlA2dGViazdEcXgzRFRwd1lxRw?oc=5",
+      "data": "2026-12-26"
+    },
+    {
+      "font": "Revista / Premsa",
+      "categoria": "REVISTA_BLOG",
+      "paraula_clau": "Actualitat botànica",
+      "titol": "Estas son las plantas de interior que se convirtieron en objeto de deseo - La Nación",
+      "extracte": "Sat, 22 Aug 2026 07:00:00 GMT",
+      "enllac": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQk1wWnFOaXg4bjBGbTltNm1YaHVNY25jLThuUGpDUE1yc0pmUE8yU0ZqbUhhTVV0U21IRjVqcW9oakV4V3JXcE5sdWFyY1NsSm00NV9OR0lpcUlWU05qVWhJLUJVcXJuN0ZaanJGRFhZM1FhekZmNHRTb2dPOEM1UUswM0IzQVZNc2hFNUwxM0N5cW0zNkFTQ3FvTTEwMkdVYzd1MXBQZTYyNDJZYkNWalBEc2hXdzVtclNEcW1RREhoWGw5eUNr?oc=5",
+      "data": "2026-12-26"
+    }
+  ],
   "rankings_tendencies": [
     {
       "planta_o_tema": "Romero",
-      "index_actual": 62.3,
-      "index_anterior": 55.5,
-      "variacio_percentatge": 12.1,
+      "index_actual": 62.1,
+      "index_anterior": 55.3,
+      "variacio_percentatge": 12.2,
       "tendencia": "PUJA"
-    },
-    {
-      "planta_o_tema": "Lithops",
-      "index_actual": 0.0,
-      "index_anterior": 0.0,
-      "variacio_percentatge": 3.7,
-      "tendencia": "ESTABLE"
     },
     {
       "planta_o_tema": "Platycerium",
@@ -68,7 +206,7 @@
       "tendencia": "ESTABLE"
     },
     {
-      "planta_o_tema": "Plantas antimosquitos",
+      "planta_o_tema": "Lithops",
       "index_actual": 0.0,
       "index_anterior": 0.0,
       "variacio_percentatge": 0.0,
@@ -76,47 +214,79 @@
     },
     {
       "planta_o_tema": "Monstera",
-      "index_actual": 15.7,
-      "index_anterior": 15.7,
-      "variacio_percentatge": -0.4,
+      "index_actual": 16.6,
+      "index_anterior": 16.7,
+      "variacio_percentatge": -0.8,
       "tendencia": "ESTABLE"
     },
     {
-      "planta_o_tema": "Cactus",
-      "index_actual": 54.9,
-      "index_anterior": 65.9,
-      "variacio_percentatge": -16.7,
+      "planta_o_tema": "Plantas antimosquitos",
+      "index_actual": 0.0,
+      "index_anterior": 0.1,
+      "variacio_percentatge": -11.5,
       "tendencia": "BAIXA"
     },
     {
-      "planta_o_tema": "Plantas interior",
-      "index_actual": 3.0,
-      "index_anterior": 3.7,
-      "variacio_percentatge": -18.6,
+      "planta_o_tema": "Cactus",
+      "index_actual": 58.9,
+      "index_anterior": 70.2,
+      "variacio_percentatge": -16.1,
       "tendencia": "BAIXA"
     },
     {
       "planta_o_tema": "Orquidea",
-      "index_actual": 14.3,
-      "index_anterior": 17.7,
-      "variacio_percentatge": -19.6,
+      "index_actual": 15.3,
+      "index_anterior": 19.2,
+      "variacio_percentatge": -20.3,
+      "tendencia": "BAIXA"
+    },
+    {
+      "planta_o_tema": "Huerto urbano",
+      "index_actual": 0.1,
+      "index_anterior": 0.3,
+      "variacio_percentatge": -23.4,
       "tendencia": "BAIXA"
     },
     {
       "planta_o_tema": "Lavanda",
       "index_actual": 9.9,
       "index_anterior": 12.9,
-      "variacio_percentatge": -23.0,
+      "variacio_percentatge": -23.5,
       "tendencia": "BAIXA"
     },
     {
-      "planta_o_tema": "Huerto urbano",
-      "index_actual": 0.0,
-      "index_anterior": 0.7,
-      "variacio_percentatge": -61.7,
+      "planta_o_tema": "Plantas interior",
+      "index_actual": 3.0,
+      "index_anterior": 4.0,
+      "variacio_percentatge": -25.9,
       "tendencia": "BAIXA"
     }
   ],
-  "estudis_pubmed": [],
+  "estudis_pubmed": [
+    {
+      "pmid": "43077796",
+      "titol_original": "Independent and joint effects of food allergies, indoor and outdoor environmental factors on children's allergic rhinitis: A father-mother-child retrospective cohort study in multi-cities of China.",
+      "revista": "Int J Hyg Environ Health",
+      "data_publicacio": "2027 Jan",
+      "idea_article_web": "Salut familiar i qualitat de l'aire a casa",
+      "enllac": "https://pubmed.ncbi.nlm.nih.gov/43077796/"
+    },
+    {
+      "pmid": "43172133",
+      "titol_original": "Cumulative perceived indoor environmental risk and health symptom burden: Flourishing as a psychosocial pathway.",
+      "revista": "Health Place",
+      "data_publicacio": "2026 Dec 10",
+      "idea_article_web": "Salut familiar i qualitat de l'aire a casa",
+      "enllac": "https://pubmed.ncbi.nlm.nih.gov/43172133/"
+    },
+    {
+      "pmid": "40003451",
+      "titol_original": "Home Environment as a Therapeutic Target for Prevention and Treatment of Chronic Diseases: Delivering Restorative Living Spaces, Patient Education and Self-Care by Bridging Biophilic Design, E-Commerce and Digital Health Technologies.",
+      "revista": "Int J Environ Res Public Health",
+      "data_publicacio": "2025 Feb 5",
+      "idea_article_web": "Benestar emocional i reducció d'estrès amb plantes",
+      "enllac": "https://pubmed.ncbi.nlm.nih.gov/40003451/"
+    }
+  ],
   "licitacions_b2b": []
 }
