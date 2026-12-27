@@ -620,9 +620,22 @@
   <!-- # [BLOC 9: SECCIÓ 2 - LOTS PRÈMIUM 150 €] -->
   <section id="lots" class="seccio">
     <div class="banner-estat">
-      <strong>✨ Transformació integral en una sola entrega (150 € — Transport inclòs):</strong> Cada lot inclou entre 10 i 18 plantes grans seleccionades amb rigor al viver, transport propi VIP inclòs i pagament al rebre-les. <em>(Clica qualsevol imatge per ampliar el pòster complet)</em>.
+      <strong>🏡 Lots Prèmium de 150 € (Transport Propi VIP Inclòs):</strong> Selecció directa de viver els dilluns. Entreguem en persona dijous i divendres a <strong>Barcelona, Maresme i Girona</strong>. Pagament a l'entrega un cop hagis revisat les plantes.
     </div>
-    <div class="graella" id="graella-lots"></div>
+
+    <div class="banner-lot-mida">
+      <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:0.75rem;">
+        <div>
+          <span class="etiqueta" style="background:var(--terra); color:#fff;">PERSONALITZABLE 100 %</span>
+          <h3 style="margin-top:0.3rem; color:var(--verd-fosc);">🎨 Crea el teu propi Lot a Mida de 150 €</h3>
+          <p style="font-size:0.85rem; color:#374151; margin-top:0.2rem;">Tria les plantes soltes que vulguis del catàleg setmanal. En arribar a <strong>150 €</strong> s'activa automàticament el <strong>Transport Propi VIP Inclòs</strong>.</p>
+        </div>
+        <button class="btn-afegir" onclick="iniciarLotAMida()">🚀 Començar el meu Lot de 150 €</button>
+      </div>
+      <div id="estat-lot-mida" style="margin-top:0.75rem; display:none;"></div>
+    </div>
+
+    <div id="graella-lots" class="graella"></div>
   </section>
 
   <!-- # [BLOC 10: SECCIÓ 3 - HORT URBÀ I LLAVORS] -->
