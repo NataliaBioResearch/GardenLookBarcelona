@@ -1,5 +1,5 @@
 {
-  "actualitzat": "2026-12-26 15:57",
+  "actualitzat": "2026-12-27 05:46",
   "meta_api_activa": false,
   "calendari_mes": {
     "mes": "Desembre",
@@ -17,40 +17,148 @@
       "tema": "Espècies que no et poden faltar: Banya de cérvol (Platycerium)",
       "resum": "Falguera epífita espectacular per penjar en parets lluminoses. Reg per immersió setmanal i polvorització ambiental.",
       "article_complet": "El Platycerium bifurcatum, conegut popularment com a banya de cérvol, és una falguera epífita originària de zones tropicals que a la natura creix sobre els troncs dels arbres sense necessitar terra convencional. Té dos tipus de fulles: les basals (arrodonides i marrons, que subjecten la planta i absorbeixen nutrients) i les fèrtils (llargues i bifurcades com banyes). Per cuidar-la a casa, col·loca-la en un espai molt lluminós sense sol directe. El secret del seu èxit és el reg per immersió: submergeix la base en aigua tèbia sense calç durant 15 minuts un cop per setmana a l'estiu (cada 15 dies a l'hivern) i deixa-la escórrer bé abans de tornar-la a penjar.",
-      "etiqueta": "Col·leccionisme"
+      "etiqueta": "Interior i Epífites"
     },
     {
       "tema": "Les plantes que semblen pedres (Lithops)",
       "resum": "Suculentes mimètiques de Sud-àfrica. Reg gairebé nul a l'hivern i sol directe suau.",
       "article_complet": "Els Lithops o 'pedres vives' han evolucionat als deserts de Namíbia i Sud-àfrica imitant el color i la textura dels còdols per evitar ser menjats pels animals. Cada planta consta d'un parell de fulles gruixudes fusionades amb una esquerda central per on treu una flor semblant a una margarida blanca o groga a la tardor. Requereixen un substrat 80% mineral (grava volcànica, pumice i sorra gruixuda) i molta llum directa. Regla d'or: mai els reguis a l'hivern ni mentre estan mudant les fulles velles per les noves a la primavera, ja que absorbeixen l'aigua de les fulles antigues i es podririen.",
-      "etiqueta": "Cactus i Suculentes Singulars"
+      "etiqueta": "Cactus i Crasses"
     },
     {
       "tema": "Plantes carnívores a casa (Dionaea i Nepenthes)",
       "resum": "Regar sempre amb aigua destil·lada o de pluja i substrat de torba rossa sense adobs.",
       "article_complet": "Les plantes carnívores com la Venus atrapamosques (Dionaea muscipula), les Sarracenia o les Nepenthes penjants viuen en aiguamolls molt pobres en minerals, motiu pel qual obtenen el nitrogen capturant petits insectes. Per mantenir-les sanes a casa cal complir tres normes estrictes: 1) Regar exclusivament amb aigua destil·lada, d'osmosi o de pluja (l'aigua de l'aixeta les mata per acumulació de sals); 2) No fer servir mai adobs ni terra universal, només torba rossa pura barrejada amb perlita; 3) No jugar a tancar les trampes amb el dit, perquè cada fulla té un nombre limitat de tancaments abans d'esgotar-se.",
-      "etiqueta": "Singulars"
+      "etiqueta": "Interior Singular"
     },
     {
       "tema": "Orquídies i plantes que floreixen tot l'any",
       "resum": "Phalaenopsis per a interior lluminós; Gaura, Erigeron i Salvia greggii per a balcó mediterrani.",
       "article_complet": "Si vols color continu durant gairebé els 12 mesos, combina espècies de floració escalonada. A l'interior, l'orquídia Phalaenopsis floreix durant mesos si rep llum indirecta abundant i es rega submergint l'escorça de pi quan les arrels es tornen de color gris platejat. Al balcó o terrassa del Maresme i Barcelona, aposta per la Gaura lindheimeri (flors blanques o rosades de maig a novembre), l'Erigeron karvinskianus (margarides silvestres que entapissen tot l'any) i la Salvia greggii, molt resistent al sol i al vent.",
-      "etiqueta": "Floració Contínua"
+      "etiqueta": "Temporada i Flor"
     },
     {
       "tema": "Plantes antimosquits i antivespes naturals",
       "resum": "Citronella (Pelargonium crispum), Alfàbrega llimona, Lavanda, Romaní i Menta per a sopars a la fresca.",
       "article_complet": "Els olis essencials volàtils de determinades plantes mediterrànies i aromàtiques emmascaren els receptors olfactius de mosquits i vespes de manera natural. Col·loca jardineres estratègiques prop de finestres, portes i taules d'exterior combinant Pelargonium crispum (gerani llimona o citronella), alfàbrega de fulla fina o llimona, lavanda dentata, romaní i menta. A més de perfumar la terrassa, fregar lleugerament les seves fulles al capvespre allibera el doble d'aroma protectora i et permet tenir herbes fresques per cuinar.",
-      "etiqueta": "Protecció Natural"
+      "etiqueta": "Aromàtiques i Llar"
     },
     {
       "tema": "Plantes d'exterior que atrauen ocells i papallones",
       "resum": "Arboç, Nandina, Pyracantha (baies per a ocells) i Budleia, Lavanda i Salvia (nèctar per a pol·linitzadors).",
       "article_complet": "Convertir una terrassa o jardí en un petit refugi de biodiversitat urbana ajuda a controlar plagues de forma natural i omple l'espai de vida. Per atraure papallones, abelles solitàries i ocells insectívors com mallerengues i pit-roigs, combina plantes riques en nèctar (Lavanda, Sàlvia, Romaní, Budleia o 'arbust de les papallones') amb arbustos que produeixen baies a la tardor i hivern, com l'Arboç (Arbutus unedo), la Nandina domestica o la Pyracantha. Evita els insecticides químics i deixa un petit plat amb aigua neta i pedres perquè hi puguin beure.",
-      "etiqueta": "Biodiversitat"
+      "etiqueta": "Arbustiva i Biodiversitat"
+    },
+    {
+      "tema": "Les plantes més fàcils de cuidar (Interior i Exterior)",
+      "resum": "Selecció 'tot terreny' per a principiants o segones residències: resisteixen oblits de reg i canvis de llum.",
+      "article_complet": "Si busques plantes agraïdes que sobrevisquin al ritme diari sense exigir atencions constants, aposta per espècies amb reserva d'aigua a les fulles o arrels. A l'interior, el Pothos (Epipremnum), la Zamioculca, la Sansevieria (Llengua de sogra) i les Cintes (Chlorophytum) toleren racons amb llum moderada i agraeixen que deixis assecar el substrat entre regs. A l'exterior, el Romaní, la Lavanda, la Salvia, el Teucrium i l'Agave suporten ple sol, calor intensa i regs espaiats un cop arrelades.",
+      "etiqueta": "Baix Manteniment"
+    },
+    {
+      "tema": "Com preparar un balcó resilient al vent i la brisa marina del Maresme",
+      "resum": "Claus tècniques per evitar que el vent i la salinitat cremin les fulles a primera línia de costa.",
+      "article_complet": "Als balcons i terrasses exposats al vent de garbí o a la brisa salina de Barcelona, el Maresme i la Costa Brava, les fulles tendres es deshidraten ràpidament. El secret és triar espècies mediterrànies amb fulles petites, ceroses o piloses que redueixen l'evaporació: Teucrium fruticans, Westringia fruticosa (romaní australià), Lavandula dentata, Gaura lindheimeri i gramínies com la Stipa tenuissima. Fes servir testos pesants o jardineres ben subjectades, afegeix una capa d'encoixinat (escorça de pi o grava volcànica) per retenir la humitat i rega a primera hora del matí.",
+      "etiqueta": "Mediterrània i Costa"
+    },
+    {
+      "tema": "Ambient domèstic verd i salut familiar a casa",
+      "resum": "Com les plantes vives milloren la humitat ambiental, filtren compostos volàtils i redueixen l'estrès quotidià.",
+      "article_complet": "Diversos estudis científics en disseny biofílic i salut ambiental demostren que conviure amb plantes vives a la llar i a la zona de teletreball redueix els nivells de cortisol (estrès), millora la concentració i regula de manera natural la humitat de l'aire en pisos amb calefacció o aire condicionat. Espècies frondoses com l'Areca, el Spathiphyllum, les falgueres (Nephrolepis) i el Ficus elastica actuen com a reguladors naturals de l'ambient, aportant calma visual i frescor a tota la família.",
+      "etiqueta": "Salut i Interior"
     }
   ],
   "radar_xarxes": [
+    {
+      "font": "Revista / Premsa",
+      "categoria": "REVISTA_BLOG",
+      "paraula_clau": "Actualitat botànica",
+      "titol": "El calendario de carreras populares de Barcelona (y alrededores) en 2026 - Runner's World",
+      "extracte": "Wed, 26 Aug 2026 07:00:00 GMT",
+      "enllac": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZjJZU3NhWEFydWF2V3dkZjJ1anFVV18xN0VMRFVIOUNEOUxEV2ZnRS1nMmZPUFJ0Q1NkM055bzk3UVlYMWNmcVhoYkIxbG43WTJGekZhMnExcXdMWmlOaU5hNmlUcXgxbnVmWnlpMldxZ0NGV3hTZXVzY2ozN1dKcUhtakFFVWk3UENSRVo0aGY1dHhYT0UwckE3eUVReWdrRXc5Sw?oc=5",
+      "data": "2026-12-27"
+    },
+    {
+      "font": "Revista / Premsa",
+      "categoria": "COMPRA_CERCA",
+      "paraula_clau": "hort urbà",
+      "titol": "Convocatòria per accedir a les parcel·les de l'hort urbà de Can Cadena - Ajuntament de Barcelona",
+      "extracte": "Tue, 18 Mar 2025 07:00:00 GMT",
+      "enllac": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPYUU1RGVYUXVuZ3NMV0RxV2lwaXdycG51TW9FcHE3SnZ5WW5NY24xWXV1dkt4aHdpVlBsOU1nQ21pNFFpWjk0U1h6bWhlU2ZfMVM0azQ1N3Q2R2VEQkpvbGNGSUhGUHg0UVpGc19PRU1tby1UV2txcG5LSGNEc1I1U0dxODhwcUQwR3pSNzU2ell5R05SWUFSd2ZCanVYdzhNNUVrdkdpb3lJQmxEWlA0NGdpRXBuNVdjOFhOQldaTEIzQ0tRYnJmRmk1MkJTVHNVOWowUU9GeGFqNDhEbXRrY3lyTG9QOXZOczAtbXhoTFNUSmkxVHUxUlhtakRiemlvNndhbGlJSEU3VnBqS0lsQlhITHNtRnRU?oc=5",
+      "data": "2026-12-27"
+    },
+    {
+      "font": "Revista / Premsa",
+      "categoria": "REVISTA_BLOG",
+      "paraula_clau": "Actualitat botànica",
+      "titol": "Els millors restaurants de les comarques de Barcelona - Time Out Barcelona",
+      "extracte": "Thu, 28 Nov 2024 08:00:00 GMT",
+      "enllac": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZXBxS0h0THo0LWw1VkJFSU1oWXhra3FUMnp1MUZKU1p4a01ndThySnVkdmtYSTVSR211eGNyamltWXlvWDRCVW43TmlJS1hVTGdoR0ZROE55X2YtLTFRbm44TjFmXzRyZXZ4b1ZoVkRUTkpBbFdtLWVkbVc0SnFHcF82R01YY1ZOaEhTT19BTXE1T2NuQ241bGkxMXc?oc=5",
+      "data": "2026-12-27"
+    },
+    {
+      "font": "Revista / Premsa",
+      "categoria": "REVISTA_BLOG",
+      "paraula_clau": "Actualitat botànica",
+      "titol": "Per què moren els pins del Maresme? - Betevé",
+      "extracte": "Wed, 29 Mar 2017 07:00:00 GMT",
+      "enllac": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQU0tzNVBMdUxtMUFidWYwRWF6UDROZ1UwS1RHWE9QYmhJVVA3YW1Ud0FsTkpNZHVwWWNndlBGRVFTSTk0V1dvYlNodnZhakl4TWpiM0NZYVI1X2MwbFlHazhFZHR2RUpCUTFJQnM3VTg1Zi1TTEVIR24zNEE4MFZPZDVCLVlPVnZq?oc=5",
+      "data": "2026-12-27"
+    },
+    {
+      "font": "Revista / Premsa",
+      "categoria": "REVISTA_BLOG",
+      "paraula_clau": "Actualitat botànica",
+      "titol": "Tendencias en terrazas y jardines 2026: plantas, colores, materiales y más - Revista Interiores",
+      "extracte": "Thu, 23 Jul 2026 07:00:00 GMT",
+      "enllac": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPX2s3NmJSSTBpZzhHQnI4MVcwY3J0Z2R3Y3pWNG9LTXZEdWppQzN4c3N3ckNQZE5sZ3NxcUZYTXVOdk5GQlJMcE9Qb0FqdnhUYXRjNmZCaXdwdjRJUjQ5blhXR0JSSzBvTlRzTC1uWUV2bnRHWkduemlDajduaXo0WXczRjYwd0wtMmd5ZVlEbEl5ZmFaazdmRWItNmdjZlJiYmtnZ1hiQXBHT1pFNFB3SmJPdGlLMzhwcmNBblVHQ3hxSHktTEY3ZE9sU3BlTVdtcHRPdjU3bnAwS3hEQnV1aXlFWkdSUWJDbE53SW5DZVR5dmNVbnlIVWdjUmx5Vl80M3dwdDRScUtmUmxUN2c?oc=5",
+      "data": "2026-12-27"
+    },
+    {
+      "font": "Revista / Premsa",
+      "categoria": "REVISTA_BLOG",
+      "paraula_clau": "Actualitat botànica",
+      "titol": "Incorporar el color de tendencia de 2027 de Thursd al paisajismo de jardines al aire libre - Thursd",
+      "extracte": "Wed, 11 Nov 2026 08:00:00 GMT",
+      "enllac": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcm1IVG5aVktzYThFUERUemRNQ1FpSC1qTjhYcWU3QXk3d3IzYkdMMTNVMy04WnRZOVo4NW1HN0tZQ05vWTE3QXVxRW5NdW13Ym1YZkZVYjQ0NWdpNUJGTUVyZWpLalVxc3VOMVNLajctNzQ2QU9jMG5yTWVob1Q3UUNPXzUybnF0R1ZvU1dVQQ?oc=5",
+      "data": "2026-12-27"
+    },
+    {
+      "font": "Revista / Premsa",
+      "categoria": "REVISTA_BLOG",
+      "paraula_clau": "Actualitat botànica",
+      "titol": "Tendencias en jardines para 2026, según un paisajista: de las plantas de moda a la distribución perfecta - Arquitectura y Diseño",
+      "extracte": "Mon, 09 Feb 2026 08:00:00 GMT",
+      "enllac": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbGNVYklVZXhjdUFzSTNvZVRsTU5CQWlicW16ZXRzT1pxa1pkb3VxYU9JRXIzRVpPTkVCTXpodzJhRHRPR0UwREZNRmE3MHdDTGFrN0p1M3JTNjdoRE5FV19TaU82d2VEM0VZdUxvVVBnTjdmSHpBdzU3UEN5dFFZZWVaWGdWRm9kSkN2dHZXa1hkX3dHTWg3RzBFemNqVl9qSER2Q0kwN0NOTWhC?oc=5",
+      "data": "2026-12-27"
+    },
+    {
+      "font": "Revista / Premsa",
+      "categoria": "REVISTA_BLOG",
+      "paraula_clau": "Actualitat botànica",
+      "titol": "Las tendencias de 2026 sustituyen las macetas por jardineras elevadas y estructuras que ordenan el espacio vegetal - El Mueble",
+      "extracte": "Thu, 04 Jun 2026 07:00:00 GMT",
+      "enllac": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPRWd0clI2dnQ1ZW9iV0RpazFjeFpVS25GR2ZZRE03OGNxMnkyVmpad0ZQQXhpbnF0Qzg3cGg5bWNqc0ROU3RIYjlwbU9DTjY1NDlqSHJPUXFsZjdxbTdZWGU2MGtmTmxYZjM0OUtTQnFFUVdlLVRCYjBKaEtIQW9IR1I2Z0VHVU8xTndBMnRhcEd6V1J1WGFTajFYMzdjdEhkSEZoNHVWcHBPQXhLaEhnNzNlWXhRVkhaM2dUSWx1UHZBUlNrWjVITEQwdUF2ZVA4ZzBKNjRUaXFVU0Vz?oc=5",
+      "data": "2026-12-27"
+    },
+    {
+      "font": "Revista / Premsa",
+      "categoria": "REVISTA_BLOG",
+      "paraula_clau": "Actualitat botànica",
+      "titol": "12 plantas de interior que aportan personalidad y pueden transformar ambientes - Infobae",
+      "extracte": "Fri, 07 Aug 2026 07:00:00 GMT",
+      "enllac": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOU0o1YkF2a0tUSnBQZG1HRW8tS0xxd3dINWkxXzltZ0ZLZy1CZ0x5bjl4dGFMN2FmWC1xMldxa0Q1MkViSWZyLWluLW9vZFhhU3RfUkU5dF9EWkRicG96MmRWNHdkaEpYWWFQZGlwX0gwcjd1SUxzRTZ5OEt3WjBlaU85WmZPMnVxODE1bjFucVBQTEJjb3J4YkxyODkzdmlnY1hHSWNMTHhidnBCUUtSTXVEdXJ0ZTJNYy1BQmR6eUtJaGfSAd4BQVVfeXFMUHpDVF9TTzRFYzVDcGdmTU93aGNCZjlrSGRxMFA3ODdSWU0wRUN3LU5QYnBWUkVIVUtJcndZTEh1QVNQR3lJTzM2LW1xWktKSFVuSmV5dUFiVUlFRTA3aUdpb3dOcl81Y1RlelVZVUNhZW1JNWdzbWZDSkEycnNYNnNFV2d3UlNKMHFSbzEwX0s3eEY3aUxCYU42alRjek5QeUp2cml3WHlCSnVGZFBwSWhkaXExZld6ODZXY2YxMUtGTlhfZFNMa3JHZmZGNlJ6TkdBb09XNk5UbEZxZi1B?oc=5",
+      "data": "2026-12-27"
+    },
+    {
+      "font": "Revista / Premsa",
+      "categoria": "REVISTA_BLOG",
+      "paraula_clau": "Actualitat botànica",
+      "titol": "5 Plantas de interior perfectas para otoño; descubre los beneficios de tenerlas en casa - El Universal",
+      "extracte": "Fri, 04 Sep 2026 07:00:00 GMT",
+      "enllac": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNMWlCaXU2S1RpRDRZR3Zzb3NwdHliRm80bVpDTF9OUFNCVVppU254UDNtcWtaQnI5TWxjcDlHSXB0ZkJxUzR1cFI0SFBST0owMG9yeG53bER6UWJJRDRZVnlKSjBCTmZPLVRBUzgzeGctZXlaTU9VWDlKbTRteXFmTm5jbmpvbHBTODd2S0xSeGNXOG9PMkhyb1BtZlhXQzRVcmpKRXNMa0pVYWZOV3l3bklGeHdDRlA2dGViazdEcXgzRFRwd1lxRw?oc=5",
+      "data": "2026-12-27"
+    },
     {
       "font": "Revista / Premsa",
       "categoria": "REVISTA_BLOG",
@@ -109,96 +217,6 @@
       "font": "Revista / Premsa",
       "categoria": "REVISTA_BLOG",
       "paraula_clau": "Actualitat botànica",
-      "titol": "El calendario de carreras populares de Barcelona (y alrededores) en 2026 - Runner's World",
-      "extracte": "Wed, 26 Aug 2026 07:00:00 GMT",
-      "enllac": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZjJZU3NhWEFydWF2V3dkZjJ1anFVV18xN0VMRFVIOUNEOUxEV2ZnRS1nMmZPUFJ0Q1NkM055bzk3UVlYMWNmcVhoYkIxbG43WTJGekZhMnExcXdMWmlOaU5hNmlUcXgxbnVmWnlpMldxZ0NGV3hTZXVzY2ozN1dKcUhtakFFVWk3UENSRVo0aGY1dHhYT0UwckE3eUVReWdrRXc5Sw?oc=5",
-      "data": "2026-12-26"
-    },
-    {
-      "font": "Revista / Premsa",
-      "categoria": "COMPRA_CERCA",
-      "paraula_clau": "hort urbà",
-      "titol": "Convocatòria per accedir a les parcel·les de l'hort urbà de Can Cadena - Ajuntament de Barcelona",
-      "extracte": "Tue, 18 Mar 2025 07:00:00 GMT",
-      "enllac": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPYUU1RGVYUXVuZ3NMV0RxV2lwaXdycG51TW9FcHE3SnZ5WW5NY24xWXV1dkt4aHdpVlBsOU1nQ21pNFFpWjk0U1h6bWhlU2ZfMVM0azQ1N3Q2R2VEQkpvbGNGSUhGUHg0UVpGc19PRU1tby1UV2txcG5LSGNEc1I1U0dxODhwcUQwR3pSNzU2ell5R05SWUFSd2ZCanVYdzhNNUVrdkdpb3lJQmxEWlA0NGdpRXBuNVdjOFhOQldaTEIzQ0tRYnJmRmk1MkJTVHNVOWowUU9GeGFqNDhEbXRrY3lyTG9QOXZOczAtbXhoTFNUSmkxVHUxUlhtakRiemlvNndhbGlJSEU3VnBqS0lsQlhITHNtRnRU?oc=5",
-      "data": "2026-12-26"
-    },
-    {
-      "font": "Revista / Premsa",
-      "categoria": "REVISTA_BLOG",
-      "paraula_clau": "Actualitat botànica",
-      "titol": "Els millors restaurants de les comarques de Barcelona - Time Out Barcelona",
-      "extracte": "Thu, 28 Nov 2024 08:00:00 GMT",
-      "enllac": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZXBxS0h0THo0LWw1VkJFSU1oWXhra3FUMnp1MUZKU1p4a01ndThySnVkdmtYSTVSR211eGNyamltWXlvWDRCVW43TmlJS1hVTGdoR0ZROE55X2YtLTFRbm44TjFmXzRyZXZ4b1ZoVkRUTkpBbFdtLWVkbVc0SnFHcF82R01YY1ZOaEhTT19BTXE1T2NuQ241bGkxMXc?oc=5",
-      "data": "2026-12-26"
-    },
-    {
-      "font": "Revista / Premsa",
-      "categoria": "REVISTA_BLOG",
-      "paraula_clau": "Actualitat botànica",
-      "titol": "Per què moren els pins del Maresme? - Betevé",
-      "extracte": "Wed, 29 Mar 2017 07:00:00 GMT",
-      "enllac": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQU0tzNVBMdUxtMUFidWYwRWF6UDROZ1UwS1RHWE9QYmhJVVA3YW1Ud0FsTkpNZHVwWWNndlBGRVFTSTk0V1dvYlNodnZhakl4TWpiM0NZYVI1X2MwbFlHazhFZHR2RUpCUTFJQnM3VTg1Zi1TTEVIR24zNEE4MFZPZDVCLVlPVnZq?oc=5",
-      "data": "2026-12-26"
-    },
-    {
-      "font": "Revista / Premsa",
-      "categoria": "REVISTA_BLOG",
-      "paraula_clau": "Actualitat botànica",
-      "titol": "Tendencias en terrazas y jardines 2026: plantas, colores, materiales y más - Revista Interiores",
-      "extracte": "Thu, 23 Jul 2026 07:00:00 GMT",
-      "enllac": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPX2s3NmJSSTBpZzhHQnI4MVcwY3J0Z2R3Y3pWNG9LTXZEdWppQzN4c3N3ckNQZE5sZ3NxcUZYTXVOdk5GQlJMcE9Qb0FqdnhUYXRjNmZCaXdwdjRJUjQ5blhXR0JSSzBvTlRzTC1uWUV2bnRHWkduemlDajduaXo0WXczRjYwd0wtMmd5ZVlEbEl5ZmFaazdmRWItNmdjZlJiYmtnZ1hiQXBHT1pFNFB3SmJPdGlLMzhwcmNBblVHQ3hxSHktTEY3ZE9sU3BlTVdtcHRPdjU3bnAwS3hEQnV1aXlFWkdSUWJDbE53SW5DZVR5dmNVbnlIVWdjUmx5Vl80M3dwdDRScUtmUmxUN2c?oc=5",
-      "data": "2026-12-26"
-    },
-    {
-      "font": "Revista / Premsa",
-      "categoria": "REVISTA_BLOG",
-      "paraula_clau": "Actualitat botànica",
-      "titol": "Incorporar el color de tendencia de 2027 de Thursd al paisajismo de jardines al aire libre - Thursd",
-      "extracte": "Wed, 11 Nov 2026 08:00:00 GMT",
-      "enllac": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcm1IVG5aVktzYThFUERUemRNQ1FpSC1qTjhYcWU3QXk3d3IzYkdMMTNVMy04WnRZOVo4NW1HN0tZQ05vWTE3QXVxRW5NdW13Ym1YZkZVYjQ0NWdpNUJGTUVyZWpLalVxc3VOMVNLajctNzQ2QU9jMG5yTWVob1Q3UUNPXzUybnF0R1ZvU1dVQQ?oc=5",
-      "data": "2026-12-26"
-    },
-    {
-      "font": "Revista / Premsa",
-      "categoria": "REVISTA_BLOG",
-      "paraula_clau": "Actualitat botànica",
-      "titol": "Tendencias en jardines para 2026, según un paisajista: de las plantas de moda a la distribución perfecta - Arquitectura y Diseño",
-      "extracte": "Mon, 09 Feb 2026 08:00:00 GMT",
-      "enllac": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbGNVYklVZXhjdUFzSTNvZVRsTU5CQWlicW16ZXRzT1pxa1pkb3VxYU9JRXIzRVpPTkVCTXpodzJhRHRPR0UwREZNRmE3MHdDTGFrN0p1M3JTNjdoRE5FV19TaU82d2VEM0VZdUxvVVBnTjdmSHpBdzU3UEN5dFFZZWVaWGdWRm9kSkN2dHZXa1hkX3dHTWg3RzBFemNqVl9qSER2Q0kwN0NOTWhC?oc=5",
-      "data": "2026-12-26"
-    },
-    {
-      "font": "Revista / Premsa",
-      "categoria": "REVISTA_BLOG",
-      "paraula_clau": "Actualitat botànica",
-      "titol": "Las tendencias de 2026 sustituyen las macetas por jardineras elevadas y estructuras que ordenan el espacio vegetal - El Mueble",
-      "extracte": "Thu, 04 Jun 2026 07:00:00 GMT",
-      "enllac": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPRWd0clI2dnQ1ZW9iV0RpazFjeFpVS25GR2ZZRE03OGNxMnkyVmpad0ZQQXhpbnF0Qzg3cGg5bWNqc0ROU3RIYjlwbU9DTjY1NDlqSHJPUXFsZjdxbTdZWGU2MGtmTmxYZjM0OUtTQnFFUVdlLVRCYjBKaEtIQW9IR1I2Z0VHVU8xTndBMnRhcEd6V1J1WGFTajFYMzdjdEhkSEZoNHVWcHBPQXhLaEhnNzNlWXhRVkhaM2dUSWx1UHZBUlNrWjVITEQwdUF2ZVA4ZzBKNjRUaXFVU0Vz?oc=5",
-      "data": "2026-12-26"
-    },
-    {
-      "font": "Revista / Premsa",
-      "categoria": "REVISTA_BLOG",
-      "paraula_clau": "Actualitat botànica",
-      "titol": "12 plantas de interior que aportan personalidad y pueden transformar ambientes - Infobae",
-      "extracte": "Fri, 07 Aug 2026 07:00:00 GMT",
-      "enllac": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOU0o1YkF2a0tUSnBQZG1HRW8tS0xxd3dINWkxXzltZ0ZLZy1CZ0x5bjl4dGFMN2FmWC1xMldxa0Q1MkViSWZyLWluLW9vZFhhU3RfUkU5dF9EWkRicG96MmRWNHdkaEpYWWFQZGlwX0gwcjd1SUxzRTZ5OEt3WjBlaU85WmZPMnVxODE1bjFucVBQTEJjb3J4YkxyODkzdmlnY1hHSWNMTHhidnBCUUtSTXVEdXJ0ZTJNYy1BQmR6eUtJaGfSAd4BQVVfeXFMUHpDVF9TTzRFYzVDcGdmTU93aGNCZjlrSGRxMFA3ODdSWU0wRUN3LU5QYnBWUkVIVUtJcndZTEh1QVNQR3lJTzM2LW1xWktKSFVuSmV5dUFiVUlFRTA3aUdpb3dOcl81Y1RlelVZVUNhZW1JNWdzbWZDSkEycnNYNnNFV2d3UlNKMHFSbzEwX0s3eEY3aUxCYU42alRjek5QeUp2cml3WHlCSnVGZFBwSWhkaXExZld6ODZXY2YxMUtGTlhfZFNMa3JHZmZGNlJ6TkdBb09XNk5UbEZxZi1B?oc=5",
-      "data": "2026-12-26"
-    },
-    {
-      "font": "Revista / Premsa",
-      "categoria": "REVISTA_BLOG",
-      "paraula_clau": "Actualitat botànica",
-      "titol": "5 Plantas de interior perfectas para otoño; descubre los beneficios de tenerlas en casa - El Universal",
-      "extracte": "Fri, 04 Sep 2026 07:00:00 GMT",
-      "enllac": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNMWlCaXU2S1RpRDRZR3Zzb3NwdHliRm80bVpDTF9OUFNCVVppU254UDNtcWtaQnI5TWxjcDlHSXB0ZkJxUzR1cFI0SFBST0owMG9yeG53bER6UWJJRDRZVnlKSjBCTmZPLVRBUzgzeGctZXlaTU9VWDlKbTRteXFmTm5jbmpvbHBTODd2S0xSeGNXOG9PMkhyb1BtZlhXQzRVcmpKRXNMa0pVYWZOV3l3bklGeHdDRlA2dGViazdEcXgzRFRwd1lxRw?oc=5",
-      "data": "2026-12-26"
-    },
-    {
-      "font": "Revista / Premsa",
-      "categoria": "REVISTA_BLOG",
-      "paraula_clau": "Actualitat botànica",
       "titol": "Adiós al helecho: la planta frondosa, más elegante y decorativa que será tendencia en interiores en 2027 - TN",
       "extracte": "Wed, 28 Oct 2026 07:00:00 GMT",
       "enllac": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNWlVCREJGMmJpU096SDBwMUVDeXN1ck04R2otclpwc3JXa1B3MXhiWEtfTmNIemFzeVBWRVUwa21sX3RxRkRVUXdycTV1QV9vdE54U1ZuMlg0NmJ0WEJVYi04bnM0MVZhX2Z4VGFQc1AxR0d1V0JWTUljRHNJSGtPcnhUNVJvUzE5WWhud3plRGJ6YUMzQUVLWUhPbHlzVEU2ZUNqTlZsbUhlSXI0bUN3aEJ0Z3FWZVpXU19XWjlKWW0wWmRRRDVQRVFDSWQwS1Y2YTQ0Q2hUSTd3RjZqNWJiNDRoZjhZVjDSAfsBQVVfeXFMTk1vWHc5djdXc2NMX2JHZWxvU1JzY3oyTjZ1ZVRualhJTWRsT3pKUkZrUndZa1R4MUJYN2M5WmdlS3RGZUh2MEF5QXNwOWtVdGxKdVVxcFdHNWlGLTlHdWdtTHZHUDFKQXRudzNaOVBBZkxGc3BXWmJEYUhpSUd3bno5TnBoejJYXzZZN2J6bnBybjA5Q3pFQVhMWE8wYjgwQWxpLU9EVkdkLWJ0ZnJKT3VwaEEzM0JtMGdONkxjTkVGVFVEQnFzYjF4amlXRnFmQ1RGTWtSNG5OazMzaDVpdWJZZWpCblNLOHlISWQtd0REbnA3SnBETFQzRDQ?oc=5",
@@ -225,73 +243,73 @@
   ],
   "rankings_tendencies": [
     {
-      "planta_o_tema": "Romero",
-      "index_actual": 61.9,
-      "index_anterior": 55.3,
-      "variacio_percentatge": 12.0,
+      "planta_o_tema": "Romaní",
+      "index_actual": 62.8,
+      "index_anterior": 55.4,
+      "variacio_percentatge": 13.2,
       "tendencia": "PUJA"
     },
     {
-      "planta_o_tema": "Monstera",
-      "index_actual": 16.6,
-      "index_anterior": 17.2,
-      "variacio_percentatge": -3.1,
-      "tendencia": "BAIXA"
-    },
-    {
-      "planta_o_tema": "Olivo",
+      "planta_o_tema": "Olivera",
       "index_actual": 11.3,
-      "index_anterior": 11.7,
-      "variacio_percentatge": -3.1,
+      "index_anterior": 11.9,
+      "variacio_percentatge": -5.3,
       "tendencia": "BAIXA"
     },
     {
-      "planta_o_tema": "Ficus",
+      "planta_o_tema": "Monstera (Costella d'Adam)",
+      "index_actual": 16.7,
+      "index_anterior": 18.2,
+      "variacio_percentatge": -8.5,
+      "tendencia": "BAIXA"
+    },
+    {
+      "planta_o_tema": "Ficus d'interior",
       "index_actual": 24.6,
-      "index_anterior": 27.7,
-      "variacio_percentatge": -11.1,
+      "index_anterior": 29.4,
+      "variacio_percentatge": -16.2,
       "tendencia": "BAIXA"
     },
     {
-      "planta_o_tema": "Cactus",
-      "index_actual": 59.9,
-      "index_anterior": 70.8,
-      "variacio_percentatge": -15.5,
+      "planta_o_tema": "Cactus i crasses",
+      "index_actual": 60.3,
+      "index_anterior": 75.3,
+      "variacio_percentatge": -19.9,
       "tendencia": "BAIXA"
     },
     {
-      "planta_o_tema": "Aloe vera",
-      "index_actual": 46.1,
-      "index_anterior": 57.4,
-      "variacio_percentatge": -19.8,
+      "planta_o_tema": "Orquídies",
+      "index_actual": 15.5,
+      "index_anterior": 19.6,
+      "variacio_percentatge": -20.9,
       "tendencia": "BAIXA"
     },
     {
-      "planta_o_tema": "Jazmin",
-      "index_actual": 5.3,
-      "index_anterior": 6.6,
-      "variacio_percentatge": -20.0,
+      "planta_o_tema": "Àloe vera",
+      "index_actual": 46.2,
+      "index_anterior": 60.1,
+      "variacio_percentatge": -23.1,
       "tendencia": "BAIXA"
     },
     {
-      "planta_o_tema": "Lavanda",
-      "index_actual": 9.9,
-      "index_anterior": 13.0,
-      "variacio_percentatge": -24.2,
-      "tendencia": "BAIXA"
-    },
-    {
-      "planta_o_tema": "Plantas interior",
+      "planta_o_tema": "Plantes d'interior",
       "index_actual": 2.9,
-      "index_anterior": 3.8,
-      "variacio_percentatge": -24.9,
+      "index_anterior": 3.9,
+      "variacio_percentatge": -25.5,
       "tendencia": "BAIXA"
     },
     {
-      "planta_o_tema": "Orquidea",
-      "index_actual": 14.4,
-      "index_anterior": 19.3,
-      "variacio_percentatge": -25.3,
+      "planta_o_tema": "Gessamí",
+      "index_actual": 5.0,
+      "index_anterior": 6.7,
+      "variacio_percentatge": -25.8,
+      "tendencia": "BAIXA"
+    },
+    {
+      "planta_o_tema": "Lavanda mediterrània",
+      "index_actual": 9.4,
+      "index_anterior": 13.1,
+      "variacio_percentatge": -27.8,
       "tendencia": "BAIXA"
     }
   ],
@@ -335,28 +353,30 @@
       "data_publicacio": "2025 Feb 5",
       "idea_article_web": "Benestar emocional i reducció d'estrès amb plantes",
       "enllac": "https://pubmed.ncbi.nlm.nih.gov/40003451/"
+    },
+    {
+      "pmid": "35810452",
+      "titol_original": "Rarity begets rarity: Social and environmental drivers of rare organisms in cities.",
+      "revista": "Ecol Appl",
+      "data_publicacio": "2022 Dec",
+      "idea_article_web": "Plantes d'exterior que atrauen ocells i papallones",
+      "enllac": "https://pubmed.ncbi.nlm.nih.gov/35810452/"
+    },
+    {
+      "pmid": "34938491",
+      "titol_original": "Functional diversity and habitat preferences of native grassland plants and ground-dwelling invertebrates in private gardens along an urbanization gradient.",
+      "revista": "Ecol Evol",
+      "data_publicacio": "2021 Dec",
+      "idea_article_web": "Plantes d'exterior que atrauen ocells i papallones",
+      "enllac": "https://pubmed.ncbi.nlm.nih.gov/34938491/"
     }
   ],
   "licitacions_b2b": [
     {
-      "organisme": "Ajuntament de Calonge i Sant Antoni",
-      "expedient": "És objecte del següent contracte el subministrament de plantes tant aromàtiques com de temporada i el subministrament de gespa en format tepe per a la brigada de jardiners de l'Ajuntament de Calonge i Sant Antoni.",
-      "pressupost": "Consultar plec",
-      "data": "2021-11-10",
-      "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/040b0f5a-aeca-4f08-0f5a-a7f5544a9194/300476398"
-    },
-    {
-      "organisme": "Ajuntament de Calonge i Sant Antoni",
-      "expedient": "És objecte del següent contracte el subministrament de plantes tant aromàtiques com de temporada i el subministrament de gespa en format tepe per a la brigada de jardiners de l'Ajuntament de Calonge i Sant Antoni.",
-      "pressupost": "Consultar plec",
-      "data": "2021-11-10",
-      "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/040b0f5a-aeca-4f08-0f5a-a7f5544a9194/300476398"
-    },
-    {
       "organisme": "Ferrocarrils de la Generalitat de Catalunya",
       "expedient": "Servei de Jardineria entorn La Molina",
       "pressupost": "4950",
-      "data": "2026-12-26",
+      "data": "2026-12-27",
       "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/362277a1-dbd7-4b7f-848b-e5e604a95785/300898781"
     },
     {
@@ -374,53 +394,88 @@
       "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/92161a92-5284-487e-b1b2-d06e785f61aa/300911995"
     },
     {
-      "organisme": "Ajuntament de Castellvell del Camp",
-      "expedient": "Contractació menor de serveis de manteniment de les jardineres de l'avinguda President Companys",
-      "pressupost": "2580",
-      "data": "2026-12-26",
-      "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/c278612c-106f-4729-bafd-bbf854eda427/300929757"
+      "organisme": "Tractament de Residus i d'Aigües Residuals del Sistema de Girona, SA",
+      "expedient": "Servei de neteja jardineria",
+      "pressupost": "14900",
+      "data": "2026-12-27",
+      "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/a94423bd-83d5-4f7c-9aba-3dc8dabc0f6a/300825138"
     },
     {
-      "organisme": "Ajuntament de Castellvell del Camp",
-      "expedient": "Contractació menor de serveis de....",
-      "pressupost": "2400",
-      "data": "2026-12-26",
-      "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/c278612c-106f-4729-bafd-bbf854eda427/300929757"
+      "organisme": "Ajuntament de Palafolls",
+      "expedient": "Manteniment, conservació, neteja, renovació, ampliació, millora i suport, així com la reposició, de places, jardins, parterres, passejos per als vianants, zones forestals, aparcaments, zones verdes viàries i localitzades en espais públics i edificis pertanyents al terme municipal de Palafolls (Barcelona) per al compliment d'objectius específics tant d’aquest àmbit com del departament de Medi Ambient de l’Ajuntament de Palafolls en el seu conjunt. Les característiques d'aquest contracte, així com les condicions en que han de prestar-se els serveis, venen determinades en el Plec de prescripcions tècniques.",
+      "pressupost": "2137708.16",
+      "data": "2026-09-23",
+      "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/6dcf75ec-b076-4a82-8cf0-bb3123008db4/300971755"
     },
     {
-      "organisme": "Ajuntament de Regencós",
-      "expedient": "L’actuació comprèn, principalment, els treballs previs, demolicions i moviments de terres; la formació d’una plataforma única a la Plaça Major; la pavimentació amb pedra natural; el fresat i pavimentació asfàltica dels trams dels carrers Ample, Nou i Cremany; el drenatge superficial; el soterrament de xarxes de baixa tensió i telecomunicacions; i la instal·lació de mobiliari urbà, arbrat, jardineria, font i altres elements d’urbanització definits al projecte.",
-      "pressupost": "402600.99",
-      "data": "2026-10-29",
-      "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/ada0cf08-aedf-412b-a63f-1220cde0ae98/300930682"
+      "organisme": "Ajuntament de Badalona",
+      "expedient": "Reparació de jardineres de l'Av. Marquès de Montroig",
+      "pressupost": "39000",
+      "data": "2026-12-27",
+      "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/7bbbc080-e368-4be8-b280-65737a006b85/300923775"
     },
     {
-      "organisme": "Ajuntament de Granollers",
-      "expedient": "Servei de neteja i conservació dels espais verds, llacs i fonts ornamentals i àrees i instal·lacions de jocs del terme municipal de Granollers i es desglossa en els següents LOTS d'acord amb el plec de prescripcions tècniques que els regulen: LOT 1: Labors de neteja i conservació dels parcs de Lledoner, Ponent i Firal, escocells de vialitat i places toves de la ciutat, a desenvolupar amb un projecte d'inserció laboral de persones amb discapacitat. LOT 2: Labors de neteja i conservació de les àrees de jocs infantils i esportives i sorrals de joc, jardineria dels equipaments i llacs i fonts ornamentals de la ciutat. LOT 3: Labors de neteja i conservació de la jardineria dels espais verds de la ciutat. LOT 4: Labors de conservació de 89 jardineres del centre de la ciutat.",
+      "organisme": "Departament de Cultura",
+      "expedient": "Servei de manteniment de la jardineria a la Biblioteca Pública de Girona -Carles Rahola, per a l'any 2027",
+      "pressupost": "167528.92",
+      "data": "2026-09-14",
+      "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/9139bb8d-dc30-477e-82ad-53c8276166d9/300955405"
+    },
+    {
+      "organisme": "Ajuntament de Sabadell",
+      "expedient": "Redacció del projecte, direcció, muntatge i desmuntatge de la decoració nadalenca de diversos espais municipals",
+      "pressupost": "3440",
+      "data": "2026-12-27",
+      "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/e03cc79c-86ff-4287-a816-7bf71d324d5e/300927389"
+    },
+    {
+      "organisme": "Ajuntament de l'Arboç",
+      "expedient": "Netejar vorals del camí de Castellet",
+      "pressupost": "450",
+      "data": "2026-12-27",
+      "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/4886fd2a-f9f4-4965-bf87-3aab20106b7c/300931986"
+    },
+    {
+      "organisme": "Consorci Català pel Desenvolupament Local",
+      "expedient": "Contractació d’obres d’urbanització viària, de reforma, restauració, rehabilitació, reparació, conservació i manteniment o demolició d’urbanització i serveis (clavegueram, xarxa viària, subministrament d’aigua, enllumenat públic, etc. .); construcció d’obra nova d’infraestructures, reforma, restauració, rehabilitació, reparació, conservació i manteniment o demolició d’infraestructures; i gestió forestal (franges perimetrals, neteges forestals, Jardineria i plantacions), entre d’altres.",
       "pressupost": "Consultar plec",
-      "data": "2022-01-12",
-      "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/2021f391-a2c5-d5b7-3a58-87d488c2fa4d/300617525"
+      "data": "2026-12-27",
+      "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/9fdacaa2-3bd7-480b-957e-8b3f118216cb/300934979"
     },
     {
-      "organisme": "Ajuntament de Granollers",
-      "expedient": "Servei de neteja i conservació dels espais verds, llacs i fonts ornamentals i àrees i instal·lacions de jocs del terme municipal de Granollers i es desglossa en els següents LOTS d'acord amb el plec de prescripcions tècniques que els regulen: LOT 1: Labors de neteja i conservació dels parcs de Lledoner, Ponent i Firal, escocells de vialitat i places toves de la ciutat, a desenvolupar amb un projecte d'inserció laboral de persones amb discapacitat. LOT 2: Labors de neteja i conservació de les àrees de jocs infantils i esportives i sorrals de joc, jardineria dels equipaments i llacs i fonts ornamentals de la ciutat. LOT 3: Labors de neteja i conservació de la jardineria dels espais verds de la ciutat. LOT 4: Labors de conservació de 89 jardineres del centre de la ciutat.",
-      "pressupost": "Consultar plec",
-      "data": "2022-01-12",
-      "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/2021f391-a2c5-d5b7-3a58-87d488c2fa4d/300617525"
+      "organisme": "Consell Comarcal del Gironès",
+      "expedient": "Contracte reservat del servei de conservació i manteniment de la jardineria exterior de la seu del Consell Comarcal del Gironès i dels Banys Àrabs de Girona",
+      "pressupost": "14904",
+      "data": "2026-10-22",
+      "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/78b36700-a83b-41ce-9737-ccf9722a18e6/300934424"
     },
     {
-      "organisme": "Ajuntament de Granollers",
-      "expedient": "Servei de neteja i conservació dels espais verds, llacs i fonts ornamentals i àrees i instal·lacions de jocs del terme municipal de Granollers i es desglossa en els següents LOTS d'acord amb el plec de prescripcions tècniques que els regulen: LOT 1: Labors de neteja i conservació dels parcs de Lledoner, Ponent i Firal, escocells de vialitat i places toves de la ciutat, a desenvolupar amb un projecte d'inserció laboral de persones amb discapacitat. LOT 2: Labors de neteja i conservació de les àrees de jocs infantils i esportives i sorrals de joc, jardineria dels equipaments i llacs i fonts ornamentals de la ciutat. LOT 3: Labors de neteja i conservació de la jardineria dels espais verds de la ciutat. LOT 4: Labors de conservació de 89 jardineres del centre de la ciutat.",
-      "pressupost": "Consultar plec",
-      "data": "2022-01-12",
-      "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/2021f391-a2c5-d5b7-3a58-87d488c2fa4d/300617525"
+      "organisme": "Àrea Metropolitana de Barcelona",
+      "expedient": "Obres del projecte d’ampliació de la xarxa no potable i telegestió del reg del Parc de les Planes, al terme municipal d’Hospitalet de Llobregat.",
+      "pressupost": "451326.56",
+      "data": "2026-10-01",
+      "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/a134bc55-892c-467e-a1e0-79b429c5bdd4/300950508"
     },
     {
-      "organisme": "Ajuntament de Granollers",
-      "expedient": "Servei de neteja i conservació dels espais verds, llacs i fonts ornamentals i àrees i instal·lacions de jocs del terme municipal de Granollers i es desglossa en els següents LOTS d'acord amb el plec de prescripcions tècniques que els regulen: LOT 1: Labors de neteja i conservació dels parcs de Lledoner, Ponent i Firal, escocells de vialitat i places toves de la ciutat, a desenvolupar amb un projecte d'inserció laboral de persones amb discapacitat. LOT 2: Labors de neteja i conservació de les àrees de jocs infantils i esportives i sorrals de joc, jardineria dels equipaments i llacs i fonts ornamentals de la ciutat. LOT 3: Labors de neteja i conservació de la jardineria dels espais verds de la ciutat. LOT 4: Labors de conservació de 89 jardineres del centre de la ciutat.",
-      "pressupost": "Consultar plec",
-      "data": "2022-01-12",
-      "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/2021f391-a2c5-d5b7-3a58-87d488c2fa4d/300617525"
+      "organisme": "Departament d'Educació i Formació Professional",
+      "expedient": "Manteniment de jardineria",
+      "pressupost": "586.04",
+      "data": "2026-12-27",
+      "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/d3c57f05-7689-40c2-a4ae-0c4832648088/300920711"
+    },
+    {
+      "organisme": "Ajuntament de Sabadell",
+      "expedient": "641,642,643/2025 Servei de reparació dels vehicles de l'Ajuntament de Sabadell (turismes, furgonetes, camions, tot terrenys, motocicletes, ciclomotors i bicicletes, inclosos els vehicles elèctrics de qualsevol tipologia), així com de la reparació de la maquinària de jardineria. S'inclou dins d'aquest objecte, el subministrament de tots aquells elements de reposició, recanvis, accessoris i consumibles que siguin necessaris per a portar a terme la reparació dels vehicles i de la maquinària.",
+      "pressupost": "160264.46",
+      "data": "2026-01-13",
+      "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/ef2cfcca-6d3d-4791-95e9-991423ca4b56/300816653"
+    },
+    {
+      "organisme": "Ajuntament de Sabadell",
+      "expedient": "641,642,643/2025 Servei de reparació dels vehicles de l'Ajuntament de Sabadell (turismes, furgonetes, camions, tot terrenys, motocicletes, ciclomotors i bicicletes, inclosos els vehicles elèctrics de qualsevol tipologia), així com de la reparació de la maquinària de jardineria. S'inclou dins d'aquest objecte, el subministrament de tots aquells elements de reposició, recanvis, accessoris i consumibles que siguin necessaris per a portar a terme la reparació dels vehicles i de la maquinària.",
+      "pressupost": "35107.44",
+      "data": "2026-01-13",
+      "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/ef2cfcca-6d3d-4791-95e9-991423ca4b56/300809119"
     }
   ]
 }
