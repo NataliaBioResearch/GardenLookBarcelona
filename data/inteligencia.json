@@ -1,5 +1,5 @@
 {
-  "actualitzat": "2026-12-27 06:15",
+  "actualitzat": "2026-12-27 07:40",
   "meta_api_activa": false,
   "calendari_mes": {
     "mes": "Desembre",
@@ -69,6 +69,60 @@
     }
   ],
   "radar_xarxes": [
+    {
+      "font": "Revista / Premsa",
+      "categoria": "REVISTA_BLOG",
+      "paraula_clau": "Actualitat botànica",
+      "titol": "FOTOS | La plaça de Catalunya guanyarà color amb una nova jardineria - Diari de Sabadell",
+      "extracte": "Fri, 06 Nov 2026 08:00:00 GMT",
+      "enllac": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOR0tjLURXcjhSNDJqdnVsbXRRTFlfSExCelpZSUlMZzNlQWpxN1M1Ry1KcWxRRWlEa1NMT2hyWGJmV2V6bFhrbnRsdTZRWi12X2gteXkxbzJweVVFM3U0OERyVkxYS2IwYkt2cWJwaUpqZldTMVFJbVl1Y3RJdjA4ZXZpNXJ2WmlNVWhhaQ?oc=5",
+      "data": "2026-12-27"
+    },
+    {
+      "font": "Revista / Premsa",
+      "categoria": "REVISTA_BLOG",
+      "paraula_clau": "Actualitat botànica",
+      "titol": "Fusió catalana de plantes, flors i horticultura domèstica - Diari ARA",
+      "extracte": "Sun, 22 Nov 2026 08:00:00 GMT",
+      "enllac": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcTNIczhVTVktMV9VTnlJZ29NSm5GY0lYdmNkZm82NjIyZm1WWkVqRkRjTHJQejh1RkFzdVM4TVFWdElkb3lEY0x0ZXNVRDNmZWdtWlB4MElYQkZtZ21yTlRva2FUQVVJRWRGNjR6eUpxYUFkTHVKU0NEMXhUYzNPUGlTQkZwN0FtWXBKVGdOZVhUMzhDbUNIYUNfUGpKMEozYkE?oc=5",
+      "data": "2026-12-27"
+    },
+    {
+      "font": "Revista / Premsa",
+      "categoria": "REVISTA_BLOG",
+      "paraula_clau": "Actualitat botànica",
+      "titol": "\"Es venen més plantes, però el comerç no creix per les traves\" - 01 nov 2026 - L'Econòmic",
+      "extracte": "Sun, 01 Nov 2026 07:00:00 GMT",
+      "enllac": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSTlkNHFMaTZUbVd0c2gtVDBlQUV3cllFR2RaS29McGNKdzFCYXRDZXpBOEszVnFscFk1Y1R4VlUyMWVIYXcxd19YU0xnX21uaENzS2xmMzI4UGxXU1F1dFRmb1UxOVlza0VkQ3JEUTlmWWZfYnF2RXpmMnM3Uzc0S2I3ajJydkRldjBDLUs0M0lTRjNHX0dFTTZyNWZ0NkZpU21HVUo1bklFZw?oc=5",
+      "data": "2026-12-27"
+    },
+    {
+      "font": "Revista / Premsa",
+      "categoria": "REVISTA_BLOG",
+      "paraula_clau": "Actualitat botànica",
+      "titol": "Després de Sant Jordi, arriba el millor moment de les flors de primavera - tvmataró",
+      "extracte": "Fri, 24 Apr 2026 07:00:00 GMT",
+      "enllac": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaThpNGNHMkRkXy10cm5FUnBiZlFOcU52Tk92eW9hbDkyX0dJWjlLV1R2ajhtWUVRbVczXzVnQTVJTngxNHFSY1pFVzQ1Vm9aLWI4VnNLR3FrRjJRYTRERVQtUDRXM0toUjdUcnlfUWROYnJMb19yVFAwWVFYM0pTcTlyX282SVpfVXgwUWg0NlQ2V3Y5ejlEYlBsNjNWWUpWblc1dTNWS0g?oc=5",
+      "data": "2026-12-27"
+    },
+    {
+      "font": "Revista / Premsa",
+      "categoria": "REVISTA_BLOG",
+      "paraula_clau": "Actualitat botànica",
+      "titol": "Fronda arriba al Maresme amb un gran centre de jardineria a Cabrera de Mar - Capgròs",
+      "extracte": "Fri, 24 Apr 2026 07:00:00 GMT",
+      "enllac": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQcFJtRE5KVGowREpFTjJwTEFyZm1ucWVpemQzRk5lb2hPazM1TWF6bHZsVnpxWnkxLS1wa2pnZTdNNzRnU1VOR2lrSldvaVdlcmRKRFZzTm9MamNtM1M3Qk4wNVNSNlF3RmtoS0NRYk1QN0s5WDlDTzJLS1dYWFBBNkE5a25RYXlQLUc5bDBxbm50NWlETk43Q1ZnNDVlUkZxMkx3ZG5IZU4xQ2lCbU1RQWxSalVEUVY3Z2dtMG1OZW9NQTRqeWh2aGtNeEjSAdIBQVVfeXFMTktrdUhtWXdBd0ZQd2ZQc1R5aXBkcnpVdXNrT2VmM2dBY2gxYzhIUkphY1pqdGZwcDYzMF9PSDl4MDhvVHVPMWRuZUMwaWVGU1pKUE04R3RLUFU2SFZOcWhvdWNXY0sxd0IxNG5WZU1pUVZOTmc1MURBb1FhWUxqVERKS3ZZMkJfbnVYMjlHUmc4eEIyVS0xVWg1Qm5jODVwOTB1Z1c3U3MyOTlQQVI5SHdNZUl2bktuc0t4ZUkycF9nMGFhY1ZnNHVJcXk4VlR3eUNn?oc=5",
+      "data": "2026-12-27"
+    },
+    {
+      "font": "Revista / Premsa",
+      "categoria": "REVISTA_BLOG",
+      "paraula_clau": "Actualitat botànica",
+      "titol": "El centre de jardineria i decoració natural Fronda obre a Cabrera de Mar el seu primer centre a Catalunya - somGranollers",
+      "extracte": "Tue, 21 Apr 2026 07:00:00 GMT",
+      "enllac": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQNkRjMTl2QlhCWnBla3VDaDd0SGtqdmI2Q1VFN1pMYmJRMVhPMk9aWnlkZzc4SURLdGNBRlQ0Y2Q4UWx4ZW5Dd3Bpal9ZNzY0dnJ0MW9MeS04Ujd3ZFFicUtnQW1ENmZlZTNQdG1TOWI2TjRZZnlnS25QbDFXaFRLOExUVk1FLWRJWGdmZnBGM3BJSGFpeEI5NzhNNXc0TlNlRzRhNkVGOEtGSUZRaTB3VXBFVzdjZHN2dXM2QklIamZnT2dIRFhoU05MZWNtb2NLdTdv?oc=5",
+      "data": "2026-12-27"
+    },
     {
       "font": "Revista / Premsa",
       "categoria": "REVISTA_BLOG",
@@ -163,60 +217,6 @@
       "font": "Revista / Premsa",
       "categoria": "REVISTA_BLOG",
       "paraula_clau": "Actualitat botànica",
-      "titol": "FOTOS | La plaça de Catalunya guanyarà color amb una nova jardineria - Diari de Sabadell",
-      "extracte": "Fri, 06 Nov 2026 08:00:00 GMT",
-      "enllac": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOR0tjLURXcjhSNDJqdnVsbXRRTFlfSExCelpZSUlMZzNlQWpxN1M1Ry1KcWxRRWlEa1NMT2hyWGJmV2V6bFhrbnRsdTZRWi12X2gteXkxbzJweVVFM3U0OERyVkxYS2IwYkt2cWJwaUpqZldTMVFJbVl1Y3RJdjA4ZXZpNXJ2WmlNVWhhaQ?oc=5",
-      "data": "2026-12-26"
-    },
-    {
-      "font": "Revista / Premsa",
-      "categoria": "REVISTA_BLOG",
-      "paraula_clau": "Actualitat botànica",
-      "titol": "Fusió catalana de plantes, flors i horticultura domèstica - Diari ARA",
-      "extracte": "Sun, 22 Nov 2026 08:00:00 GMT",
-      "enllac": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcTNIczhVTVktMV9VTnlJZ29NSm5GY0lYdmNkZm82NjIyZm1WWkVqRkRjTHJQejh1RkFzdVM4TVFWdElkb3lEY0x0ZXNVRDNmZWdtWlB4MElYQkZtZ21yTlRva2FUQVVJRWRGNjR6eUpxYUFkTHVKU0NEMXhUYzNPUGlTQkZwN0FtWXBKVGdOZVhUMzhDbUNIYUNfUGpKMEozYkE?oc=5",
-      "data": "2026-12-26"
-    },
-    {
-      "font": "Revista / Premsa",
-      "categoria": "REVISTA_BLOG",
-      "paraula_clau": "Actualitat botànica",
-      "titol": "\"Es venen més plantes, però el comerç no creix per les traves\" - 01 nov 2026 - L'Econòmic",
-      "extracte": "Sun, 01 Nov 2026 07:00:00 GMT",
-      "enllac": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSTlkNHFMaTZUbVd0c2gtVDBlQUV3cllFR2RaS29McGNKdzFCYXRDZXpBOEszVnFscFk1Y1R4VlUyMWVIYXcxd19YU0xnX21uaENzS2xmMzI4UGxXU1F1dFRmb1UxOVlza0VkQ3JEUTlmWWZfYnF2RXpmMnM3Uzc0S2I3ajJydkRldjBDLUs0M0lTRjNHX0dFTTZyNWZ0NkZpU21HVUo1bklFZw?oc=5",
-      "data": "2026-12-26"
-    },
-    {
-      "font": "Revista / Premsa",
-      "categoria": "REVISTA_BLOG",
-      "paraula_clau": "Actualitat botànica",
-      "titol": "Després de Sant Jordi, arriba el millor moment de les flors de primavera - tvmataró",
-      "extracte": "Fri, 24 Apr 2026 07:00:00 GMT",
-      "enllac": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaThpNGNHMkRkXy10cm5FUnBiZlFOcU52Tk92eW9hbDkyX0dJWjlLV1R2ajhtWUVRbVczXzVnQTVJTngxNHFSY1pFVzQ1Vm9aLWI4VnNLR3FrRjJRYTRERVQtUDRXM0toUjdUcnlfUWROYnJMb19yVFAwWVFYM0pTcTlyX282SVpfVXgwUWg0NlQ2V3Y5ejlEYlBsNjNWWUpWblc1dTNWS0g?oc=5",
-      "data": "2026-12-26"
-    },
-    {
-      "font": "Revista / Premsa",
-      "categoria": "REVISTA_BLOG",
-      "paraula_clau": "Actualitat botànica",
-      "titol": "Fronda arriba al Maresme amb un gran centre de jardineria a Cabrera de Mar - Capgròs",
-      "extracte": "Fri, 24 Apr 2026 07:00:00 GMT",
-      "enllac": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQcFJtRE5KVGowREpFTjJwTEFyZm1ucWVpemQzRk5lb2hPazM1TWF6bHZsVnpxWnkxLS1wa2pnZTdNNzRnU1VOR2lrSldvaVdlcmRKRFZzTm9MamNtM1M3Qk4wNVNSNlF3RmtoS0NRYk1QN0s5WDlDTzJLS1dYWFBBNkE5a25RYXlQLUc5bDBxbm50NWlETk43Q1ZnNDVlUkZxMkx3ZG5IZU4xQ2lCbU1RQWxSalVEUVY3Z2dtMG1OZW9NQTRqeWh2aGtNeEjSAdIBQVVfeXFMTktrdUhtWXdBd0ZQd2ZQc1R5aXBkcnpVdXNrT2VmM2dBY2gxYzhIUkphY1pqdGZwcDYzMF9PSDl4MDhvVHVPMWRuZUMwaWVGU1pKUE04R3RLUFU2SFZOcWhvdWNXY0sxd0IxNG5WZU1pUVZOTmc1MURBb1FhWUxqVERKS3ZZMkJfbnVYMjlHUmc4eEIyVS0xVWg1Qm5jODVwOTB1Z1c3U3MyOTlQQVI5SHdNZUl2bktuc0t4ZUkycF9nMGFhY1ZnNHVJcXk4VlR3eUNn?oc=5",
-      "data": "2026-12-26"
-    },
-    {
-      "font": "Revista / Premsa",
-      "categoria": "REVISTA_BLOG",
-      "paraula_clau": "Actualitat botànica",
-      "titol": "El centre de jardineria i decoració natural Fronda obre a Cabrera de Mar el seu primer centre a Catalunya - somGranollers",
-      "extracte": "Tue, 21 Apr 2026 07:00:00 GMT",
-      "enllac": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQNkRjMTl2QlhCWnBla3VDaDd0SGtqdmI2Q1VFN1pMYmJRMVhPMk9aWnlkZzc4SURLdGNBRlQ0Y2Q4UWx4ZW5Dd3Bpal9ZNzY0dnJ0MW9MeS04Ujd3ZFFicUtnQW1ENmZlZTNQdG1TOWI2TjRZZnlnS25QbDFXaFRLOExUVk1FLWRJWGdmZnBGM3BJSGFpeEI5NzhNNXc0TlNlRzRhNkVGOEtGSUZRaTB3VXBFVzdjZHN2dXM2QklIamZnT2dIRFhoU05MZWNtb2NLdTdv?oc=5",
-      "data": "2026-12-26"
-    },
-    {
-      "font": "Revista / Premsa",
-      "categoria": "REVISTA_BLOG",
-      "paraula_clau": "Actualitat botànica",
       "titol": "Adiós al helecho: la planta frondosa, más elegante y decorativa que será tendencia en interiores en 2027 - TN",
       "extracte": "Wed, 28 Oct 2026 07:00:00 GMT",
       "enllac": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNWlVCREJGMmJpU096SDBwMUVDeXN1ck04R2otclpwc3JXa1B3MXhiWEtfTmNIemFzeVBWRVUwa21sX3RxRkRVUXdycTV1QV9vdE54U1ZuMlg0NmJ0WEJVYi04bnM0MVZhX2Z4VGFQc1AxR0d1V0JWTUljRHNJSGtPcnhUNVJvUzE5WWhud3plRGJ6YUMzQUVLWUhPbHlzVEU2ZUNqTlZsbUhlSXI0bUN3aEJ0Z3FWZVpXU19XWjlKWW0wWmRRRDVQRVFDSWQwS1Y2YTQ0Q2hUSTd3RjZqNWJiNDRoZjhZVjDSAfsBQVVfeXFMTk1vWHc5djdXc2NMX2JHZWxvU1JzY3oyTjZ1ZVRualhJTWRsT3pKUkZrUndZa1R4MUJYN2M5WmdlS3RGZUh2MEF5QXNwOWtVdGxKdVVxcFdHNWlGLTlHdWdtTHZHUDFKQXRudzNaOVBBZkxGc3BXWmJEYUhpSUd3bno5TnBoejJYXzZZN2J6bnBybjA5Q3pFQVhMWE8wYjgwQWxpLU9EVkdkLWJ0ZnJKT3VwaEEzM0JtMGdONkxjTkVGVFVEQnFzYjF4amlXRnFmQ1RGTWtSNG5OazMzaDVpdWJZZWpCblNLOHlISWQtd0REbnA3SnBETFQzRDQ?oc=5",
@@ -246,15 +246,15 @@
       "planta_o_tema": "Romaní",
       "index_actual": 63.6,
       "index_anterior": 55.7,
-      "variacio_percentatge": 14.0,
+      "variacio_percentatge": 14.2,
       "tendencia": "PUJA"
     },
     {
       "planta_o_tema": "Olivera",
-      "index_actual": 11.3,
+      "index_actual": 11.7,
       "index_anterior": 12.1,
-      "variacio_percentatge": -6.7,
-      "tendencia": "BAIXA"
+      "variacio_percentatge": -2.8,
+      "tendencia": "ESTABLE"
     },
     {
       "planta_o_tema": "Monstera (Costella d'Adam)",
@@ -265,16 +265,9 @@
     },
     {
       "planta_o_tema": "Ficus d'interior",
-      "index_actual": 21.6,
+      "index_actual": 21.5,
       "index_anterior": 25.8,
-      "variacio_percentatge": -16.5,
-      "tendencia": "BAIXA"
-    },
-    {
-      "planta_o_tema": "Cactus i crasses",
-      "index_actual": 55.0,
-      "index_anterior": 66.4,
-      "variacio_percentatge": -17.2,
+      "variacio_percentatge": -16.8,
       "tendencia": "BAIXA"
     },
     {
@@ -282,6 +275,13 @@
       "index_actual": 14.7,
       "index_anterior": 18.0,
       "variacio_percentatge": -17.9,
+      "tendencia": "BAIXA"
+    },
+    {
+      "planta_o_tema": "Cactus i crasses",
+      "index_actual": 54.4,
+      "index_anterior": 66.4,
+      "variacio_percentatge": -18.1,
       "tendencia": "BAIXA"
     },
     {
@@ -341,46 +341,25 @@
   ],
   "licitacions_b2b": [
     {
-      "organisme": "Ferrocarrils de la Generalitat de Catalunya",
-      "expedient": "Servei de Jardineria entorn La Molina",
-      "pressupost": "4950",
+      "organisme": "Ajuntament de Santa Coloma de Cervelló",
+      "expedient": "Servei de manteniment de zones verdes. Lot 1 de Jardineria, neteja i manteniment de les zones verdes i el Lot 2 de manteniment de les franges perimetrals de baixa combustibilitat, les zones verdes amb tractament forestal de titularitat municipal i la tala d'arbrat especial al municipi de Santa Coloma de Cervelló",
+      "pressupost": "103960.29",
+      "data": "2026-10-16",
+      "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/9f3cd344-b08b-47b8-9873-a920d45b9ae9/300911431"
+    },
+    {
+      "organisme": "Ajuntament de Vilafranca del Penedès",
+      "expedient": "servei de manteniment de jardineria a la Zona Esportiva de Vilafranca del Penedès",
+      "pressupost": "Consultar plec",
       "data": "2026-12-27",
-      "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/362277a1-dbd7-4b7f-848b-e5e604a95785/300898781"
+      "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/aac4f976-196e-4783-894e-fe5f17beac63/300922378"
     },
     {
-      "organisme": "Ajuntament de Begur",
-      "expedient": "Licitació per a la contractació dels serveis de jardineria als espacis públics del municipi de Begur",
-      "pressupost": "1563052.22",
-      "data": "2026-08-04",
-      "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/16d6238e-b014-4df6-9b01-67f22be11993/300948794"
-    },
-    {
-      "organisme": "Ajuntament de Sant Feliu de Llobregat",
-      "expedient": "L’objecte del contracte que es proposa efectuar consisteix en l’execució de les obres definides en el «Projecte executiu d’actuacions de millora als polígons del Pla i les Grases», redactat per la UTE ICC-T24 i tramitat en el marc de l’expedient OORD2026000004. Les obres comprenen actuacions de millora de la urbanització, l’accessibilitat, la mobilitat i la seguretat viària, així com de la pavimentació, l’enllumenat, el clavegueram, l’arbrat, la jardineria, el reg i el mobiliari urbà, en diferents àmbits dels polígons industrials del Pla i les Grasses. En concret, s’actua al carrer de Mataró, al carrer de la Constitució, a les rotondes situades a les interseccions del carrer del Comerç amb la carretera de Laureà Miró i del carrer de la Indústria amb el carrer del Pla, així com en diversos punts de la xarxa de clavegueram.",
-      "pressupost": "812588.31",
-      "data": "2026-11-03",
-      "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/92161a92-5284-487e-b1b2-d06e785f61aa/300911995"
-    },
-    {
-      "organisme": "Ajuntament de Palafolls",
-      "expedient": "Manteniment, conservació, neteja, renovació, ampliació, millora i suport, així com la reposició, de places, jardins, parterres, passejos per als vianants, zones forestals, aparcaments, zones verdes viàries i localitzades en espais públics i edificis pertanyents al terme municipal de Palafolls (Barcelona) per al compliment d'objectius específics tant d’aquest àmbit com del departament de Medi Ambient de l’Ajuntament de Palafolls en el seu conjunt. Les característiques d'aquest contracte, així com les condicions en que han de prestar-se els serveis, venen determinades en el Plec de prescripcions tècniques.",
-      "pressupost": "2137708.16",
-      "data": "2026-09-23",
-      "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/6dcf75ec-b076-4a82-8cf0-bb3123008db4/300971755"
-    },
-    {
-      "organisme": "Ajuntament de Badalona",
-      "expedient": "Reparació de jardineres de l'Av. Marquès de Montroig",
-      "pressupost": "39000",
+      "organisme": "Tractament de Residus i d'Aigües Residuals del Sistema de Girona, SA",
+      "expedient": "Servei de neteja jardineria",
+      "pressupost": "14900",
       "data": "2026-12-27",
-      "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/7bbbc080-e368-4be8-b280-65737a006b85/300923775"
-    },
-    {
-      "organisme": "Departament de Cultura",
-      "expedient": "Servei de manteniment de la jardineria a la Biblioteca Pública de Girona -Carles Rahola, per a l'any 2027",
-      "pressupost": "167528.92",
-      "data": "2026-09-14",
-      "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/9139bb8d-dc30-477e-82ad-53c8276166d9/300955405"
+      "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/a94423bd-83d5-4f7c-9aba-3dc8dabc0f6a/300825138"
     },
     {
       "organisme": "Ajuntament de Sabadell",
@@ -390,18 +369,39 @@
       "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/e03cc79c-86ff-4287-a816-7bf71d324d5e/300927389"
     },
     {
-      "organisme": "Ajuntament de Sant Vicenç de Montalt",
-      "expedient": "AD SUBMINISTRAMENT MATERIALS AGRICOLES I JARDINERIA",
-      "pressupost": "4297.5",
-      "data": "2026-12-27",
-      "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/b510b4b9-00e6-474d-801a-4c324ba8d322/300932356"
+      "organisme": "Ajuntament de Mataró",
+      "expedient": "Subministrament de maquinària de jardineria, forestal i/o agrícola i remolcs pel seu transport",
+      "pressupost": "59177.16",
+      "data": "2026-10-29",
+      "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/29be8b16-fc22-42f0-a084-f77ebba9e2ff/300923688"
     },
     {
-      "organisme": "Fundació Privada Institut de Formació Contínua de la Universitat de Barcelona (IL3-UB)(M.P.)",
-      "expedient": "L’objecte del present contracte son els treballs de manteniment preventiu, reposició i subministrament d'elements de jardineria a l'edifici de l'Institut de Formació Contínua (IL3-UB), dins del Sistema Dinàmic d’Adquisició per les obres de reparació i reformes, i el subministrament de materials, destinats al manteniment de les instal·lacions de la Fundació IL3-UB, (Categoria 2, Subcategoria 2.6 del SDA)",
-      "pressupost": "1011.75",
-      "data": "2026-10-27",
-      "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/37168d13-992b-4b5e-876c-49c314964fe3/300934796"
+      "organisme": "Consell Català de l'Esport",
+      "expedient": "Servei de jardineria de diverses instal·lacions del CCE",
+      "pressupost": "5128.98",
+      "data": "2026-12-27",
+      "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/3a15ca7c-627f-46ed-b839-563bdc2f0aab/300923944"
+    },
+    {
+      "organisme": "Ajuntament de Bagà",
+      "expedient": "JARDINERIA DEL MUNICIPI",
+      "pressupost": "39926.5",
+      "data": "2026-12-27",
+      "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/5819b28d-2a61-4730-b1eb-cf5f6a9cbd7f/300923127"
+    },
+    {
+      "organisme": "Ferrocarrils de la Generalitat de Catalunya",
+      "expedient": "Acord Marc per a l’homologació d’un conjunt d’empreses per al subministrament de materials per a l’explotació i el manteniment de l’estació de muntanya de Vall de Núria així com del ferrocarril Turístic de l’Alt Llobregat (Ref:AM04/26)",
+      "pressupost": "60000",
+      "data": "2026-11-02",
+      "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/ae5483f0-8e4f-43b0-9656-a2523f25c156/300925437"
+    },
+    {
+      "organisme": "Ajuntament de Granollers",
+      "expedient": "Contractar el subministrament del material de jardineria pels parcs i espais verds municipals de la ciutat de Granollers.",
+      "pressupost": "21818.19",
+      "data": "2026-01-27",
+      "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/b53fc66a-d4f3-4d81-a682-c91306591185/300740425"
     },
     {
       "organisme": "ICS - GAPiC Àmbit Catalunya Central",
@@ -409,6 +409,13 @@
       "pressupost": "4549.98",
       "data": "2026-12-27",
       "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/08456c32-3107-4163-88fd-e7e887ecb5bf/300929088"
+    },
+    {
+      "organisme": "Infraestructures de la Generalitat de Catalunya, SAU",
+      "expedient": "Contracte de serveis de conservació i manteniment de jardineria del Palau Robert de Barcelona. Clau: J02-PRE-26314",
+      "pressupost": "555973.39",
+      "data": "2026-10-06",
+      "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/66c5adbc-86f6-491f-bf23-d939eb1e02b8/300942131"
     },
     {
       "organisme": "Departament de Justícia i Qualitat Democràtica",
@@ -425,25 +432,18 @@
       "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/29e7b538-9cb7-499f-80fd-bfb5615fbcc7/300930478"
     },
     {
-      "organisme": "Tractament de Residus i d'Aigües Residuals del Sistema de Girona, SA",
-      "expedient": "Servei de neteja jardineria",
-      "pressupost": "14900",
-      "data": "2026-12-27",
-      "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/a94423bd-83d5-4f7c-9aba-3dc8dabc0f6a/300825138"
+      "organisme": "Ajuntament de Sabadell",
+      "expedient": "641,642,643/2025 Servei de reparació dels vehicles de l'Ajuntament de Sabadell (turismes, furgonetes, camions, tot terrenys, motocicletes, ciclomotors i bicicletes, inclosos els vehicles elèctrics de qualsevol tipologia), així com de la reparació de la maquinària de jardineria. S'inclou dins d'aquest objecte, el subministrament de tots aquells elements de reposició, recanvis, accessoris i consumibles que siguin necessaris per a portar a terme la reparació dels vehicles i de la maquinària.",
+      "pressupost": "160264.46",
+      "data": "2026-01-13",
+      "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/ef2cfcca-6d3d-4791-95e9-991423ca4b56/300816653"
     },
     {
-      "organisme": "Ajuntament de l'Arboç",
-      "expedient": "Netejar vorals del camí de Castellet",
-      "pressupost": "450",
-      "data": "2026-12-27",
-      "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/4886fd2a-f9f4-4965-bf87-3aab20106b7c/300931986"
-    },
-    {
-      "organisme": "Consorci Català pel Desenvolupament Local",
-      "expedient": "Contractació d’obres d’urbanització viària, de reforma, restauració, rehabilitació, reparació, conservació i manteniment o demolició d’urbanització i serveis (clavegueram, xarxa viària, subministrament d’aigua, enllumenat públic, etc. .); construcció d’obra nova d’infraestructures, reforma, restauració, rehabilitació, reparació, conservació i manteniment o demolició d’infraestructures; i gestió forestal (franges perimetrals, neteges forestals, Jardineria i plantacions), entre d’altres.",
-      "pressupost": "Consultar plec",
-      "data": "2026-12-27",
-      "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/9fdacaa2-3bd7-480b-957e-8b3f118216cb/300934979"
+      "organisme": "Ajuntament de Sabadell",
+      "expedient": "641,642,643/2025 Servei de reparació dels vehicles de l'Ajuntament de Sabadell (turismes, furgonetes, camions, tot terrenys, motocicletes, ciclomotors i bicicletes, inclosos els vehicles elèctrics de qualsevol tipologia), així com de la reparació de la maquinària de jardineria. S'inclou dins d'aquest objecte, el subministrament de tots aquells elements de reposició, recanvis, accessoris i consumibles que siguin necessaris per a portar a terme la reparació dels vehicles i de la maquinària.",
+      "pressupost": "35107.44",
+      "data": "2026-01-13",
+      "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/ef2cfcca-6d3d-4791-95e9-991423ca4b56/300809119"
     }
   ]
 }
