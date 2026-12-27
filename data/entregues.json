@@ -1,0 +1,16 @@
+[
+  {
+    "imatge": "img/entregues/entrega1.jpg",
+    "client": "Laura M.",
+    "poblacio": "Mataró (Maresme)",
+    "producte": "Lot Balcó Mediterrani XL (150 €)",
+    "comentari": "Van arribar precioses i les vam revisar una per una a la porta abans de pagar. El balcó ha fet un canvi espectacular!"
+  },
+  {
+    "imatge": "img/entregues/entrega2.jpg",
+    "client": "Marc G.",
+    "poblacio": "Eixample, Barcelona",
+    "producte": "Lot Interior Tropical 'Jungla a Casa' (150 €)",
+    "comentari": "Es nota molt la diferència de comprar directe de viver respecte a les caixes de missatgeria."
+  }
+]
