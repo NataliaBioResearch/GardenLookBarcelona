@@ -1704,6 +1704,32 @@
     }
     carregarRevistaIGuies();
   }
+        async function carregarEntreguesReals() {
+    const O = String.fromCharCode(60);
+    const cont = document.getElementById("contenidor-entregues");
+    if (!cont) return;
+
+    try {
+      const res = await fetch("data/entregues.json?v=" + Date.now());
+      if (!res.ok) throw new Error("Sense entregues");
+      const llista = await res.json();
+
+      if (!llista.length) throw new Error("Llista buida");
+
+      cont.innerHTML = llista.map(e =>
+        O + "article class='targeta-entrega'>" +
+          O + "img src='" + e.imatge + "' alt='Entrega a " + e.poblacio + "' loading='lazy' />" +
+          O + "div class='entrega-cos'>" +
+            O + "div class='entrega-meta'>📍 " + e.poblacio + " • " + e.client + O + "/div>" +
+            O + "strong style='font-size:0.92rem; color:var(--verd-fosc); display:block; margin-bottom:0.35rem;'>" + e.producte + O + "/strong>" +
+            O + "p style='font-size:0.84rem; color:#4b5563; font-style:italic;'>«" + e.comentari + "»" + O + "/p>" +
+          O + "/div>" +
+        O + "/article>"
+      ).join("");
+    } catch (err) {
+      cont.innerHTML = O + "p style='font-size:0.86rem; color:var(--gris); grid-column:1/-1;'>Properament publicarem aquí les fotografies de les properes rutes d'entrega de dijous i divendres." + O + "/p>";
+    }
+  }
 
   actualitzarComptadorRuta();
   comprovarHorari();
