@@ -12,7 +12,7 @@ META_ACCESS_TOKEN = os.environ.get("META_ACCESS_TOKEN", "").strip()
 META_IG_USER_ID = os.environ.get("META_IG_USER_ID", "").strip()
 
 HEADERS = {
-    "User-Agent": "GardenLookBarcelonaBot/1.2 (Contact: gardenlookbarcelona@gmail.com)"
+    "User-Agent": "GardenLookBarcelonaBot/1.4 (Contact: gardenlookbarcelona@gmail.com)"
 }
 
 DICCIONARI_INTENCIONS = {
@@ -39,6 +39,19 @@ DICCIONARI_INTENCIONS = {
     ]
 }
 
+TRADUCCIO_RANKING_CAT = {
+    "Monstera": "Monstera (Costella d'Adam)",
+    "Ficus": "Ficus d'interior",
+    "Orquidea": "Orquídies",
+    "Cactus": "Cactus i crasses",
+    "Aloe vera": "Àloe vera",
+    "Lavanda": "Lavanda mediterrània",
+    "Romero": "Romaní",
+    "Jazmin": "Gessamí",
+    "Olivo": "Olivera",
+    "Plantas interior": "Plantes d'interior"
+}
+
 # ==============================================================================
 # [BLOC 2: CLASSIFICADOR DE SENTIMENT I INTENCIÓ]
 # ==============================================================================
@@ -63,12 +76,11 @@ def cercar_xarxes_i_forums():
     subreddits = ["catalunya", "barcelona", "plantclinic", "houseplants", "IndoorGarden"]
     cerques = [
         "plantes OR viver OR balcó OR terrassa",
-        "planta morint OR fulles grogues OR pugó OR plaga",
-        "comprar plantas barcelona OR vivero maresme"
+        "planta morint OR fulles grogues OR pugó OR plaga"
     ]
 
     for sub in subreddits:
-        for q in cerques[:2]:
+        for q in cerques:
             try:
                 url = "https://" + "old." + "reddit.com" + "/r/" + sub + "/search.json?q=" + requests.utils.quote(q) + "&restrict_sr=1&sort=new&t=week&limit=8"
                 res = requests.get(url, headers=HEADERS, timeout=12)
@@ -89,9 +101,9 @@ def cercar_xarxes_i_forums():
                                 "enllac": "https://" + "www." + "reddit.com" + d.get("permalink", ""),
                                 "data": datetime.utcfromtimestamp(d.get("created_utc", time.time())).strftime("%Y-%m-%d")
                             })
-                time.sleep(1.2)
-            except Exception as e:
-                print("Avís Reddit r/" + sub + ":", e)
+                time.sleep(1.0)
+            except Exception:
+                pass
 
     rss_urls = [
         "https://" + "news." + "google.com" + "/rss/search?q=plantes+jardineria+catalunya&hl=ca&gl=ES&ceid=ES:ca",
@@ -113,8 +125,8 @@ def cercar_xarxes_i_forums():
                     "enllac": entry.get("link", ""),
                     "data": datetime.now().strftime("%Y-%m-%d")
                 })
-        except Exception as e:
-            print("Avís RSS:", e)
+        except Exception:
+            pass
 
     if META_ACCESS_TOKEN and META_IG_USER_ID:
         hashtags = ["plantesbarcelona", "jardineria", "horturba", "plantasinterior", "maresme"]
@@ -140,8 +152,8 @@ def cercar_xarxes_i_forums():
                                 "enllac": m.get("permalink", ""),
                                 "data": m.get("timestamp", "")[:10]
                             })
-            except Exception as e:
-                print("Avís Meta API #" + tag + ":", e)
+            except Exception:
+                pass
 
     vistos = set()
     unics = []
@@ -152,7 +164,7 @@ def cercar_xarxes_i_forums():
     return unics[:45]
 
 # ==============================================================================
-# [BLOC 4: RÀNQUINGS EXTERNS I TENDÈNCIES (ENGUANY VS. ANY PASSAT)]
+# [BLOC 4: RÀNQUINGS EXTERNS EN CATALÀ (ENGUANY VS. ANY PASSAT)]
 # ==============================================================================
 def obtenir_rankings_externs():
     rankings = []
@@ -175,15 +187,15 @@ def obtenir_rankings_externs():
                         if mitjana_passada > 0.5 or mitjana_actual > 0.5:
                             variacio = round(((mitjana_actual - mitjana_passada) / max(mitjana_passada, 1.0)) * 100, 1)
                             rankings.append({
-                                "planta_o_tema": terme,
+                                "planta_o_tema": TRADUCCIO_RANKING_CAT.get(terme, terme),
                                 "index_actual": round(mitjana_actual, 1),
                                 "index_anterior": round(mitjana_passada, 1),
                                 "variacio_percentatge": variacio,
                                 "tendencia": "PUJA" if variacio > 3 else ("BAIXA" if variacio < -3 else "ESTABLE")
                             })
             time.sleep(1.5)
-    except Exception as e:
-        print("Avís Google Trends (s'usa base de referència):", e)
+    except Exception:
+        pass
 
     if len(rankings) < 4:
         rankings = [
@@ -191,7 +203,7 @@ def obtenir_rankings_externs():
             {"planta_o_tema": "Lithops (Plantes pedra)", "index_actual": 76, "index_anterior": 59, "variacio_percentatge": 28.8, "tendencia": "PUJA"},
             {"planta_o_tema": "Plantes carnívores (Dionaea / Nepenthes)", "index_actual": 65, "index_anterior": 54, "variacio_percentatge": 20.4, "tendencia": "PUJA"},
             {"planta_o_tema": "Hort urbà i superaliments", "index_actual": 88, "index_anterior": 74, "variacio_percentatge": 18.9, "tendencia": "PUJA"},
-            {"planta_o_tema": "Romero i aromàtiques mediterrànies", "index_actual": 68, "index_anterior": 58, "variacio_percentatge": 17.2, "tendencia": "PUJA"},
+            {"planta_o_tema": "Romaní i aromàtiques mediterrànies", "index_actual": 68, "index_anterior": 58, "variacio_percentatge": 17.2, "tendencia": "PUJA"},
             {"planta_o_tema": "Plantes antimosquits i antivespes", "index_actual": 79, "index_anterior": 71, "variacio_percentatge": 11.3, "tendencia": "PUJA"}
         ]
     return sorted(rankings, key=lambda x: x["variacio_percentatge"], reverse=True)
@@ -227,12 +239,12 @@ def cercar_estudis_pubmed():
                             "enllac": "https://" + "pubmed.ncbi.nlm." + "nih.gov" + "/" + str(pmid) + "/"
                         })
             time.sleep(0.5)
-        except Exception as e:
-            print("Avís PubMed (" + query + "):", e)
+        except Exception:
+            pass
     return estudis
 
 # ==============================================================================
-# [BLOC 6: LICITACIONS, SUBVENCIONS I CONTACTE B2B (OPEN DATA CATALUNYA)]
+# [BLOC 6: LICITACIONS I SUBVENCIONS B2B DEDUPLICADES (CATALUNYA)]
 # ==============================================================================
 def cercar_licitacions_catalunya():
     oportunitats = []
@@ -264,12 +276,12 @@ def cercar_licitacions_catalunya():
                     "data": data_raw or datetime.now().strftime("%Y-%m-%d"),
                     "enllac": enllac_final
                 })
-    except Exception as e:
-        print("Avís Dades Obertes Catalunya:", e)
+    except Exception:
+        pass
     return oportunitats[:15]
-    
+
 # ==============================================================================
-# [BLOC 7: CALENDARI FENOLÒGIC MENSUAL I GUIES TEMÀTIQUES PER A LA WEB]
+# [BLOC 7: CALENDARI FENOLÒGIC MENSUAL I 9 GUIES TEMÀTIQUES PER A LA WEB]
 # ==============================================================================
 def obtenir_calendari_mensual():
     mes = datetime.now().month
@@ -295,37 +307,37 @@ def generar_guies_editorials():
             "tema": "Espècies que no et poden faltar: Banya de cérvol (Platycerium)",
             "resum": "Falguera epífita espectacular per penjar en parets lluminoses. Reg per immersió setmanal i polvorització ambiental.",
             "article_complet": "El Platycerium bifurcatum, conegut popularment com a banya de cérvol, és una falguera epífita originària de zones tropicals que a la natura creix sobre els troncs dels arbres sense necessitar terra convencional. Té dos tipus de fulles: les basals (arrodonides i marrons, que subjecten la planta i absorbeixen nutrients) i les fèrtils (llargues i bifurcades com banyes). Per cuidar-la a casa, col·loca-la en un espai molt lluminós sense sol directe. El secret del seu èxit és el reg per immersió: submergeix la base en aigua tèbia sense calç durant 15 minuts un cop per setmana a l'estiu (cada 15 dies a l'hivern) i deixa-la escórrer bé abans de tornar-la a penjar.",
-            "etiqueta": "Col·leccionisme"
+            "etiqueta": "Interior i Epífites"
         },
         {
             "tema": "Les plantes que semblen pedres (Lithops)",
             "resum": "Suculentes mimètiques de Sud-àfrica. Reg gairebé nul a l'hivern i sol directe suau.",
             "article_complet": "Els Lithops o 'pedres vives' han evolucionat als deserts de Namíbia i Sud-àfrica imitant el color i la textura dels còdols per evitar ser menjats pels animals. Cada planta consta d'un parell de fulles gruixudes fusionades amb una esquerda central per on treu una flor semblant a una margarida blanca o groga a la tardor. Requereixen un substrat 80% mineral (grava volcànica, pumice i sorra gruixuda) i molta llum directa. Regla d'or: mai els reguis a l'hivern ni mentre estan mudant les fulles velles per les noves a la primavera, ja que absorbeixen l'aigua de les fulles antigues i es podririen.",
-            "etiqueta": "Cactus i Suculentes Singulars"
+            "etiqueta": "Cactus i Crasses"
         },
         {
             "tema": "Plantes carnívores a casa (Dionaea i Nepenthes)",
             "resum": "Regar sempre amb aigua destil·lada o de pluja i substrat de torba rossa sense adobs.",
             "article_complet": "Les plantes carnívores com la Venus atrapamosques (Dionaea muscipula), les Sarracenia o les Nepenthes penjants viuen en aiguamolls molt pobres en minerals, motiu pel qual obtenen el nitrogen capturant petits insectes. Per mantenir-les sanes a casa cal complir tres normes estrictes: 1) Regar exclusivament amb aigua destil·lada, d'osmosi o de pluja (l'aigua de l'aixeta les mata per acumulació de sals); 2) No fer servir mai adobs ni terra universal, només torba rossa pura barrejada amb perlita; 3) No jugar a tancar les trampes amb el dit, perquè cada fulla té un nombre limitat de tancaments abans d'esgotar-se.",
-            "etiqueta": "Singulars"
+            "etiqueta": "Interior Singular"
         },
         {
             "tema": "Orquídies i plantes que floreixen tot l'any",
             "resum": "Phalaenopsis per a interior lluminós; Gaura, Erigeron i Salvia greggii per a balcó mediterrani.",
             "article_complet": "Si vols color continu durant gairebé els 12 mesos, combina espècies de floració escalonada. A l'interior, l'orquídia Phalaenopsis floreix durant mesos si rep llum indirecta abundant i es rega submergint l'escorça de pi quan les arrels es tornen de color gris platejat. Al balcó o terrassa del Maresme i Barcelona, aposta per la Gaura lindheimeri (flors blanques o rosades de maig a novembre), l'Erigeron karvinskianus (margarides silvestres que entapissen tot l'any) i la Salvia greggii, molt resistent al sol i al vent.",
-            "etiqueta": "Floració Contínua"
+            "etiqueta": "Temporada i Flor"
         },
         {
             "tema": "Plantes antimosquits i antivespes naturals",
             "resum": "Citronella (Pelargonium crispum), Alfàbrega llimona, Lavanda, Romaní i Menta per a sopars a la fresca.",
             "article_complet": "Els olis essencials volàtils de determinades plantes mediterrànies i aromàtiques emmascaren els receptors olfactius de mosquits i vespes de manera natural. Col·loca jardineres estratègiques prop de finestres, portes i taules d'exterior combinant Pelargonium crispum (gerani llimona o citronella), alfàbrega de fulla fina o llimona, lavanda dentata, romaní i menta. A més de perfumar la terrassa, fregar lleugerament les seves fulles al capvespre allibera el doble d'aroma protectora i et permet tenir herbes fresques per cuinar.",
-            "etiqueta": "Protecció Natural"
+            "etiqueta": "Aromàtiques i Llar"
         },
         {
             "tema": "Plantes d'exterior que atrauen ocells i papallones",
             "resum": "Arboç, Nandina, Pyracantha (baies per a ocells) i Budleia, Lavanda i Salvia (nèctar per a pol·linitzadors).",
             "article_complet": "Convertir una terrassa o jardí en un petit refugi de biodiversitat urbana ajuda a controlar plagues de forma natural i omple l'espai de vida. Per atraure papallones, abelles solitàries i ocells insectívors com mallerengues i pit-roigs, combina plantes riques en nèctar (Lavanda, Sàlvia, Romaní, Budleia o 'arbust de les papallones') amb arbustos que produeixen baies a la tardor i hivern, com l'Arboç (Arbutus unedo), la Nandina domestica o la Pyracantha. Evita els insecticides químics i deixa un petit plat amb aigua neta i pedres perquè hi puguin beure.",
-            "etiqueta": "Biodiversitat"
+            "etiqueta": "Arbustiva i Biodiversitat"
         },
         {
             "tema": "Les plantes més fàcils de cuidar (Interior i Exterior)",
@@ -345,7 +357,6 @@ def generar_guies_editorials():
             "article_complet": "Diversos estudis científics en disseny biofílic i salut ambiental demostren que conviure amb plantes vives a la llar i a la zona de teletreball redueix els nivells de cortisol (estrès), millora la concentració i regula de manera natural la humitat de l'aire en pisos amb calefacció o aire condicionat. Espècies frondoses com l'Areca, el Spathiphyllum, les falgueres (Nephrolepis) i el Ficus elastica actuen com a reguladors naturals de l'ambient, aportant calma visual i frescor a tota la família.",
             "etiqueta": "Salut i Interior"
         }
-
     ]
 
 # ==============================================================================
@@ -354,12 +365,12 @@ def generar_guies_editorials():
 def executar():
     print("🚀 Iniciant Radar d'Intel·ligència Garden Look Barcelona...")
     ruta_json = "data/inteligencia.json"
-    historic_xarxes = []
+    historic_xarxes = list()
     if os.path.exists(ruta_json):
         try:
             with open(ruta_json, "r", encoding="utf-8") as f:
                 antic = json.load(f)
-                historic_xarxes = antic.get("radar_xarxes", [])
+                historic_xarxes = antic.get("radar_xarxes", list())
         except Exception:
             pass
 
