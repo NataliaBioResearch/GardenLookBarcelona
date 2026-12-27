@@ -789,9 +789,9 @@
   ];
 
   /* # [BLOC 17: ESTAT GLOBAL I FUNCIONS D'INTERACCIÓ] */
-  let catalegSetmanal = [];
-  let catalegAgrupat = [];
-  let filtratsActuals = [];
+  let catalegSetmanal = new Array();
+  let catalegAgrupat = new Array();
+  let filtratsActuals = new Array();
   let limitsVisibles = 24;
   let carreto = JSON.parse(localStorage.getItem("gl_carreto") || "{}");
   let favorits = new Set(JSON.parse(localStorage.getItem("gl_favorits") || "[]"));
@@ -860,18 +860,18 @@
   function recomanarSubstrat(planta) {
     const nb = ((planta.nom_botanic || "") + " " + (planta.categoria || "")).toUpperCase();
     if (nb.includes("CACTUS") || nb.includes("ECHINOCACTUS") || nb.includes("ALOE") || nb.includes("LITHOPS") || nb.includes("AEONIUM") || nb.includes("ECHEVERIA")) {
-      return "🏜️ <strong>Substrat recomanat:</strong> Substrat mineral drenant per a cactus i crasses (amb perlita o grava volcànica).";
+      return "🏜️ Substrat recomanat: Substrat mineral drenant per a cactus i crasses (amb perlita o grava volcànica).";
     }
     if (nb.includes("ORCHID") || nb.includes("PHALAENOPSIS")) {
-      return "🌸 <strong>Substrat recomanat:</strong> Escorça de pi gruixuda airejada (mai terra universal) i reg per immersió.";
+      return "🌸 Substrat recomanat: Escorça de pi gruixuda airejada (mai terra universal) i reg per immersió.";
     }
     if (nb.includes("DIONAEA") || nb.includes("NEPENTHES") || nb.includes("SARRACENIA")) {
-      return "💧 <strong>Cultiu especial:</strong> Torba rossa pura sense adobar i reg exclusiu amb aigua destil·lada o de pluja.";
+      return "💧 Cultiu especial: Torba rossa pura sense adobar i reg exclusiu amb aigua destil·lada o de pluja.";
     }
     if (nb.includes("HORT") || nb.includes("FRAGARIA") || nb.includes("CITRUS") || nb.includes("AROM")) {
-      return "🍅 <strong>Substrat recomanat:</strong> Substrat ecològic per a hort urbà enriquit amb humus de cuc.";
+      return "🍅 Substrat recomanat: Substrat ecològic per a hort urbà enriquit amb humus de cuc.";
     }
-    return "🌱 <strong>Substrat recomanat:</strong> Substrat universal airejat amb perlita i drenatge al fons del test.";
+    return "🌱 Substrat recomanat: Substrat universal airejat amb perlita i drenatge al fons del test.";
   }
 
   function obtenirIconesClima(p) {
@@ -944,6 +944,7 @@
 
   function renderitzarTargetes(llista, contenidorId, mostrarBadges) {
     const O = String.fromCharCode(60);
+    const Q = String.fromCharCode(34);
     const cont = document.getElementById(contenidorId);
     if (!cont) return;
     if (!llista.length) {
@@ -958,13 +959,13 @@
       const numMides = p.variants ? p.variants.length : 1;
 
       const imgHTML = p.imatge
-        ? O + "img src='" + p.imatge + "' alt='" + nomPrincipal + "' loading='lazy' onclick=\"obrirFitxaBotanica('" + p.ean + "')\" style='cursor:pointer;' />"
-        : O + "div class='sense-foto' onclick=\"obrirFitxaBotanica('" + p.ean + "')\" style='cursor:pointer;'>🌿" + O + "span>" + nomPrincipal + O + "/span>" + O + "/div>";
+        ? O + "img src='" + p.imatge + "' alt='" + nomPrincipal + "' loading='lazy' onclick=" + Q + "obrirFitxaBotanica('" + p.ean + "')" + Q + " style='cursor:pointer;' />"
+        : O + "div class='sense-foto' onclick=" + Q + "obrirFitxaBotanica('" + p.ean + "')" + Q + " style='cursor:pointer;'>🌿" + O + "span>" + nomPrincipal + O + "/span>" + O + "/div>";
 
       return O + "article class='targeta'>" +
         O + "div class='img-box'>" +
           imgHTML +
-          O + "button class='btn-fav' onclick=\"alternarFavorit('" + p.ean + "', this)\" title='Guardar a favorits'>" + (esFav ? "❤️" : "🤍") + O + "/button>" +
+          O + "button class='btn-fav' onclick=" + Q + "alternarFavorit('" + p.ean + "', this)" + Q + " title='Guardar a favorits'>" + (esFav ? "❤️" : "🤍") + O + "/button>" +
         O + "/div>" +
         O + "div class='targeta-cos'>" +
           O + "div>" +
@@ -972,15 +973,15 @@
             (segura ? " " + O + "span class='etiqueta' style='background:#dcfce7; color:#166534;'>🐾 Pet Friendly" + O + "/span>" : "") +
             (numMides > 1 ? O + "span class='badge-mides'>📐 " + numMides + " mides" + O + "/span>" : "") +
           O + "/div>" +
-          O + "h3 onclick=\"obrirFitxaBotanica('" + p.ean + "')\" style='cursor:pointer;'>" + nomPrincipal + O + "/h3>" +
+          O + "h3 onclick=" + Q + "obrirFitxaBotanica('" + p.ean + "')" + Q + " style='cursor:pointer;'>" + nomPrincipal + O + "/h3>" +
           (p.nom_botanic ? O + "p class='botanic'>" + p.nom_botanic + O + "/p>" : "") +
           (mostrarBadges ? obtenirIconesClima(p) : "") +
           O + "p class='detall'>" + (p.detall || "") + O + "/p>" +
           O + "div class='targeta-peu'>" +
             O + "span class='preu'>" + (numMides > 1 ? O + "small style='font-size:0.72rem; font-weight:500;'>Des de " + O + "/small>" : "") + p.pvp.toFixed(2).replace(".", ",") + " €" + O + "/span>" +
             (numMides > 1
-              ? O + "button class='btn-afegir' onclick=\"obrirFitxaBotanica('" + p.ean + "')\">Triar mida" + O + "/button>"
-              : O + "button class='btn-afegir' onclick=\"afegirAlCarreto('" + p.ean + "')\">+ Afegir" + O + "/button>") +
+              ? O + "button class='btn-afegir' onclick=" + Q + "obrirFitxaBotanica('" + p.ean + "')" + Q + ">Triar mida" + O + "/button>"
+              : O + "button class='btn-afegir' onclick=" + Q + "afegirAlCarreto('" + p.ean + "')" + Q + ">+ Afegir" + O + "/button>") +
           O + "/div>" +
         O + "/div>" +
       O + "/article>";
@@ -1482,7 +1483,7 @@
           else if (t.includes("lithops") || t.includes("pedres")) paraules = ["lithops", "echinocactus", "echeveria", "crassula", "aeonium"];
           else if (t.includes("carnívores")) paraules = ["dionaea", "nepenthes", "sarracenia", "drosera"];
           else if (t.includes("orquídies")) paraules = ["orchid", "phalaenopsis", "gaura", "salvia"];
-          else if (t.includes("antimosquits")) paraules = ["pelargonium", "lavandula", "rosmarinus", "mentha", "ocimum"];
+          else if (t.includes("antimosquits")) paraules = ["pelargonium", "citronella", "lavandula", "rosmarinus", "mentha", "ocimum"];
           else if (t.includes("ocells")) paraules = ["arbutus", "nandina", "pyracantha", "buddleja", "salvia"];
           else if (t.includes("fàcils")) paraules = ["epipremnum", "zamioculcas", "chlorophytum", "sansevieria", "rosmarinus"];
           else if (t.includes("vent") || t.includes("maresme")) paraules = ["teucrium", "westringia", "lavandula", "gaura", "stipa"];
@@ -1534,6 +1535,32 @@
         }).join("");
       }
     } catch (err) {}
+  }
+
+  async function carregarEntreguesReals() {
+    const O = String.fromCharCode(60);
+    const cont = document.getElementById("contenidor-entregues");
+    if (!cont) return;
+
+    try {
+      const res = await fetch("data/entregues.json?v=" + Date.now());
+      if (!res.ok) throw new Error("Sense entregues");
+      const llista = await res.json();
+      if (!llista.length) throw new Error("Llista buida");
+
+      cont.innerHTML = llista.map(e =>
+        O + "article class='targeta-entrega'>" +
+          O + "img src='" + e.imatge + "' alt='Entrega a " + e.poblacio + "' loading='lazy' />" +
+          O + "div class='entrega-cos'>" +
+            O + "div class='entrega-meta'>📍 " + e.poblacio + " • " + e.client + O + "/div>" +
+            O + "strong style='font-size:0.92rem; color:var(--verd-fosc); display:block; margin-bottom:0.35rem;'>" + e.producte + O + "/strong>" +
+            O + "p style='font-size:0.84rem; color:#4b5563; font-style:italic;'>«" + e.comentari + "»" + O + "/p>" +
+          O + "/div>" +
+        O + "/article>"
+      ).join("");
+    } catch (err) {
+      cont.innerHTML = O + "p style='font-size:0.86rem; color:var(--gris); grid-column:1/-1;'>Properament publicarem aquí les fotografies de les properes rutes d'entrega de dijous i divendres." + O + "/p>";
+    }
   }
 
   /* # [BLOC 18: ARRANQUEDA I CÀRREGA DEL CATÀLEG] */
@@ -1589,32 +1616,7 @@
       document.getElementById("comptador-resultats").textContent = "Actualitzant disponibilitat setmanal del viver...";
     }
     carregarRevistaIGuies();
-  }
-        async function carregarEntreguesReals() {
-    const O = String.fromCharCode(60);
-    const cont = document.getElementById("contenidor-entregues");
-    if (!cont) return;
-
-    try {
-      const res = await fetch("data/entregues.json?v=" + Date.now());
-      if (!res.ok) throw new Error("Sense entregues");
-      const llista = await res.json();
-
-      if (!llista.length) throw new Error("Llista buida");
-
-      cont.innerHTML = llista.map(e =>
-        O + "article class='targeta-entrega'>" +
-          O + "img src='" + e.imatge + "' alt='Entrega a " + e.poblacio + "' loading='lazy' />" +
-          O + "div class='entrega-cos'>" +
-            O + "div class='entrega-meta'>📍 " + e.poblacio + " • " + e.client + O + "/div>" +
-            O + "strong style='font-size:0.92rem; color:var(--verd-fosc); display:block; margin-bottom:0.35rem;'>" + e.producte + O + "/strong>" +
-            O + "p style='font-size:0.84rem; color:#4b5563; font-style:italic;'>«" + e.comentari + "»" + O + "/p>" +
-          O + "/div>" +
-        O + "/article>"
-      ).join("");
-    } catch (err) {
-      cont.innerHTML = O + "p style='font-size:0.86rem; color:var(--gris); grid-column:1/-1;'>Properament publicarem aquí les fotografies de les properes rutes d'entrega de dijous i divendres." + O + "/p>";
-    }
+    carregarEntreguesReals();
   }
 
   actualitzarComptadorRuta();
