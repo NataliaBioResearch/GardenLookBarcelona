@@ -33,7 +33,7 @@
   <h2>🔐 Accés Intern — Garden Look Barcelona</h2>
   <p style="opacity:0.85; font-size:0.9rem; margin-top:0.4rem;">Tauler d'Intel·ligència, Qualitat i Difusió B2B</p>
   <input type="password" id="clau-input" placeholder="Contrasenya d'administració" onkeydown="if(event.key==='Enter') comprovarClau()" />
-  <button class="btn" style="background:var(--terra); font-size:1rem; padding:0.65rem 1.5rem;" onclick="comprovarClau()">Entrar al Panell</button>
+    <button class="btn" style="background:var(--terra); font-size:1rem; padding:0.65rem 1.5rem;" onclick="if(document.getElementById('clau-input').value==='garden2026'){document.getElementById('bloqueig').style.display='none';localStorage.setItem('gl_admin_ok','1');}else{alert('Contrasenya incorrecta');}">Entrar al Panell</button>
 </div>
 
 <header>
