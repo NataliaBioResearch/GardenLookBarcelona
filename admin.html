@@ -3,299 +3,224 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="robots" content="noindex, nofollow" />
-  <title>Centre de Comandament | Garden Look Barcelona</title>
+  <title>Panell Intern — Garden Look Barcelona</title>
   <style>
-    :root { --verd: #163020; --verd-mig: #2c5e3b; --clar: #eaf3ed; --crema: #f8f6f0; --terra: #c87444; }
-    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', system-ui, sans-serif; }
-    body { background: var(--crema); color: #1c241e; padding: 1rem; }
-    header { background: var(--verd); color: #fff; padding: 1.2rem 1.5rem; border-radius: 12px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1rem; margin-bottom: 1.2rem; }
-    .tabs { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1.2rem; }
-    .tabs button { background: #fff; border: 1px solid #cbd5ce; color: var(--verd); padding: 0.55rem 1rem; border-radius: 20px; font-weight: 700; cursor: pointer; }
-    .tabs button.actiu { background: var(--verd); color: #fff; }
-    .panell { display: none; }
-    .panell.actiu { display: block; }
-    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1rem; }
-    .card { background: #fff; border-radius: 12px; padding: 1.2rem; box-shadow: 0 2px 8px rgba(0,0,0,0.05); border-left: 4px solid var(--verd-mig); }
-    .card.negatiu { border-left-color: #dc2626; background: #fef2f2; }
-    .card.sos { border-left-color: #d97706; background: #fffbeb; }
-    .card.compra { border-left-color: #16a34a; background: #f0fdf4; }
-    .badge { display: inline-block; font-size: 0.72rem; font-weight: 700; padding: 0.2rem 0.55rem; border-radius: 6px; background: var(--clar); color: var(--verd); margin-bottom: 0.4rem; }
-    .btn { background: var(--verd-mig); color: #fff; border: none; padding: 0.45rem 0.85rem; border-radius: 7px; font-size: 0.82rem; font-weight: 600; cursor: pointer; text-decoration: none; display: inline-block; margin-top: 0.5rem; }
-    textarea, input, select { width: 100%; padding: 0.6rem; border: 1px solid #ccc; border-radius: 8px; margin-top: 0.35rem; font-size: 0.9rem; }
-    #bloqueig { position: fixed; inset: 0; background: var(--verd); color: #fff; display: flex; flex-direction: column; align-items: center; justify-content: center; z-index: 999; padding: 1rem; }
-    #bloqueig input { max-width: 280px; margin: 1rem 0; }
+    :root {
+      --verd-fosc: #163020;
+      --verd-mig: #2c5e3b;
+      --verd-clar: #eaf3ed;
+      --terra: #b86b35;
+      --crema: #f8f6f0;
+      --gris: #5c665f;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: system-ui, -apple-system, sans-serif; }
+    body { background: var(--crema); color: #1c241e; line-height: 1.5; padding-bottom: 3rem; }
+
+    /* Pantalla de bloqueig */
+    #bloqueig { position: fixed; inset: 0; background: var(--verd-fosc); z-index: 9999; display: flex; align-items: center; justify-content: center; padding: 1rem; }
+    .caixa-login { background: #fff; padding: 2rem; border-radius: 16px; max-width: 400px; width: 100%; text-align: center; box-shadow: 0 12px 30px rgba(0,0,0,0.35); }
+    .caixa-login input { width: 100%; padding: 0.75rem; border: 1px solid #ccc; border-radius: 10px; margin: 1rem 0; font-size: 1rem; text-align: center; }
+
+    /* Capçalera i contenidor */
+    header { background: var(--verd-fosc); color: #fff; padding: 1.2rem 1.5rem; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.8rem; }
+    .contenidor { max-width: 1120px; margin: 1.5rem auto; padding: 0 1rem; }
+    .graella-admin { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 1.2rem; }
+    .card { background: #fff; border-radius: 14px; padding: 1.3rem; border: 1px solid #e0e8e2; box-shadow: 0 2px 10px rgba(0,0,0,0.03); }
+    .badge { background: var(--verd-clar); color: var(--verd-fosc); font-size: 0.72rem; font-weight: 700; padding: 0.2rem 0.6rem; border-radius: 6px; display: inline-block; }
+
+    .btn { background: var(--verd-mig); color: #fff; border: none; padding: 0.55rem 1.1rem; border-radius: 8px; font-weight: 600; cursor: pointer; font-size: 0.88rem; transition: opacity 0.15s; }
+    .btn:hover { opacity: 0.9; }
+    .btn-secundari { background: #f1f5f2; color: var(--verd-fosc); border: 1px solid #cbd5ce; padding: 0.45rem 0.9rem; border-radius: 8px; font-weight: 600; cursor: pointer; font-size: 0.84rem; text-decoration: none; display: inline-block; }
+
+    textarea, input[type="text"] { width: 100%; padding: 0.65rem; border: 1px solid #cbd5ce; border-radius: 8px; font-size: 0.86rem; font-family: inherit; }
+    .fila-item { padding: 0.65rem 0; border-bottom: 1px solid #eee; font-size: 0.88rem; }
+    .fila-item:last-child { border-bottom: none; }
   </style>
 </head>
 <body>
 
-<div id="bloqueig">
-  <h2>🔐 Accés Intern — Garden Look Barcelona</h2>
-  <p style="opacity:0.85; font-size:0.9rem; margin-top:0.4rem;">Tauler d'Intel·ligència, Qualitat i Difusió B2B</p>
-  <input type="password" id="clau-input" placeholder="Contrasenya d'administració" onkeydown="if(event.key==='Enter') comprovarClau()" />
-    <button class="btn" style="background:var(--terra); font-size:1rem; padding:0.65rem 1.5rem;" onclick="if(document.getElementById('clau-input').value==='garden2026'){document.getElementById('bloqueig').style.display='none';localStorage.setItem('gl_admin_ok','1');}else{alert('Contrasenya incorrecta');}">Entrar al Panell</button>
-</div>
-
-<header>
-  <div>
-    <h1>🌿 Centre de Comandament Garden Look</h1>
-    <p id="info-actualitzacio" style="font-size:0.85rem; opacity:0.9;">Carregant dades d'intel·ligència...</p>
-  </div>
-  <a href="index.html" class="btn" style="background:rgba(255,255,255,0.2);">← Tornar a la Botiga Pública</a>
-</header>
-
-<div class="tabs">
-  <button class="actiu" onclick="obrirTab('radar', this)">📡 Radar Xarxes i Sentiment</button>
-  <button onclick="obrirTab('ciencia', this)">🔬 PubMed, Rànquings i Continguts</button>
-  <button onclick="obrirTab('b2b', this)">🏛️ Licitacions, Subvencions i B2B</button>
-  <button onclick="obrirTab('difusio', this)">📣 Difusió Diària i Qualitat Interna</button>
-</div>
-
-<section id="radar" class="panell actiu">
-  <div style="margin-bottom:1rem; display:flex; flex-wrap:wrap; gap:0.5rem;">
-    <button class="btn" onclick="filtrarRadar('TOT')">Tots</button>
-    <button class="btn" style="background:#dc2626;" onclick="filtrarRadar('ANIM_NEGATIU')">😟 Ànim Negatiu / Frustració</button>
-    <button class="btn" style="background:#d97706;" onclick="filtrarRadar('MALALTIA_SOS')">🩺 Malalties i Plagues</button>
-    <button class="btn" style="background:#16a34a;" onclick="filtrarRadar('COMPRA_CERCA')">🛒 Intenció de Compra</button>
-    <button class="btn" style="background:#2563eb;" onclick="filtrarRadar('REVISTA_BLOG')">📰 Premsa i Blogs</button>
-  </div>
-  <div id="llista-radar" class="grid"></div>
-</section>
-
-<section id="ciencia" class="panell">
-  <div class="grid">
-    <div class="card">
-      <h3>📅 Calendari Fenològic del Mes</h3>
-      <div id="box-calendari" style="margin-top:0.6rem;"></div>
-    </div>
-    <div class="card">
-      <h3>📈 Rànquing de Tendències (Enguany vs. Any Passat)</h3>
-      <div id="box-rankings" style="margin-top:0.6rem;"></div>
+  <!-- PANTALLA D'ACCÉS PRIVAT -->
+  <div id="bloqueig">
+    <div class="caixa-login">
+      <span class="badge">ACCÉS PRIVAT DE GESTIÓ</span>
+      <h2 style="margin-top:0.5rem; color:var(--verd-fosc);">🌿 Garden Look Barcelona</h2>
+      <p style="font-size:0.86rem; color:var(--gris); margin-top:0.3rem;">Introdueix la clau interna per gestionar el radar botànic, licitacions B2B i plantilles de clients:</p>
+      <input type="password" id="clau-input" placeholder="Contrasenya..." onkeydown="if(event.key==='Enter') comprovarClau()" />
+      <button class="btn" style="background:var(--terra); width:100%; padding:0.75rem; font-size:1rem;" onclick="comprovarClau()">Entrar al Panell</button>
     </div>
   </div>
-  <h3 style="margin:1.3rem 0 0.7rem;">🔬 Nous Estudis Científics (PubMed) per a Articles</h3>
-  <div id="box-pubmed" class="grid"></div>
-  <h3 style="margin:1.3rem 0 0.7rem;">✍️ Guies Temàtiques i Col·leccions Especials</h3>
-  <div id="box-guies" class="grid"></div>
-</section>
 
-<section id="b2b" class="panell">
-  <div class="card" style="margin-bottom:1rem;">
-    <h3>🏛️ Licitacions i Contractes Públics Detectats a Catalunya</h3>
-    <p style="font-size:0.86rem; color:#555;">Fonts: Portal de Contractació Pública i Dades Obertes de Catalunya.</p>
-  </div>
-  <div id="box-licitacions" class="grid"></div>
-</section>
+  <!-- CAPÇALERA -->
+  <header>
+    <div>
+      <h1 style="font-size:1.35rem;">🌿 Panell Intern — Garden Look Barcelona</h1>
+      <p style="font-size:0.82rem; opacity:0.85;">Radar d'Intel·ligència Botànica, Oportunitats B2B i Operativa Setmanal</p>
+    </div>
+    <div style="display:flex; gap:0.5rem; flex-wrap:wrap;">
+      <a href="index.html" class="btn-secundari" style="background:rgba(255,255,255,0.15); color:#fff; border-color:rgba(255,255,255,0.3);">← Tornar a la botiga</a>
+      <button class="btn-secundari" onclick="tancarSessio()">🔒 Bloquejar</button>
+    </div>
+  </header>
 
-<section id="difusio" class="panell">
-  <div class="grid">
-    <div class="card">
-      <h3>📣 Generador de Difusió Diària</h3>
-      <label style="font-size:0.85rem; font-weight:700;">Tria el públic objectiu d'avui:</label>
-      <select id="public-difusio" onchange="actualitzarPlantillaDifusio()">
-        <option value="dimarts">🌿 Dimarts: Obertura de Catàleg Setmanal (Clients i Difusió)</option>
-        <option value="comunitats">🏢 Comunitats de Veïns i Administradors de Finques</option>
-        <option value="escoles">🏫 Escoles, AMPA i Patis Bioclimàtics</option>
-        <option value="comercos">🛍️ Comerços, Restaurants i Hotels (Aparadors Verds)</option>
-        <option value="revistes">📰 Revistes, Blogs de Decoració i Mitjans Locals</option>
-        <option value="fidelitat">💚 Seguiment de Qualitat a Clients (Post-entrega 3 setmanes)</option>
-      </select>
-      <textarea id="text-difusio" rows="8"></textarea>
-      <button class="btn" onclick="copiarDifusio()">📋 Copiar Missatge de Difusió</button>
+  <main class="contenidor">
+    <!-- RESUM D'ESTAT I ACCESSOS DIRECTES -->
+    <div class="card" style="margin-bottom:1.2rem; display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:1rem;">
+      <div>
+        <span class="badge">ESTAT DEL SISTEMA</span>
+        <p id="data-actualitzacio" style="font-size:0.88rem; color:var(--gris); margin-top:0.35rem;">Carregant dades del radar botànic...</p>
+      </div>
+      <div style="display:flex; gap:0.5rem; flex-wrap:wrap;">
+        <a href="https://github.com" target="_blank" class="btn">⚙️ Executar Bots a GitHub</a>
+        <a href="https://github.com" target="_blank" class="btn-secundari">📸 Afegir Foto Entrega Real</a>
+      </div>
     </div>
 
-    <div class="card">
-      <h3>🛡️ Control Intern de Qualitat i Fidelitat</h3>
-      <p style="font-size:0.85rem; color:#555; margin-bottom:0.6rem;">Anota incidències de viver dels dilluns o seguiments de clients (es desa al teu navegador):</p>
-      <input type="text" id="nota-qualitat" placeholder="Ex. Client Mataró: Lot Mediterrani 10/10, demanarà hort al maig" />
-      <button class="btn" onclick="afegirNotaQualitat()">+ Registrar Nota Interna</button>
-      <ul id="llista-notes" style="margin-top:0.8rem; padding-left:1.2rem; font-size:0.86rem;"></ul>
+    <!-- RADAR D'INTEL·LIGÈNCIA I LICITACIONS -->
+    <div class="graella-admin">
+      <!-- 1. Tendències de mercat -->
+      <div class="card">
+        <span class="badge">RADAR DE DEMANDA</span>
+        <h3 style="margin:0.35rem 0 0.75rem; color:var(--verd-fosc);">📈 Què busquen més els clients</h3>
+        <div id="admin-tendencies"><p style="color:var(--gris); font-size:0.85rem;">Carregant tendències...</p></div>
+      </div>
+
+      <!-- 2. Oportunitats i Licitacions B2B -->
+      <div class="card">
+        <span class="badge" style="background:#fef3c7; color:#92400e;">OPORTUNITATS B2B I AJUNTAMENTS</span>
+        <h3 style="margin:0.35rem 0 0.75rem; color:var(--verd-fosc);">🏛️ Concursos i Projectes Detectats</h3>
+        <div id="admin-licitacions"><p style="color:var(--gris); font-size:0.85rem;">Carregant licitacions...</p></div>
+      </div>
     </div>
-  </div>
-</section>
 
-<script>
-  const CLAU_ADMIN = "garden2026";
-  let dadesIntel = null;
+    <!-- DIFUSIÓ SETMANAL AUTOMÀTICA -->
+    <div class="card" style="margin-top:1.2rem;">
+      <span class="badge">MÀRQUETING SETMANAL</span>
+      <h3 style="margin:0.35rem 0 0.5rem; color:var(--verd-fosc);">📣 Missatge de Difusió Setmanal (Llest per enviar)</h3>
+      <p style="font-size:0.84rem; color:var(--gris); margin-bottom:0.75rem;">Text generat amb les novetats de la setmana per difondre als teus contactes i estats de WhatsApp:</p>
+      <textarea id="text-difusio" rows="6"></textarea>
+      <button class="btn" style="margin-top:0.6rem; background:var(--terra);" onclick="copiarPlantilla('text-difusio')">📋 Copiar Missatge de Difusió</button>
+    </div>
 
-  function comprovarClau() {
-    if (document.getElementById("clau-input").value === CLAU_ADMIN) {
+    <!-- PLANTILLES OPERATIVES DE CONTROL I SEGUIMENT -->
+    <div class="card" style="margin-top:1.2rem;">
+      <span class="badge" style="background:#e8f5e9; color:#1b5e20;">OPERATIVA I ATENCIÓ AL CLIENT</span>
+      <h3 style="margin-top:0.35rem; color:var(--verd-fosc);">📲 Plantilles de Control de Comandes i Seguiment</h3>
+      <p style="font-size:0.86rem; color:var(--gris); margin-bottom:1rem;">Fes clic a copiar per enganxar-les directament al teu WhatsApp normal o WhatsApp Web:</p>
+
+      <div style="display:grid; gap:1rem;">
+        <!-- 1. Confirmació de comanda rebuda -->
+        <div style="background:#f9fbf9; border:1px solid #dce6df; border-radius:10px; padding:0.85rem;">
+          <strong style="font-size:0.88rem; color:var(--verd-fosc); display:block; margin-bottom:0.35rem;">1. Confirmació de comanda rebuda (Dimarts / Dimecres)</strong>
+          <textarea id="tpl-1" rows="4">🌿 Hola [Nom]! Hem rebut correctament la teva comanda per a Garden Look Barcelona. Ja la tenim anotada per a la ruta d'aquest [Dijous / Divendres] a [Població]. Dimecres al vespre et confirmarem l'hora exacta d'arribada. Recorda que el pagament (efectiu o Bizum) es fa un cop hagis revisat les plantes a casa teva. Gràcies! 🌱</textarea>
+          <button class="btn" style="margin-top:0.45rem;" onclick="copiarPlantilla('tpl-1')">📋 Copiar plantilla 1</button>
+        </div>
+
+        <!-- 2. Avís d'hora exacta d'entrega -->
+        <div style="background:#f9fbf9; border:1px solid #dce6df; border-radius:10px; padding:0.85rem;">
+          <strong style="font-size:0.88rem; color:var(--verd-fosc); display:block; margin-bottom:0.35rem;">2. Avís de ruta i franja horària (Dimecres vespre)</strong>
+          <textarea id="tpl-2" rows="4">🚚 Bona tarda [Nom]! Demà [Dijous / Divendres] sortim de ruta des del viver. Tenim previst passar per [Adreça, Població] entre les [00:00] i les [00:00] h aprox. Quan estiguem a 15 minuts de casa teva t'avisarem per aquí. Ens veiem demà! 🌿</textarea>
+          <button class="btn" style="margin-top:0.45rem;" onclick="copiarPlantilla('tpl-2')">📋 Copiar plantilla 2</button>
+        </div>
+
+        <!-- 3. Resposta a consulta amb foto del racó -->
+        <div style="background:#f9fbf9; border:1px solid #dce6df; border-radius:10px; padding:0.85rem;">
+          <strong style="font-size:0.88rem; color:var(--verd-fosc); display:block; margin-bottom:0.35rem;">3. Assessorament visual (Quan un client envia foto del seu racó)</strong>
+          <textarea id="tpl-3" rows="4">📸 Moltes gràcies per la foto, [Nom]! Veient la llum i l'espai que tens, les espècies del viver d'aquesta setmana que millor s'hi adaptaran són: [Planta 1], [Planta 2] i [Planta 3]. Si vols, et podem muntar un Lot a Mida de 150 € amb transport propi VIP inclòs. Què et sembla? 🌿</textarea>
+          <button class="btn" style="margin-top:0.45rem;" onclick="copiarPlantilla('tpl-3')">📋 Copiar plantilla 3</button>
+        </div>
+
+        <!-- 4. Control post-entrega i permís de foto/ressenya -->
+        <div style="background:#f9fbf9; border:1px solid #dce6df; border-radius:10px; padding:0.85rem;">
+          <strong style="font-size:0.88rem; color:var(--verd-fosc); display:block; margin-bottom:0.35rem;">4. Control post-entrega i permís de ressenya (Endemà de l'entrega)</strong>
+          <textarea id="tpl-4" rows="5">🌿 Hola [Nom]! Com s'estan adaptant les plantes que et vam portar ahir? Ens va encantar com van quedar! Si et ve de gust, ens faria molta il·lusió compartir una foto del resultat (sense que surti ningú ni cap dada privada) i una frase teva a la secció «Cases i balcons transformats» de la web de Garden Look Barcelona. Ens dones permís per publicar-la amb el teu nom i població? Moltes gràcies! 🌱</textarea>
+          <button class="btn" style="margin-top:0.45rem;" onclick="copiarPlantilla('tpl-4')">📋 Copiar plantilla 4</button>
+        </div>
+
+        <!-- 5. Seguiment de fidelització als 15 dies -->
+        <div style="background:#f9fbf9; border:1px solid #dce6df; border-radius:10px; padding:0.85rem;">
+          <strong style="font-size:0.88rem; color:var(--verd-fosc); display:block; margin-bottom:0.35rem;">5. Seguiment de salut de les plantes (Als 15 dies)</strong>
+          <textarea id="tpl-5" rows="4">🌱 Hola [Nom]! Fa un parell de setmanes que tens les plantes a casa i volíem saber què tal evolucionen i si tens algun dubte de reg o ubicació. Aquesta setmana tenim novetats fresques del viver al catàleg per si vols completar algun racó més: https://github.io 🌿</textarea>
+          <button class="btn" style="margin-top:0.45rem;" onclick="copiarPlantilla('tpl-5')">📋 Copiar plantilla 5</button>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script>
+    const CLAU_INTERNA = "garden2026";
+
+    function comprovarClau() {
+      const val = (document.getElementById("clau-input").value || "").trim();
+      if (val === CLAU_INTERNA) {
+        document.getElementById("bloqueig").style.display = "none";
+        localStorage.setItem("gl_admin_ok", "1");
+      } else {
+        alert("Contrasenya incorrecta.");
+      }
+    }
+
+    function tancarSessio() {
+      localStorage.removeItem("gl_admin_ok");
+      document.getElementById("clau-input").value = "";
+      document.getElementById("bloqueig").style.display = "flex";
+    }
+
+    function copiarPlantilla(id) {
+      const el = document.getElementById(id);
+      if (!el) return;
+      navigator.clipboard.writeText(el.value);
+      alert("✅ Text copiat al porta-retalls! Ja el pots enganxar a WhatsApp.");
+    }
+
+    async function carregarDadesAdmin() {
+      const O = String.fromCharCode(60);
+      const difusioDefault =
+        "🌿 Bon dia! Ja tenim actualitzat el catàleg setmanal de Garden Look Barcelona amb les plantes més fresques del viver del Maresme:\n" +
+        "👉 https://github.io" +
+        "✨ Novetats: Lots Prèmium de 150 € (o crea el teu Lot a Mida) amb transport propi VIP inclòs a Barcelona, Maresme i Girona.\n" +
+        "🚚 Entregues aquest Dijous i Divendres • 🤝 Pagament a l'entrega un cop revisades les plantes!";
+      document.getElementById("text-difusio").value = difusioDefault;
+
+      try {
+        const res = await fetch("data/inteligencia.json?v=" + Date.now());
+        if (!res.ok) throw new Error("No trobat");
+        const d = await res.json();
+
+        document.getElementById("data-actualitzacio").innerHTML =
+          "Última sincronització del radar: " + O + "strong>" + (d.data_actualitzacio || "Actualitzat") + O + "/strong>";
+
+        if (d.rankings_tendencies && d.rankings_tendencies.length) {
+          document.getElementById("admin-tendencies").innerHTML = d.rankings_tendencies.map((r, i) =>
+            O + "div class='fila-item' style='display:flex; justify-content:space-between; align-items:center;'>" +
+              O + "span>" + O + "strong>#" + (i + 1) + " " + r.planta_o_tema + O + "/strong>" + O + "/span>" +
+              O + "span style='font-weight:700; color:" + (r.variacio_percentatge >= 0 ? "var(--verd-mig)" : "#6b7280") + ";'>" +
+                (r.variacio_percentatge >= 0 ? "▲ +" + r.variacio_percentatge + "%" : "● Estable") +
+              O + "/span>" +
+            O + "/div>"
+          ).join("");
+        }
+
+        if (d.oportunitats_b2b && d.oportunitats_b2b.length) {
+          document.getElementById("admin-licitacions").innerHTML = d.oportunitats_b2b.map(op =>
+            O + "div class='fila-item'>" +
+              O + "strong style='color:var(--verd-fosc); display:block;'>" + op.titol + O + "/strong>" +
+              O + "span style='font-size:0.8rem; color:var(--gris); display:block; margin:0.2rem 0;'>🏛️ " + op.organisme + " • 📅 " + (op.data || "En curs") + O + "/span>" +
+              (op.enllac ? O + "a href='" + op.enllac + "' target='_blank' style='font-size:0.82rem; font-weight:700; color:var(--terra);'>Veure expedient / font →" + O + "/a>" : "") +
+            O + "/div>"
+          ).join("");
+        } else {
+          document.getElementById("admin-licitacions").innerHTML =
+            O + "p style='font-size:0.85rem; color:var(--gris);'>No s'han detectat noves licitacions aquesta setmana." + O + "/p>";
+        }
+      } catch (e) {
+        document.getElementById("data-actualitzacio").textContent = "Obre aquest panell des de la URL publicada a GitHub Pages per carregar les dades en directe.";
+      }
+    }
+
+    if (localStorage.getItem("gl_admin_ok") === "1") {
       document.getElementById("bloqueig").style.display = "none";
-      localStorage.setItem("gl_admin_ok", "1");
-    } else {
-      alert("Contrasenya incorrecta.");
     }
-  }
-  if (localStorage.getItem("gl_admin_ok") === "1") {
-    document.getElementById("bloqueig").style.display = "none";
-  }
-
-  function obrirTab(id, btn) {
-    document.querySelectorAll('.panell').forEach(p => p.classList.remove('actiu'));
-    document.querySelectorAll('.tabs button').forEach(b => b.classList.remove('actiu'));
-    document.getElementById(id).classList.add('actiu');
-    btn.classList.add('actiu');
-  }
-
-  async function carregarInteligencia() {
-    try {
-      const res = await fetch("data/inteligencia.json?v=" + Date.now());
-      dadesIntel = await res.json();
-      document.getElementById("info-actualitzacio").textContent =
-        "Última actualització: " + dadesIntel.actualitzat + " | API Meta: " + (dadesIntel.meta_api_activa ? "Activa ✅" : "Pendent de token");
-
-      filtrarRadar("TOT");
-
-      const cal = dadesIntel.calendari_mes;
-      document.getElementById("box-calendari").innerHTML =
-        "<p><strong>Mes:</strong> " + cal.mes + "</p>" +
-        "<p><strong>Floració destacada:</strong> " + cal.floracio.join(", ") + "</p>" +
-        "<p style='margin-top:0.4rem;'><strong>Calendari del pagès:</strong> " + cal.tasques_pages + "</p>";
-
-      document.getElementById("box-rankings").innerHTML = dadesIntel.rankings_tendencies.map(r =>
-        "<div style='padding:0.4rem 0; border-bottom:1px solid #eee; display:flex; justify-content:space-between;'>" +
-          "<span><strong>" + r.planta_o_tema + "</strong></span>" +
-          "<span style='color:" + (r.variacio_percentatge >= 0 ? "#16a34a" : "#dc2626") + "; font-weight:700;'>" +
-            (r.variacio_percentatge >= 0 ? "+" : "") + r.variacio_percentatge + "% (" + r.tendencia + ")" +
-          "</span>" +
-        "</div>"
-      ).join("");
-
-      document.getElementById("box-pubmed").innerHTML = dadesIntel.estudis_pubmed.map(e =>
-        "<div class='card'><span class='badge'>" + e.idea_article_web + "</span><h4>" + e.titol_original + "</h4>" +
-        "<p style='font-size:0.8rem; color:#666; margin-top:0.3rem;'>" + e.revista + " (" + e.data_publicacio + ")</p>" +
-        "<a href='" + e.enllac + "' target='_blank' class='btn'>Llegir estudi a PubMed</a></div>"
-      ).join("");
-
-      document.getElementById("box-guies").innerHTML = (dadesIntel.guies_editorials || []).map(g =>
-        "<div class='card'><span class='badge'>" + g.etiqueta + "</span><h4>" + g.tema + "</h4>" +
-        "<p style='font-size:0.85rem; margin-top:0.3rem;'>" + g.resum + "</p></div>"
-      ).join("");
-
-      document.getElementById("box-licitacions").innerHTML = dadesIntel.licitacions_b2b.length
-        ? dadesIntel.licitacions_b2b.map(l =>
-            "<div class='card'>" +
-              "<span class='badge'>" + l.data + " • " + l.pressupost + " €</span>" +
-              "<h4>" + l.expedient + "</h4>" +
-              "<p style='font-size:0.82rem; color:#555; margin-top:0.3rem;'>" + l.organisme + "</p>" +
-              "<a href='" + l.enllac + "' target='_blank' class='btn'>Veure expedient</a>" +
-            "</div>"
-          ).join("")
-        : "<div class='card'><p>No s'han trobat licitacions noves avui.</p></div>";
-    } catch (e) {
-      document.getElementById("info-actualitzacio").textContent = "Encara no s'ha executat el robot d'intel·ligència. Executa'l des de GitHub Actions.";
-    }
-  }
-
-  function filtrarRadar(cat) {
-    if (!dadesIntel) return;
-    const llista = cat === "TOT" ? dadesIntel.radar_xarxes : dadesIntel.radar_xarxes.filter(x => x.categoria === cat);
-    document.getElementById("llista-radar").innerHTML = llista.map(x => {
-      const classe = x.categoria === "ANIM_NEGATIU" ? "negatiu" : (x.categoria === "MALALTIA_SOS" ? "sos" : (x.categoria === "COMPRA_CERCA" ? "compra" : ""));
-      return "<div class='card " + classe + "'>" +
-        "<span class='badge'>" + x.font + " • " + x.categoria + " (" + x.paraula_clau + ")</span>" +
-        "<h4>" + x.titol + "</h4>" +
-        "<p style='font-size:0.85rem; color:#444; margin-top:0.35rem;'>" + x.extracte + "</p>" +
-        "<a href='" + x.enllac + "' target='_blank' class='btn'>Obrir fil i respondre amb consell</a>" +
-      "</div>";
-    }).join("");
-  }
-
-  const PLANTILLES = {
-    dimarts: "🌿 Bon dia! Ja tenim actualitzat el catàleg setmanal de Garden Look Barcelona!\n\nAhir vam ser al viver del Maresme seleccionant les millors varietats de la setmana. Ja pots consultar totes les plantes disponibles i els nostres 5 Lots Prèmium de 150 € (amb transport propi VIP inclòs) directament a la web:\n👉 https://" + "nataliabioresearch." + "github.io/GardenLookBarcelona/\n\n🚚 Entregues d'aquesta setmana: Dijous i Divendres (Barcelona, Maresme i Girona).\n🤝 Pagament a l'entrega un cop hagis revisat les teves plantes.\n\nTens dubtes sobre quina planta triar? Respon aquest missatge i t'assessorem sense compromís!",
-    comunitats: "Hola! Som Garden Look Barcelona, especialistes en planta viva directa de viver del Maresme. Preparem Lots Prèmium de 150 € (10-18 plantes grans resistents amb transport VIP inclòs i pagament a l'entrega) ideals per renovar vestíbuls, patis i terrasses comunitàries sense complicacions. Us enviem el catàleg d'aquesta setmana?",
-    escoles: "Bon dia! A Garden Look Barcelona col·laborem amb escoles i AMPA per crear horts escolars i refugis verds amb planter ecològic, caixes de llavors amb fibra de coco i tests biodegradables, amb guia didàctica pas a pas. Us agradaria rebre una proposta adaptada al vostre centre?",
-    comercos: "Hola! Un aparador o terrassa amb planta viva multiplica l'atractiu del vostre local. A Garden Look Barcelona seleccionem els dilluns al viver Lots Prèmium de 150 € (Tropical d'interior, Balcó Mediterrani o Oasi de Cactus) amb entrega directa a la porta i pagament un cop revisat. Us passem les opcions?",
-    revistes: "Hola equip de redacció! Som Garden Look Barcelona, un projecte de selecció botànica del Maresme. Elaborem guies pràctiques basades en estudis científics i calendari fenològic local (plantes purificadores, biodiversitat urbana, col·leccionisme). Ens encantaria col·laborar aportant contingut tècnic per als vostres lectors.",
-    fidelitat: "Hola! Com estan les plantes que et vam entregar fa unes setmanes des de Garden Look Barcelona? 🌿 Recorda que si tens qualsevol dubte de reg o ubicació ens pots escriure aquí mateix. Si estàs content/a amb el resultat, ens ajudaria molt una breu valoració al nostre Control de Qualitat!"
-  };
-
-  function actualitzarPlantillaDifusio() {
-    document.getElementById("text-difusio").value = PLANTILLES[document.getElementById("public-difusio").value];
-  }
-  function copiarDifusio() {
-    navigator.clipboard.writeText(document.getElementById("text-difusio").value).then(() => alert("📋 Missatge copiat!"));
-  }
-
-  function afegirNotaQualitat() {
-    const val = document.getElementById("nota-qualitat").value.trim();
-    if (!val) return;
-    const notes = JSON.parse(localStorage.getItem("gl_notes_admin") || "[]");
-    notes.unshift(new Date().toLocaleDateString() + " — " + val);
-    localStorage.setItem("gl_notes_admin", JSON.stringify(notes));
-    document.getElementById("nota-qualitat").value = "";
-    pintarNotes();
-  }
-  function pintarNotes() {
-    const notes = JSON.parse(localStorage.getItem("gl_notes_admin") || "[]");
-    document.getElementById("llista-notes").innerHTML = notes.map(n => "<li style='margin-bottom:0.4rem;'>" + n + "</li>").join("");
-  }
-
-  actualitzarPlantillaDifusio();
-  pintarNotes();
-  carregarInteligencia();
-      document.getElementById("box-licitacions").innerHTML = dadesIntel.licitacions_b2b.length
-        ? dadesIntel.licitacions_b2b.map(l =>
-            "<div class='card'>" +
-              "<span class='badge'>" + l.data + " • " + l.pressupost + " €</span>" +
-              "<h4>" + l.expedient + "</h4>" +
-              "<p style='font-size:0.82rem; color:#555; margin-top:0.3rem;'>" + l.organisme + "</p>" +
-              "<a href='" + l.enllac + "' target='_blank' class='btn'>Veure expedient</a>" +
-            "</div>"
-          ).join("")
-        : "<div class='card'><p>No s'han trobat licitacions noves avui.</p></div>";
-    } catch (e) {
-      document.getElementById("info-actualitzacio").textContent = "Encara no s'ha executat el robot d'intel·ligència. Executa'l des de GitHub Actions.";
-    }
-  }
-
-  function filtrarRadar(cat) {
-    if (!dadesIntel) return;
-    const llista = cat === "TOT" ? dadesIntel.radar_xarxes : dadesIntel.radar_xarxes.filter(x => x.categoria === cat);
-    document.getElementById("llista-radar").innerHTML = llista.map(x => {
-      const classe = x.categoria === "ANIM_NEGATIU" ? "negatiu" : (x.categoria === "MALALTIA_SOS" ? "sos" : (x.categoria === "COMPRA_CERCA" ? "compra" : ""));
-      return "<div class='card " + classe + "'>" +
-        "<span class='badge'>" + x.font + " • " + x.categoria + " (" + x.paraula_clau + ")</span>" +
-        "<h4>" + x.titol + "</h4>" +
-        "<p style='font-size:0.85rem; color:#444; margin-top:0.35rem;'>" + x.extracte + "</p>" +
-        "<a href='" + x.enllac + "' target='_blank' class='btn'>Obrir fil i respondre amb consell</a>" +
-      "</div>";
-    }).join("");
-  }
-
-  const PLANTILLES = {
-    dimarts: "🌿 Bon dia! Ja tenim actualitzat el catàleg setmanal de Garden Look Barcelona!\n\nAhir vam ser al viver del Maresme seleccionant les millors varietats de la setmana. Ja pots consultar totes les plantes disponibles i els nostres 5 Lots Prèmium de 150 € (amb transport propi VIP inclòs) directament a la web:\n👉 https://" + "nataliabioresearch." + "github.io/GardenLookBarcelona/\n\n🚚 Entregues d'aquesta setmana: Dijous i Divendres (Barcelona, Maresme i Girona).\n🤝 Pagament a l'entrega un cop hagis revisat les teves plantes.\n\nTens dubtes sobre quina planta triar? Respon aquest missatge i t'assessorem sense compromís!",
-    comunitats: "Hola! Som Garden Look Barcelona, especialistes en planta viva directa de viver del Maresme. Preparem Lots Prèmium de 150 € (10-18 plantes grans resistents amb transport VIP inclòs i pagament a l'entrega) ideals per renovar vestíbuls, patis i terrasses comunitàries sense complicacions. Us enviem el catàleg d'aquesta setmana?",
-    escoles: "Bon dia! A Garden Look Barcelona col·laborem amb escoles i AMPA per crear horts escolars i refugis verds amb planter ecològic, caixes de llavors amb fibra de coco i tests biodegradables, amb guia didàctica pas a pas. Us agradaria rebre una proposta adaptada al vostre centre?",
-    comercos: "Hola! Un aparador o terrassa amb planta viva multiplica l'atractiu del vostre local. A Garden Look Barcelona seleccionem els dilluns al viver Lots Prèmium de 150 € (Tropical d'interior, Balcó Mediterrani o Oasi de Cactus) amb entrega directa a la porta i pagament un cop revisat. Us passem les opcions?",
-    revistes: "Hola equip de redacció! Som Garden Look Barcelona, un projecte de selecció botànica del Maresme. Elaborem guies pràctiques basades en estudis científics i calendari fenològic local (plantes purificadores, biodiversitat urbana, col·leccionisme). Ens encantaria col·laborar aportant contingut tècnic per als vostres lectors.",
-    fidelitat: "Hola! Com estan les plantes que et vam entregar fa unes setmanes des de Garden Look Barcelona? 🌿 Recorda que si tens qualsevol dubte de reg o ubicació ens pots escriure aquí mateix. Si estàs content/a amb el resultat, ens ajudaria molt una breu valoració al nostre Control de Qualitat!"
-  };
-
-  function actualitzarPlantillaDifusio() {
-    document.getElementById("text-difusio").value = PLANTILLES[document.getElementById("public-difusio").value];
-  }
-  function copiarDifusio() {
-    navigator.clipboard.writeText(document.getElementById("text-difusio").value).then(() => alert("📋 Missatge copiat!"));
-  }
-
-  function afegirNotaQualitat() {
-    const val = document.getElementById("nota-qualitat").value.trim();
-    if (!val) return;
-    const notes = JSON.parse(localStorage.getItem("gl_notes_admin") || "[]");
-    notes.unshift(new Date().toLocaleDateString() + " — " + val);
-    localStorage.setItem("gl_notes_admin", JSON.stringify(notes));
-    document.getElementById("nota-qualitat").value = "";
-    pintarNotes();
-  }
-  function pintarNotes() {
-    const notes = JSON.parse(localStorage.getItem("gl_notes_admin") || "[]");
-    document.getElementById("llista-notes").innerHTML = notes.map(n => "<li style='margin-bottom:0.4rem;'>" + n + "</li>").join("");
-  }
-
-  actualitzarPlantillaDifusio();
-  pintarNotes();
-  carregarInteligencia();
-</script>
+    carregarDadesAdmin();
+  </script>
 </body>
 </html>
