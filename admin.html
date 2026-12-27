@@ -174,9 +174,10 @@
 
     async function carregarDadesAdmin() {
       const O = String.fromCharCode(60);
+      const urlWeb = "https://" + "nataliabioresearch.github.io" + "/GardenLookBarcelona/";
       const difusioDefault =
         "🌿 Bon dia! Ja tenim actualitzat el catàleg setmanal de Garden Look Barcelona amb les plantes més fresques del viver del Maresme:\n" +
-        "👉 https://github.io" +
+        "👉 " + urlWeb + "\n\n" +
         "✨ Novetats: Lots Prèmium de 150 € (o crea el teu Lot a Mida) amb transport propi VIP inclòs a Barcelona, Maresme i Girona.\n" +
         "🚚 Entregues aquest Dijous i Divendres • 🤝 Pagament a l'entrega un cop revisades les plantes!";
       document.getElementById("text-difusio").value = difusioDefault;
@@ -187,7 +188,7 @@
         const d = await res.json();
 
         document.getElementById("data-actualitzacio").innerHTML =
-          "Última sincronització del radar: " + O + "strong>" + (d.data_actualitzacio || "Actualitzat") + O + "/strong>";
+          "Última sincronització del radar: " + O + "strong>" + (d.actualitzat || "Actualitzat") + O + "/strong>";
 
         if (d.rankings_tendencies && d.rankings_tendencies.length) {
           document.getElementById("admin-tendencies").innerHTML = d.rankings_tendencies.map((r, i) =>
@@ -200,12 +201,12 @@
           ).join("");
         }
 
-        if (d.oportunitats_b2b && d.oportunitats_b2b.length) {
-          document.getElementById("admin-licitacions").innerHTML = d.oportunitats_b2b.map(op =>
+        if (d.licitacions_b2b && d.licitacions_b2b.length) {
+          document.getElementById("admin-licitacions").innerHTML = d.licitacions_b2b.map(op =>
             O + "div class='fila-item'>" +
-              O + "strong style='color:var(--verd-fosc); display:block;'>" + op.titol + O + "/strong>" +
-              O + "span style='font-size:0.8rem; color:var(--gris); display:block; margin:0.2rem 0;'>🏛️ " + op.organisme + " • 📅 " + (op.data || "En curs") + O + "/span>" +
-              (op.enllac ? O + "a href='" + op.enllac + "' target='_blank' style='font-size:0.82rem; font-weight:700; color:var(--terra);'>Veure expedient / font →" + O + "/a>" : "") +
+              O + "strong style='color:var(--verd-fosc); display:block;'>" + (op.expedient || op.titol) + O + "/strong>" +
+              O + "span style='font-size:0.8rem; color:var(--gris); display:block; margin:0.2rem 0;'>🏛️ " + op.organisme + " • 💶 " + (op.pressupost || "Consultar") + " € • 📅 " + (op.data || "") + O + "/span>" +
+              (op.enllac ? O + "a href='" + op.enllac + "' target='_blank' style='font-size:0.82rem; font-weight:700; color:var(--terra);'>Veure expedient oficial →" + O + "/a>" : "") +
             O + "/div>"
           ).join("");
         } else {
