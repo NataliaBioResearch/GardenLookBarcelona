@@ -587,61 +587,34 @@
 <main>
   <!-- # [BLOC 8: SECCIÓ 1 - CATÀLEG SETMANAL DE VIVER] -->
   <section id="setmanal" class="seccio activa">
-    <div class="banner-estat">
-      <strong>📅 Com s'organitzen les comandes setmanals?</strong>
-      <p style="margin-top:4px;">Els <strong>dilluns</strong> realitzem la selecció presencial de les plantes al viver per organitzar les rutes i servir-les agrupades <strong>entre dijous i divendres</strong>.</p>
-      <div class="pildores-info">
-        <span class="pildora">🚚 Transport inclòs en comandes ≥ 150 €</span>
-        <span class="pildora">🔍 Selecció de qualitat al viver</span>
-        <span class="pildora">🤝 Pagament al rebre i revisar</span>
+    <div id="barra-compte-enrere" class="barra-urgencia">⏳ Calculant pròxima ruta d'entregues...</div>
+
+    <div class="banner-foto-whatsapp">
+      <div>
+        <strong style="color:var(--verd-fosc); font-size:0.98rem;">📸 No saps quina planta triar per al teu racó?</strong>
+        <p style="font-size:0.84rem; color:var(--gris); margin-top:0.2rem;">Envia'ns una foto del teu balcó o saló i et preparem una proposta a mida amb el gènere fresc d'aquesta setmana.</p>
       </div>
+      <button class="btn-afegir" style="background:var(--terra);" onclick="enviarFotoRacóWhatsApp()">📲 Enviar foto per WhatsApp</button>
     </div>
 
-    <div id="avis-tancat" class="banner-tancat" style="display:none;">
-      <h2>🔄 Estem al viver fent la selecció setmanal!</h2>
-      <p>Cada dilluns a la nit tanquem el cicle anterior i actualitzem el nou catàleg disponible.</p>
-      <p><strong>Tornem a obrir dimarts al matí amb plantes noves.</strong> Mentrestant, pots encarregar els nostres Lots Prèmium de 150 € o les Caixes d'Hort Urbà!</p>
+    <div class="filtres">
+      <input type="text" id="cercador" placeholder="Cerca per nom de planta (ex. Lavandula, Cyclamen, Monstera...)" oninput="filtrarCataleg(true)" />
+      <select id="filtre-categoria" onchange="filtrarCataleg(true)">
+        <option value="TOTES">Totes les categories</option>
+      </select>
     </div>
 
-    <div id="zona-cataleg">
-      <div class="assistent-ubicacio">
-        <div class="grup-ubicacions">
-          <span>🧭 Ubicació:</span>
-          <button class="btn-ubicacio actiu" onclick="filtreUbicacio('TOT', this)">Totes</button>
-          <button class="btn-ubicacio" onclick="filtreUbicacio('SOL', this)">☀️ Ple sol / Balcó</button>
-          <button class="btn-ubicacio" onclick="filtreUbicacio('INTERIOR', this)">🛋️ Interior</button>
-          <button class="btn-ubicacio" onclick="filtreUbicacio('RESISTENT', this)">🛡️ Principiants</button>
-          <button class="btn-ubicacio" onclick="filtreUbicacio('MASCOTES', this)">🐾 Pet Friendly</button>
-        </div>
-        <button class="btn-assessor" onclick="obrirAssessor()">🪄 Troba la teva planta ideal (Test)</button>
-      </div>
-
-      <div class="barra-filtres">
-        <input type="text" id="cercador" placeholder="Cerca per nom de planta (ex. Lavandula, Cyclamen, Enciam...)" oninput="filtrarCataleg(true)" />
-        <select id="filtre-categoria" onchange="filtrarCataleg(true)">
-          <option value="TOTES">Totes les categories</option>
-        </select>
-        <select id="ordre-preu" onchange="filtrarCataleg(true)">
-          <option value="DEFECTE">Ordre del viver</option>
-          <option value="ASC">Preu: de més baix a més alt</option>
-          <option value="DESC">Preu: de més alt a més baix</option>
-        </select>
-      </div>
-
-      <div class="filtres-rapids">
-        <button class="chip-filtre" onclick="filtreRapid('', this)">Totes</button>
-        <button class="chip-filtre" onclick="filtreRapid('FAVORITS', this)">❤️ Favorits (<span id="comptador-favs">0</span>)</button>
-        <button class="chip-filtre" onclick="filtreRapid('AROMÀTICA', this)">🌿 Aromàtiques</button>
-        <button class="chip-filtre" onclick="filtreRapid('INTERIOR', this)">🪴 Interior</button>
-        <button class="chip-filtre" onclick="filtreRapid('CACTUS', this)">🌵 Cactus i Crasses</button>
-        <button class="chip-filtre" onclick="filtreRapid('TEMPORADA', this)">🌸 Temporada</button>
-        <button class="chip-filtre" onclick="filtreRapid('ARBUSTIVA', this)">🌳 Arbustiva</button>
-      </div>
-
-      <p id="comptador-resultats" class="comptador-resultats"></p>
-      <div id="graella-productes" class="graella"><p>Carregant catàleg setmanal de viver...</p></div>
-      <button id="btn-carregar-mes" class="btn-mes" style="display:none;" onclick="carregarMesProductes()">+ Veure més plantes del catàleg</button>
+    <div style="display:flex; flex-wrap:wrap; gap:0.5rem; margin-bottom:1rem;">
+      <button class="chip-test" onclick="alternarFiltreFavorits(this)">❤️ Favorits (<span id="comptador-favs">0</span>)</button>
+      <button class="chip-test" onclick="alternarFiltrePetFriendly(this)">🐾 Pet Friendly</button>
+      <button class="chip-test" style="background:var(--verd-clar); border-color:var(--verd-mig); color:var(--verd-fosc);" onclick="obrirTestPlanta()">🧭 Test: Troba la teva planta ideal</button>
     </div>
+
+    <p id="comptador-resultats" style="font-size:0.86rem; color:var(--gris); margin-bottom:0.8rem;">Carregant catàleg setmanal del viver...</p>
+
+    <div id="graella-productes" class="graella"></div>
+
+    <button id="btn-carregar-mes" class="btn-secundari" style="display:none; margin:1rem auto; max-width:280px;" onclick="carregarMesProductes()">⬇️ Veure més plantes</button>
   </section>
 
   <!-- # [BLOC 9: SECCIÓ 2 - LOTS PRÈMIUM 150 €] -->
