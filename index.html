@@ -395,202 +395,88 @@
     .estrella-btn { background: var(--verd-clar); border: 1px solid #bfd4c7; color: var(--verd-fosc); padding: 0.4rem 0.75rem; border-radius: 8px; font-weight: 700; cursor: pointer; }
     .estrella-btn.activa { background: var(--verd-fosc); color: var(--blanc); }
 
-    /* # [BLOC 6: PEU DE PÀGINA, CARRETÓ FLOTANT I MODALS] */
-    footer {
-      background: var(--verd-fosc);
-      color: #d8eadf;
-      padding: 2rem 1rem 5.5rem;
-      font-size: 0.86rem;
-      margin-top: 2rem;
+    /* # [BLOC 6: RESPONSIVE MÒBIL I MILLORES VISUALS] */
+    @media (max-width: 640px) {
+      .marca { flex-direction: column; text-align: center; }
+      .accions-post-comanda { grid-template-columns: 1fr; }
     }
-    .footer-inner {
-      max-width: 1180px;
-      margin: 0 auto;
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-      gap: 1.5rem;
-    }
-    footer h4 { color: var(--blanc); margin-bottom: 0.5rem; font-size: 0.98rem; }
 
-    .toast {
-      position: fixed;
-      bottom: 1.25rem;
-      left: 1.25rem;
-      background: var(--verd-fosc);
-      color: var(--blanc);
-      padding: 0.75rem 1.2rem;
-      border-radius: 8px;
-      font-size: 0.9rem;
-      font-weight: 600;
-      box-shadow: 0 4px 12px rgba(0,0,0,0.25);
-      opacity: 0;
-      pointer-events: none;
-      transition: opacity 0.25s ease;
-      z-index: 350;
-    }
-    .toast.visible { opacity: 1; }
-
-    .btn-amunt {
-      display: none;
-      position: fixed;
-      bottom: 4.8rem;
-      right: 1.4rem;
-      background: var(--verd-fosc);
-      color: var(--blanc);
-      border: 2px solid rgba(255,255,255,0.25);
-      width: 44px;
-      height: 44px;
-      border-radius: 50%;
-      font-size: 1.2rem;
-      font-weight: 700;
-      cursor: pointer;
-      box-shadow: 0 3px 10px rgba(0,0,0,0.25);
-      z-index: 190;
-    }
-    .btn-amunt.visible { display: flex; align-items: center; justify-content: center; }
-
-    .carreto-flotant {
-      position: fixed;
-      bottom: 1.25rem;
-      right: 1.25rem;
-      background: var(--terra);
-      color: var(--blanc);
-      border: none;
-      padding: 0.92rem 1.45rem;
-      border-radius: 50px;
-      font-size: 1rem;
-      font-weight: 700;
-      box-shadow: 0 4px 16px rgba(0,0,0,0.3);
-      cursor: pointer;
-      z-index: 200;
-    }
-    .modal, .visor-img {
-      display: none;
-      position: fixed;
-      inset: 0;
-      background: rgba(0,0,0,0.75);
-      z-index: 300;
-      justify-content: center;
-      align-items: center;
-      padding: 1rem;
-    }
-    .modal.obert, .visor-img.obert { display: flex; }
-    .visor-img { background: rgba(0,0,0,0.9); z-index: 400; cursor: zoom-out; }
-    .visor-img img { max-width: 95vw; max-height: 90vh; border-radius: 10px; object-fit: contain; }
-    .modal-contingut {
-      background: var(--blanc);
-      width: 100%;
-      max-width: 580px;
-      max-height: 90vh;
-      overflow-y: auto;
-      border-radius: 14px;
-      padding: 1.5rem;
-    }
-    .item-carreto { display: flex; justify-content: space-between; align-items: center; padding: 0.65rem 0; border-bottom: 1px solid #eee; gap: 0.5rem; }
-    .avis-minim { background: #fffbeb; border: 1px solid #fcd34d; color: #92400e; padding: 0.7rem; border-radius: 8px; font-size: 0.85rem; margin-top: 0.75rem; }
-    .avis-minim.ok { background: var(--verd-clar); border-color: #86efac; color: var(--verd-fosc); }
-
-    .pas-assessor { margin-bottom: 0.95rem; }
-    .pas-assessor h4 { font-size: 0.9rem; color: var(--verd-fosc); margin-bottom: 0.45rem; }
-    .opcions-assessor { display: flex; flex-wrap: wrap; gap: 0.45rem; }
-    .opcio-btn { background: var(--verd-clar); color: var(--verd-fosc); border: 1px solid #bfd4c7; padding: 0.42rem 0.82rem; border-radius: 18px; font-size: 0.81rem; font-weight: 600; cursor: pointer; }
-    .opcio-btn.seleccionat { background: var(--verd-fosc); color: var(--blanc); border-color: var(--verd-fosc); }
-    .resultats-assessor { margin-top: 0.85rem; padding-top: 0.85rem; border-top: 1px solid #e0e6e2; display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 0.7rem; }
-
-    .caixa-suggeriments { margin-top: 0.9rem; padding: 0.85rem; background: #f4f8f5; border: 1px dashed #9ec1ab; border-radius: 10px; }
-    .caixa-suggeriments h4 { font-size: 0.86rem; color: var(--verd-fosc); margin-bottom: 0.55rem; }
-    .llista-suggeriments { display: grid; grid-template-columns: repeat(auto-fit, minmax(145px, 1fr)); gap: 0.55rem; }
-    .mini-sug { background: var(--blanc); border: 1px solid #e0e7e2; border-radius: 8px; padding: 0.55rem; display: flex; flex-direction: column; justify-content: space-between; font-size: 0.78rem; }
-    .mini-sug strong { color: var(--verd-fosc); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
-    .mini-sug-peu { display: flex; justify-content: space-between; align-items: center; margin-top: 0.4rem; }
-    .btn-mini-afegir { background: var(--verd-clar); color: var(--verd-fosc); border: 1px solid var(--verd-mig); padding: 0.2rem 0.5rem; border-radius: 5px; font-weight: 700; font-size: 0.74rem; cursor: pointer; }
-
-    .avis-qualitat { background: #f3f6f4; border-left: 3px solid var(--verd-suau); padding: 0.65rem 0.8rem; font-size: 0.82rem; color: #374151; border-radius: 4px; margin-top: 0.75rem; }
-    .avis-ruta { font-size: 0.8rem; color: var(--verd-mig); font-weight: 600; margin-top: 0.3rem; }
-    .caixa-regal { background: #fff9f2; border: 1px solid #f3d5b5; padding: 0.75rem; border-radius: 8px; margin-top: 0.85rem; }
-    .fila-doble { display: grid; grid-template-columns: 1fr 1fr; gap: 0.65rem; }
-    .form-grup { margin-top: 0.85rem; }
-    .form-grup label { display: block; font-weight: 600; margin-bottom: 0.25rem; font-size: 0.86rem; }
-    .form-grup input, .form-grup select, .form-grup textarea { width: 100%; padding: 0.6rem; border: 1px solid #ccc; border-radius: 6px; font-size: 0.9rem; }
-    .accions-comanda { display: flex; flex-direction: column; gap: 0.55rem; margin-top: 1rem; }
-    .btn-whatsapp { width: 100%; background: #25D366; color: var(--blanc); border: none; padding: 0.95rem; border-radius: 8px; font-size: 1.05rem; font-weight: 700; cursor: pointer; }
-    .btn-secundari { width: 100%; background: var(--verd-clar); color: var(--verd-fosc); border: 1px solid var(--verd-mig); padding: 0.68rem; border-radius: 8px; font-size: 0.9rem; font-weight: 600; cursor: pointer; }
-    .btn-buidar { background: none; border: 1px solid #ccc; color: #666; padding: 0.3rem 0.65rem; border-radius: 6px; font-size: 0.78rem; cursor: pointer; }
-
-    @media (max-width: 768px) {
-      nav { justify-content: flex-start; overflow-x: auto; flex-wrap: nowrap; -webkit-overflow-scrolling: touch; scrollbar-width: none; padding: 0.65rem 0.8rem; }
-      nav::-webkit-scrollbar { display: none; }
-      nav button { flex-shrink: 0; font-size: 0.85rem; }
-      .fila-doble { grid-template-columns: 1fr; }
-      .header-inner { justify-content: center; text-align: center; }
-      .marca { flex-direction: column; }
-    }
-    .badge-mides { background: var(--verd-clar); color: var(--verd-fosc); font-size: 0.72rem; font-weight: 700; padding: 0.18rem 0.5rem; border-radius: 6px; display: inline-block; margin-left: 0.35rem; }
-    .selector-variant { width: 100%; padding: 0.65rem; border: 2px solid var(--verd-mig); border-radius: 10px; font-size: 0.95rem; font-weight: 600; background: #fff; color: var(--verd-fosc); margin: 0.65rem 0; cursor: pointer; }
-    .caixa-substrat { background: #fdf8ee; border: 1px solid #ead8b1; border-radius: 10px; padding: 0.75rem; margin: 0.75rem 0; font-size: 0.85rem; color: #5c4318; }
-    .barra-enviament { background: var(--verd-clar); border-radius: 10px; padding: 0.7rem 0.9rem; margin-bottom: 0.9rem; font-size: 0.85rem; color: var(--verd-fosc); font-weight: 600; }
-    .progres-fons { background: #d1e2d7; height: 8px; border-radius: 99px; overflow: hidden; margin-top: 0.4rem; }
-    .progres-omplert { background: var(--verd-mig); height: 100%; transition: width 0.3s ease; }
-    .flotant-comanda { bottom: 1.2rem; right: 1.2rem; z-index: 90; box-shadow: 0 6px 20px rgba(22, 48, 32, 0.35); }
-    .graella { padding-bottom: 4.5rem; }
-    .test-card-clicable { cursor: pointer; transition: transform 0.15s, box-shadow 0.15s; border: 1px solid #dce6df; border-radius: 10px; padding: 0.65rem; background: #fff; }
-    .test-card-clicable:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(0,0,0,0.08); border-color: var(--verd-mig); }
-    .item-carreto-link { color: var(--verd-fosc); font-weight: 700; text-decoration: underline; cursor: pointer; }
-    /* Restauració de modals, imatges senceres (Lots/Hort) i espaiat de targetes */
+    /* Modals i finestres emergents */
     .modal-fons { display: none; position: fixed; inset: 0; background: rgba(15, 30, 20, 0.65); z-index: 1000; align-items: center; justify-content: center; padding: 1rem; backdrop-filter: blur(3px); }
     .modal-caixa { background: #fff; border-radius: 16px; max-width: 540px; width: 100%; max-height: 90vh; overflow-y: auto; padding: 1.4rem; box-shadow: 0 12px 32px rgba(0,0,0,0.25); }
     .btn-tancar { background: #f1f5f2; border: none; width: 32px; height: 32px; border-radius: 50%; font-weight: 700; cursor: pointer; }
     .chip-test { background: #f4f7f5; border: 1px solid #cbd5ce; padding: 0.45rem 0.85rem; border-radius: 20px; font-size: 0.84rem; font-weight: 600; cursor: pointer; transition: all 0.15s; }
     .chip-test.actiu { background: var(--verd-fosc); color: #fff; border-color: var(--verd-fosc); }
+
+    /* Selector de mides, substrat i fitxa botànica */
+    .badge-mides { background: var(--verd-clar); color: var(--verd-fosc); font-size: 0.72rem; font-weight: 700; padding: 0.18rem 0.5rem; border-radius: 6px; display: inline-block; margin-left: 0.35rem; }
+    .selector-variant { width: 100%; padding: 0.65rem; border: 2px solid var(--verd-mig); border-radius: 10px; font-size: 0.95rem; font-weight: 600; background: #fff; color: var(--verd-fosc); margin: 0.65rem 0; cursor: pointer; }
+    .caixa-substrat { background: #fdf8ee; border: 1px solid #ead8b1; border-radius: 10px; padding: 0.75rem; margin: 0.75rem 0; font-size: 0.85rem; color: #5c4318; }
+
+    /* Targetes del catàleg, imatges senceres (Lots/Hort) i peu amb preu */
     #graella-lots .img-box img, #graella-hort .img-box img { object-fit: contain; background: #fff; padding: 0.35rem; }
     .targeta-peu { display: flex; justify-content: space-between; align-items: center; gap: 0.75rem; margin-top: 0.8rem; padding-top: 0.65rem; border-top: 1px solid #f0f4f1; }
     .targeta-peu .preu { font-size: 1.15rem; font-weight: 800; color: var(--verd-fosc); white-space: nowrap; }
     .targeta-peu .btn-afegir { padding: 0.5rem 0.95rem; white-space: nowrap; }
-    body.lletra-gran { font-size: 118%; }
+    .graella { padding-bottom: 4.5rem; }
+    .flotant-comanda { bottom: 1.2rem; right: 1.2rem; z-index: 90; box-shadow: 0 6px 20px rgba(22, 48, 32, 0.35); }
+
     /* Millores competitives: Urgència, Lot a Mida 150€, Icones ràpides i Garantia */
     .barra-urgencia { background: linear-gradient(90deg, #163020, #2c5e3b); color: #fff; text-align: center; padding: 0.55rem 1rem; font-size: 0.84rem; font-weight: 600; border-radius: 10px; margin-bottom: 1rem; display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 0.6rem; }
     .banner-foto-whatsapp { background: #fff; border: 2px dashed var(--verd-mig); border-radius: 14px; padding: 1rem 1.2rem; margin-bottom: 1.2rem; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.8rem; }
     .icones-clima { display: flex; flex-wrap: wrap; gap: 0.3rem; margin: 0.35rem 0; }
     .pill-clima { background: #f3f6f4; color: #374151; font-size: 0.72rem; font-weight: 600; padding: 0.15rem 0.45rem; border-radius: 5px; }
     .banner-lot-mida { background: linear-gradient(135deg, #eaf3ed, #fdf8ee); border: 2px solid var(--verd-mig); border-radius: 14px; padding: 1.1rem; margin-bottom: 1.2rem; }
+    .barra-enviament { background: var(--verd-clar); border-radius: 10px; padding: 0.7rem 0.9rem; margin-bottom: 0.9rem; font-size: 0.85rem; color: var(--verd-fosc); font-weight: 600; }
+    .progres-fons { background: #d1e2d7; height: 8px; border-radius: 99px; overflow: hidden; margin-top: 0.4rem; }
+    .progres-omplert { background: var(--verd-mig); height: 100%; transition: width 0.3s ease; }
     .segell-garantia { background: #f0fdf4; border: 1px solid #bbf7d0; color: #166534; border-radius: 10px; padding: 0.65rem 0.85rem; font-size: 0.8rem; margin-top: 0.75rem; line-height: 1.4; }
     .accions-post-comanda { display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem; margin-top: 0.65rem; }
-    /* Galeria d'Entregues Reals */
-    .galeria-entregues { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1rem; margin-top: 1rem; }
+    .test-card-clicable { cursor: pointer; transition: transform 0.15s, box-shadow 0.15s; border: 1px solid #dce6df; border-radius: 10px; padding: 0.65rem; background: #fff; }
+    .test-card-clicable:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(0,0,0,0.08); border-color: var(--verd-mig); }
+    .item-carreto-link { color: var(--verd-fosc); font-weight: 700; text-decoration: underline; cursor: pointer; }
+
+    /* Galeria d'Entregues Reals i Accessibilitat A+ */
+
+    ..galeria-entregues { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1rem; margin-top: 1rem; }
     .targeta-entrega { background: #fff; border-radius: 12px; overflow: hidden; border: 1px solid #e2ebe5; box-shadow: 0 2px 8px rgba(0,0,0,0.04); }
     .targeta-entrega img { width: 100%; height: 210px; object-fit: cover; display: block; }
     .entrega-cos { padding: 0.9rem; }
     .entrega-meta { font-size: 0.78rem; color: var(--verd-mig); font-weight: 700; margin-bottom: 0.3rem; }
+    body.lletra-gran { font-size: 118%; }
   </style>
-</head>
-<body>
 
-<!-- # [BLOC 7: CAPÇALERA VISUAL I MENÚ PRINCIPAL] -->
-<header>
-  <div class="header-inner">
+<!-- # [BLOC 7: CAPÇALERA, MENÚ DE NAVEGACIÓ I AVÍS DE DILLUNS] -->
+  <header>
     <div class="marca">
-      <img src="img/logo.jpg" alt="Logo Garden Look Barcelona" class="logo-img" onclick="ampliarImatge(this.src)" />
       <div>
-        <h1>Garden Look Barcelona</h1>
-        <p class="eslogan">Atmosphere, design &amp; maintenance</p>
-        <p class="zona">🌿 Selecció directe de viver del Maresme • Barcelona, Maresme i Girona</p>
+        <h1>🌿 Garden Look Barcelona</h1>
+        <p style="font-size:0.88rem; opacity:0.9;">Selecció botànica directa de viver del Maresme • Entrega pròpia a Barcelona, Maresme i Girona</p>
+      </div>
+      <div style="display:flex; gap:0.5rem; align-items:center;">
+        <button class="btn-secundari" style="background:rgba(255,255,255,0.18); color:#fff; border:1px solid rgba(255,255,255,0.35); padding:0.45rem 0.75rem;" onclick="canviarMidaLletra()" title="Augmentar o reduir la mida de la lletra">A+</button>
+        <button class="btn-secundari" style="background:#25d366; color:#fff; border:none; padding:0.45rem 0.85rem;" onclick="consultaRapidaWhatsApp()">💬 Consulta</button>
       </div>
     </div>
-    <a href="https://instagram.com" target="_blank" class="btn-ig">📸 @gardenlookbarcelona</a>
+
+    <nav>
+      <button class="actiu" onclick="mostrarSeccio('setmanal', this)">🌱 Catàleg Setmanal</button>
+      <button onclick="mostrarSeccio('lots', this)">🏡 Lots Prèmium (150 €)</button>
+      <button onclick="mostrarSeccio('hort', this)">🍅 Hort Urbà i Llavors</button>
+      <button onclick="mostrarSeccio('revista', this)">📰 Revista i Guies</button>
+      <button onclick="mostrarSeccio('quisom', this)">📸 Entregues i Opinions</button>
+      <button onclick="mostrarSeccio('comercos', this)">🏢 Comerços i B2B</button>
+    </nav>
+  </header>
+
+  <div id="banner-tancat" class="banner-estat" style="display:none; background:#fef3c7; border-left:4px solid #d97706; color:#92400e; margin:1rem auto; max-width:1160px;">
+    <strong>🚚 Ara mateix som al viver del Maresme!</strong> Cada dilluns de 08:00 a 14:00 seleccionem personalment el gènere fresc de la setmana. Pots anar preparant la teva comanda i a partir de les 14:00 h tindrem l'estoc actualitzat.
   </div>
-</header>
 
-<nav>
-  <button class="actiu" onclick="mostrarSeccio('setmanal', this)">🌱 Ofertes Setmanals</button>
-  <button onclick="mostrarSeccio('lots', this)">🏡 Lots Prèmium (150 €)</button>
-  <button onclick="mostrarSeccio('hort', this)">🥕 Hort Urbà i Llavors</button>
-  <button onclick="mostrarSeccio('consells', this)">📖 Consells de Cura</button>
-  <button onclick="mostrarSeccio('empreses', this)">🏢 Comerços i Entitats</button>
-  <button onclick="mostrarSeccio('revista', this)">📰 Revista i Guies</button>
-  <button class="btn-lletra" title="Augmentar mida de lletra" onclick="alternarMidaLletra(this)">A+</button>
-</nav>
+  <button class="flotant-comanda" onclick="obrirModal('modal-carreto')">
+    🛒 La meva comanda (<span id="comptador-carreto">0</span>)
+  </button>
 
-<main>
   <!-- # [BLOC 8: SECCIÓ 1 - CATÀLEG SETMANAL DE VIVER] -->
   <section id="setmanal" class="seccio activa">
     <div id="barra-compte-enrere" class="barra-urgencia">⏳ Calculant pròxima ruta d'entregues...</div>
