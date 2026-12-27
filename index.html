@@ -913,6 +913,11 @@
     return (str || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toUpperCase();
   }
 
+  function canviarMidaLletra() {
+    document.body.classList.toggle("lletra-gran");
+    mostrarToast(document.body.classList.contains("lletra-gran") ? "🔍 Lletra gran activada" : "🔍 Mida de lletra normal");
+  }
+
   function mostrarToast(text) {
     let t = document.getElementById("gl-toast");
     if (!t) {
@@ -978,10 +983,31 @@
     return "🌱 <strong>Substrat recomanat:</strong> Substrat universal airejat amb perlita i drenatge al fons del test.";
   }
 
+  function obtenirNomNetEspecie(p) {
+    const nb = (p.nom_botanic || "").toUpperCase();
+    if (nb.includes("ECHINOCACTUS GRUSONII")) return "Seient de sogra";
+    if (nb.includes("ALOE VERA") || nb.includes("ALOE BARBADENSIS")) return "Àloe vera";
+    if (nb.includes("PELARGONIUM")) return "Gerani / Pelargoni";
+    if (nb.includes("VIOLA")) return "Pensament / Viola";
+    if (nb.includes("LAVANDULA")) return "Lavanda";
+    if (nb.includes("ROSMARINUS") || nb.includes("SALVIA ROSMARINUS")) return "Romaní";
+    if (nb.includes("MONSTERA")) return "Costella d'Adam (Monstera)";
+    if (nb.includes("SANSEVIERIA")) return "Llengua de sogra";
+    if (nb.includes("AEONIUM ARBOREUM")) return "Aeonium arbori";
+    if (nb.includes("HIBISCUS")) return "Hibisc";
+    if (nb.includes("DRACAENA")) return "Dràcena";
+    if (p.nom_comu && p.nom_comu.toUpperCase() !== "SEIENT DE SOGRA") return p.nom_comu;
+    const parts = (p.nom_botanic || "").split(" ");
+    return parts.length >= 2 ? (parts[0] + " " + parts[1]) : (p.nom_botanic || "Planta de viver");
+  }
+
   function agruparCatalegPerEspecie(llistaBruta) {
     const grups = new Map();
     llistaBruta.forEach(p => {
-      const clau = (p.nom_botanic || p.nom_comu || p.nom || p.ean).trim().toUpperCase();
+      p.nom_comu = obtenirNomNetEspecie(p);
+      const parts = (p.nom_botanic || "").trim().toUpperCase().split(/\s+/);
+      const clau = parts.length >= 2 ? (parts[0] + " " + parts[1]) : p.nom_comu.toUpperCase();
+
       if (!grups.has(clau)) {
         grups.set(clau, { ...p, variants: [p] });
       } else {
@@ -998,10 +1024,11 @@
   }
 
   function renderitzarTargetes(llista, contenidorId, mostrarBadges) {
+    const O = String.fromCharCode(60);
     const cont = document.getElementById(contenidorId);
     if (!cont) return;
     if (!llista.length) {
-      cont.innerHTML = "<p style='grid-column:1/-1; text-align:center; color:var(--gris); padding:2rem;'>No s'han trobat plantes amb aquests criteris.</p>";
+      cont.innerHTML = O + "p style='grid-column:1/-1; text-align:center; color:var(--gris); padding:2rem;'>No s'han trobat plantes amb aquests criteris." + O + "/p>";
       return;
     }
 
@@ -1012,31 +1039,31 @@
       const numMides = p.variants ? p.variants.length : 1;
 
       const imgHTML = p.imatge
-        ? "<img src='" + p.imatge + "' alt='" + nomPrincipal + "' loading='lazy' onclick=\"obrirFitxaBotanica('" + p.ean + "')\" style='cursor:pointer;' />"
-        : "<div class='sense-foto' onclick=\"obrirFitxaBotanica('" + p.ean + "')\" style='cursor:pointer;'>🌿<span>" + nomPrincipal + "</span></div>";
+        ? O + "img src='" + p.imatge + "' alt='" + nomPrincipal + "' loading='lazy' onclick=\"obrirFitxaBotanica('" + p.ean + "')\" style='cursor:pointer;' />"
+        : O + "div class='sense-foto' onclick=\"obrirFitxaBotanica('" + p.ean + "')\" style='cursor:pointer;'>🌿" + O + "span>" + nomPrincipal + O + "/span>" + O + "/div>";
 
-      return "<article class='targeta'>" +
-        "<div class='img-box'>" +
+      return O + "article class='targeta'>" +
+        O + "div class='img-box'>" +
           imgHTML +
-          "<button class='btn-fav' onclick=\"alternarFavorit('" + p.ean + "', this)\" title='Guardar a favorits'>" + (esFav ? "❤️" : "🤍") + "</button>" +
-        "</div>" +
-        "<div class='targeta-cos'>" +
-          "<div>" +
-            "<span class='etiqueta'>" + p.categoria + "</span>" +
-            (segura ? " <span class='etiqueta' style='background:#dcfce7; color:#166534;'>🐾 Pet Friendly</span>" : "") +
-            (numMides > 1 ? "<span class='badge-mides'>📐 " + numMides + " mides</span>" : "") +
-          "</div>" +
-          "<h3 onclick=\"obrirFitxaBotanica('" + p.ean + "')\" style='cursor:pointer;'>" + nomPrincipal + "</h3>" +
-          (p.nom_botanic ? "<p class='botanic'>" + p.nom_botanic + "</p>" : "") +
-          "<p class='detall'>" + (p.detall || "") + "</p>" +
-          "<div class='targeta-peu'>" +
-            "<span class='preu'>" + (numMides > 1 ? "<small style='font-size:0.72rem; font-weight:500;'>Des de </small>" : "") + p.pvp.toFixed(2).replace(".", ",") + " €</span>" +
+          O + "button class='btn-fav' onclick=\"alternarFavorit('" + p.ean + "', this)\" title='Guardar a favorits'>" + (esFav ? "❤️" : "🤍") + O + "/button>" +
+        O + "/div>" +
+        O + "div class='targeta-cos'>" +
+          O + "div>" +
+            O + "span class='etiqueta'>" + p.categoria + O + "/span>" +
+            (segura ? " " + O + "span class='etiqueta' style='background:#dcfce7; color:#166534;'>🐾 Pet Friendly" + O + "/span>" : "") +
+            (numMides > 1 ? O + "span class='badge-mides'>📐 " + numMides + " mides" + O + "/span>" : "") +
+          O + "/div>" +
+          O + "h3 onclick=\"obrirFitxaBotanica('" + p.ean + "')\" style='cursor:pointer;'>" + nomPrincipal + O + "/h3>" +
+          (p.nom_botanic ? O + "p class='botanic'>" + p.nom_botanic + O + "/p>" : "") +
+          O + "p class='detall'>" + (p.detall || "") + O + "/p>" +
+          O + "div class='targeta-peu'>" +
+            O + "span class='preu'>" + (numMides > 1 ? O + "small style='font-size:0.72rem; font-weight:500;'>Des de " + O + "/small>" : "") + p.pvp.toFixed(2).replace(".", ",") + " €" + O + "/span>" +
             (numMides > 1
-              ? "<button class='btn-afegir' onclick=\"obrirFitxaBotanica('" + p.ean + "')\">Triar mida</button>"
-              : "<button class='btn-afegir' onclick=\"afegirAlCarreto('" + p.ean + "')\">+ Afegir</button>") +
-          "</div>" +
-        "</div>" +
-      "</article>";
+              ? O + "button class='btn-afegir' onclick=\"obrirFitxaBotanica('" + p.ean + "')\">Triar mida" + O + "/button>"
+              : O + "button class='btn-afegir' onclick=\"afegirAlCarreto('" + p.ean + "')\">+ Afegir" + O + "/button>") +
+          O + "/div>" +
+        O + "/div>" +
+      O + "/article>";
     }).join("");
   }
 
@@ -1094,6 +1121,7 @@
   }
 
   function obrirFitxaBotanica(ean) {
+    const O = String.fromCharCode(60);
     const totes = LOTS_FIXOS.concat(HORT_FIXOS, catalegSetmanal);
     const base = totes.find(x => x.ean === ean);
     if (!base) return;
@@ -1105,34 +1133,34 @@
     let selectorHTML = "";
     if (variants.length > 1) {
       selectorHTML =
-        "<label style='font-size:0.84rem; font-weight:700; display:block; margin-top:0.6rem;'>📐 Tria la mida / presentació disponible:</label>" +
-        "<select id='select-variant-fitxa' class='selector-variant' onchange='actualitzarPreuFitxa()'>" +
+        O + "label style='font-size:0.84rem; font-weight:700; display:block; margin-top:0.6rem;'>📐 Tria la mida / presentació disponible:" + O + "/label>" +
+        O + "select id='select-variant-fitxa' class='selector-variant' onchange='actualitzarPreuFitxa()'>" +
           variants.map(v =>
-            "<option value='" + v.ean + "' data-pvp='" + v.pvp + "'>" +
-              (v.detall || "Format estàndard") + " — " + v.pvp.toFixed(2).replace(".", ",") + " €" +
-            "</option>"
+            O + "option value='" + v.ean + "' data-pvp='" + v.pvp + "'>" +
+              (v.nom_botanic || "") + " (" + (v.detall || "Estàndard") + ") — " + v.pvp.toFixed(2).replace(".", ",") + " €" +
+            O + "/option>"
           ).join("") +
-        "</select>";
+        O + "/select>";
     }
 
     const urlCompartir = window.location.origin + window.location.pathname + "?planta=" + base.ean;
 
     document.getElementById("contingut-fitxa").innerHTML =
-      (base.imatge ? "<img src='" + base.imatge + "' alt='" + (base.nom_comu || base.nom) + "' style='width:100%; max-height:240px; object-fit:cover; border-radius:10px; margin-bottom:0.8rem;' />" : "") +
-      "<span class='etiqueta'>" + base.categoria + "</span>" +
-      (segura ? " <span class='etiqueta' style='background:#dcfce7; color:#166534;'>🐾 Pet Friendly</span>" : "") +
-      "<h2 style='margin-top:0.35rem;'>" + (base.nom_comu || base.nom) + "</h2>" +
-      (base.nom_botanic ? "<p style='font-style:italic; color:var(--gris); font-size:0.9rem;'>" + base.nom_botanic + "</p>" : "") +
-      "<p style='margin:0.5rem 0; font-size:0.9rem;'>" + (base.detall || "") + "</p>" +
+      (base.imatge ? O + "img src='" + base.imatge + "' alt='" + (base.nom_comu || base.nom) + "' style='width:100%; max-height:240px; object-fit:contain; background:#fff; border-radius:10px; margin-bottom:0.8rem;' />" : "") +
+      O + "span class='etiqueta'>" + base.categoria + O + "/span>" +
+      (segura ? " " + O + "span class='etiqueta' style='background:#dcfce7; color:#166534;'>🐾 Pet Friendly" + O + "/span>" : "") +
+      O + "h2 style='margin-top:0.35rem;'>" + (base.nom_comu || base.nom) + O + "/h2>" +
+      (base.nom_botanic ? O + "p style='font-style:italic; color:var(--gris); font-size:0.9rem;'>" + base.nom_botanic + O + "/p>" : "") +
+      O + "p style='margin:0.5rem 0; font-size:0.9rem;'>" + (base.detall || "") + O + "/p>" +
       selectorHTML +
-      "<div class='caixa-substrat'>" + recomanarSubstrat(base) + "</div>" +
-      "<div style='display:flex; justify-content:space-between; align-items:center; margin-top:0.9rem; gap:0.5rem; flex-wrap:wrap;'>" +
-        "<strong id='preu-fitxa-actual' style='font-size:1.3rem; color:var(--verd-fosc);'>" + base.pvp.toFixed(2).replace(".", ",") + " €</strong>" +
-        "<div style='display:flex; gap:0.5rem;'>" +
-          "<button class='btn-secundari' style='width:auto;' onclick=\"navigator.clipboard.writeText('" + urlCompartir + "'); mostrarToast('🔗 Enllaç de la planta copiat!')\">🔗 Compartir</button>" +
-          "<button class='btn-afegir' onclick='afegirDesDeFitxa()'>+ Afegir a la comanda</button>" +
-        "</div>" +
-      "</div>";
+      O + "div class='caixa-substrat'>" + recomanarSubstrat(base) + O + "/div>" +
+      O + "div style='display:flex; justify-content:space-between; align-items:center; margin-top:0.9rem; gap:0.5rem; flex-wrap:wrap;'>" +
+        O + "strong id='preu-fitxa-actual' style='font-size:1.3rem; color:var(--verd-fosc);'>" + base.pvp.toFixed(2).replace(".", ",") + " €" + O + "/strong>" +
+        O + "div style='display:flex; gap:0.5rem;'>" +
+          O + "button class='btn-secundari' style='width:auto;' onclick=\"navigator.clipboard.writeText('" + urlCompartir + "'); mostrarToast('🔗 Enllaç de la planta copiat!')\">🔗 Compartir" + O + "/button>" +
+          O + "button class='btn-afegir' onclick='afegirDesDeFitxa()'>+ Afegir a la comanda" + O + "/button>" +
+        O + "/div>" +
+      O + "/div>";
 
     document.getElementById("modal-fitxa").dataset.eanActual = base.ean;
     document.getElementById("modal-fitxa").style.display = "flex";
@@ -1183,6 +1211,7 @@
   }
 
   function renderitzarCarreto() {
+    const O = String.fromCharCode(60);
     const llistaEl = document.getElementById("llista-carreto");
     const items = Object.values(carreto);
     let total = 0;
@@ -1199,41 +1228,41 @@
     const falta = Math.max(0, 60 - total);
     const percent = Math.min(100, Math.round((total / 60) * 100));
     const barraHTML = total === 0 ? "" :
-      "<div class='barra-enviament'>" +
+      O + "div class='barra-enviament'>" +
         (falta > 0
-          ? "🚚 Et falten <strong>" + falta.toFixed(2).replace(".", ",") + " €</strong> per arribar als 60 € de comanda mínima / transport VIP gratuït."
-          : "🎉 <strong>Enhorabona!</strong> Tens transport propi VIP gratuït a Barcelona, Maresme i Girona.") +
-        "<div class='progres-fons'><div class='progres-omplert' style='width:" + percent + "%;'></div></div>" +
-      "</div>";
+          ? "🚚 Et falten " + O + "strong>" + falta.toFixed(2).replace(".", ",") + " €" + O + "/strong> per arribar als 60 € de comanda mínima / transport VIP gratuït."
+          : "🎉 " + O + "strong>Enhorabona!" + O + "/strong> Tens transport propi VIP gratuït a Barcelona, Maresme i Girona.") +
+        O + "div class='progres-fons'>" + O + "div class='progres-omplert' style='width:" + percent + "%;'>" + O + "/div>" + O + "/div>" +
+      O + "/div>";
 
     if (!items.length) {
-      llistaEl.innerHTML = "<p style='color:var(--gris); text-align:center; padding:1rem 0;'>Encara no has afegit cap planta ni lot.</p>";
+      llistaEl.innerHTML = O + "p style='color:var(--gris); text-align:center; padding:1rem 0;'>Encara no has afegit cap planta ni lot." + O + "/p>";
       return;
     }
 
     llistaEl.innerHTML = barraHTML + items.map(it =>
-      "<div style='display:flex; justify-content:space-between; align-items:center; padding:0.6rem 0; border-bottom:1px solid #eee; gap:0.5rem;'>" +
-        "<div>" +
-          "<span class='item-carreto-link' onclick=\"tancarModal('modal-carreto'); obrirFitxaBotanica('" + it.ean + "')\">" + it.nom + "</span>" +
-          "<div style='font-size:0.78rem; color:var(--gris);'>" + (it.detall || "") + " • " + it.pvp.toFixed(2).replace(".", ",") + " €/ud</div>" +
-        "</div>" +
-        "<div style='display:flex; align-items:center; gap:0.35rem;'>" +
-          "<button class='btn-secundari' style='padding:0.2rem 0.55rem;' onclick=\"canviarQuantitat('" + it.ean + "', -1)\">-</button>" +
-          "<strong>" + it.quantitat + "</strong>" +
-          "<button class='btn-secundari' style='padding:0.2rem 0.55rem;' onclick=\"canviarQuantitat('" + it.ean + "', 1)\">+</button>" +
-        "</div>" +
-      "</div>"
+      O + "div style='display:flex; justify-content:space-between; align-items:center; padding:0.6rem 0; border-bottom:1px solid #eee; gap:0.5rem;'>" +
+        O + "div>" +
+          O + "span class='item-carreto-link' onclick=\"tancarModal('modal-carreto'); obrirFitxaBotanica('" + it.ean + "')\">" + it.nom + O + "/span>" +
+          O + "div style='font-size:0.78rem; color:var(--gris);'>" + (it.detall || "") + " • " + it.pvp.toFixed(2).replace(".", ",") + " €/ud" + O + "/div>" +
+        O + "/div>" +
+        O + "div style='display:flex; align-items:center; gap:0.35rem;'>" +
+          O + "button class='btn-secundari' style='padding:0.2rem 0.55rem;' onclick=\"canviarQuantitat('" + it.ean + "', -1)\">-" + O + "/button>" +
+          O + "strong>" + it.quantitat + O + "/strong>" +
+          O + "button class='btn-secundari' style='padding:0.2rem 0.55rem;' onclick=\"canviarQuantitat('" + it.ean + "', 1)\">+" + O + "/button>" +
+        O + "/div>" +
+      O + "/div>"
     ).join("") +
-    "<div style='margin-top:0.8rem;'>" +
-      "<label style='font-size:0.82rem; font-weight:700;'>🕒 Franja horària preferida (Dijous o Divendres):</label>" +
-      "<select id='franja-entrega' style='width:100%; padding:0.55rem; border:1px solid #ccc; border-radius:8px; margin-top:0.3rem;'>" +
-        "<option value='Dijous matí (09:30 - 13:30)'>Dijous matí (09:30 - 13:30)</option>" +
-        "<option value='Dijous tarda (16:00 - 20:00)'>Dijous tarda (16:00 - 20:00)</option>" +
-        "<option value='Divendres matí (09:30 - 13:30)'>Divendres matí (09:30 - 13:30)</option>" +
-        "<option value='Divendres tarda (16:00 - 20:00)'>Divendres tarda (16:00 - 20:00)</option>" +
-        "<option value='Flexible (qualsevol franja)'>Flexible (qualsevol franja)</option>" +
-      "</select>" +
-    "</div>";
+    O + "div style='margin-top:0.8rem;'>" +
+      O + "label style='font-size:0.82rem; font-weight:700;'>🕒 Franja horària preferida (Dijous o Divendres):" + O + "/label>" +
+      O + "select id='franja-entrega' style='width:100%; padding:0.55rem; border:1px solid #ccc; border-radius:8px; margin-top:0.3rem;'>" +
+        O + "option value='Dijous matí (09:30 - 13:30)'>Dijous matí (09:30 - 13:30)" + O + "/option>" +
+        O + "option value='Dijous tarda (16:00 - 20:00)'>Dijous tarda (16:00 - 20:00)" + O + "/option>" +
+        O + "option value='Divendres matí (09:30 - 13:30)'>Divendres matí (09:30 - 13:30)" + O + "/option>" +
+        O + "option value='Divendres tarda (16:00 - 20:00)'>Divendres tarda (16:00 - 20:00)" + O + "/option>" +
+        O + "option value='Flexible (qualsevol franja)'>Flexible (qualsevol franja)" + O + "/option>" +
+      O + "/select>" +
+    O + "/div>";
   }
 
   function enviarPerWhatsApp() {
@@ -1295,10 +1324,11 @@
   }
 
   function obrirTestPlanta() {
+    const O = String.fromCharCode(60);
     criterisTest.clear();
     document.querySelectorAll("#modal-test .chip-test").forEach(b => b.classList.remove("actiu"));
     document.getElementById("resultats-test").innerHTML =
-      "<p style='color:var(--gris); font-size:0.9rem; padding:0.5rem 0;'>👆 Marca una o més opcions de dalt per descobrir les plantes que millor encaixen amb el teu espai.</p>";
+      O + "p style='color:var(--gris); font-size:0.9rem; padding:0.5rem 0;'>👆 Marca una o més opcions de dalt per descobrir les plantes que millor encaixen amb el teu espai." + O + "/p>";
     document.getElementById("modal-test").style.display = "flex";
   }
 
@@ -1314,9 +1344,10 @@
   }
 
   function executarTestPlanta() {
+    const O = String.fromCharCode(60);
     const contenidor = document.getElementById("resultats-test");
     if (criterisTest.size === 0) {
-      contenidor.innerHTML = "<p style='color:var(--gris); font-size:0.9rem;'>👆 Tria com a mínim un criteri per veure recomanacions.</p>";
+      contenidor.innerHTML = O + "p style='color:var(--gris); font-size:0.9rem;'>👆 Tria com a mínim un criteri per veure recomanacions." + O + "/p>";
       return;
     }
 
@@ -1343,21 +1374,21 @@
     }).filter(x => x.punts > 0).sort((a, b) => b.punts - a.punts).slice(0, 6);
 
     if (!puntuades.length) {
-      contenidor.innerHTML = "<p style='font-size:0.9rem;'>No hem trobat coincidències exactes amb tants filtres junts. Prova de desmarcar-ne algun!</p>";
+      contenidor.innerHTML = O + "p style='font-size:0.9rem;'>No hem trobat coincidències exactes amb tants filtres junts. Prova de desmarcar-ne algun!" + O + "/p>";
       return;
     }
 
-    contenidor.innerHTML = "<div style='display:grid; grid-template-columns:repeat(auto-fit, minmax(160px, 1fr)); gap:0.75rem; margin-top:0.6rem;'>" +
+    contenidor.innerHTML = O + "div style='display:grid; grid-template-columns:repeat(auto-fit, minmax(160px, 1fr)); gap:0.75rem; margin-top:0.6rem;'>" +
       puntuades.map(item => {
         const p = item.planta;
-        return "<div class='test-card-clicable' onclick=\"tancarModal('modal-test'); obrirFitxaBotanica('" + p.ean + "')\">" +
-          "<strong style='font-size:0.9rem; color:var(--verd-fosc); display:block;'>" + (p.nom_comu || p.nom) + "</strong>" +
-          "<span style='font-size:0.75rem; color:var(--gris); display:block; margin:0.2rem 0;'>" + (p.nom_botanic || "") + "</span>" +
-          "<span style='font-weight:700; color:var(--verd-mig); font-size:0.88rem;'>" + (p.variants.length > 1 ? "Des de " : "") + p.pvp.toFixed(2).replace(".", ",") + " €</span>" +
-          "<span style='display:block; font-size:0.74rem; color:var(--terra); margin-top:0.25rem; font-weight:600;'>👆 Veure fitxa i mides →</span>" +
-        "</div>";
+        return O + "div class='test-card-clicable' onclick=\"tancarModal('modal-test'); obrirFitxaBotanica('" + p.ean + "')\">" +
+          O + "strong style='font-size:0.9rem; color:var(--verd-fosc); display:block;'>" + (p.nom_comu || p.nom) + O + "/strong>" +
+          O + "span style='font-size:0.75rem; color:var(--gris); display:block; margin:0.2rem 0;'>" + (p.nom_botanic || "") + O + "/span>" +
+          O + "span style='font-weight:700; color:var(--verd-mig); font-size:0.88rem;'>" + (p.variants.length > 1 ? "Des de " : "") + p.pvp.toFixed(2).replace(".", ",") + " €" + O + "/span>" +
+          O + "span style='display:block; font-size:0.74rem; color:var(--terra); margin-top:0.25rem; font-weight:600;'>👆 Veure fitxa i mides →" + O + "/span>" +
+        O + "/div>";
       }).join("") +
-    "</div>";
+    O + "/div>";
   }
 
   function cercarGuiaAlCataleg(tema) {
@@ -1424,15 +1455,41 @@
         document.getElementById("web-guies").innerHTML = d.guies_editorials.map((g, i) => {
           const temaSegur = g.tema.replace(/'/g, "\\'");
           const idArt = "art-guia-" + i;
+          const t = g.tema.toLowerCase();
+          let paraules = ["lavandula"];
+          if (t.includes("platycerium") || t.includes("banya")) paraules = ["platycerium", "nephrolepis", "asplenium"];
+          else if (t.includes("lithops") || t.includes("pedres")) paraules = ["lithops", "echinocactus", "echeveria", "crassula", "aeonium"];
+          else if (t.includes("carnívores")) paraules = ["dionaea", "nepenthes", "sarracenia", "drosera"];
+          else if (t.includes("orquídies")) paraules = ["orchid", "phalaenopsis", "gaura", "salvia"];
+          else if (t.includes("antimosquits")) paraules = ["pelargonium", "lavandula", "rosmarinus", "mentha", "ocimum"];
+          else if (t.includes("ocells")) paraules = ["arbutus", "nandina", "pyracantha", "buddleja", "salvia"];
+          else if (t.includes("fàcils")) paraules = ["epipremnum", "zamioculcas", "chlorophytum", "sansevieria", "rosmarinus"];
+          else if (t.includes("vent") || t.includes("maresme")) paraules = ["teucrium", "westringia", "lavandula", "gaura", "stipa"];
+          else if (t.includes("salut")) paraules = ["spathiphyllum", "nephrolepis", "ficus", "areca", "calathea"];
+
+          const relacionades = catalegAgrupat.filter(p => {
+            const tot = ((p.nom_botanic || "") + " " + (p.nom_comu || "")).toLowerCase();
+            return paraules.some(k => tot.includes(k));
+          }).slice(0, 3);
+
+          const miniFitxesHTML = relacionades.length
+            ? O + "div style='display:flex; flex-wrap:wrap; gap:0.4rem; margin-bottom:0.7rem;'>" +
+                relacionades.map(rel =>
+                  O + "button class='chip-test' style='font-size:0.78rem; padding:0.3rem 0.65rem;' onclick=\"obrirFitxaBotanica('" + rel.ean + "')\">🛒 " + rel.nom_comu + " (" + rel.pvp.toFixed(2).replace(".", ",") + " €)" + O + "/button>"
+                ).join("") +
+              O + "/div>"
+            : "";
+
           return O + "div class='consell-card'>" +
             O + "span class='etiqueta'>" + g.etiqueta + O + "/span>" +
             O + "h4>" + g.tema + O + "/h4>" +
             O + "p style='font-size:0.86rem; margin:0.35rem 0 0.65rem;'>" + g.resum + O + "/p>" +
+            miniFitxesHTML +
             (g.article_complet ? O + "div id='" + idArt + "' style='display:none; background:var(--crema); padding:0.85rem; border-radius:8px; font-size:0.86rem; line-height:1.55; margin-bottom:0.75rem; border-left:3px solid var(--verd-mig);'>" + g.article_complet + O + "/div>" : "") +
             O + "div style='display:flex; flex-wrap:wrap; gap:0.4rem;'>" +
               (g.article_complet ? O + "button class='btn-secundari' style='width:auto; padding:0.4rem 0.75rem; font-size:0.82rem;' onclick=\"alternarArticleRevista('" + idArt + "')\">📖 Llegir guia completa" + O + "/button>" : "") +
-              O + "button class='btn-secundari' style='width:auto; padding:0.4rem 0.75rem; font-size:0.82rem;' onclick=\"cercarGuiaAlCataleg('" + temaSegur + "')\">🔍 Veure aquestes plantes al catàleg" + O + "/button>" +
-              O + "button class='btn-afegir' style='padding:0.4rem 0.75rem; font-size:0.82rem;' onclick=\"mostrarSeccio('lots', null)\">🏡 Veure Lots Prèmium (150 €)" + O + "/button>" +
+              O + "button class='btn-secundari' style='width:auto; padding:0.4rem 0.75rem; font-size:0.82rem;' onclick=\"cercarGuiaAlCataleg('" + temaSegur + "')\">🔍 Totes al catàleg" + O + "/button>" +
+              O + "button class='btn-afegir' style='padding:0.4rem 0.75rem; font-size:0.82rem;' onclick=\"mostrarSeccio('lots', null)\">🏡 Lots 150 €" + O + "/button>" +
             O + "/div>" +
           O + "/div>";
         }).join("");
@@ -1457,6 +1514,54 @@
       }
     } catch (err) {}
   }
+
+  /* # [BLOC 18: ARRANQUEDA I CÀRREGA DEL CATÀLEG] */
+  function comprovarHorari() {
+    const ara = new Date();
+    const dia = ara.getDay();
+    const hora = ara.getHours();
+    const banner = document.getElementById("banner-tancat");
+    if (banner && dia === 1 && hora < 14) {
+      banner.style.display = "block";
+    }
+  }
+
+  async function carregarCataleg() {
+    const O = String.fromCharCode(60);
+    renderitzarTargetes(LOTS_FIXOS, "graella-lots", false);
+    renderitzarTargetes(HORT_FIXOS, "graella-hort", false);
+    renderitzarCarreto();
+    document.getElementById("comptador-favs").textContent = favorits.size;
+
+    try {
+      const res = await fetch("data/cataleg.json?v=" + Date.now());
+      if (!res.ok) throw new Error("Sense catàleg");
+      catalegSetmanal = await res.json();
+      catalegAgrupat = agruparCatalegPerEspecie(catalegSetmanal);
+
+      const cats = Array.from(new Set(catalegAgrupat.map(p => p.categoria))).sort();
+      const sel = document.getElementById("filtre-categoria");
+      sel.innerHTML = O + "option value='TOTES'>Totes les categories (" + catalegAgrupat.length + ")" + O + "/option>" +
+        cats.map(c => O + "option value='" + c + "'>" + c + O + "/option>").join("");
+
+      filtrarCataleg(true);
+
+      const params = new URLSearchParams(window.location.search);
+      const plantaDirecta = params.get("planta");
+      if (plantaDirecta) {
+        setTimeout(() => obrirFitxaBotanica(plantaDirecta), 300);
+      }
+    } catch (e) {
+      document.getElementById("comptador-resultats").textContent = "Actualitzant disponibilitat setmanal del viver...";
+    }
+    carregarRevistaIGuies();
+  }
+
+  comprovarHorari();
+  carregarCataleg();
+</script>
+</body>
+</html>
 
   /* # [BLOC 18: ARRANQUEDA I CÀRREGA DEL CATÀLEG] */
   function comprovarHorari() {
