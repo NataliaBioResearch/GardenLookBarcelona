@@ -1517,6 +1517,141 @@
       }
     } catch (err) {}
   }
+  let modeLotAMida = false;
+
+  function obtenirIconesClima(p) {
+    const O = String.fromCharCode(60);
+    const tot = normalitzarText((p.nom_botanic || "") + " " + (p.categoria || "") + " " + (p.detall || ""));
+    const tags = new Array();
+
+    if (tot.includes("INTERIOR") || tot.includes("MONSTERA") || tot.includes("FICUS") || tot.includes("CALATHEA") || tot.includes("SPATHIPHYLLUM")) {
+      tags.push("🏠 Interior lluminós");
+    } else if (tot.includes("CACTUS") || tot.includes("MEDITERR") || tot.includes("AROM") || tot.includes("LAVANDULA") || tot.includes("ROSMARINUS")) {
+      tags.push("☀️ Ple sol");
+    } else {
+      tags.push("⛅ Sol / Semiombra");
+    }
+
+    if (tot.includes("CACTUS") || tot.includes("ALOE") || tot.includes("SANSEVIERIA") || tot.includes("ZAMIOCULCAS") || tot.includes("LAVANDULA")) {
+      tags.push("💧 Reg baix");
+    } else {
+      tags.push("💧 Reg moderat");
+    }
+
+    if (tot.includes("FLOR") || tot.includes("ORCHID") || tot.includes("HIBISCUS") || tot.includes("GAURA") || tot.includes("CYCLAMEN")) {
+      tags.push("🌸 Floració");
+    }
+
+    return O + "div class='icones-clima'>" +
+      tags.map(t => O + "span class='pill-clima'>" + t + O + "/span>").join("") +
+    O + "/div>";
+  }
+
+  function actualitzarComptadorRuta() {
+    const el = document.getElementById("barra-compte-enrere");
+    if (!el) return;
+    const ara = new Date();
+    const dia = ara.getDay();
+    let diesFinsDimecres = (3 - dia + 7) % 7;
+    if (diesFinsDimecres === 0 && ara.getHours() >= 20) diesFinsDimecres = 7;
+
+    const textDies = diesFinsDimecres === 0 ? "AVUI abans de les 20:00 h" : (diesFinsDimecres === 1 ? "DEMÀ dimecres (20:00 h)" : "d'aquí a " + diesFinsDimecres + " dies (dimecres 20:00 h)");
+    el.innerHTML = "⏳ Encarrega abans de <strong>" + textDies + "</strong> per rebre la teva comanda a la ruta de <strong>Dijous / Divendres</strong> • 🚚 Transport propi VIP";
+  }
+
+  function enviarFotoRacóWhatsApp() {
+    const telefon = atob(TELEFON_B64);
+    const msg = "📸 Hola Garden Look Barcelona! Us envio una foto del meu balcó / racó de casa perquè m'aconselleu quines plantes d'aquesta setmana hi quedarien millor.";
+    window.open("https://" + "wa.me" + "/" + telefon + "?text=" + encodeURIComponent(msg), "_blank");
+  }
+
+  function iniciarLotAMida() {
+    modeLotAMida = true;
+    mostrarSeccio("setmanal", null);
+    actualitzarBarraLotAMida();
+    mostrarToast("🎨 Mode Lot a Mida activat! Ves afegint plantes fins a 150 €");
+  }
+
+  function actualitzarBarraLotAMida() {
+    const O = String.fromCharCode(60);
+    const box = document.getElementById("estat-lot-mida");
+    if (!box) return;
+    const total = Object.values(carreto).reduce((acc, it) => acc + (it.pvp * it.quantitat), 0);
+    if (!modeLotAMida && total === 0) {
+      box.style.display = "none";
+      return;
+    }
+    box.style.display = "block";
+    const falta = Math.max(0, 150 - total);
+    const pct = Math.min(100, Math.round((total / 150) * 100));
+    box.innerHTML =
+      O + "div style='background:#fff; padding:0.75rem; border-radius:10px; border:1px solid #cbd5ce;'>" +
+        O + "div style='display:flex; justify-content:space-between; font-size:0.85rem; font-weight:700;'>" +
+          O + "span>Progrés del teu Lot a Mida: " + total.toFixed(2).replace(".", ",") + " € / 150,00 €" + O + "/span>" +
+          O + "span style='color:" + (falta === 0 ? "#16a34a" : "var(--terra)") + ";'>" +
+            (falta === 0 ? "✅ TRANSPORT VIP INCLÒS!" : "Falten " + falta.toFixed(2).replace(".", ",") + " €") +
+          O + "/span>" +
+        O + "/div>" +
+        O + "div class='progres-fons'>" + O + "div class='progres-omplert' style='width:" + pct + "%;'>" + O + "/div>" + O + "/div>" +
+      O + "/div>";
+  }
+
+  function imprimirGuiaCuresComanda() {
+    const items = Object.values(carreto);
+    if (!items.length) return alert("Afegeix almenys una planta a la comanda per generar la seva guia de cures.");
+
+    const finestra = window.open("", "_blank");
+    const fitxes = items.map(it => {
+      const plena = catalegSetmanal.find(p => p.ean === it.ean) || it;
+      const substrat = recomanarSubstrat(plena);
+      return "<div style='border:1px solid #d1dfd6; border-radius:10px; padding:12px; margin-bottom:12px;'>" +
+        "<h3 style='margin:0 0 4px; color:#163020;'>" + it.quantitat + "x " + it.nom + "</h3>" +
+        (plena.nom_botanic ? "<p style='margin:0 0 6px; font-style:italic; color:#555; font-size:13px;'>" + plena.nom_botanic + "</p>" : "") +
+        "<p style='margin:0; font-size:13px;'>" + substrat + "</p>" +
+      "</div>";
+    }).join("");
+
+    finestra.document.write(
+      "<html><head><title>Guia de Cures - Garden Look Barcelona</title></head>" +
+      "<body style='font-family:sans-serif; max-width:700px; margin:20px auto; color:#1c241e;'>" +
+        "<h1 style='color:#163020; border-bottom:2px solid #2c5e3b; padding-bottom:8px;'>🌿 Guia Personalitzada de Cures — Garden Look Barcelona</h1>" +
+        "<p style='font-size:14px; color:#444;'>Gràcies per confiar en planta viva directa del viver del Maresme. Aquí tens les recomanacions bàsiques per a les teves plantes:</p>" +
+        fitxes +
+        "<p style='font-size:12px; color:#666; margin-top:20px;'>Dubtes de reg o ubicació? Escriu-nos per WhatsApp i t'ajudem encantats.</p>" +
+        "<script>window.print();<\/script>" +
+      "</body></html>"
+    );
+    finestra.document.close();
+  }
+
+  function descarregarCalendariEntrega() {
+    const franja = document.getElementById("franja-entrega") ? document.getElementById("franja-entrega").value : "Dijous o Divendres";
+    const ara = new Date();
+    const diesFinsDijous = (4 - ara.getDay() + 7) % 7 || 7;
+    const dataEntrega = new Date(ara.getFullYear(), ara.getMonth(), ara.getDate() + diesFinsDijous);
+    const yyyy = dataEntrega.getFullYear();
+    const mm = String(dataEntrega.getMonth() + 1).padStart(2, "0");
+    const dd = String(dataEntrega.getDate()).padStart(2, "0");
+    const dataStr = "" + yyyy + mm + dd;
+
+    const ics = [
+      "BEGIN:VCALENDAR",
+      "VERSION:2.0",
+      "BEGIN:VEVENT",
+      "DTSTART:" + dataStr + "T093000",
+      "DTEND:" + dataStr + "T133000",
+      "SUMMARY:🌿 Entrega Plantes Garden Look Barcelona (" + franja + ")",
+      "DESCRIPTION:Recepció de comanda de plantes vives directes del viver del Maresme. Revisió i pagament a l'entrega.",
+      "END:VEVENT",
+      "END:VCALENDAR"
+    ].join("\r\n");
+
+    const blob = new Blob([ics], { type: "text/calendar;charset=utf-8" });
+    const link = document.createElement("a");
+    link.href = URL.createObjectURL(blob);
+    link.download = "entrega-garden-look.ics";
+    link.click();
+  }
 
   /* # [BLOC 18: ARRANQUEDA I CÀRREGA DEL CATÀLEG] */
   function comprovarHorari() {
