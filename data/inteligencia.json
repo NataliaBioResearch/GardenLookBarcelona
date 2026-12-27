@@ -1,5 +1,5 @@
 {
-  "actualitzat": "2026-12-27 05:46",
+  "actualitzat": "2026-12-27 06:15",
   "meta_api_activa": false,
   "calendari_mes": {
     "mes": "Desembre",
@@ -244,72 +244,72 @@
   "rankings_tendencies": [
     {
       "planta_o_tema": "Romaní",
-      "index_actual": 62.8,
-      "index_anterior": 55.4,
-      "variacio_percentatge": 13.2,
+      "index_actual": 63.6,
+      "index_anterior": 55.7,
+      "variacio_percentatge": 14.0,
       "tendencia": "PUJA"
     },
     {
       "planta_o_tema": "Olivera",
       "index_actual": 11.3,
-      "index_anterior": 11.9,
-      "variacio_percentatge": -5.3,
+      "index_anterior": 12.1,
+      "variacio_percentatge": -6.7,
       "tendencia": "BAIXA"
     },
     {
       "planta_o_tema": "Monstera (Costella d'Adam)",
-      "index_actual": 16.7,
-      "index_anterior": 18.2,
-      "variacio_percentatge": -8.5,
+      "index_actual": 14.7,
+      "index_anterior": 16.1,
+      "variacio_percentatge": -8.9,
       "tendencia": "BAIXA"
     },
     {
       "planta_o_tema": "Ficus d'interior",
-      "index_actual": 24.6,
-      "index_anterior": 29.4,
-      "variacio_percentatge": -16.2,
+      "index_actual": 21.6,
+      "index_anterior": 25.8,
+      "variacio_percentatge": -16.5,
       "tendencia": "BAIXA"
     },
     {
       "planta_o_tema": "Cactus i crasses",
-      "index_actual": 60.3,
-      "index_anterior": 75.3,
-      "variacio_percentatge": -19.9,
+      "index_actual": 55.0,
+      "index_anterior": 66.4,
+      "variacio_percentatge": -17.2,
       "tendencia": "BAIXA"
     },
     {
       "planta_o_tema": "Orquídies",
-      "index_actual": 15.5,
-      "index_anterior": 19.6,
-      "variacio_percentatge": -20.9,
+      "index_actual": 14.7,
+      "index_anterior": 18.0,
+      "variacio_percentatge": -17.9,
       "tendencia": "BAIXA"
     },
     {
       "planta_o_tema": "Àloe vera",
-      "index_actual": 46.2,
-      "index_anterior": 60.1,
-      "variacio_percentatge": -23.1,
+      "index_actual": 41.3,
+      "index_anterior": 53.3,
+      "variacio_percentatge": -22.4,
+      "tendencia": "BAIXA"
+    },
+    {
+      "planta_o_tema": "Gessamí",
+      "index_actual": 5.2,
+      "index_anterior": 6.7,
+      "variacio_percentatge": -22.5,
       "tendencia": "BAIXA"
     },
     {
       "planta_o_tema": "Plantes d'interior",
       "index_actual": 2.9,
-      "index_anterior": 3.9,
-      "variacio_percentatge": -25.5,
-      "tendencia": "BAIXA"
-    },
-    {
-      "planta_o_tema": "Gessamí",
-      "index_actual": 5.0,
-      "index_anterior": 6.7,
-      "variacio_percentatge": -25.8,
+      "index_anterior": 3.7,
+      "variacio_percentatge": -22.8,
       "tendencia": "BAIXA"
     },
     {
       "planta_o_tema": "Lavanda mediterrània",
-      "index_actual": 9.4,
+      "index_actual": 9.5,
       "index_anterior": 13.1,
-      "variacio_percentatge": -27.8,
+      "variacio_percentatge": -27.5,
       "tendencia": "BAIXA"
     }
   ],
@@ -331,44 +331,12 @@
       "enllac": "https://pubmed.ncbi.nlm.nih.gov/43172133/"
     },
     {
-      "pmid": "42995421",
-      "titol_original": "Multidimensional behavioral signatures of Culex quinquefasciatus (Diptera: Culicidae) in response to botanical volatiles reveal divergent patterns of mosquito displacement and behavioral disturbance.",
-      "revista": "J Med Entomol",
-      "data_publicacio": "2026 Nov 6",
-      "idea_article_web": "Plantes repel·lents naturals de mosquits i vespes",
-      "enllac": "https://pubmed.ncbi.nlm.nih.gov/42995421/"
-    },
-    {
-      "pmid": "42244250",
-      "titol_original": "Transcriptional responses of Aedes aegypti chemosensory tissues in response to volatile DEET and citronella oil.",
-      "revista": "Insect Mol Biol",
-      "data_publicacio": "2026 Oct",
-      "idea_article_web": "Plantes repel·lents naturals de mosquits i vespes",
-      "enllac": "https://pubmed.ncbi.nlm.nih.gov/42244250/"
-    },
-    {
       "pmid": "40003451",
       "titol_original": "Home Environment as a Therapeutic Target for Prevention and Treatment of Chronic Diseases: Delivering Restorative Living Spaces, Patient Education and Self-Care by Bridging Biophilic Design, E-Commerce and Digital Health Technologies.",
       "revista": "Int J Environ Res Public Health",
       "data_publicacio": "2025 Feb 5",
       "idea_article_web": "Benestar emocional i reducció d'estrès amb plantes",
       "enllac": "https://pubmed.ncbi.nlm.nih.gov/40003451/"
-    },
-    {
-      "pmid": "35810452",
-      "titol_original": "Rarity begets rarity: Social and environmental drivers of rare organisms in cities.",
-      "revista": "Ecol Appl",
-      "data_publicacio": "2022 Dec",
-      "idea_article_web": "Plantes d'exterior que atrauen ocells i papallones",
-      "enllac": "https://pubmed.ncbi.nlm.nih.gov/35810452/"
-    },
-    {
-      "pmid": "34938491",
-      "titol_original": "Functional diversity and habitat preferences of native grassland plants and ground-dwelling invertebrates in private gardens along an urbanization gradient.",
-      "revista": "Ecol Evol",
-      "data_publicacio": "2021 Dec",
-      "idea_article_web": "Plantes d'exterior que atrauen ocells i papallones",
-      "enllac": "https://pubmed.ncbi.nlm.nih.gov/34938491/"
     }
   ],
   "licitacions_b2b": [
@@ -392,13 +360,6 @@
       "pressupost": "812588.31",
       "data": "2026-11-03",
       "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/92161a92-5284-487e-b1b2-d06e785f61aa/300911995"
-    },
-    {
-      "organisme": "Tractament de Residus i d'Aigües Residuals del Sistema de Girona, SA",
-      "expedient": "Servei de neteja jardineria",
-      "pressupost": "14900",
-      "data": "2026-12-27",
-      "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/a94423bd-83d5-4f7c-9aba-3dc8dabc0f6a/300825138"
     },
     {
       "organisme": "Ajuntament de Palafolls",
@@ -429,6 +390,48 @@
       "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/e03cc79c-86ff-4287-a816-7bf71d324d5e/300927389"
     },
     {
+      "organisme": "Ajuntament de Sant Vicenç de Montalt",
+      "expedient": "AD SUBMINISTRAMENT MATERIALS AGRICOLES I JARDINERIA",
+      "pressupost": "4297.5",
+      "data": "2026-12-27",
+      "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/b510b4b9-00e6-474d-801a-4c324ba8d322/300932356"
+    },
+    {
+      "organisme": "Fundació Privada Institut de Formació Contínua de la Universitat de Barcelona (IL3-UB)(M.P.)",
+      "expedient": "L’objecte del present contracte son els treballs de manteniment preventiu, reposició i subministrament d'elements de jardineria a l'edifici de l'Institut de Formació Contínua (IL3-UB), dins del Sistema Dinàmic d’Adquisició per les obres de reparació i reformes, i el subministrament de materials, destinats al manteniment de les instal·lacions de la Fundació IL3-UB, (Categoria 2, Subcategoria 2.6 del SDA)",
+      "pressupost": "1011.75",
+      "data": "2026-10-27",
+      "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/37168d13-992b-4b5e-876c-49c314964fe3/300934796"
+    },
+    {
+      "organisme": "ICS - GAPiC Àmbit Catalunya Central",
+      "expedient": "SERVEI DE MILLORA I RENOVACIÓ DE JARDINERIA EXTERIOR DE CENTRES DEL SAP OSONA.",
+      "pressupost": "4549.98",
+      "data": "2026-12-27",
+      "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/08456c32-3107-4163-88fd-e7e887ecb5bf/300929088"
+    },
+    {
+      "organisme": "Departament de Justícia i Qualitat Democràtica",
+      "expedient": "El Departament de Justícia i Qualitat Democràtica té la necessitat de contractar el subministrament de determinats productes per al taller de jardineria i horticultura que es du a terme a diversos centres educatius de Justícia Juvenil (Montilivi, Til·lers i El Segre), durant l'anualitat 2026.",
+      "pressupost": "11000",
+      "data": "2026-01-23",
+      "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/e8b3bb68-8022-4a82-ba67-c2b2aae77f92/300929301"
+    },
+    {
+      "organisme": "Ajuntament de Deltebre",
+      "expedient": "L’objecte d’aquest contracte és l’execució de les obres del projecte d’urbanització de l’accés al teatre auditori Lo Rialto des del Carrer Leopoldo Segarra. Les obres projectades tenen per objecte l'adaptació i urbanització de parcel·la sud i el lateral oest entre Rialto i carrer Leopoldo Segarra, en la totalitat de la referència cadastral 6604539CF0160S0001LJ, i parcial de 6604524CF0160S0001EJ, dotant d’accessos públics en l’entorn del Rialto. Les obres defineixen demolicions prèvies, enterrat de serveis aeris existents i disposició de reg, enllumenat i evacuació de pluvials. Es defineixen els paviments d’us principalment vianant, jardineria i mobiliari. La descripció de planta aporta una zona de càrrega i descàrrega en moll de logística del teatre adjunt, així com aparcament i accessos.",
+      "pressupost": "233004.89",
+      "data": "2026-11-05",
+      "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/29e7b538-9cb7-499f-80fd-bfb5615fbcc7/300930478"
+    },
+    {
+      "organisme": "Tractament de Residus i d'Aigües Residuals del Sistema de Girona, SA",
+      "expedient": "Servei de neteja jardineria",
+      "pressupost": "14900",
+      "data": "2026-12-27",
+      "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/a94423bd-83d5-4f7c-9aba-3dc8dabc0f6a/300825138"
+    },
+    {
       "organisme": "Ajuntament de l'Arboç",
       "expedient": "Netejar vorals del camí de Castellet",
       "pressupost": "450",
@@ -441,41 +444,6 @@
       "pressupost": "Consultar plec",
       "data": "2026-12-27",
       "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/9fdacaa2-3bd7-480b-957e-8b3f118216cb/300934979"
-    },
-    {
-      "organisme": "Consell Comarcal del Gironès",
-      "expedient": "Contracte reservat del servei de conservació i manteniment de la jardineria exterior de la seu del Consell Comarcal del Gironès i dels Banys Àrabs de Girona",
-      "pressupost": "14904",
-      "data": "2026-10-22",
-      "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/78b36700-a83b-41ce-9737-ccf9722a18e6/300934424"
-    },
-    {
-      "organisme": "Àrea Metropolitana de Barcelona",
-      "expedient": "Obres del projecte d’ampliació de la xarxa no potable i telegestió del reg del Parc de les Planes, al terme municipal d’Hospitalet de Llobregat.",
-      "pressupost": "451326.56",
-      "data": "2026-10-01",
-      "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/a134bc55-892c-467e-a1e0-79b429c5bdd4/300950508"
-    },
-    {
-      "organisme": "Departament d'Educació i Formació Professional",
-      "expedient": "Manteniment de jardineria",
-      "pressupost": "586.04",
-      "data": "2026-12-27",
-      "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/d3c57f05-7689-40c2-a4ae-0c4832648088/300920711"
-    },
-    {
-      "organisme": "Ajuntament de Sabadell",
-      "expedient": "641,642,643/2025 Servei de reparació dels vehicles de l'Ajuntament de Sabadell (turismes, furgonetes, camions, tot terrenys, motocicletes, ciclomotors i bicicletes, inclosos els vehicles elèctrics de qualsevol tipologia), així com de la reparació de la maquinària de jardineria. S'inclou dins d'aquest objecte, el subministrament de tots aquells elements de reposició, recanvis, accessoris i consumibles que siguin necessaris per a portar a terme la reparació dels vehicles i de la maquinària.",
-      "pressupost": "160264.46",
-      "data": "2026-01-13",
-      "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/ef2cfcca-6d3d-4791-95e9-991423ca4b56/300816653"
-    },
-    {
-      "organisme": "Ajuntament de Sabadell",
-      "expedient": "641,642,643/2025 Servei de reparació dels vehicles de l'Ajuntament de Sabadell (turismes, furgonetes, camions, tot terrenys, motocicletes, ciclomotors i bicicletes, inclosos els vehicles elèctrics de qualsevol tipologia), així com de la reparació de la maquinària de jardineria. S'inclou dins d'aquest objecte, el subministrament de tots aquells elements de reposició, recanvis, accessoris i consumibles que siguin necessaris per a portar a terme la reparació dels vehicles i de la maquinària.",
-      "pressupost": "35107.44",
-      "data": "2026-01-13",
-      "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/ef2cfcca-6d3d-4791-95e9-991423ca4b56/300809119"
     }
   ]
 }
