@@ -7,13 +7,18 @@ import glob
 import shutil
 import requests
 import pdfplumber
+from playwright.sync_api import sync_playwright
 
 # ==============================================================================
-# [BLOC 1: CONFIGURACIÓ DE MARGES, DICCIONARI I CATEGORIES]
+# [BLOC 1: CONFIGURACIÓ DE MARGES, CREDENCIALS I DICCIONARI]
 # ==============================================================================
 MARGE_MULTIPLICADOR = 2.1
 DIR_FOTOS = "img/plantes"
 DIR_PROPIES = "img/plantes_propies"
+DIR_TMP = "tmp_descarga"
+
+CORMA_USER = os.environ.get("CORMA_USER", "").strip()
+CORMA_PASS = os.environ.get("CORMA_PASS", "").strip()
 
 TRADUCCIONS_DIRECTES = {
     "ECHINOCACTUS GRUSONII": "Seient de sogra",
@@ -22,7 +27,6 @@ TRADUCCIONS_DIRECTES = {
     "MONSTERA DELICIOSA": "Costella d'Adam",
     "SANSEVIERIA TRIFASCIATA": "Llengua de sogra",
     "SANSEVIERIA": "Llengua de sogra",
-    "SANSEVIERA": "Llengua de sogra",
     "ZAMIOCULCAS ZAMIIFOLIA": "Zamioculca",
     "SPATHIPHYLLUM": "Lliri de la pau",
     "EPIPREMNUM AUREUM": "Pothos",
@@ -40,24 +44,12 @@ TRADUCCIONS_DIRECTES = {
     "SALVIA OFFICINALIS": "Sàlvia",
     "MENTHA SPICATA": "Menta",
     "OCIMUM BASILICUM": "Alfàbrega",
-    "PETROSELINUM CRISPUM": "Julivert",
-    "ALLIUM SCHOENOPRASUM": "Cibulet",
-    "CORIANDRUM SATIVUM": "Coriandre",
-    "MELISSA OFFICINALIS": "Melissa",
     "CITRUS LIMON": "Llimoner",
     "CITRUS MITIS": "Calamondí",
-    "CITRUS SINENSIS": "Taronger",
     "OLEA EUROPAEA": "Olivera",
-    "PUNICA GRANATUM": "Magraner",
-    "FICUS CARICA": "Figuera",
-    "FRAGARIA": "Maduixera",
-    "VACCINIUM": "Nabiu",
-    "RIBES": "Groseller",
-    "RUBUS IDAEUS": "Gerder",
     "BOUGAINVILLEA": "Buganvíl·lia",
     "JASMINUM": "Gessamí",
     "TRACHELOSPERMUM JASMINOIDES": "Fals gessamí",
-    "PASSIFLORA": "Passionera",
     "STRELITZIA NICOLAI": "Ocell del paradís gegant",
     "STRELITZIA REGINAE": "Ocell del paradís",
     "PLATYCERIUM": "Banya de cérvol",
@@ -80,7 +72,49 @@ PARAULES_CACTUS = [
 ]
 
 # ==============================================================================
-# [BLOC 2: NETEJA DE NOMS, RECLASSIFICACIÓ I CÀLCUL DE PVP]
+# [BLOC 2: DESCÀRREGA AUTOMÀTICA DEL PDF DE DISPONIBILITAT AMB PLAYWRIGHT]
+# ==============================================================================
+def descarregar_pdf_automatic():
+    if not CORMA_USER or not CORMA_PASS:
+        print("⚠️ No s'han configurat CORMA_USER / CORMA_PASS. Buscant PDF local...")
+        return None
+
+    os.makedirs(DIR_TMP, exist_ok=True)
+    ruta_pdf_descarregat = None
+
+    with sync_playwright() as p:
+        navegador = p.chromium.launch(headless=True)
+        context = navegador.new_context(accept_downloads=True)
+        pagina = context.new_page()
+
+        try:
+            print("🌐 Connectant al portal de viver...")
+            pagina.goto("https://corma.es", timeout=45000)
+            pagina.fill("input[name='email']", CORMA_USER)
+            pagina.fill("input[name='password']", CORMA_PASS)
+            pagina.click("button[type='submit'], #submit-login")
+            pagina.wait_for_load_state("networkidle", timeout=30000)
+
+            # Cerca qualsevol enllaç o botó que descarregui el PDF de disponibilitat / tarifa
+            enllacos = pagina.locator("a[href*='.pdf'], a:has-text('PDF'), a:has-text('Disponible'), a:has-text('Tarifa'), button:has-text('PDF')")
+            if enllacos.count() > 0:
+                with pagina.expect_download(timeout=45000) as download_info:
+                    enllacos.first.click()
+                descarga = download_info.value
+                ruta_pdf_descarregat = os.path.join(DIR_TMP, "disponible_setmanal.pdf")
+                descarga.save_as(ruta_pdf_descarregat)
+                print("✅ PDF setmanal descarregat automàticament:", ruta_pdf_descarregat)
+            else:
+                print("⚠️ Sessió iniciada però no s'ha trobat el botó directe de PDF a la portada.")
+        except Exception as e:
+            print("⚠️ Error en la descàrrega automàtica:", str(e))
+        finally:
+            navegador.close()
+
+    return ruta_pdf_descarregat
+
+# ==============================================================================
+# [BLOC 3: NETEJA DE NOMS, CÀLCUL DE PVP I FOTOS LLIURES DE WIKIMEDIA]
 # ==============================================================================
 def calcular_pvp(preu_base):
     brut = preu_base * MARGE_MULTIPLICADOR
@@ -92,23 +126,16 @@ def obtenir_nom_catala(nom_botanic):
         if nb.startswith(clau) or clau in nb:
             return trad
     parts = nom_botanic.strip().split()
-    if len(parts) >= 2:
-        return (parts[0] + " " + parts[1]).capitalize()
-    return nom_botanic.capitalize()
+    return (parts[0] + " " + parts[1]).capitalize() if len(parts) >= 2 else nom_botanic.capitalize()
 
 def classificar_categoria_reial(nom_botanic, cat_original):
     nb = nom_botanic.upper()
     if any(k in nb for k in PARAULES_CACTUS):
         return "CACTUS I CRASSES"
-    if "DRACAENA" in nb or "CORDYLINE" in nb:
+    if any(k in nb for k in ["DRACAENA", "CORDYLINE", "DIONAEA", "NEPENTHES", "SARRACENIA", "DROSERA"]):
         return "PLANTES D'INTERIOR"
-    if any(k in nb for k in ["DIONAEA", "NEPENTHES", "SARRACENIA", "DROSERA"]):
-        return "PLANTES D'INTERIOR"
-    return cat_original.strip().upper() if cat_original else "ALTRES"
+    return cat_original.strip().upper() if cat_original else "SELECCIÓ SETMANAL"
 
-# ==============================================================================
-# [BLOC 3: DESCÀRREGA DE FOTOS BOTÀNIQUES LLIURES (WIKIMEDIA / VIQUIPÈDIA)]
-# ==============================================================================
 def obtenir_foto_wikimedia(nom_botanic, ruta_desti):
     if not nom_botanic:
         return False
@@ -118,9 +145,9 @@ def obtenir_foto_wikimedia(nom_botanic, ruta_desti):
     if len(especie) < 4:
         return False
 
-    headers = {"User-Agent": "GardenLookBarcelonaBot/2.0 (Contact: gardenlookbarcelona@gmail.com)"}
+    headers = {"User-Agent": "GardenLookBarcelonaBot/2.1 (Contact: gardenlookbarcelona@gmail.com)"}
     url_api = (
-        "https://" + "en." + "wikipedia.org" + "/w/api.php?action=query&titles="
+        "https://wikipedia.org"
         + requests.utils.quote(especie)
         + "&prop=pageimages&format=json&pithumbsize=600&redirects=1"
     )
@@ -140,32 +167,9 @@ def obtenir_foto_wikimedia(nom_botanic, ruta_desti):
         pass
     return False
 
-def unificar_fotos_mateixa_especie(cataleg):
-    fotos_especie = {}
-    for prod in cataleg:
-        img = prod.get("imatge", "")
-        parts = prod.get("nom_botanic", "").upper().split()
-        clau = " ".join(parts[:2]) if len(parts) >= 2 else prod.get("nom_botanic", "").upper()
-        if img and os.path.exists(img) and clau not in fotos_especie:
-            fotos_especie[clau] = img
-
-    for prod in cataleg:
-        if not prod.get("imatge"):
-            parts = prod.get("nom_botanic", "").upper().split()
-            clau = " ".join(parts[:2]) if len(parts) >= 2 else prod.get("nom_botanic", "").upper()
-            if clau in fotos_especie:
-                prod["imatge"] = fotos_especie[clau]
-
 # ==============================================================================
-# [BLOC 4: LECTURA DEL PDF SETMANAL DE DISPONIBILITAT]
+# [BLOC 4: LECTURA DEL PDF I ACTUALITZACIÓ DE DATA/CATALEG.JSON]
 # ==============================================================================
-def trobar_pdf_setmanal():
-    pdfs = glob.glob("*.pdf") + glob.glob("data/*.pdf")
-    if not pdfs:
-        return None
-    pdfs.sort(key=os.path.getmtime, reverse=True)
-    return pdfs[0]
-
 def extreure_productes_pdf(ruta_pdf):
     productes = []
     vistos_ean = set()
@@ -178,7 +182,6 @@ def extreure_productes_pdf(ruta_pdf):
                 linia_neta = linia.strip()
                 if not linia_neta:
                     continue
-
                 if linia_neta.isupper() and len(linia_neta) > 4 and not re.search(r"\d{8,13}", linia_neta):
                     if not any(x in linia_neta for x in ["TARIFA", "DISPONIBLE", "CAJA", "PISO", "CARRO", "OBSERV"]):
                         categoria_actual = linia_neta
@@ -204,36 +207,35 @@ def extreure_productes_pdf(ruta_pdf):
                     if len(nom_botanic) < 3:
                         continue
 
-                    cat_reial = classificar_categoria_reial(nom_botanic, categoria_actual)
-                    nom_comu = obtenir_nom_catala(nom_botanic)
-
                     productes.append({
                         "ean": ean,
-                        "categoria": cat_reial,
+                        "categoria": classificar_categoria_reial(nom_botanic, categoria_actual),
                         "nom_botanic": nom_botanic,
-                        "nom_comu": nom_comu,
+                        "nom_comu": obtenir_nom_catala(nom_botanic),
                         "detall": detall or "Format seleccionat al viver del Maresme",
                         "pvp": calcular_pvp(preu_base),
                         "imatge": ""
                     })
     return productes
 
-# ==============================================================================
-# [BLOC 5: EXECUCIÓ PRINCIPAL I EXPORTACIÓ A CATALEG.JSON]
-# ==============================================================================
 def executar():
     os.makedirs("data", exist_ok=True)
     os.makedirs(DIR_FOTOS, exist_ok=True)
     os.makedirs(DIR_PROPIES, exist_ok=True)
 
-    ruta_pdf = trobar_pdf_setmanal()
+    ruta_pdf = descarregar_pdf_automatic()
     if not ruta_pdf:
-        print("⚠️ No s'ha trobat cap PDF setmanal al repositori.")
-        return
+        pdfs = glob.glob("*.pdf") + glob.glob("data/*.pdf")
+        if not pdfs:
+            print("⚠️ No s'ha trobat cap PDF setmanal.")
+            return
+        pdfs.sort(key=os.path.getmtime, reverse=True)
+        ruta_pdf = pdfs[0]
 
-    print("📄 Processant catàleg setmanal:", ruta_pdf)
     cataleg = extreure_productes_pdf(ruta_pdf)
-    print("🌿 Productes extrets del PDF:", len(cataleg))
+    if not cataleg:
+        print("⚠️ El PDF no contenia productes vàlids. Es manté el catàleg anterior.")
+        return
 
     especies_consultades = {}
     noves_fotos = 0
@@ -269,13 +271,11 @@ def executar():
             else:
                 especies_consultades[clau_especie] = ""
 
-    unificar_fotos_mateixa_especie(cataleg)
-
-    ruta_json = "data/cataleg.json"
-    with open(ruta_json, "w", encoding="utf-8") as f:
+    with open("data/cataleg.json", "w", encoding="utf-8") as f:
         json.dump(cataleg, f, ensure_ascii=False, indent=2)
 
-    print("✅ Catàleg actualitzat correctament! Fotos noves de Wikimedia:", noves_fotos)
+    print("✅ Base de dades actualitzada:", len(cataleg), "plantes | Fotos noves netes:", noves_fotos)
+
 
 if __name__ == "__main__":
     executar()
