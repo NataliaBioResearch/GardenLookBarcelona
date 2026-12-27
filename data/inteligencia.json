@@ -1,5 +1,5 @@
 {
-  "actualitzat": "2026-12-27 07:40",
+  "actualitzat": "2026-12-27 10:14",
   "meta_api_activa": false,
   "calendari_mes": {
     "mes": "Desembre",
@@ -244,16 +244,16 @@
   "rankings_tendencies": [
     {
       "planta_o_tema": "Romaní",
-      "index_actual": 63.6,
-      "index_anterior": 55.7,
-      "variacio_percentatge": 14.2,
+      "index_actual": 50.1,
+      "index_anterior": 42.4,
+      "variacio_percentatge": 18.1,
       "tendencia": "PUJA"
     },
     {
       "planta_o_tema": "Olivera",
-      "index_actual": 11.7,
-      "index_anterior": 12.1,
-      "variacio_percentatge": -2.8,
+      "index_actual": 9.0,
+      "index_anterior": 9.1,
+      "variacio_percentatge": -1.6,
       "tendencia": "ESTABLE"
     },
     {
@@ -265,9 +265,9 @@
     },
     {
       "planta_o_tema": "Ficus d'interior",
-      "index_actual": 21.5,
+      "index_actual": 22.3,
       "index_anterior": 25.8,
-      "variacio_percentatge": -16.8,
+      "variacio_percentatge": -13.6,
       "tendencia": "BAIXA"
     },
     {
@@ -285,31 +285,31 @@
       "tendencia": "BAIXA"
     },
     {
-      "planta_o_tema": "Àloe vera",
-      "index_actual": 41.3,
-      "index_anterior": 53.3,
-      "variacio_percentatge": -22.4,
-      "tendencia": "BAIXA"
-    },
-    {
       "planta_o_tema": "Gessamí",
-      "index_actual": 5.2,
-      "index_anterior": 6.7,
-      "variacio_percentatge": -22.5,
+      "index_actual": 4.0,
+      "index_anterior": 5.1,
+      "variacio_percentatge": -21.0,
       "tendencia": "BAIXA"
     },
     {
-      "planta_o_tema": "Plantes d'interior",
-      "index_actual": 2.9,
-      "index_anterior": 3.7,
-      "variacio_percentatge": -22.8,
+      "planta_o_tema": "Àloe vera",
+      "index_actual": 42.0,
+      "index_anterior": 53.3,
+      "variacio_percentatge": -21.1,
       "tendencia": "BAIXA"
     },
     {
       "planta_o_tema": "Lavanda mediterrània",
-      "index_actual": 9.5,
-      "index_anterior": 13.1,
-      "variacio_percentatge": -27.5,
+      "index_actual": 7.4,
+      "index_anterior": 10.0,
+      "variacio_percentatge": -25.6,
+      "tendencia": "BAIXA"
+    },
+    {
+      "planta_o_tema": "Plantes d'interior",
+      "index_actual": 2.2,
+      "index_anterior": 3.0,
+      "variacio_percentatge": -26.2,
       "tendencia": "BAIXA"
     }
   ],
@@ -341,67 +341,25 @@
   ],
   "licitacions_b2b": [
     {
-      "organisme": "Ajuntament de Santa Coloma de Cervelló",
-      "expedient": "Servei de manteniment de zones verdes. Lot 1 de Jardineria, neteja i manteniment de les zones verdes i el Lot 2 de manteniment de les franges perimetrals de baixa combustibilitat, les zones verdes amb tractament forestal de titularitat municipal i la tala d'arbrat especial al municipi de Santa Coloma de Cervelló",
-      "pressupost": "103960.29",
-      "data": "2026-10-16",
-      "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/9f3cd344-b08b-47b8-9873-a920d45b9ae9/300911431"
-    },
-    {
-      "organisme": "Ajuntament de Vilafranca del Penedès",
-      "expedient": "servei de manteniment de jardineria a la Zona Esportiva de Vilafranca del Penedès",
-      "pressupost": "Consultar plec",
-      "data": "2026-12-27",
-      "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/aac4f976-196e-4783-894e-fe5f17beac63/300922378"
-    },
-    {
-      "organisme": "Tractament de Residus i d'Aigües Residuals del Sistema de Girona, SA",
-      "expedient": "Servei de neteja jardineria",
-      "pressupost": "14900",
-      "data": "2026-12-27",
-      "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/a94423bd-83d5-4f7c-9aba-3dc8dabc0f6a/300825138"
-    },
-    {
-      "organisme": "Ajuntament de Sabadell",
-      "expedient": "Redacció del projecte, direcció, muntatge i desmuntatge de la decoració nadalenca de diversos espais municipals",
-      "pressupost": "3440",
-      "data": "2026-12-27",
-      "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/e03cc79c-86ff-4287-a816-7bf71d324d5e/300927389"
-    },
-    {
-      "organisme": "Ajuntament de Mataró",
-      "expedient": "Subministrament de maquinària de jardineria, forestal i/o agrícola i remolcs pel seu transport",
-      "pressupost": "59177.16",
-      "data": "2026-10-29",
-      "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/29be8b16-fc22-42f0-a084-f77ebba9e2ff/300923688"
-    },
-    {
-      "organisme": "Consell Català de l'Esport",
-      "expedient": "Servei de jardineria de diverses instal·lacions del CCE",
-      "pressupost": "5128.98",
-      "data": "2026-12-27",
-      "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/3a15ca7c-627f-46ed-b839-563bdc2f0aab/300923944"
-    },
-    {
-      "organisme": "Ajuntament de Bagà",
-      "expedient": "JARDINERIA DEL MUNICIPI",
-      "pressupost": "39926.5",
-      "data": "2026-12-27",
-      "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/5819b28d-2a61-4730-b1eb-cf5f6a9cbd7f/300923127"
-    },
-    {
       "organisme": "Ferrocarrils de la Generalitat de Catalunya",
-      "expedient": "Acord Marc per a l’homologació d’un conjunt d’empreses per al subministrament de materials per a l’explotació i el manteniment de l’estació de muntanya de Vall de Núria així com del ferrocarril Turístic de l’Alt Llobregat (Ref:AM04/26)",
-      "pressupost": "60000",
-      "data": "2026-11-02",
-      "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/ae5483f0-8e4f-43b0-9656-a2523f25c156/300925437"
+      "expedient": "Servei de Jardineria entorn La Molina",
+      "pressupost": "4950",
+      "data": "2026-12-27",
+      "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/362277a1-dbd7-4b7f-848b-e5e604a95785/300898781"
     },
     {
-      "organisme": "Ajuntament de Granollers",
-      "expedient": "Contractar el subministrament del material de jardineria pels parcs i espais verds municipals de la ciutat de Granollers.",
-      "pressupost": "21818.19",
-      "data": "2026-01-27",
-      "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/b53fc66a-d4f3-4d81-a682-c91306591185/300740425"
+      "organisme": "Ajuntament de Begur",
+      "expedient": "Licitació per a la contractació dels serveis de jardineria als espacis públics del municipi de Begur",
+      "pressupost": "1563052.22",
+      "data": "2026-08-04",
+      "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/16d6238e-b014-4df6-9b01-67f22be11993/300948794"
+    },
+    {
+      "organisme": "Ajuntament de Sant Feliu de Llobregat",
+      "expedient": "L’objecte del contracte que es proposa efectuar consisteix en l’execució de les obres definides en el «Projecte executiu d’actuacions de millora als polígons del Pla i les Grases», redactat per la UTE ICC-T24 i tramitat en el marc de l’expedient OORD2026000004. Les obres comprenen actuacions de millora de la urbanització, l’accessibilitat, la mobilitat i la seguretat viària, així com de la pavimentació, l’enllumenat, el clavegueram, l’arbrat, la jardineria, el reg i el mobiliari urbà, en diferents àmbits dels polígons industrials del Pla i les Grasses. En concret, s’actua al carrer de Mataró, al carrer de la Constitució, a les rotondes situades a les interseccions del carrer del Comerç amb la carretera de Laureà Miró i del carrer de la Indústria amb el carrer del Pla, així com en diversos punts de la xarxa de clavegueram.",
+      "pressupost": "812588.31",
+      "data": "2026-11-03",
+      "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/92161a92-5284-487e-b1b2-d06e785f61aa/300911995"
     },
     {
       "organisme": "ICS - GAPiC Àmbit Catalunya Central",
@@ -409,13 +367,6 @@
       "pressupost": "4549.98",
       "data": "2026-12-27",
       "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/08456c32-3107-4163-88fd-e7e887ecb5bf/300929088"
-    },
-    {
-      "organisme": "Infraestructures de la Generalitat de Catalunya, SAU",
-      "expedient": "Contracte de serveis de conservació i manteniment de jardineria del Palau Robert de Barcelona. Clau: J02-PRE-26314",
-      "pressupost": "555973.39",
-      "data": "2026-10-06",
-      "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/66c5adbc-86f6-491f-bf23-d939eb1e02b8/300942131"
     },
     {
       "organisme": "Departament de Justícia i Qualitat Democràtica",
@@ -432,18 +383,67 @@
       "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/29e7b538-9cb7-499f-80fd-bfb5615fbcc7/300930478"
     },
     {
-      "organisme": "Ajuntament de Sabadell",
-      "expedient": "641,642,643/2025 Servei de reparació dels vehicles de l'Ajuntament de Sabadell (turismes, furgonetes, camions, tot terrenys, motocicletes, ciclomotors i bicicletes, inclosos els vehicles elèctrics de qualsevol tipologia), així com de la reparació de la maquinària de jardineria. S'inclou dins d'aquest objecte, el subministrament de tots aquells elements de reposició, recanvis, accessoris i consumibles que siguin necessaris per a portar a terme la reparació dels vehicles i de la maquinària.",
-      "pressupost": "160264.46",
-      "data": "2026-01-13",
-      "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/ef2cfcca-6d3d-4791-95e9-991423ca4b56/300816653"
+      "organisme": "Ajuntament de l'Ametlla de Mar",
+      "expedient": "M-AOC:211547706 0000000003 - DESBROSSADA DEL  BARRANC (NG). EXPTE. 1704/2026",
+      "pressupost": "2843.5",
+      "data": "2026-12-27",
+      "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/14edbb64-964f-4359-8027-f2b56aa75bdb/300935312"
     },
     {
-      "organisme": "Ajuntament de Sabadell",
-      "expedient": "641,642,643/2025 Servei de reparació dels vehicles de l'Ajuntament de Sabadell (turismes, furgonetes, camions, tot terrenys, motocicletes, ciclomotors i bicicletes, inclosos els vehicles elèctrics de qualsevol tipologia), així com de la reparació de la maquinària de jardineria. S'inclou dins d'aquest objecte, el subministrament de tots aquells elements de reposició, recanvis, accessoris i consumibles que siguin necessaris per a portar a terme la reparació dels vehicles i de la maquinària.",
-      "pressupost": "35107.44",
-      "data": "2026-01-13",
-      "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/ef2cfcca-6d3d-4791-95e9-991423ca4b56/300809119"
+      "organisme": "Ferrocarrils de la Generalitat de Catalunya",
+      "expedient": "Acord Marc per a l’homologació d’un conjunt d’empreses per al subministrament de materials per a l’explotació i el manteniment de l’estació de muntanya de Vall de Núria així com del ferrocarril Turístic de l’Alt Llobregat (Ref:AM04/26)",
+      "pressupost": "60000",
+      "data": "2026-11-02",
+      "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/ae5483f0-8e4f-43b0-9656-a2523f25c156/300925437"
+    },
+    {
+      "organisme": "Tractament de Residus i d'Aigües Residuals del Sistema de Girona, SA",
+      "expedient": "Servei de neteja jardineria",
+      "pressupost": "14900",
+      "data": "2026-12-27",
+      "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/a94423bd-83d5-4f7c-9aba-3dc8dabc0f6a/300825138"
+    },
+    {
+      "organisme": "Ajuntament de l'Arboç",
+      "expedient": "Retallar xiprers",
+      "pressupost": "560",
+      "data": "2026-12-27",
+      "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/0ac7035e-62b7-4dee-b342-3bb6bac1a3e7/300930696"
+    },
+    {
+      "organisme": "Ajuntament de Granollers",
+      "expedient": "Contractar el subministrament del material de jardineria pels parcs i espais verds municipals de la ciutat de Granollers.",
+      "pressupost": "21818.19",
+      "data": "2026-01-27",
+      "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/b53fc66a-d4f3-4d81-a682-c91306591185/300740425"
+    },
+    {
+      "organisme": "Ajuntament de Sant Vicenç de Montalt",
+      "expedient": "ADEQUCIÓ PARTERRE ROTONDA TURÓ DEL SOL ENTRE LA CTRA. BV5034 I AV. SOT DEL CAMP",
+      "pressupost": "5858.25",
+      "data": "2026-12-27",
+      "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/537604a3-6eb9-49a2-811f-7a5684e060e5/300929735"
+    },
+    {
+      "organisme": "Departament d'Interior i Seguretat Pública",
+      "expedient": "Serveis periòdics de neteja i jardineria dels edificis de la Direcció General de la Policia (DGP).",
+      "pressupost": "1490644.8",
+      "data": "2026-10-21",
+      "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/716d0838-b517-42aa-8ae9-535bb55ca95f/300292329"
+    },
+    {
+      "organisme": "Departament d'Interior i Seguretat Pública",
+      "expedient": "Serveis periòdics de neteja i jardineria dels edificis de la Direcció General de la Policia (DGP).",
+      "pressupost": "1123329.6",
+      "data": "2026-10-21",
+      "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/716d0838-b517-42aa-8ae9-535bb55ca95f/300683186"
+    },
+    {
+      "organisme": "Departament d'Interior i Seguretat Pública",
+      "expedient": "Serveis periòdics de neteja i jardineria dels edificis de la Direcció General de la Policia (DGP).",
+      "pressupost": "214051.2",
+      "data": "2026-10-21",
+      "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/716d0838-b517-42aa-8ae9-535bb55ca95f/300683177"
     }
   ]
 }
