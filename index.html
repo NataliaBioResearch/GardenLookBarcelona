@@ -824,6 +824,15 @@
         <input type="text" id="client-poblacio" placeholder="Població i Codi Postal (ex. Mataró 08301) *" />
       </div>
       <button class="btn-whatsapp" style="margin-top:1rem;" onclick="enviarPerWhatsApp()">📲 Enviar comanda per WhatsApp</button>
+
+      <div class="accions-post-comanda">
+        <button class="btn-secundari" style="font-size:0.8rem; padding:0.5rem;" onclick="imprimirGuiaCuresComanda()">🖨️ Guia de Cures (PDF)</button>
+        <button class="btn-secundari" style="font-size:0.8rem; padding:0.5rem;" onclick="descarregarCalendariEntrega()">📅 Recordatori Calendari</button>
+      </div>
+
+      <div class="segell-garantia">
+        <strong>🛡️ Garantia «Planta Sana a la Porta»:</strong> Revisem cada planta amb tu a l'entrega (Barcelona, Maresme i Girona). Si algun exemplar no et convenç, no el pagues.
+      </div>
     </div>
   </div>
 
@@ -873,7 +882,7 @@
       <div id="resultats-test" style="border-top:1px solid #eee; padding-top:0.75rem;"></div>
     </div>
   </div>
-  <script>
+    
   /* # [BLOC 16: DADES FIXES (TELÈFON, LOTS I HORT URBÀ)] */
   const TELEFON_B64 = "MzQ2NjE1NTgzOTI=";
 
