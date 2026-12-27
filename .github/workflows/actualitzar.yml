@@ -2,18 +2,21 @@ name: Actualitzar Catàleg Setmanal
 
 on:
   schedule:
-    # S'executa cada dimarts a les 06:00 UTC (07:00/08:00 hora local)
-    - cron: '0 6 * * 2'
+    - cron: '0 4 * * 1'
   workflow_dispatch:
+    inputs:
+      netejar_fotos_antigues:
+        description: 'Esborrar fotos antigues (amb marca d aigua) i baixar-les netes de Wikimedia? (si / no)'
+        required: false
+        default: 'no'
 
 permissions:
   contents: write
-  actions: write
 
 jobs:
   actualitzar:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 25
 
     steps:
       - name: Descarregar repositori
@@ -24,37 +27,26 @@ jobs:
         with:
           python-version: '3.11'
 
-      - name: Instal·lar dependències i navegador
+      - name: Instal·lar dependències
         run: |
-          pip install playwright pdfplumber pandas beautifulsoup4 requests
-          playwright install chromium
+          pip install requests pdfplumber
 
-      - name: Executar robot de Corma (Fascicle setmanal)
-        env:
-          CORMA_USER: ${{ secrets.CORMA_USER }}
-          CORMA_PASS: ${{ secrets.CORMA_PASS }}
+      - name: Netejar fotos antigues si s'ha sol·licitat
+        if: ${{ github.event.inputs.netejar_fotos_antigues == 'si' }}
         run: |
-          [ -f img/plantes ] && rm -f img/plantes
-          mkdir -p img/plantes
+          rm -rf img/plantes/*.jpg img/plantes/*.png
+          rm -f data/cataleg.json
+
+      - name: Executar robot del catàleg setmanal
+        run: |
+          mkdir -p data img/plantes img/plantes_propies
           python bot_corma.py
 
-      - name: Guardar progrés i fotos a GitHub
+      - name: Guardar catàleg i fotos a GitHub
         run: |
           git config --local user.email "bot@gardenlookbarcelona.com"
           git config --local user.name "GardenLook Bot"
           git add data/ img/plantes/
-          git commit -m "Actualització fascicle catàleg setmanal" || exit 0
+          git commit -m "Actualització catàleg setmanal amb fotos botàniques netes" || exit 0
           git pull --rebase origin main || true
           git push
-
-      - name: Continuar amb el següent fascicle si no ha acabat
-        env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: |
-          COMPLETAT=$(python -c "import json; print(json.load(open('data/estat_actualitzacio.json')).get('completat', True))")
-          if [ "$COMPLETAT" = "False" ]; then
-            echo "Encara queden fascicles pendents. Llançant següent bloc..."
-            gh workflow run actualitzar.yml
-          else
-            echo "Tots els fascicles s'han completat al 100%!"
-          fi
