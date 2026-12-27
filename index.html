@@ -536,6 +536,17 @@
     .test-card-clicable { cursor: pointer; transition: transform 0.15s, box-shadow 0.15s; border: 1px solid #dce6df; border-radius: 10px; padding: 0.65rem; background: #fff; }
     .test-card-clicable:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(0,0,0,0.08); border-color: var(--verd-mig); }
     .item-carreto-link { color: var(--verd-fosc); font-weight: 700; text-decoration: underline; cursor: pointer; }
+    /* Restauració de modals, imatges senceres (Lots/Hort) i espaiat de targetes */
+    .modal-fons { display: none; position: fixed; inset: 0; background: rgba(15, 30, 20, 0.65); z-index: 1000; align-items: center; justify-content: center; padding: 1rem; backdrop-filter: blur(3px); }
+    .modal-caixa { background: #fff; border-radius: 16px; max-width: 540px; width: 100%; max-height: 90vh; overflow-y: auto; padding: 1.4rem; box-shadow: 0 12px 32px rgba(0,0,0,0.25); }
+    .btn-tancar { background: #f1f5f2; border: none; width: 32px; height: 32px; border-radius: 50%; font-weight: 700; cursor: pointer; }
+    .chip-test { background: #f4f7f5; border: 1px solid #cbd5ce; padding: 0.45rem 0.85rem; border-radius: 20px; font-size: 0.84rem; font-weight: 600; cursor: pointer; transition: all 0.15s; }
+    .chip-test.actiu { background: var(--verd-fosc); color: #fff; border-color: var(--verd-fosc); }
+    #graella-lots .img-box img, #graella-hort .img-box img { object-fit: contain; background: #fff; padding: 0.35rem; }
+    .targeta-peu { display: flex; justify-content: space-between; align-items: center; gap: 0.75rem; margin-top: 0.8rem; padding-top: 0.65rem; border-top: 1px solid #f0f4f1; }
+    .targeta-peu .preu { font-size: 1.15rem; font-weight: 800; color: var(--verd-fosc); white-space: nowrap; }
+    .targeta-peu .btn-afegir { padding: 0.5rem 0.95rem; white-space: nowrap; }
+    body.lletra-gran { font-size: 118%; }
   </style>
 </head>
 <body>
