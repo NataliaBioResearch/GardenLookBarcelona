@@ -90,20 +90,21 @@ def descarregar_pdf_automatic():
         try:
             print("🌐 Connectant al portal de viver...")
             pagina.goto("https://corma.es", timeout=45000)
-            pagina.fill("input[name='email']", CORMA_USER)
-            pagina.fill("input[name='password']", CORMA_PASS)
-            pagina.click("button[type='submit'], #submit-login")
-            pagina.wait_for_load_state("networkidle", timeout=30000)
+            if pagina.locator("input[type='password']").count() > 0:
+                pagina.fill("input[type='email'], input[name='email'], input[type='text']", CORMA_USER)
+                pagina.fill("input[type='password']", CORMA_PASS)
+                pagina.click("button[type='submit'], input[type='submit']")
+                pagina.wait_for_load_state("networkidle", timeout=30000)
 
-            # Cerca qualsevol enllaç o botó que descarregui el PDF de disponibilitat / tarifa
-            enllacos = pagina.locator("a[href*='.pdf'], a:has-text('PDF'), a:has-text('Disponible'), a:has-text('Tarifa'), button:has-text('PDF')")
-            if enllacos.count() > 0:
+            boto_pdf = pagina.locator("text=Disponible setmanal").first
+            if boto_pdf.count() > 0:
                 with pagina.expect_download(timeout=45000) as download_info:
-                    enllacos.first.click()
+                    boto_pdf.click()
                 descarga = download_info.value
                 ruta_pdf_descarregat = os.path.join(DIR_TMP, "disponible_setmanal.pdf")
                 descarga.save_as(ruta_pdf_descarregat)
-                print("✅ PDF setmanal descarregat automàticament:", ruta_pdf_descarregat)
+                print("✅ PDF 'Disponible setmanal' descarregat:", ruta_pdf_descarregat)
+
             else:
                 print("⚠️ Sessió iniciada però no s'ha trobat el botó directe de PDF a la portada.")
         except Exception as e:
