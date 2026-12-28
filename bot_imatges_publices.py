@@ -13,6 +13,7 @@ DIR_PROPIES = "img/plantes_propies"
 RUTES_CATALEG = ("data/cataleg.json", "data/cataleg_anterior.json")
 RUTA_CREDITS = "data/credits_imatges.json"
 API_COMMONS = "https://commons.wikimedia.org/w/api.php"
+API_INATURALIST = "https://api.inaturalist.org/v1/taxa"
 HEADERS = {"User-Agent": "GardenLookBarcelonaBot/2.1 (Contact: gardenlookbarcelona@gmail.com)"}
 EXTENSIONS_PERMESES = {".jpg", ".jpeg", ".png"}
 
@@ -54,10 +55,64 @@ def eliminar_imatges_anteriors(ean, excepte=None):
             os.remove(path)
 
 
+def buscar_imatge_inaturalist(nom_botanic):
+    cleaned_name = re.sub(r"""['"“‘][^'"”’]*['"”’]""", "", nom_botanic or "")
+    tokens = re.findall(r"[A-Za-zÀ-ÿ]+", cleaned_name)
+    if not tokens:
+        return None
+    taxon_query = " ".join(tokens[:2])
+    rank = "species" if len(tokens) > 1 else "genus"
+    response = requests.get(
+        API_INATURALIST,
+        params={"q": taxon_query, "rank": rank, "per_page": 10},
+        headers=HEADERS,
+        timeout=25,
+    )
+    response.raise_for_status()
+
+    for taxon in response.json().get("results", []):
+        taxon_tokens = re.findall(r"[a-z0-9]+", normalitzar(taxon.get("name", "")))
+        query_tokens = re.findall(r"[a-z0-9]+", normalitzar(taxon_query))
+        if not any(taxon_tokens[index:index + len(query_tokens)] == query_tokens for index in range(len(taxon_tokens))):
+            continue
+        photo = taxon.get("default_photo") or {}
+        license_code = (photo.get("license_code") or "").lower()
+        license_details = {
+            "cc0": ("CC0 1.0", "https://creativecommons.org/publicdomain/zero/1.0/"),
+            "cc-by": ("CC BY 4.0", "https://creativecommons.org/licenses/by/4.0/"),
+            "cc-by-sa": ("CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0/"),
+        }.get(license_code)
+        if not license_details:
+            continue
+        image_url = photo.get("medium_url") or photo.get("url")
+        if not image_url:
+            continue
+        image_response = requests.get(image_url, headers=HEADERS, timeout=30)
+        image_response.raise_for_status()
+        content = image_response.content
+        is_jpeg = content.startswith(b"\xff\xd8\xff")
+        is_png = content.startswith(b"\x89PNG\r\n\x1a\n")
+        if len(content) < 4500 or not (is_jpeg or is_png):
+            continue
+        photo_id = photo.get("id", "")
+        return {
+            "content": content,
+            "extension": ".png" if is_png else ".jpg",
+            "attribution": {
+                "title": taxon.get("name", "Plant photo") + " (iNaturalist)",
+                "source": f"https://www.inaturalist.org/photos/{photo_id}" if photo_id else image_url,
+                "license": license_details[0],
+                "license_url": license_details[1],
+                "creator": netejar_html(photo.get("attribution", "")),
+            },
+        }
+    return None
+
+
 def buscar_imatge_publica(nom_botanic):
     especie = clau_especie(nom_botanic)
     if not especie:
-        return None
+        return buscar_imatge_inaturalist(nom_botanic)
 
     params_base = {
         "action": "query",
@@ -116,7 +171,7 @@ def buscar_imatge_publica(nom_botanic):
                     "creator": netejar_html(metadata.get("Artist", {}).get("value", "")),
                 },
             }
-    return None
+    return buscar_imatge_inaturalist(nom_botanic)
 
 
 def executar():
