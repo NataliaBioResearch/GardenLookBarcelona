@@ -17,6 +17,18 @@ API_INATURALIST = "https://api.inaturalist.org/v1/taxa"
 API_GBIF = "https://api.gbif.org/v1/occurrence/search"
 HEADERS = {"User-Agent": "GardenLookBarcelonaBot/2.1 (Contact: gardenlookbarcelona@gmail.com)"}
 EXTENSIONS_PERMESES = {".jpg", ".jpeg", ".png"}
+NOMS_NO_TAXONOMICS = {
+    "col",
+    "composicion",
+    "crasas",
+    "culinaria",
+    "helechos",
+    "herba",
+    "hierba",
+    "mix",
+    "rosal",
+    "tronco",
+}
 
 
 class TextNetejador(HTMLParser):
@@ -47,6 +59,13 @@ def clau_especie(nom_botanic):
     if not parts:
         return ""
     return " ".join(parts[:2]).strip()
+
+
+def clau_genere(nom_botanic):
+    parts = re.findall(r"[A-Za-zÀ-ÿ]+", nom_botanic or "")
+    if not parts or normalitzar(parts[0]) in NOMS_NO_TAXONOMICS:
+        return ""
+    return parts[0]
 
 
 def eliminar_imatges_anteriors(ean, excepte=None):
@@ -205,11 +224,7 @@ def buscar_imatge_gbif(nom_botanic):
     return None
 
 
-def buscar_imatge_publica(nom_botanic):
-    especie = clau_especie(nom_botanic)
-    if not especie:
-        return buscar_imatge_inaturalist(nom_botanic) or buscar_imatge_gbif(nom_botanic)
-
+def buscar_imatge_commons(nom):
     params_base = {
         "action": "query",
         "generator": "search",
@@ -220,9 +235,9 @@ def buscar_imatge_publica(nom_botanic):
         "iiurlwidth": 900,
         "format": "json",
     }
-    tokens = normalitzar(especie).split()
+    tokens = normalitzar(nom).split()
 
-    for query in (f'intitle:"{especie}"', f'"{especie}"'):
+    for query in (f'intitle:"{nom}"', f'"{nom}"'):
         params = {**params_base, "gsrsearch": query}
         response = requests.get(API_COMMONS, params=params, headers=HEADERS, timeout=25)
         response.raise_for_status()
@@ -267,11 +282,44 @@ def buscar_imatge_publica(nom_botanic):
                     "creator": netejar_html(metadata.get("Artist", {}).get("value", "")),
                 },
             }
-    return buscar_imatge_inaturalist(nom_botanic) or buscar_imatge_gbif(nom_botanic)
+    return None
+
+
+def buscar_imatge_publica(nom_botanic, imatges_representatives=None):
+    especie = clau_especie(nom_botanic)
+    if not especie:
+        return buscar_imatge_inaturalist(nom_botanic) or buscar_imatge_gbif(nom_botanic)
+
+    image = buscar_imatge_commons(especie)
+    if not image:
+        image = buscar_imatge_inaturalist(nom_botanic) or buscar_imatge_gbif(nom_botanic)
+    if image:
+        return image
+
+    genere = clau_genere(nom_botanic)
+    if not genere or normalitzar(genere) == normalitzar(especie):
+        return None
+
+    if imatges_representatives is None:
+        imatges_representatives = {}
+    if genere not in imatges_representatives:
+        image = (
+            buscar_imatge_commons(genere)
+            or buscar_imatge_inaturalist(genere)
+            or buscar_imatge_gbif(genere)
+        )
+        if image:
+            image.setdefault("attribution", {})["representative"] = True
+        imatges_representatives[genere] = image
+    image = imatges_representatives[genere]
+    if image:
+        return image
+    return None
 
 
 def executar():
     species_images = {}
+    representative_images = {}
     species_without_images = set()
     if os.path.exists(RUTA_CREDITS):
         with open(RUTA_CREDITS, encoding="utf-8") as credits_file:
@@ -309,7 +357,10 @@ def executar():
 
             if species_key not in species_images:
                 try:
-                    species_images[species_key] = buscar_imatge_publica(product.get("nom_botanic", ""))
+                    species_images[species_key] = buscar_imatge_publica(
+                        product.get("nom_botanic", ""),
+                        representative_images,
+                    )
                 except requests.RequestException as error:
                     print(f"⚠️ No s'ha pogut cercar {species_key}: {error}")
                     species_images[species_key] = None

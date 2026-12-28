@@ -1080,7 +1080,7 @@
     })[car]);
   }
 
-  function renderitzarCreditImatge(ean) {
+  function renderitzarCreditImatge(ean, imatgeRepresentativa = false) {
     const credit = creditsImatges[ean];
     if (!credit || !credit.source || !credit.license) return "";
     const source = /^https:\/\//i.test(credit.source) ? credit.source : "";
@@ -1088,7 +1088,10 @@
     const title = escaparHTML(credit.title || "Wikimedia Commons");
     const creator = credit.creator ? " · " + escaparHTML(credit.creator) : "";
     const license = escaparHTML(credit.license);
-    return '<p class="credit-imatge">Foto: <a href="' + escaparHTML(source) + '" target="_blank" rel="noopener noreferrer">' + title + '</a>' +
+    const tipusImatge = imatgeRepresentativa || credit.representative
+      ? "Imatge representativa del gènere: "
+      : "Foto: ";
+    return '<p class="credit-imatge">' + tipusImatge + '<a href="' + escaparHTML(source) + '" target="_blank" rel="noopener noreferrer">' + title + '</a>' +
       creator + (licenseUrl ? ' · <a href="' + escaparHTML(licenseUrl) + '" target="_blank" rel="noopener noreferrer">' + license + '</a>' : " · " + license) + '</p>';
   }
 
@@ -1228,7 +1231,12 @@
       const nomAgrupat = obtenirNomNetEspecie(planta);
       const clau = normalitzarText(nomAgrupat);
       if (!grups.has(clau)) {
-        grups.set(clau, { ...planta, nom_comu: obtenirNomNetEspecie(planta), variants: [planta] });
+        grups.set(clau, {
+          ...planta,
+          eanImatge: planta.ean,
+          nom_comu: obtenirNomNetEspecie(planta),
+          variants: [planta]
+        });
         return;
       }
       const grup = grups.get(clau);
@@ -1237,9 +1245,28 @@
         grup.pvp = Number(planta.pvp);
         grup.ean = planta.ean;
       }
-      if (!grup.imatge && planta.imatge) grup.imatge = planta.imatge;
+      if (!grup.imatge && planta.imatge) {
+        grup.imatge = planta.imatge;
+        grup.eanImatge = planta.ean;
+      }
     });
     return Array.from(grups.values());
+  }
+
+  function obtenirImatgeRepresentativa(planta) {
+    const genere = normalitzarText((planta.nom_botanic || "").match(/^[A-Za-zÀ-ÿ]+/)?.[0] || "").toLowerCase();
+    if (!genere || ["col", "composicion", "crasas", "culinaria", "helechos", "herba", "hierba", "mix", "rosal", "tronco"].includes(genere)) {
+      return null;
+    }
+    const plantaDelMateixGenere = catalegSetmanal.find(candidate =>
+      candidate.ean !== planta.ean &&
+      candidate.imatge &&
+      !candidate.imatge.includes("corma.es/intranet") &&
+      normalitzarText((candidate.nom_botanic || "").match(/^[A-Za-zÀ-ÿ]+/)?.[0] || "").toLowerCase() === genere
+    );
+    return plantaDelMateixGenere
+      ? { imatge: plantaDelMateixGenere.imatge, ean: plantaDelMateixGenere.ean }
+      : null;
   }
 
   function obtenirIconesClima(planta) {
@@ -1420,13 +1447,21 @@
       const accioPrincipal = mides > 1
         ? '<button class="btn-afegir" onclick="obrirFitxaBotanica(\'' + nomSegurJS + '\')">Veure ' + mides + ' varietats</button>'
         : '<button class="btn-afegir" onclick="afegirCarreto(' + obj + ', this)">+ Afegir</button>';
-      const creditImatge = esSetmanal ? renderitzarCreditImatge(p.ean) : "";
+      const imatgeRepresentativa = !p.imatge ? obtenirImatgeRepresentativa(p) : null;
+      const imatgeTargeta = p.imatge
+        ? { imatge: p.imatge, ean: p.eanImatge || p.ean, representativa: false }
+        : imatgeRepresentativa
+          ? { ...imatgeRepresentativa, representativa: true }
+          : null;
+      const creditImatge = esSetmanal && imatgeTargeta
+        ? renderitzarCreditImatge(imatgeTargeta.ean, imatgeTargeta.representativa)
+        : "";
 
       let blocVisual = "";
       if (p.retallPos) {
         blocVisual = '<div class="retall-poster" style="background-image:url(\'' + p.imatge + '\'); background-position:' + p.retallPos + '; background-size:' + (p.retallZoom || '250%') + ';" onclick="ampliarImatge(\'' + p.imatge + '\')" title="Clica per veure el pòster complet"></div>';
-      } else if (p.imatge && !p.imatge.includes("corma.es/intranet")) {
-        blocVisual = '<img src="' + p.imatge + '" alt="' + nomMostrar + '" class="targeta-img-real' + (esProducteHort ? ' imatge-hort' : '') + '" loading="lazy" onclick="ampliarImatge(this.src)" onerror="this.outerHTML=\'<div class=\\\'capcalera-botanica\\\'><span class=\\\'icona\\\'>' + iconaCat + '</span><span class=\\\'ref\\\'>REF. VIVER ' + p.ean + '</span></div>\'" />';
+      } else if (imatgeTargeta && !imatgeTargeta.imatge.includes("corma.es/intranet")) {
+        blocVisual = '<img src="' + imatgeTargeta.imatge + '" alt="' + nomMostrar + '" class="targeta-img-real' + (esProducteHort ? ' imatge-hort' : '') + '" loading="lazy" onclick="ampliarImatge(this.src)" onerror="this.outerHTML=\'<div class=\\\'capcalera-botanica\\\'><span class=\\\'icona\\\'>' + iconaCat + '</span><span class=\\\'ref\\\'>REF. VIVER ' + p.ean + '</span></div>\'" />';
       } else {
         blocVisual = '<div class="capcalera-botanica"><span class="icona">' + iconaCat + '</span><span class="ref">REF. VIVER ' + p.ean + '</span></div>';
       }

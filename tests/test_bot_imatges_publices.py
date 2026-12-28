@@ -74,5 +74,60 @@ class BuscarImatgeGbifTests(unittest.TestCase):
         gbif.assert_called_once_with("Mentha spicata")
 
 
+class BuscarImatgeRepresentativaTests(unittest.TestCase):
+    @patch("bot_imatges_publices.buscar_imatge_gbif", return_value=None)
+    @patch("bot_imatges_publices.buscar_imatge_inaturalist", return_value=None)
+    @patch(
+        "bot_imatges_publices.buscar_imatge_commons",
+        side_effect=[
+            None,
+            {
+                "content": b"representative",
+                "attribution": {"title": "Achyranthes species"},
+            },
+        ],
+    )
+    def test_falls_back_to_a_labeled_genus_image(self, commons, _inat, _gbif):
+        image = bot_imatges_publices.buscar_imatge_publica("Achyranthes 'Panache de bailly'")
+
+        self.assertEqual(image["content"], b"representative")
+        self.assertTrue(image["attribution"]["representative"])
+        self.assertEqual(
+            [call.args[0] for call in commons.call_args_list],
+            ["Achyranthes Panache", "Achyranthes"],
+        )
+
+    @patch("bot_imatges_publices.buscar_imatge_gbif", return_value=None)
+    @patch("bot_imatges_publices.buscar_imatge_inaturalist", return_value=None)
+    @patch("bot_imatges_publices.buscar_imatge_commons", return_value=None)
+    def test_does_not_search_generic_mix_names_as_genera(self, commons, _inat, _gbif):
+        image = bot_imatges_publices.buscar_imatge_publica("CRASAS MIX")
+
+        self.assertIsNone(image)
+        commons.assert_called_once_with("CRASAS MIX")
+
+    @patch("bot_imatges_publices.buscar_imatge_gbif", return_value=None)
+    @patch("bot_imatges_publices.buscar_imatge_inaturalist", return_value=None)
+    @patch(
+        "bot_imatges_publices.buscar_imatge_commons",
+        side_effect=[
+            None,
+            {"content": b"representative", "attribution": {"title": "Achyranthes species"}},
+            None,
+        ],
+    )
+    def test_reuses_a_genus_fallback_for_other_species(self, commons, _inat, _gbif):
+        cached_images = {}
+
+        first = bot_imatges_publices.buscar_imatge_publica("Achyranthes carminata", cached_images)
+        second = bot_imatges_publices.buscar_imatge_publica("Achyranthes panache", cached_images)
+
+        self.assertIs(first, second)
+        self.assertEqual(
+            [call.args[0] for call in commons.call_args_list],
+            ["Achyranthes carminata", "Achyranthes", "Achyranthes panache"],
+        )
+
+
 if __name__ == "__main__":
     unittest.main()
