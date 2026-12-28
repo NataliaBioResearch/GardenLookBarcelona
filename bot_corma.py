@@ -16,6 +16,8 @@ MARGE_MULTIPLICADOR = 2.1
 DIR_FOTOS = "img/plantes"
 DIR_PROPIES = "img/plantes_propies"
 DIR_TMP = "tmp_descarga"
+RUTA_CATALEG = "data/cataleg.json"
+RUTA_CATALEG_ANTERIOR = "data/cataleg_anterior.json"
 
 CORMA_USER = os.environ.get("CORMA_USER", "").strip()
 CORMA_PASS = os.environ.get("CORMA_PASS", "").strip()
@@ -224,11 +226,19 @@ def executar():
     os.makedirs(DIR_FOTOS, exist_ok=True)
     os.makedirs(DIR_PROPIES, exist_ok=True)
 
+    if os.path.exists(RUTA_CATALEG) and not os.path.exists(RUTA_CATALEG_ANTERIOR):
+        shutil.copy2(RUTA_CATALEG, RUTA_CATALEG_ANTERIOR)
+    elif os.path.exists(RUTA_CATALEG_ANTERIOR) and not os.path.exists(RUTA_CATALEG):
+        shutil.copy2(RUTA_CATALEG_ANTERIOR, RUTA_CATALEG)
+
     ruta_pdf = descarregar_pdf_automatic()
     if not ruta_pdf:
         pdfs = glob.glob("*.pdf") + glob.glob("data/*.pdf")
         if not pdfs:
             print("⚠️ No s'ha trobat cap PDF setmanal.")
+            if os.path.exists(RUTA_CATALEG_ANTERIOR):
+                shutil.copy2(RUTA_CATALEG_ANTERIOR, RUTA_CATALEG)
+                print("✅ Es manté el catàleg anterior disponible.")
             return
         pdfs.sort(key=os.path.getmtime, reverse=True)
         ruta_pdf = pdfs[0]
@@ -236,6 +246,8 @@ def executar():
     cataleg = extreure_productes_pdf(ruta_pdf)
     if not cataleg:
         print("⚠️ El PDF no contenia productes vàlids. Es manté el catàleg anterior.")
+        if os.path.exists(RUTA_CATALEG_ANTERIOR):
+            shutil.copy2(RUTA_CATALEG_ANTERIOR, RUTA_CATALEG)
         return
 
     especies_consultades = {}
@@ -272,7 +284,10 @@ def executar():
             else:
                 especies_consultades[clau_especie] = ""
 
-    with open("data/cataleg.json", "w", encoding="utf-8") as f:
+    if os.path.exists(RUTA_CATALEG):
+        shutil.copy2(RUTA_CATALEG, RUTA_CATALEG_ANTERIOR)
+
+    with open(RUTA_CATALEG, "w", encoding="utf-8") as f:
         json.dump(cataleg, f, ensure_ascii=False, indent=2)
 
     print("✅ Base de dades actualitzada:", len(cataleg), "plantes | Fotos noves netes:", noves_fotos)

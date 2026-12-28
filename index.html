@@ -1442,9 +1442,32 @@
     actualitzarCarretoUI();
     try {
       const versio = new Date().toISOString().slice(0, 10);
-      const res = await fetch("data/cataleg.json?v=" + versio);
-      if (!res.ok) throw new Error("Encara no generat");
-      catalegSetmanal = await res.json();
+      let catalegUsat = "data/cataleg.json";
+      let res = await fetch(catalegUsat + "?v=" + versio);
+      let usarAnterior = false;
+      if (res.ok) {
+        try {
+          catalegSetmanal = await res.json();
+          usarAnterior = !Array.isArray(catalegSetmanal) || !catalegSetmanal.length;
+        } catch (err) {
+          usarAnterior = true;
+        }
+      } else {
+        usarAnterior = true;
+      }
+      if (usarAnterior) {
+        catalegUsat = "data/cataleg_anterior.json";
+        res = await fetch(catalegUsat + "?v=" + versio);
+        if (!res.ok) throw new Error("Encara no hi ha catàleg disponible");
+        catalegSetmanal = await res.json();
+      }
+      if (!Array.isArray(catalegSetmanal) || !catalegSetmanal.length) {
+        throw new Error("El catàleg no conté productes");
+      }
+      if (catalegUsat.includes("anterior")) {
+        document.getElementById("comptador-resultats").innerHTML =
+          "Catàleg anterior disponible mentre arriba el nou fascicle.";
+      }
       catalegAgrupat = agruparCatalegPerEspecie(catalegSetmanal);
 
       const select = document.getElementById("filtre-categoria");
