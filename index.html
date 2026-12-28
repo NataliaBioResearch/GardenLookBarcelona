@@ -270,6 +270,7 @@
       cursor: zoom-in;
       display: block;
     }
+    .targeta-img-real.imatge-hort { object-fit: contain; }
     .retall-poster {
       width: 100%;
       height: 230px;
@@ -1053,10 +1054,10 @@
   ];
 
   const PRODUCTES_HORT = [
-    { ean: "CAIXA-6", categoria: "LLAVORS • HORT I JARDÍ", nom: "Caixa de 6 Sobres de Llavors + Accessoris", detall: "Inclou instruccions, fibra de coco i tests biodegradables. Tria varietat: Hort urbà, Aromàtiques, Florals o Medicinals. (+3 € enviament opcional)", pvp: 28.50, imatge: "img/Cartell.jpg", retallPos: "49% 63%", retallZoom: "250%" },
-    { ean: "CAIXA-12", categoria: "LLAVORS • EDICIÓ FAMILIAR", nom: "Caixa de 12 Sobres de Llavors + Accessoris", detall: "Edició familiar completa amb guia pas a pas. Tria varietat: Hort urbà, Aromàtiques, Florals o Medicinals. (+3 € enviament opcional)", pvp: 42.00, imatge: "img/Cartell.jpg", retallPos: "49% 63%", retallZoom: "230%" },
-    { ean: "SUBS-MENSUAL", categoria: "SUBSCRIPCIÓ FAMILIAR", nom: "Caixeta Mensual Planter d'Hort Urbà", detall: "Rep cada mes el planter de temporada llest per trasplantar al teu balcó o terrassa amb fitxa educativa familiar.", pvp: 24.90, imatge: "img/Subscripció_Lots.jpg", retallPos: "50% 48%", retallZoom: "145%" },
-    { ean: "REGAL-ANUAL", categoria: "PACK REGAL • TRANSPORT INCLÒS", nom: "Subscripció Anual Regal (12 Mesos de Collita)", detall: "El regal perfecte d'aniversari, Nadal o Reis: 12 lliuraments mensuals amb planter i llavors de cada estació + Val Regal personalitzat.", pvp: 260.00, imatge: "img/Subscripció_Lots.jpg", retallPos: "50% 48%", retallZoom: "145%" }
+    { ean: "CAIXA-6", categoria: "LLAVORS • HORT I JARDÍ", nom: "Caixa de 6 Sobres de Llavors + Accessoris", detall: "Inclou instruccions, fibra de coco i tests biodegradables. Tria varietat: Hort urbà, Aromàtiques, Florals o Medicinals. (+3 € enviament opcional)", pvp: 28.50, imatge: "img/Caixa de 6 Sobres de Llavors + Accessoris.jpg" },
+    { ean: "CAIXA-12", categoria: "LLAVORS • EDICIÓ FAMILIAR", nom: "Caixa de 12 Sobres de Llavors + Accessoris", detall: "Edició familiar completa amb guia pas a pas. Tria varietat: Hort urbà, Aromàtiques, Florals o Medicinals. (+3 € enviament opcional)", pvp: 42.00, imatge: "img/Caixa de 12 Sobres de Llavors + Accessoris.jpg" },
+    { ean: "SUBS-MENSUAL", categoria: "SUBSCRIPCIÓ FAMILIAR", nom: "Caixeta Mensual Planter d'Hort Urbà", detall: "Rep cada mes el planter de temporada llest per trasplantar al teu balcó o terrassa amb fitxa educativa familiar.", pvp: 24.90, imatge: "img/Caixeta Mensual Planter d'Hort Urbà.jpg" },
+    { ean: "REGAL-ANUAL", categoria: "PACK REGAL • TRANSPORT INCLÒS", nom: "Subscripció Anual Regal (12 Mesos de Collita)", detall: "El regal perfecte d'aniversari, Nadal o Reis: 12 lliuraments mensuals amb planter i llavors de cada estació + Val Regal personalitzat.", pvp: 260.00, imatge: "img/Subscripció Anual Regal (12 Mesos de Collita).jpg" }
   ];
 
   let catalegSetmanal = [];
@@ -1392,6 +1393,7 @@
       const iconaCat = obtenirIconaCategoria(p.categoria);
       const mides = esSetmanal && p.variants ? p.variants.length : 1;
       const clima = esSetmanal ? obtenirIconesClima(p) : "";
+      const esProducteHort = PRODUCTES_HORT.some(producte => producte.ean === p.ean);
       const nomSegurJS = String(p.ean || "").replace(/\\/g, "\\\\").replace(/'/g, "\\'");
       const accioPrincipal = mides > 1
         ? '<button class="btn-afegir" onclick="obrirFitxaBotanica(\'' + nomSegurJS + '\')">Triar mida</button>'
@@ -1401,7 +1403,7 @@
       if (p.retallPos) {
         blocVisual = '<div class="retall-poster" style="background-image:url(\'' + p.imatge + '\'); background-position:' + p.retallPos + '; background-size:' + (p.retallZoom || '250%') + ';" onclick="ampliarImatge(\'' + p.imatge + '\')" title="Clica per veure el pòster complet"></div>';
       } else if (p.imatge && !p.imatge.includes("corma.es/intranet")) {
-        blocVisual = '<img src="' + p.imatge + '" alt="' + nomMostrar + '" class="targeta-img-real" loading="lazy" onclick="ampliarImatge(this.src)" onerror="this.outerHTML=\'<div class=\\\'capcalera-botanica\\\'><span class=\\\'icona\\\'>' + iconaCat + '</span><span class=\\\'ref\\\'>REF. VIVER ' + p.ean + '</span></div>\'" />';
+        blocVisual = '<img src="' + p.imatge + '" alt="' + nomMostrar + '" class="targeta-img-real' + (esProducteHort ? ' imatge-hort' : '') + '" loading="lazy" onclick="ampliarImatge(this.src)" onerror="this.outerHTML=\'<div class=\\\'capcalera-botanica\\\'><span class=\\\'icona\\\'>' + iconaCat + '</span><span class=\\\'ref\\\'>REF. VIVER ' + p.ean + '</span></div>\'" />';
       } else {
         blocVisual = '<div class="capcalera-botanica"><span class="icona">' + iconaCat + '</span><span class="ref">REF. VIVER ' + p.ean + '</span></div>';
       }
