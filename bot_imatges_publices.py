@@ -59,67 +59,69 @@ def buscar_imatge_publica(nom_botanic):
     if not especie:
         return None
 
-    params = {
+    params_base = {
         "action": "query",
         "generator": "search",
-        "gsrsearch": f'intitle:"{especie}"',
         "gsrnamespace": 6,
-        "gsrlimit": 10,
+        "gsrlimit": 30,
         "prop": "imageinfo",
         "iiprop": "url|extmetadata",
         "iiurlwidth": 900,
         "format": "json",
     }
-    response = requests.get(API_COMMONS, params=params, headers=HEADERS, timeout=25)
-    response.raise_for_status()
-    pages = response.json().get("query", {}).get("pages", {})
     tokens = normalitzar(especie).split()
 
-    for page in pages.values():
-        info = (page.get("imageinfo") or [{}])[0]
-        metadata = info.get("extmetadata", {})
-        title = page.get("title", "")
-        description = netejar_html(metadata.get("ImageDescription", {}).get("value", ""))
-        candidate_tokens = re.findall(r"[a-z0-9]+", normalitzar(title + " " + description))
-        if not any(candidate_tokens[index:index + len(tokens)] == tokens for index in range(len(candidate_tokens))):
-            continue
+    for query in (f'intitle:"{especie}"', f'"{especie}"'):
+        params = {**params_base, "gsrsearch": query}
+        response = requests.get(API_COMMONS, params=params, headers=HEADERS, timeout=25)
+        response.raise_for_status()
+        pages = response.json().get("query", {}).get("pages", {})
+        for page in pages.values():
+            info = (page.get("imageinfo") or [{}])[0]
+            metadata = info.get("extmetadata", {})
+            title = page.get("title", "")
+            description = netejar_html(metadata.get("ImageDescription", {}).get("value", ""))
+            candidate_tokens = re.findall(r"[a-z0-9]+", normalitzar(title + " " + description))
+            if not any(candidate_tokens[index:index + len(tokens)] == tokens for index in range(len(candidate_tokens))):
+                continue
 
-        license_name = netejar_html(metadata.get("LicenseShortName", {}).get("value", ""))
-        license_normalized = normalitzar(license_name)
-        if not any(term in license_normalized for term in ("cc by", "cc0", "public domain")):
-            continue
-        if "noncommercial" in license_normalized or "no derivatives" in license_normalized:
-            continue
+            license_name = netejar_html(metadata.get("LicenseShortName", {}).get("value", ""))
+            license_normalized = normalitzar(license_name)
+            if not any(term in license_normalized for term in ("cc by", "cc0", "public domain")):
+                continue
+            if "noncommercial" in license_normalized or "no derivatives" in license_normalized:
+                continue
 
-        original_url = info.get("url", "")
-        extension = os.path.splitext(title)[1].lower()
-        image_url = info.get("thumburl") or original_url
-        if extension not in EXTENSIONS_PERMESES or not image_url:
-            continue
-        image_response = requests.get(image_url, headers=HEADERS, timeout=30)
-        image_response.raise_for_status()
-        content = image_response.content
-        is_jpeg = content.startswith(b"\xff\xd8\xff")
-        is_png = content.startswith(b"\x89PNG\r\n\x1a\n")
-        if len(content) < 4500 or not (is_jpeg or is_png):
-            continue
+            original_url = info.get("url", "")
+            extension = os.path.splitext(title)[1].lower()
+            image_url = info.get("thumburl") or original_url
+            if extension not in EXTENSIONS_PERMESES or not image_url:
+                continue
+            image_response = requests.get(image_url, headers=HEADERS, timeout=30)
+            image_response.raise_for_status()
+            content = image_response.content
+            is_jpeg = content.startswith(b"\xff\xd8\xff")
+            is_png = content.startswith(b"\x89PNG\r\n\x1a\n")
+            if len(content) < 4500 or not (is_jpeg or is_png):
+                continue
 
-        return {
-            "content": content,
-            "extension": ".png" if is_png else ".jpg",
-            "attribution": {
-                "title": title,
-                "source": original_url,
-                "license": license_name,
-                "license_url": metadata.get("LicenseUrl", {}).get("value", ""),
-                "creator": netejar_html(metadata.get("Artist", {}).get("value", "")),
-            },
-        }
+            return {
+                "content": content,
+                "extension": ".png" if is_png else ".jpg",
+                "attribution": {
+                    "title": title,
+                    "source": original_url,
+                    "license": license_name,
+                    "license_url": metadata.get("LicenseUrl", {}).get("value", ""),
+                    "creator": netejar_html(metadata.get("Artist", {}).get("value", "")),
+                },
+            }
     return None
 
 
 def executar():
     species_images = {}
+    species_without_images = set()
     credits = {}
     product_catalogs = {}
     for catalog_path in RUTES_CATALEG:
@@ -155,6 +157,7 @@ def executar():
             image = species_images[species_key]
             if not image:
                 product["imatge"] = ""
+                species_without_images.add(species_key)
                 if ean:
                     eliminar_imatges_anteriors(ean)
                 continue
@@ -176,6 +179,9 @@ def executar():
     total = sum(len(products) for products in product_catalogs.values())
     updated = sum(bool(product.get("imatge")) for products in product_catalogs.values() for product in products)
     print(f"✅ Imatges públiques aplicades: {updated}/{total} registres.")
+    if species_without_images:
+        sample = ", ".join(sorted(species_without_images)[:20])
+        print(f"⚠️ Sense imatge pública amb llicència adequada: {len(species_without_images)} espècies ({sample}).")
 
 
 if __name__ == "__main__":
