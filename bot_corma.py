@@ -24,6 +24,12 @@ CORMA_PASS = os.environ.get("CORMA_PASS", "").strip()
 
 TRADUCCIONS_DIRECTES = {
     "ECHINOCACTUS GRUSONII": "Seient de sogra",
+    "PELARGONIUM": "Gerani",
+    "VIOLA CORNUTA": "Pensament",
+    "VIOLA X WITROCKIANA": "Pensament",
+    "OSTEOSPERMUM": "Margarida de botó",
+    "PICEA": "Avet",
+    "ABIES": "Avet",
     "ALOE VERA": "Àloe vera",
     "ALOE BARBADENSIS": "Àloe vera",
     "MONSTERA DELICIOSA": "Costella d'Adam",
@@ -129,7 +135,11 @@ def obtenir_nom_catala(nom_botanic):
         if nb.startswith(clau) or clau in nb:
             return trad
     parts = nom_botanic.strip().split()
-    return (parts[0] + " " + parts[1]).capitalize() if len(parts) >= 2 else nom_botanic.capitalize()
+    if len(parts) >= 2:
+        genere = parts[0].capitalize()
+        espece = parts[1].replace("/", "").strip()
+        return genere if espece in ("SP.", "SP", "HYBRIDA", "HYBRID", "/") else genere + " " + espece
+    return nom_botanic.capitalize()
 
 def classificar_categoria_reial(nom_botanic, cat_original):
     nb = nom_botanic.upper()
@@ -150,9 +160,9 @@ def obtenir_foto_wikimedia(nom_botanic, ruta_desti):
 
     headers = {"User-Agent": "GardenLookBarcelonaBot/2.1 (Contact: gardenlookbarcelona@gmail.com)"}
     url_api = (
-        "https://wikipedia.org"
+        "https://ca.wikipedia.org/w/api.php?action=query&generator=search&gsrsearch="
         + requests.utils.quote(especie)
-        + "&prop=pageimages&format=json&pithumbsize=600&redirects=1"
+        + "&gsrnamespace=0&gsrlimit=3&prop=pageimages&piprop=thumbnail&pithumbsize=600&format=json&redirects=1"
     )
     try:
         res = requests.get(url_api, headers=headers, timeout=10)

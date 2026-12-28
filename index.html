@@ -1187,7 +1187,10 @@
     const nom = normalitzarText(planta.nom_botanic || "");
     if (nom.includes("ECHINOCACTUS GRUSONII")) return "Seient de sogra";
     if (nom.includes("ALOE VERA") || nom.includes("ALOE BARBADENSIS")) return "Àloe vera";
-    if (nom.includes("PELARGONIUM")) return "Gerani / Pelargoni";
+    if (nom.includes("PELARGONIUM")) return "Gerani";
+    if (nom.includes("VIOLA")) return "Pensament";
+    if (nom.includes("OSTEOSPERMUM")) return "Margarida de botó";
+    if (nom.includes("PICEA") || nom.includes("ABIES")) return "Avet";
     if (nom.includes("VIOLA")) return "Pensament / Viola";
     if (nom.includes("LAVANDULA")) return "Lavanda";
     if (nom.includes("ROSMARINUS") || nom.includes("SALVIA ROSMARINUS")) return "Romaní";
@@ -1201,10 +1204,8 @@
   function agruparCatalegPerEspecie(plantes) {
     const grups = new Map();
     plantes.forEach(planta => {
-      const parts = normalitzarText(planta.nom_botanic || "").trim().split(/\s+/).filter(Boolean);
-      const clau = parts.length > 1
-        ? parts.slice(0, 2).join(" ")
-        : normalitzarText(planta.nom_comu || planta.nom || planta.ean);
+      const nomAgrupat = obtenirNomNetEspecie(planta);
+      const clau = normalitzarText(nomAgrupat);
       if (!grups.has(clau)) {
         grups.set(clau, { ...planta, nom_comu: obtenirNomNetEspecie(planta), variants: [planta] });
         return;
@@ -1396,7 +1397,7 @@
       const esProducteHort = PRODUCTES_HORT.some(producte => producte.ean === p.ean);
       const nomSegurJS = String(p.ean || "").replace(/\\/g, "\\\\").replace(/'/g, "\\'");
       const accioPrincipal = mides > 1
-        ? '<button class="btn-afegir" onclick="obrirFitxaBotanica(\'' + nomSegurJS + '\')">Triar mida</button>'
+        ? '<button class="btn-afegir" onclick="obrirFitxaBotanica(\'' + nomSegurJS + '\')">Veure ' + mides + ' varietats</button>'
         : '<button class="btn-afegir" onclick="afegirCarreto(' + obj + ', this)">+ Afegir</button>';
 
       let blocVisual = "";
