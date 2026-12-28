@@ -122,7 +122,11 @@ def buscar_imatge_publica(nom_botanic):
 def executar():
     species_images = {}
     species_without_images = set()
-    credits = {}
+    if os.path.exists(RUTA_CREDITS):
+        with open(RUTA_CREDITS, encoding="utf-8") as credits_file:
+            credits = json.load(credits_file)
+    else:
+        credits = {}
     product_catalogs = {}
     for catalog_path in RUTES_CATALEG:
         if not os.path.exists(catalog_path):
@@ -138,12 +142,18 @@ def executar():
                 ean = product.get("ean", "")
                 if ean:
                     eliminar_imatges_anteriors(ean)
+                    credits.pop(ean, None)
                 continue
 
             ean = product.get("ean", "")
             own_image = os.path.join(DIR_PROPIES, ean + ".jpg")
             if ean and os.path.isfile(own_image):
                 product["imatge"] = own_image
+                credits.pop(ean, None)
+                continue
+
+            existing_image = product.get("imatge", "")
+            if ean in credits and existing_image and os.path.isfile(existing_image):
                 continue
 
             if species_key not in species_images:
@@ -160,6 +170,7 @@ def executar():
                 species_without_images.add(species_key)
                 if ean:
                     eliminar_imatges_anteriors(ean)
+                    credits.pop(ean, None)
                 continue
 
             os.makedirs(DIR_FOTOS, exist_ok=True)
