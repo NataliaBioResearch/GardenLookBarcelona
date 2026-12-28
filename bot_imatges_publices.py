@@ -14,6 +14,7 @@ RUTES_CATALEG = ("data/cataleg.json", "data/cataleg_anterior.json")
 RUTA_CREDITS = "data/credits_imatges.json"
 API_COMMONS = "https://commons.wikimedia.org/w/api.php"
 API_INATURALIST = "https://api.inaturalist.org/v1/taxa"
+API_GBIF = "https://api.gbif.org/v1/occurrence/search"
 HEADERS = {"User-Agent": "GardenLookBarcelonaBot/2.1 (Contact: gardenlookbarcelona@gmail.com)"}
 EXTENSIONS_PERMESES = {".jpg", ".jpeg", ".png"}
 
@@ -109,10 +110,105 @@ def buscar_imatge_inaturalist(nom_botanic):
     return None
 
 
+def llicencia_gbif(license_value):
+    license_key = (license_value or "").strip().casefold().rstrip("/")
+    licenses = {
+        "cc0_1_0": ("CC0 1.0", "https://creativecommons.org/publicdomain/zero/1.0/"),
+        "cc0 1.0": ("CC0 1.0", "https://creativecommons.org/publicdomain/zero/1.0/"),
+        "http://creativecommons.org/publicdomain/zero/1.0": (
+            "CC0 1.0",
+            "https://creativecommons.org/publicdomain/zero/1.0/",
+        ),
+        "https://creativecommons.org/publicdomain/zero/1.0": (
+            "CC0 1.0",
+            "https://creativecommons.org/publicdomain/zero/1.0/",
+        ),
+        "cc_by_4_0": ("CC BY 4.0", "https://creativecommons.org/licenses/by/4.0/"),
+        "cc by 4.0": ("CC BY 4.0", "https://creativecommons.org/licenses/by/4.0/"),
+        "http://creativecommons.org/licenses/by/4.0": (
+            "CC BY 4.0",
+            "https://creativecommons.org/licenses/by/4.0/",
+        ),
+        "https://creativecommons.org/licenses/by/4.0": (
+            "CC BY 4.0",
+            "https://creativecommons.org/licenses/by/4.0/",
+        ),
+        "cc_by_sa_4_0": ("CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0/"),
+        "cc by-sa 4.0": ("CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0/"),
+        "http://creativecommons.org/licenses/by-sa/4.0": (
+            "CC BY-SA 4.0",
+            "https://creativecommons.org/licenses/by-sa/4.0/",
+        ),
+        "https://creativecommons.org/licenses/by-sa/4.0": (
+            "CC BY-SA 4.0",
+            "https://creativecommons.org/licenses/by-sa/4.0/",
+        ),
+    }
+    return licenses.get(license_key)
+
+
+def buscar_imatge_gbif(nom_botanic):
+    especie = clau_especie(nom_botanic)
+    if not especie:
+        return None
+
+    query_tokens = re.findall(r"[a-z0-9]+", normalitzar(especie))
+    response = requests.get(
+        API_GBIF,
+        params={"scientificName": especie, "mediaType": "StillImage", "limit": 30},
+        headers=HEADERS,
+        timeout=25,
+    )
+    response.raise_for_status()
+
+    for occurrence in response.json().get("results", []):
+        scientific_tokens = re.findall(
+            r"[a-z0-9]+",
+            normalitzar(occurrence.get("scientificName", "")),
+        )
+        if scientific_tokens[:len(query_tokens)] != query_tokens:
+            continue
+
+        for media in occurrence.get("media", []):
+            if media.get("type") != "StillImage":
+                continue
+            license_details = llicencia_gbif(media.get("license") or occurrence.get("license"))
+            image_url = media.get("identifier", "")
+            if not license_details or not image_url.startswith(("http://", "https://")):
+                continue
+
+            image_response = requests.get(image_url, headers=HEADERS, timeout=30)
+            image_response.raise_for_status()
+            content = image_response.content
+            is_jpeg = content.startswith(b"\xff\xd8\xff")
+            is_png = content.startswith(b"\x89PNG\r\n\x1a\n")
+            if len(content) < 4500 or not (is_jpeg or is_png):
+                continue
+
+            occurrence_key = occurrence.get("key")
+            creator = media.get("creator") or occurrence.get("rightsHolder") or ""
+            return {
+                "content": content,
+                "extension": ".png" if is_png else ".jpg",
+                "attribution": {
+                    "title": netejar_html(media.get("title", "")) or especie + " (GBIF)",
+                    "source": (
+                        f"https://www.gbif.org/occurrence/{occurrence_key}"
+                        if occurrence_key
+                        else image_url
+                    ),
+                    "license": license_details[0],
+                    "license_url": license_details[1],
+                    "creator": netejar_html(creator),
+                },
+            }
+    return None
+
+
 def buscar_imatge_publica(nom_botanic):
     especie = clau_especie(nom_botanic)
     if not especie:
-        return buscar_imatge_inaturalist(nom_botanic)
+        return buscar_imatge_inaturalist(nom_botanic) or buscar_imatge_gbif(nom_botanic)
 
     params_base = {
         "action": "query",
@@ -171,7 +267,7 @@ def buscar_imatge_publica(nom_botanic):
                     "creator": netejar_html(metadata.get("Artist", {}).get("value", "")),
                 },
             }
-    return buscar_imatge_inaturalist(nom_botanic)
+    return buscar_imatge_inaturalist(nom_botanic) or buscar_imatge_gbif(nom_botanic)
 
 
 def executar():
