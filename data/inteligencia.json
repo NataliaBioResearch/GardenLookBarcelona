@@ -1,5 +1,5 @@
 {
-  "actualitzat": "2026-12-28 05:07",
+  "actualitzat": "2026-12-28 05:21",
   "meta_api_activa": false,
   "calendari_mes": {
     "mes": "Desembre",
@@ -163,7 +163,7 @@
       "font": "Revista / Premsa",
       "categoria": "REVISTA_BLOG",
       "paraula_clau": "Actualitat botànica",
-      "titol": "146 Finques rústiques en venda a Maresme - Fotocasa.es",
+      "titol": "146 Finques rústiques en venda a Maresme - Fotocasa",
       "extracte": "Fri, 02 Jun 2017 04:07:56 GMT",
       "enllac": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNRzZQMGFReHVhVE5mZU5LVG1ISTNiRUVHMWhIblJQeTRmXzJEOHdKbVlrT1VoeUJqbWJzZG1lTG41UFNQWjFCQ3RHMENqUktDREZFZ3Z1eUpYTDloQWkxZkNIMGQtOGVjMHpsTG5KWXl2ZG15dVcxODFjbVd6WFRLZkFONA?oc=5",
       "data": "2026-12-28"
@@ -253,72 +253,72 @@
   "rankings_tendencies": [
     {
       "planta_o_tema": "Romaní",
-      "index_actual": 63.7,
-      "index_anterior": 55.2,
-      "variacio_percentatge": 15.3,
+      "index_actual": 64.0,
+      "index_anterior": 55.3,
+      "variacio_percentatge": 15.8,
       "tendencia": "PUJA"
     },
     {
       "planta_o_tema": "Olivera",
       "index_actual": 11.6,
-      "index_anterior": 12.0,
-      "variacio_percentatge": -3.4,
-      "tendencia": "BAIXA"
+      "index_anterior": 11.7,
+      "variacio_percentatge": -1.2,
+      "tendencia": "ESTABLE"
     },
     {
       "planta_o_tema": "Monstera (Costella d'Adam)",
-      "index_actual": 15.1,
-      "index_anterior": 16.9,
-      "variacio_percentatge": -10.9,
-      "tendencia": "BAIXA"
+      "index_actual": 16.9,
+      "index_anterior": 17.3,
+      "variacio_percentatge": -2.4,
+      "tendencia": "ESTABLE"
     },
     {
       "planta_o_tema": "Ficus d'interior",
-      "index_actual": 23.1,
-      "index_anterior": 26.8,
-      "variacio_percentatge": -13.7,
+      "index_actual": 22.9,
+      "index_anterior": 27.6,
+      "variacio_percentatge": -17.2,
+      "tendencia": "BAIXA"
+    },
+    {
+      "planta_o_tema": "Plantes d'interior",
+      "index_actual": 3.2,
+      "index_anterior": 3.9,
+      "variacio_percentatge": -18.0,
+      "tendencia": "BAIXA"
+    },
+    {
+      "planta_o_tema": "Orquídies",
+      "index_actual": 15.8,
+      "index_anterior": 19.3,
+      "variacio_percentatge": -18.1,
       "tendencia": "BAIXA"
     },
     {
       "planta_o_tema": "Cactus i crasses",
-      "index_actual": 56.8,
-      "index_anterior": 69.9,
+      "index_actual": 58.9,
+      "index_anterior": 72.5,
       "variacio_percentatge": -18.8,
       "tendencia": "BAIXA"
     },
     {
       "planta_o_tema": "Gessamí",
-      "index_actual": 5.1,
-      "index_anterior": 6.6,
-      "variacio_percentatge": -22.7,
-      "tendencia": "BAIXA"
-    },
-    {
-      "planta_o_tema": "Plantes d'interior",
-      "index_actual": 3.0,
-      "index_anterior": 3.9,
-      "variacio_percentatge": -22.8,
+      "index_actual": 5.3,
+      "index_anterior": 6.7,
+      "variacio_percentatge": -21.9,
       "tendencia": "BAIXA"
     },
     {
       "planta_o_tema": "Àloe vera",
-      "index_actual": 43.0,
-      "index_anterior": 56.1,
-      "variacio_percentatge": -23.3,
-      "tendencia": "BAIXA"
-    },
-    {
-      "planta_o_tema": "Orquídies",
-      "index_actual": 14.4,
-      "index_anterior": 19.1,
-      "variacio_percentatge": -24.7,
+      "index_actual": 44.5,
+      "index_anterior": 57.3,
+      "variacio_percentatge": -22.4,
       "tendencia": "BAIXA"
     },
     {
       "planta_o_tema": "Lavanda mediterrània",
-      "index_actual": 9.7,
+      "index_actual": 9.6,
       "index_anterior": 13.2,
-      "variacio_percentatge": -26.5,
+      "variacio_percentatge": -27.5,
       "tendencia": "BAIXA"
     }
   ],
@@ -340,44 +340,12 @@
       "enllac": "https://pubmed.ncbi.nlm.nih.gov/43172133/"
     },
     {
-      "pmid": "42995421",
-      "titol_original": "Multidimensional behavioral signatures of Culex quinquefasciatus (Diptera: Culicidae) in response to botanical volatiles reveal divergent patterns of mosquito displacement and behavioral disturbance.",
-      "revista": "J Med Entomol",
-      "data_publicacio": "2026 Nov 6",
-      "idea_article_web": "Plantes repel·lents naturals de mosquits i vespes",
-      "enllac": "https://pubmed.ncbi.nlm.nih.gov/42995421/"
-    },
-    {
-      "pmid": "42244250",
-      "titol_original": "Transcriptional responses of Aedes aegypti chemosensory tissues in response to volatile DEET and citronella oil.",
-      "revista": "Insect Mol Biol",
-      "data_publicacio": "2026 Oct",
-      "idea_article_web": "Plantes repel·lents naturals de mosquits i vespes",
-      "enllac": "https://pubmed.ncbi.nlm.nih.gov/42244250/"
-    },
-    {
       "pmid": "40003451",
       "titol_original": "Home Environment as a Therapeutic Target for Prevention and Treatment of Chronic Diseases: Delivering Restorative Living Spaces, Patient Education and Self-Care by Bridging Biophilic Design, E-Commerce and Digital Health Technologies.",
       "revista": "Int J Environ Res Public Health",
       "data_publicacio": "2025 Feb 5",
       "idea_article_web": "Benestar emocional i reducció d'estrès amb plantes",
       "enllac": "https://pubmed.ncbi.nlm.nih.gov/40003451/"
-    },
-    {
-      "pmid": "35810452",
-      "titol_original": "Rarity begets rarity: Social and environmental drivers of rare organisms in cities.",
-      "revista": "Ecol Appl",
-      "data_publicacio": "2022 Dec",
-      "idea_article_web": "Plantes d'exterior que atrauen ocells i papallones",
-      "enllac": "https://pubmed.ncbi.nlm.nih.gov/35810452/"
-    },
-    {
-      "pmid": "34938491",
-      "titol_original": "Functional diversity and habitat preferences of native grassland plants and ground-dwelling invertebrates in private gardens along an urbanization gradient.",
-      "revista": "Ecol Evol",
-      "data_publicacio": "2021 Dec",
-      "idea_article_web": "Plantes d'exterior que atrauen ocells i papallones",
-      "enllac": "https://pubmed.ncbi.nlm.nih.gov/34938491/"
     }
   ],
   "licitacions_b2b": [
@@ -403,6 +371,13 @@
       "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/92161a92-5284-487e-b1b2-d06e785f61aa/300911995"
     },
     {
+      "organisme": "Ajuntament de l'Ametlla de Mar",
+      "expedient": "M-AOC:211547706 0000000003 - DESBROSSADA DEL  BARRANC (NG). EXPTE. 1704/2026",
+      "pressupost": "2843.5",
+      "data": "2026-12-28",
+      "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/14edbb64-964f-4359-8027-f2b56aa75bdb/300935312"
+    },
+    {
       "organisme": "Ferrocarrils de la Generalitat de Catalunya",
       "expedient": "Acord Marc per a l’homologació d’un conjunt d’empreses per al subministrament de materials per a l’explotació i el manteniment de l’estació de muntanya de Vall de Núria així com del ferrocarril Turístic de l’Alt Llobregat (Ref:AM04/26)",
       "pressupost": "60000",
@@ -410,39 +385,53 @@
       "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/ae5483f0-8e4f-43b0-9656-a2523f25c156/300925437"
     },
     {
-      "organisme": "Ajuntament de Malgrat de Mar",
-      "expedient": "Lot núm. 1. Remodelar el carrer de Sant Isidre: Remodelar el carrer de Sant Isidre executant plataforma única per tal de afavorir la circulació de vianants i accessibilitat . A més de l’actuació superficial, es fa una instal·lació nova de reg per a arbres i jardineria Lot núm.  2. Remodelar el carrer de Teodoro Baró: Remodelar el carrer de Teodoro Baró executant-se plataforma única per tal de afavorir la circulació de vianants i accessibilitat. Al disposar d’una major amplada es situen arbres, zones enjardinades i zones SUD de drenatge aigües superficials, eliminat aparcament cotxes particulars.  Al carrer Teodor Baró es fa una actuació superficial donat que es deixen totes les infraestructures ja fetes (aigua, gas, enllumenat, BT).",
-      "pressupost": "117689.36",
-      "data": "2026-10-30",
-      "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/9bdc4319-b393-489d-8137-f6dc3e489dbd/300981439"
-    },
-    {
-      "organisme": "Ajuntament de la Pobla de Claramunt",
-      "expedient": "No",
-      "pressupost": "120",
+      "organisme": "Ajuntament de l'Arboç",
+      "expedient": "Retallar xiprers",
+      "pressupost": "560",
       "data": "2026-12-28",
-      "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/b5715712-0b5a-4be3-883d-e8a2886c7cc8/300924463"
+      "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/0ac7035e-62b7-4dee-b342-3bb6bac1a3e7/300930696"
     },
     {
-      "organisme": "Ajuntament de Montcada i Reixac",
-      "expedient": "Execució dels treballs de substitució d’arbrat en l’eix principal del parc de la Llacuna",
-      "pressupost": "54437.49",
-      "data": "2026-10-30",
-      "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/e1148be7-fb0c-4eff-af44-d38b13d2f3d0/300971638"
+      "organisme": "Ajuntament de Granollers",
+      "expedient": "Contractar el subministrament del material de jardineria pels parcs i espais verds municipals de la ciutat de Granollers.",
+      "pressupost": "21818.19",
+      "data": "2026-01-27",
+      "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/b53fc66a-d4f3-4d81-a682-c91306591185/300740425"
     },
     {
-      "organisme": "Ajuntament de Begues",
-      "expedient": "Servei de manteniment, conservació i gestió diferenciada dels espais verds i l'arbrat urbà. Aquest servei comprèn les següents àrees d'actuació del terme municipal de Begues: Zones verdes municipals, Espais forestals municipals, Arbrat viari i Jardineres urbanes.",
-      "pressupost": "605529.96",
-      "data": "2026-08-01",
-      "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/8df89ec3-81a2-4dc9-8ce8-d6d7f5fa9960/300924157"
+      "organisme": "Ajuntament de Sant Vicenç de Montalt",
+      "expedient": "ADEQUCIÓ PARTERRE ROTONDA TURÓ DEL SOL ENTRE LA CTRA. BV5034 I AV. SOT DEL CAMP",
+      "pressupost": "5858.25",
+      "data": "2026-12-28",
+      "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/537604a3-6eb9-49a2-811f-7a5684e060e5/300929735"
+    },
+    {
+      "organisme": "Departament d'Interior i Seguretat Pública",
+      "expedient": "Serveis periòdics de neteja i jardineria dels edificis de la Direcció General de la Policia (DGP).",
+      "pressupost": "1490644.8",
+      "data": "2026-10-21",
+      "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/716d0838-b517-42aa-8ae9-535bb55ca95f/300292329"
+    },
+    {
+      "organisme": "Departament d'Interior i Seguretat Pública",
+      "expedient": "Serveis periòdics de neteja i jardineria dels edificis de la Direcció General de la Policia (DGP).",
+      "pressupost": "1123329.6",
+      "data": "2026-10-21",
+      "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/716d0838-b517-42aa-8ae9-535bb55ca95f/300683186"
+    },
+    {
+      "organisme": "Departament d'Interior i Seguretat Pública",
+      "expedient": "Serveis periòdics de neteja i jardineria dels edificis de la Direcció General de la Policia (DGP).",
+      "pressupost": "214051.2",
+      "data": "2026-10-21",
+      "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/716d0838-b517-42aa-8ae9-535bb55ca95f/300683177"
     },
     {
       "organisme": "Ajuntament de Sabadell",
-      "expedient": "Subministrament de material de decoració nadalenc destinat a la campanya de Nadal 2026/2027 per a la façana oest de l'edifici consistorial i el seu interior",
-      "pressupost": "7996.1",
+      "expedient": "Subministrament d'elements decoratius Nadal 2025",
+      "pressupost": "240",
       "data": "2026-12-28",
-      "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/4216cb31-c718-4f77-8790-30144527d445/300925404"
+      "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/1aeb2846-6dfd-40f7-9fea-9ed7d0f22eb8/300828793"
     },
     {
       "organisme": "Ajuntament de Sant Joan de Vilatorrada",
@@ -452,39 +441,11 @@
       "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/d35d0472-8f92-46d7-b334-3e0dba20daa7/300936407"
     },
     {
-      "organisme": "Ajuntament de Cabrera d'Anoia",
-      "expedient": "Fra.Núm 108 data 31/12/2025 STRELITZIA AUGUSTA C-40 / STRELITZIA AUGUSTA GRUPO 14.5L / AVETS FUSTA / CORDYLINE AUSTRALIS TORBAY DAZZLE",
-      "pressupost": "1100",
+      "organisme": "Ajuntament de Sant Vicenç de Montalt",
+      "expedient": "OBRES PELS TREBALLS DE DESBROSSAMENT I DE JARDINERIA A L'AULA NATURA",
+      "pressupost": "1761.06",
       "data": "2026-12-28",
-      "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/cfb8238e-931d-4c3a-80dd-c2f56090ee4b/300900934"
-    },
-    {
-      "organisme": "Ajuntament de Begues",
-      "expedient": "Treballs de reposició de l'arbrat i repració escossells del carrer Jaume Petit (tram Sant Domènec) i carrer Ardenya",
-      "pressupost": "Consultar plec",
-      "data": "2026-12-28",
-      "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/69fe8bdb-2b65-b8e7-f6e7-3fba1b7e54c6/200133261"
-    },
-    {
-      "organisme": "Consorci de la Colònia Güell",
-      "expedient": "Licitació per la prestació del servei de manteniment de jardineria del recinte i entorn de la l’Església-Cripta de la Colònia Güell i de neteja de la pineda i de les papereres de la Colònia Güell (Santa Coloma de Cervelló) reservat a Centres Especials de Treball d'Iniciativa Social",
-      "pressupost": "102675.78",
-      "data": "2026-11-12",
-      "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/5326ca93-95fa-43e6-bb47-925e8e6b423e/300935258"
-    },
-    {
-      "organisme": "Institut Municipal de l'Habitatge i Rehabilitació de Barcelona",
-      "expedient": "Diverses factures per servei mensual de jardineria efectuat al Ps Santa Coloma 55-71 (3-21-001 a 008) en el mesos Gener, Febrer, Maig, Juny 2025_N4",
-      "pressupost": "4214.98",
-      "data": "2026-12-28",
-      "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/4d0e949d-a33c-44e4-bbce-e024ac0b5b76/300939493"
-    },
-    {
-      "organisme": "Infraestructures de la Generalitat de Catalunya, SAU",
-      "expedient": "Contracte de serveis de conservació i manteniment de jardineria del Palau Robert de Barcelona. Clau: J02-PRE-26314",
-      "pressupost": "555973.39",
-      "data": "2026-10-06",
-      "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/66c5adbc-86f6-491f-bf23-d939eb1e02b8/300942131"
+      "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/8d05f739-d932-4b9e-8f93-c80b5a4935df/300932355"
     }
   ]
 }
