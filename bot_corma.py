@@ -276,6 +276,10 @@ def executar():
         if os.path.exists(ruta_desti) and os.path.getsize(ruta_desti) > 4500:
             prod["imatge"] = ruta_desti
             continue
+        ruta_png = os.path.join(DIR_FOTOS, ean + ".png")
+        if os.path.exists(ruta_png) and os.path.getsize(ruta_png) > 4500:
+            prod["imatge"] = ruta_png
+            continue
 
         parts = prod["nom_botanic"].upper().split()
         clau_especie = " ".join(parts[:2]) if len(parts) >= 2 else prod["nom_botanic"].upper()

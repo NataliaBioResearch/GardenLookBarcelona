@@ -305,6 +305,8 @@
     }
     .targeta h3 { font-size: 1.04rem; color: var(--verd-fosc); margin-bottom: 0.3rem; }
     .detall { font-size: 0.84rem; color: var(--gris); margin-bottom: 0.8rem; }
+    .credit-imatge { font-size: 0.68rem; color: var(--gris); overflow-wrap: anywhere; margin: -0.5rem 0 0.7rem; }
+    .credit-imatge a { color: var(--verd-mig); }
     .peu-targeta {
       display: flex;
       align-items: center;
@@ -1062,6 +1064,7 @@
 
   let catalegSetmanal = [];
   let catalegAgrupat = [];
+  let creditsImatges = {};
   let limitsVisibles = 24;
   let filtreUbicacioActual = "TOT";
   let nomesFavorits = false;
@@ -1070,6 +1073,24 @@
   let carreto = JSON.parse(localStorage.getItem("gl_carreto") || "[]");
   let favorits = new Set(JSON.parse(localStorage.getItem("gl_favorits") || "[]"));
   let tagsAssessor = new Set(["EXTERIOR", "OLOR"]);
+
+  function escaparHTML(valor) {
+    return String(valor || "").replace(/[&<>"']/g, car => ({
+      "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
+    })[car]);
+  }
+
+  function renderitzarCreditImatge(ean) {
+    const credit = creditsImatges[ean];
+    if (!credit || !credit.source || !credit.license) return "";
+    const source = /^https:\/\//i.test(credit.source) ? credit.source : "";
+    const licenseUrl = /^https:\/\//i.test(credit.license_url || "") ? credit.license_url : "";
+    const title = escaparHTML(credit.title || "Wikimedia Commons");
+    const creator = credit.creator ? " · " + escaparHTML(credit.creator) : "";
+    const license = escaparHTML(credit.license);
+    return '<p class="credit-imatge">Foto: <a href="' + escaparHTML(source) + '" target="_blank" rel="noopener noreferrer">' + title + '</a>' +
+      creator + (licenseUrl ? ' · <a href="' + escaparHTML(licenseUrl) + '" target="_blank" rel="noopener noreferrer">' + license + '</a>' : " · " + license) + '</p>';
+  }
 
   /* # [BLOC 17: LÒGICA DEL CATÀLEG, FILTRES, PET FRIENDLY I FITXA DE CURA] */
   function comprovarHorari() {
@@ -1399,6 +1420,7 @@
       const accioPrincipal = mides > 1
         ? '<button class="btn-afegir" onclick="obrirFitxaBotanica(\'' + nomSegurJS + '\')">Veure ' + mides + ' varietats</button>'
         : '<button class="btn-afegir" onclick="afegirCarreto(' + obj + ', this)">+ Afegir</button>';
+      const creditImatge = esSetmanal ? renderitzarCreditImatge(p.ean) : "";
 
       let blocVisual = "";
       if (p.retallPos) {
@@ -1420,6 +1442,7 @@
             (p.nom_botanic ? '<p style="font-size:0.82rem; color:var(--gris); font-style:italic;">' + p.nom_botanic + '</p>' : '') +
             clima +
             '<p class="detall">' + subtitol + '</p>' +
+            creditImatge +
           '</div>' +
           '<div class="peu-targeta">' +
             '<span class="preu">' + (mides > 1 ? '<small>Des de </small>' : '') + preuTxt + ' €</span>' +
@@ -1464,6 +1487,12 @@
       }
       if (!Array.isArray(catalegSetmanal) || !catalegSetmanal.length) {
         throw new Error("El catàleg no conté productes");
+      }
+      try {
+        const resCredits = await fetch("data/credits_imatges.json?v=" + versio);
+        if (resCredits.ok) creditsImatges = await resCredits.json();
+      } catch (errCredits) {
+        console.warn("No s'han pogut carregar els crèdits de les imatges:", errCredits);
       }
       if (catalegUsat.includes("anterior")) {
         document.getElementById("comptador-resultats").innerHTML =

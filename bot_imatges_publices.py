@@ -1,0 +1,182 @@
+import html
+import json
+import os
+import re
+import time
+import unicodedata
+from html.parser import HTMLParser
+
+import requests
+
+DIR_FOTOS = "img/plantes"
+DIR_PROPIES = "img/plantes_propies"
+RUTES_CATALEG = ("data/cataleg.json", "data/cataleg_anterior.json")
+RUTA_CREDITS = "data/credits_imatges.json"
+API_COMMONS = "https://commons.wikimedia.org/w/api.php"
+HEADERS = {"User-Agent": "GardenLookBarcelonaBot/2.1 (Contact: gardenlookbarcelona@gmail.com)"}
+EXTENSIONS_PERMESES = {".jpg", ".jpeg", ".png"}
+
+
+class TextNetejador(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.parts = []
+
+    def handle_data(self, data):
+        self.parts.append(data)
+
+    def text(self):
+        return html.unescape(" ".join(self.parts))
+
+
+def netejar_html(value):
+    parser = TextNetejador()
+    parser.feed(value or "")
+    return parser.text()
+
+
+def normalitzar(value):
+    value = unicodedata.normalize("NFKD", value.casefold())
+    return "".join(char for char in value if not unicodedata.combining(char))
+
+
+def clau_especie(nom_botanic):
+    parts = re.findall(r"[A-Za-zÀ-ÿ]+", nom_botanic or "")
+    if not parts:
+        return ""
+    return " ".join(parts[:2]).strip()
+
+
+def eliminar_imatges_anteriors(ean, excepte=None):
+    for extension in EXTENSIONS_PERMESES:
+        path = os.path.join(DIR_FOTOS, ean + extension)
+        if path != excepte and os.path.isfile(path):
+            os.remove(path)
+
+
+def buscar_imatge_publica(nom_botanic):
+    especie = clau_especie(nom_botanic)
+    if not especie:
+        return None
+
+    params = {
+        "action": "query",
+        "generator": "search",
+        "gsrsearch": f'intitle:"{especie}"',
+        "gsrnamespace": 6,
+        "gsrlimit": 10,
+        "prop": "imageinfo",
+        "iiprop": "url|extmetadata",
+        "iiurlwidth": 900,
+        "format": "json",
+    }
+    response = requests.get(API_COMMONS, params=params, headers=HEADERS, timeout=25)
+    response.raise_for_status()
+    pages = response.json().get("query", {}).get("pages", {})
+    tokens = normalitzar(especie).split()
+
+    for page in pages.values():
+        info = (page.get("imageinfo") or [{}])[0]
+        metadata = info.get("extmetadata", {})
+        title = page.get("title", "")
+        description = netejar_html(metadata.get("ImageDescription", {}).get("value", ""))
+        candidate_tokens = re.findall(r"[a-z0-9]+", normalitzar(title + " " + description))
+        if not any(candidate_tokens[index:index + len(tokens)] == tokens for index in range(len(candidate_tokens))):
+            continue
+
+        license_name = netejar_html(metadata.get("LicenseShortName", {}).get("value", ""))
+        license_normalized = normalitzar(license_name)
+        if not any(term in license_normalized for term in ("cc by", "cc0", "public domain")):
+            continue
+        if "noncommercial" in license_normalized or "no derivatives" in license_normalized:
+            continue
+
+        original_url = info.get("url", "")
+        extension = os.path.splitext(title)[1].lower()
+        image_url = info.get("thumburl") or original_url
+        if extension not in EXTENSIONS_PERMESES or not image_url:
+            continue
+        image_response = requests.get(image_url, headers=HEADERS, timeout=30)
+        image_response.raise_for_status()
+        content = image_response.content
+        is_jpeg = content.startswith(b"\xff\xd8\xff")
+        is_png = content.startswith(b"\x89PNG\r\n\x1a\n")
+        if len(content) < 4500 or not (is_jpeg or is_png):
+            continue
+
+        return {
+            "content": content,
+            "extension": ".png" if is_png else ".jpg",
+            "attribution": {
+                "title": title,
+                "source": original_url,
+                "license": license_name,
+                "license_url": metadata.get("LicenseUrl", {}).get("value", ""),
+                "creator": netejar_html(metadata.get("Artist", {}).get("value", "")),
+            },
+        }
+    return None
+
+
+def executar():
+    species_images = {}
+    credits = {}
+    product_catalogs = {}
+    for catalog_path in RUTES_CATALEG:
+        if not os.path.exists(catalog_path):
+            continue
+        with open(catalog_path, encoding="utf-8") as catalog_file:
+            product_catalogs[catalog_path] = json.load(catalog_file)
+
+    for catalog_path, products in product_catalogs.items():
+        for product in products:
+            species_key = clau_especie(product.get("nom_botanic", ""))
+            if not species_key:
+                product["imatge"] = ""
+                ean = product.get("ean", "")
+                if ean:
+                    eliminar_imatges_anteriors(ean)
+                continue
+
+            ean = product.get("ean", "")
+            own_image = os.path.join(DIR_PROPIES, ean + ".jpg")
+            if ean and os.path.isfile(own_image):
+                product["imatge"] = own_image
+                continue
+
+            if species_key not in species_images:
+                try:
+                    species_images[species_key] = buscar_imatge_publica(product.get("nom_botanic", ""))
+                except requests.RequestException as error:
+                    print(f"⚠️ No s'ha pogut cercar {species_key}: {error}")
+                    species_images[species_key] = None
+                time.sleep(0.8)
+
+            image = species_images[species_key]
+            if not image:
+                product["imatge"] = ""
+                if ean:
+                    eliminar_imatges_anteriors(ean)
+                continue
+
+            os.makedirs(DIR_FOTOS, exist_ok=True)
+            image_path = os.path.join(DIR_FOTOS, ean + image["extension"])
+            with open(image_path, "wb") as image_file:
+                image_file.write(image["content"])
+            eliminar_imatges_anteriors(ean, excepte=image_path)
+            product["imatge"] = image_path
+            credits[ean] = image["attribution"]
+
+        with open(catalog_path, "w", encoding="utf-8") as catalog_file:
+            json.dump(products, catalog_file, ensure_ascii=False, indent=2)
+
+    with open(RUTA_CREDITS, "w", encoding="utf-8") as credits_file:
+        json.dump(credits, credits_file, ensure_ascii=False, indent=2)
+
+    total = sum(len(products) for products in product_catalogs.values())
+    updated = sum(bool(product.get("imatge")) for products in product_catalogs.values() for product in products)
+    print(f"✅ Imatges públiques aplicades: {updated}/{total} registres.")
+
+
+if __name__ == "__main__":
+    executar()
