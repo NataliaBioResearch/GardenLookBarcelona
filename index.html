@@ -595,12 +595,13 @@
     <div id="zona-cataleg">
       <div class="assistent-ubicacio">
         <div class="grup-ubicacions">
-          <span>🧭 Ubicació:</span>
-          <button class="btn-ubicacio actiu" onclick="filtreUbicacio('TOT', this)">Totes</button>
-          <button class="btn-ubicacio" onclick="filtreUbicacio('SOL', this)">☀️ Ple sol / Balcó</button>
-          <button class="btn-ubicacio" onclick="filtreUbicacio('INTERIOR', this)">🛋️ Interior</button>
-          <button class="btn-ubicacio" onclick="filtreUbicacio('RESISTENT', this)">🛡️ Principiants</button>
-          <button class="btn-ubicacio" onclick="filtreUbicacio('MASCOTES', this)">🐾 Pet Friendly</button>
+          <span>🧭 Ubicació (pots triar-ne més d'una):</span>
+          <button class="btn-ubicacio actiu" data-filtre-ubicacio="TOT" aria-pressed="true" onclick="filtreUbicacio('TOT')">Totes</button>
+          <button class="btn-ubicacio" data-filtre-ubicacio="PLE_SOL" aria-pressed="false" onclick="filtreUbicacio('PLE_SOL')">☀️ Ple sol / Balcó</button>
+          <button class="btn-ubicacio" data-filtre-ubicacio="SOL_SEMIOMBRA" aria-pressed="false" onclick="filtreUbicacio('SOL_SEMIOMBRA')">⛅ Sol / semiombra</button>
+          <button class="btn-ubicacio" data-filtre-ubicacio="INTERIOR" aria-pressed="false" onclick="filtreUbicacio('INTERIOR')">🛋️ Interior lluminós</button>
+          <button class="btn-ubicacio" data-filtre-ubicacio="RESISTENT" aria-pressed="false" onclick="filtreUbicacio('RESISTENT')">🛡️ Principiants</button>
+          <button class="btn-ubicacio" data-filtre-ubicacio="MASCOTES" aria-pressed="false" onclick="filtreUbicacio('MASCOTES')">🐾 Pet Friendly</button>
         </div>
         <button class="btn-assessor" onclick="obrirAssessor()">🪄 Troba la teva planta ideal (Test)</button>
       </div>
@@ -1066,7 +1067,7 @@
   let catalegAgrupat = [];
   let creditsImatges = {};
   let limitsVisibles = 24;
-  let filtreUbicacioActual = "TOT";
+  const filtresUbicacioActius = new Set();
   let nomesFavorits = false;
   let modeLotAMida = false;
   let notaQualitatSeleccionada = 5;
@@ -1273,18 +1274,32 @@
       : null;
   }
 
-  function obtenirIconesClima(planta) {
+  function obtenirExposicio(planta) {
     const text = normalitzarText(
       (planta.nom_botanic || "") + " " + (planta.categoria || "") + " " + (planta.detall || "")
     );
-    const etiquetes = [];
     if (text.includes("INTERIOR") || text.includes("MONSTERA") || text.includes("FICUS") || text.includes("CALATHEA") || text.includes("SPATHIPHYLLUM")) {
+      return "INTERIOR";
+    }
+    if (text.includes("CACTUS") || text.includes("MEDITERR") || text.includes("AROM") || text.includes("LAVANDULA") || text.includes("ROSMARINUS")) {
+      return "PLE_SOL";
+    }
+    return "SOL_SEMIOMBRA";
+  }
+
+  function obtenirIconesClima(planta) {
+    const etiquetes = [];
+    const exposicio = obtenirExposicio(planta);
+    if (exposicio === "INTERIOR") {
       etiquetes.push("🏠 Interior lluminós");
-    } else if (text.includes("CACTUS") || text.includes("MEDITERR") || text.includes("AROM") || text.includes("LAVANDULA") || text.includes("ROSMARINUS")) {
+    } else if (exposicio === "PLE_SOL") {
       etiquetes.push("☀️ Ple sol");
     } else {
       etiquetes.push("⛅ Sol / semiombra");
     }
+    const text = normalitzarText(
+      (planta.nom_botanic || "") + " " + (planta.categoria || "") + " " + (planta.detall || "")
+    );
     etiquetes.push(
       text.includes("CACTUS") || text.includes("ALOE") || text.includes("SANSEVIERIA") || text.includes("ZAMIOCULCAS") || text.includes("LAVANDULA")
         ? "💧 Reg baix"
@@ -1567,10 +1582,20 @@
     }
   }
 
-  function filtreUbicacio(tipus, boto) {
-    filtreUbicacioActual = tipus;
-    document.querySelectorAll('.btn-ubicacio').forEach(b => b.classList.remove('actiu'));
-    boto.classList.add('actiu');
+  function filtreUbicacio(tipus) {
+    if (tipus === "TOT") {
+      filtresUbicacioActius.clear();
+    } else if (filtresUbicacioActius.has(tipus)) {
+      filtresUbicacioActius.delete(tipus);
+    } else {
+      filtresUbicacioActius.add(tipus);
+    }
+    document.querySelectorAll(".btn-ubicacio").forEach(boto => {
+      const filtre = boto.dataset.filtreUbicacio;
+      const actiu = filtre === "TOT" ? filtresUbicacioActius.size === 0 : filtresUbicacioActius.has(filtre);
+      boto.classList.toggle("actiu", actiu);
+      boto.setAttribute("aria-pressed", String(actiu));
+    });
     filtrarCataleg(true);
   }
 
@@ -1585,10 +1610,12 @@
     }
 
     nomesFavorits = false;
-    filtreUbicacioActual = "TOT";
-    document.querySelectorAll('.btn-ubicacio').forEach(b => b.classList.remove('actiu'));
-    const btnTotesUbi = document.querySelector('.btn-ubicacio');
-    if (btnTotesUbi) btnTotesUbi.classList.add('actiu');
+    filtresUbicacioActius.clear();
+    document.querySelectorAll(".btn-ubicacio").forEach(boto => {
+      const actiu = boto.dataset.filtreUbicacio === "TOT";
+      boto.classList.toggle("actiu", actiu);
+      boto.setAttribute("aria-pressed", String(actiu));
+    });
 
     const select = document.getElementById("filtre-categoria");
     let trobat = "TOTES";
@@ -1612,6 +1639,9 @@
     const ordre = document.getElementById("ordre-preu").value;
 
     const catalegFiltrable = catalegAgrupat.length ? catalegAgrupat : catalegSetmanal;
+    const exposicionsSeleccionades = [...filtresUbicacioActius].filter(filtre =>
+      ["PLE_SOL", "SOL_SEMIOMBRA", "INTERIOR"].includes(filtre)
+    );
     let filtrats = catalegFiltrable.filter(p => {
       const variants = p.variants || [p];
       if (nomesFavorits && !variants.some(variant => favorits.has(variant.ean))) return false;
@@ -1621,16 +1651,11 @@
         (variant.nom_botanic || "") + " " + (variant.nom_comu || "") + " " + (variant.detall || "") + " " + (variant.ean || "")
       ).join(" "));
 
-      let coincideixUbicacio = true;
-      if (filtreUbicacioActual === "SOL") {
-        coincideixUbicacio = ["AROMATICA", "CACTUS", "ARBUSTIVA", "BAIX REQUERIMENT", "TEMPORADA"].some(k => catNorm.includes(k));
-      } else if (filtreUbicacioActual === "INTERIOR") {
-        coincideixUbicacio = catNorm.includes("INTERIOR");
-      } else if (filtreUbicacioActual === "RESISTENT") {
-        coincideixUbicacio = ["CACTUS", "BAIX REQUERIMENT", "AROMATICA", "GRAMINIES"].some(k => catNorm.includes(k));
-      } else if (filtreUbicacioActual === "MASCOTES") {
-        coincideixUbicacio = esPetFriendly(p);
-      }
+      const coincideixExposicio = !exposicionsSeleccionades.length || exposicionsSeleccionades.includes(obtenirExposicio(p));
+      const coincideixResistencia = !filtresUbicacioActius.has("RESISTENT") ||
+        ["CACTUS", "BAIX REQUERIMENT", "AROMATICA", "GRAMINIES"].some(k => catNorm.includes(k));
+      const coincideixMascotes = !filtresUbicacioActius.has("MASCOTES") || esPetFriendly(p);
+      const coincideixUbicacio = coincideixExposicio && coincideixResistencia && coincideixMascotes;
 
       return coincideixCat && coincideixUbicacio && totText.includes(normalitzarText(text));
     });
