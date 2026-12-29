@@ -147,7 +147,8 @@ def classificar_categoria_reial(nom_botanic, cat_original):
         return "CACTUS I CRASSES"
     if any(k in nb for k in ["DRACAENA", "CORDYLINE", "DIONAEA", "NEPENTHES", "SARRACENIA", "DROSERA"]):
         return "PLANTES D'INTERIOR"
-    return cat_original.strip().upper() if cat_original else "SELECCIÓ SETMANAL"
+    categoria = cat_original.strip().upper() if cat_original else "SELECCIÓ SETMANAL"
+    return "PLANTA DE TEMPORADA" if categoria == "PLANTAS MOTORAS" else categoria
 
 def obtenir_foto_wikimedia(nom_botanic, ruta_desti):
     if not nom_botanic:

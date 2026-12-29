@@ -1207,6 +1207,10 @@
     return "🌱";
   }
 
+  function obtenirEtiquetaCategoria(cat) {
+    return normalitzarText(cat) === "PLANTAS MOTORAS" ? "PLANTA DE TEMPORADA" : cat;
+  }
+
   function obtenirNomNetEspecie(planta) {
     const nom = normalitzarText(planta.nom_botanic || "");
     if (nom.includes("ECHINOCACTUS GRUSONII")) return "Seient de sogra";
@@ -1471,7 +1475,7 @@
         badge + blocVisual +
         '<div class="targeta-cos">' +
           '<div>' +
-            '<span class="etiqueta">' + p.categoria + '</span>' +
+            '<span class="etiqueta">' + obtenirEtiquetaCategoria(p.categoria) + '</span>' +
             (mides > 1 ? ' <span class="badge-mides">📐 ' + mides + ' mides</span>' : '') +
             '<h3>' + nomMostrar + '</h3>' +
             (p.nom_botanic ? '<p style="font-size:0.82rem; color:var(--gris); font-style:italic;">' + p.nom_botanic + '</p>' : '') +
@@ -1540,7 +1544,7 @@
       cats.forEach(c => {
         const opt = document.createElement("option");
         opt.value = c;
-        opt.textContent = c;
+        opt.textContent = obtenirEtiquetaCategoria(c);
         select.appendChild(opt);
       });
       filtrarCataleg(true);
@@ -1709,7 +1713,7 @@
         '<div>' +
           '<div style="font-size:1.5rem; margin-bottom:4px;">' + obtenirIconaCategoria(p.categoria) + '</div>' +
           '<strong>' + nomMostrar + '</strong>' +
-          '<span style="color:#666; font-size:0.7rem; display:block;">' + p.categoria + '</span>' +
+          '<span style="color:#666; font-size:0.7rem; display:block;">' + obtenirEtiquetaCategoria(p.categoria) + '</span>' +
         '</div>' +
         '<div class="mini-sug-peu">' +
           '<span style="font-weight:700; color:var(--verd-fosc);">' + preuTxt + ' €</span>' +
@@ -1834,13 +1838,15 @@
     const graella = document.getElementById("llista-suggeriments");
     if (!carreto.length || !catalegSetmanal.length) { contenidor.style.display = "none"; return; }
     const eansAlCarreto = new Set(carreto.map(i => i.ean));
-    const ultimItem = carreto[carreto.length - 1];
-    const prodComplet = catalegSetmanal.find(p => p.ean === ultimItem.ean);
-    let categoriaObjectiu = prodComplet ? prodComplet.categoria : "AROMÀTICA";
-    if (ultimItem.ean.startsWith("CAIXA-") || ultimItem.ean === "SUBS-MENSUAL") categoriaObjectiu = "AROMÀTICA";
+    const categoriesComanda = new Set(carreto
+      .map(item => catalegSetmanal.find(p => p.ean === item.ean)?.categoria)
+      .filter(Boolean)
+      .map(normalitzarText));
+    if (!categoriesComanda.size) { contenidor.style.display = "none"; return; }
 
-    let candidates = catalegSetmanal.filter(p => !eansAlCarreto.has(p.ean) && normalitzarText(p.categoria).includes(normalitzarText(categoriaObjectiu)));
-    if (candidates.length < 3) candidates = [...candidates, ...catalegSetmanal.filter(p => !eansAlCarreto.has(p.ean))];
+    const candidates = catalegSetmanal.filter(p =>
+      !eansAlCarreto.has(p.ean) && categoriesComanda.has(normalitzarText(p.categoria))
+    );
 
     const seleccio = candidates.slice(0, 3);
     if (!seleccio.length) { contenidor.style.display = "none"; return; }
@@ -1850,7 +1856,7 @@
       const nomMostrar = p.nom_comu || p.nom_botanic;
       const obj = JSON.stringify({ ean: p.ean, nom: nomMostrar, pvp: p.pvp }).replace(/"/g, "&quot;");
       return '<div class="mini-sug">' +
-        '<div><strong>' + nomMostrar + '</strong><span style="color:#666; font-size:0.72rem; display:block;">' + p.categoria + '</span></div>' +
+        '<div><strong>' + nomMostrar + '</strong><span style="color:#666; font-size:0.72rem; display:block;">' + obtenirEtiquetaCategoria(p.categoria) + '</span></div>' +
         '<div class="mini-sug-peu">' +
           '<span style="font-weight:700; color:var(--verd-fosc);">' + Number(p.pvp).toFixed(2).replace(".", ",") + ' €</span>' +
           '<button class="btn-mini-afegir" onclick="afegirCarreto(' + obj + ', this)">+ Afegir</button>' +
