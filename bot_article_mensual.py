@@ -16,7 +16,7 @@ DIR_ARTICLES = Path("data/articles")
 DIR_GRAFICS = Path("img/articles")
 URL_PUBMED = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils"
 URL_GEMINI = "https://generativelanguage.googleapis.com/v1beta/models"
-MODEL_TEXT_PER_DEFECTE = "gemini-2.5-flash"
+MODEL_TEXT_PER_DEFECTE = "gemini-3.5-flash-lite"
 HEADERS = {"User-Agent": "GardenLookBarcelona/1.0 (monthly botanical digest)"}
 CONSULTA_BOTANICA = (
     '("Plants"[MeSH Terms] OR plant[Title/Abstract] OR plants[Title/Abstract] '
