@@ -367,6 +367,12 @@
     .consell-card.destacat { background: #fff9f2; border-left: 4px solid var(--terra); }
     .consell-card.alerta { background: #fef2f2; border-left: 4px solid #dc2626; }
     .consell-card h4 { color: var(--verd-fosc); margin-bottom: 0.35rem; }
+    .article-mensual { margin-top: 1rem; padding: 1rem; border: 1px solid #e2ebe5; border-radius: 12px; background: var(--crema); }
+    .article-mensual-contenidor { display: grid; grid-template-columns: minmax(220px, 0.9fr) minmax(260px, 1.1fr); gap: 1rem; align-items: start; }
+    .article-mensual-grafic { width: 100%; height: auto; border-radius: 10px; border: 1px solid #e2ebe5; background: #fff; }
+    .article-mensual-fonts { margin: 0.8rem 0 0 1.1rem; font-size: 0.82rem; }
+    .article-mensual-fonts a { color: var(--verd-fosc); font-weight: 600; }
+    @media (max-width: 640px) { .article-mensual-contenidor { grid-template-columns: 1fr; } }
     .pas-trasplantament {
       display: flex;
       gap: 0.85rem;
@@ -764,6 +770,14 @@
       <div class="guia-bloc" style="margin-bottom:0;">
         <h2>📈 Rànquing de Tendències (Enguany vs. Any Passat)</h2>
         <div id="web-rankings" style="margin-top:0.6rem; font-size:0.9rem;">Carregant rànquing anual...</div>
+      </div>
+    </div>
+
+    <div class="guia-bloc">
+      <h2>📰 Article botànic del mes</h2>
+      <p style="color:var(--gris); font-size:0.9rem;">Síntesi divulgativa d'estudis publicats recentment, amb enllaços a les fonts originals.</p>
+      <div id="web-articles-mensuals" aria-live="polite">
+        <p>Carregant l'article mensual...</p>
       </div>
     </div>
 
@@ -2225,7 +2239,71 @@
     el.style.display = el.style.display === "none" ? "block" : "none";
   }
 
-    async function carregarRevistaIGuies() {
+  async function carregarArticlesMensuals() {
+    const contenidor = document.getElementById("web-articles-mensuals");
+    try {
+      const resIndex = await fetch("data/articles/index.json?v=" + Date.now());
+      if (!resIndex.ok) throw new Error("No s'ha pogut carregar l'índex d'articles mensuals.");
+      const index = await resIndex.json();
+      const articles = Array.isArray(index.articles) ? index.articles : [];
+      if (!articles.length) {
+        contenidor.innerHTML = "<p>Encara no hi ha cap article mensual publicat.</p>";
+        return;
+      }
+
+      const disponibles = articles
+        .filter(item => item && /^\d{4}-(0[1-9]|1[0-2])$/.test(item.month) && item.file === "data/articles/" + item.month + ".json")
+        .sort((a, b) => b.month.localeCompare(a.month));
+      const resultats = await Promise.all(disponibles.slice(0, 6).map(async item => {
+        const response = await fetch(item.file + "?v=" + Date.now());
+        if (!response.ok) throw new Error("No s'ha pogut carregar l'article " + item.month);
+        const article = await response.json();
+        if (!article || article.month !== item.month) {
+          throw new Error("Les metadades de l'article " + item.month + " no coincideixen.");
+        }
+        return article;
+      }));
+      if (!resultats.length) {
+        contenidor.innerHTML = "<p>Encara no hi ha cap article mensual publicat.</p>";
+        return;
+      }
+
+      contenidor.innerHTML = resultats.map(article => {
+        const id = "article-mensual-" + article.month;
+        const font = (article.sources || []).map((source, index) => {
+          const pmid = String(source.pmid || "");
+          if (!/^\d+$/.test(pmid)) return "";
+          return "<li><a href='https://pubmed.ncbi.nlm.nih.gov/" + pmid + "/' target='_blank' rel='noopener noreferrer'>" +
+            "[" + (index + 1) + "] " + escaparHTML(source.title || "Estudi original") +
+            "</a> · " + escaparHTML(source.journal || "PubMed") + " · " + escaparHTML(source.published || "") + "</li>";
+        }).join("");
+        const seccions = (article.sections || []).map(section =>
+          "<h4>" + escaparHTML(section.heading) + "</h4><p>" + escaparHTML(section.body) + "</p>"
+        ).join("");
+        const punts = (article.key_points || []).map(point =>
+          "<li>" + escaparHTML(point) + "</li>"
+        ).join("");
+        return "<article class='article-mensual'>" +
+          "<span class='etiqueta'>" + escaparHTML(article.month) + " · Divulgació científica</span>" +
+          "<h3 style='margin:0.5rem 0; color:var(--verd-fosc);'>" + escaparHTML(article.title) + "</h3>" +
+          "<div class='article-mensual-contenidor'>" +
+            "<img class='article-mensual-grafic' src='img/articles/" + escaparHTML(article.month) + ".svg' alt='Esquema visual: " + escaparHTML(article.title) + "' loading='lazy' />" +
+            "<div><p>" + escaparHTML(article.intro) + "</p><ul style='margin:0.7rem 0 0 1.1rem;'>" + punts + "</ul></div>" +
+          "</div>" +
+          "<div id='" + id + "' style='display:none; margin-top:0.9rem;'>" +
+            seccions +
+            "<h4>Fonts originals</h4><ol class='article-mensual-fonts'>" + font + "</ol>" +
+          "</div>" +
+          "<button class='btn-secundari' style='width:auto; margin-top:0.8rem;' onclick=\"alternarArticleRevista('" + id + "')\">📖 Llegir l'article i les fonts</button>" +
+        "</article>";
+      }).join("");
+    } catch (error) {
+      contenidor.innerHTML = "<p>L'article mensual no està disponible ara mateix.</p>";
+      console.error("Error carregant els articles mensuals:", error);
+    }
+  }
+
+  async function carregarRevistaIGuies() {
     try {
       const res = await fetch("data/inteligencia.json?v=" + Date.now());
       if (!res.ok) return;
@@ -2317,6 +2395,7 @@
 
   comprovarHorari();
   carregarCataleg();
+  carregarArticlesMensuals();
   carregarRevistaIGuies();
   carregarEntreguesReals();
 </script>

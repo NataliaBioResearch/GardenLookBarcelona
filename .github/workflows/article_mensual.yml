@@ -1,0 +1,121 @@
+name: Esborrany mensual de ciència botànica
+
+on:
+  schedule:
+    - cron: '0 8 1 * *'
+  workflow_dispatch:
+    inputs:
+      month:
+        description: 'Mes dels estudis a resumir (AAAA-MM; buit = mes anterior)'
+        required: false
+        type: string
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  article:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - name: Descarregar repositori
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Instal·lar dependència HTTP existent
+        run: pip install requests
+
+      - name: Determinar el mes de publicació
+        id: month
+        env:
+          REQUESTED_MONTH: ${{ inputs.month }}
+        run: |
+          if [ -n "$REQUESTED_MONTH" ]; then
+            month="$REQUESTED_MONTH"
+          else
+            month="$(python - <<'PY'
+          from bot_article_mensual import mes_anterior
+          print(mes_anterior())
+          PY
+          )"
+          fi
+          if ! [[ "$month" =~ ^[0-9]{4}-(0[1-9]|1[0-2])$ ]]; then
+            echo "El mes ha de tenir el format AAAA-MM." >&2
+            exit 1
+          fi
+          echo "value=$month" >> "$GITHUB_OUTPUT"
+
+      - name: Comprovar si l'article ja està publicat o té un PR obert
+        id: existing
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ARTICLE_MONTH: ${{ steps.month.outputs.value }}
+        run: |
+          branch="content/article-mensual-$ARTICLE_MONTH"
+          if [ -f "data/articles/$ARTICLE_MONTH.json" ]; then
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+            echo "Ja hi ha un article fusionat per a $ARTICLE_MONTH."
+            exit 0
+          fi
+          open_pr="$(gh pr list --state open --head "$branch" --json number --jq 'length')"
+          if [ "$open_pr" -gt 0 ]; then
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+            echo "Ja hi ha un PR obert per a $ARTICLE_MONTH."
+            exit 0
+          fi
+          echo "skip=false" >> "$GITHUB_OUTPUT"
+
+      - name: Recuperar o crear la branca de l'esborrany
+        if: steps.existing.outputs.skip == 'false'
+        env:
+          ARTICLE_MONTH: ${{ steps.month.outputs.value }}
+        run: |
+          branch="content/article-mensual-$ARTICLE_MONTH"
+          if git ls-remote --exit-code --heads origin "$branch" >/dev/null 2>&1; then
+            git fetch origin "$branch"
+            git checkout -B "$branch" "origin/$branch"
+          else
+            git checkout -b "$branch"
+          fi
+
+      - name: Generar article i esquema original
+        if: steps.existing.outputs.skip == 'false'
+        env:
+          GOOGLE_API_KEY: ${{ secrets.GOOGLE_API_KEY }}
+          GEMINI_TEXT_MODEL: ${{ vars.GEMINI_TEXT_MODEL }}
+          ARTICLE_MONTH: ${{ steps.month.outputs.value }}
+        run: |
+          if [ ! -f "data/articles/$ARTICLE_MONTH.json" ]; then
+            python bot_article_mensual.py --month "$ARTICLE_MONTH"
+          else
+            echo "L'esborrany ja és a la branca; es reprendrà la creació del PR."
+          fi
+
+      - name: Crear PR d'esborrany per a revisió editorial
+        if: steps.existing.outputs.skip == 'false'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ARTICLE_MONTH: ${{ steps.month.outputs.value }}
+        run: |
+          git config --local user.email "bot@gardenlookbarcelona.com"
+          git config --local user.name "GardenLook Editorial Bot"
+          git add data/articles/ img/articles/
+          if ! git diff --cached --quiet; then
+            git commit -m "Add monthly botanical article draft $ARTICLE_MONTH"
+          fi
+          branch="content/article-mensual-$ARTICLE_MONTH"
+          git push --set-upstream origin "$branch"
+          gh pr create \
+            --base main \
+            --head "$branch" \
+            --draft \
+            --title "Esborrany d'article botànic mensual: $ARTICLE_MONTH" \
+            --body "Esborrany generat a partir d'estudis de PubMed publicats durant $ARTICLE_MONTH. Inclou cites als estudis originals i un esquema SVG creat per Garden Look Barcelona. Revisa les afirmacions, l'adequació editorial i el català abans de fusionar. La fusió és el pas explícit que publica l'article al web."
