@@ -205,7 +205,7 @@
           document.getElementById("admin-licitacions").innerHTML = d.licitacions_b2b.map(op =>
             O + "div class='fila-item'>" +
               O + "strong style='color:var(--verd-fosc); display:block;'>" + (op.expedient || op.titol) + O + "/strong>" +
-              O + "span style='font-size:0.8rem; color:var(--gris); display:block; margin:0.2rem 0;'>🏛️ " + op.organisme + " • 💶 " + (op.pressupost || "Consultar") + " € • 📅 " + (op.data || "") + O + "/span>" +
+              O + "span style='font-size:0.8rem; color:var(--gris); display:block; margin:0.2rem 0;'>🏛️ " + op.organisme + " • 💶 " + (op.pressupost || "Consultar") + " € • 📅 " + (op.data || "sense data") + O + "/span>" +
               (op.enllac ? O + "a href='" + op.enllac + "' target='_blank' style='font-size:0.82rem; font-weight:700; color:var(--terra);'>Veure expedient oficial →" + O + "/a>" : "") +
             O + "/div>"
           ).join("");

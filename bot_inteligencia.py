@@ -1,7 +1,8 @@
 import os
 import json
 import time
-from datetime import datetime
+from datetime import datetime, timezone
+from email.utils import parsedate_to_datetime
 import requests
 import feedparser
 
@@ -14,6 +15,8 @@ META_IG_USER_ID = os.environ.get("META_IG_USER_ID", "").strip()
 HEADERS = {
     "User-Agent": "GardenLookBarcelonaBot/1.4 (Contact: gardenlookbarcelona@gmail.com)"
 }
+
+FINESTRE_RSS_DIES = 30
 
 DICCIONARI_INTENCIONS = {
     "COMPRA_CERCA": [
@@ -68,6 +71,41 @@ def classificar_text(text):
             return "COMPRA_CERCA", paraula
     return "GENERAL", ""
 
+
+def data_feed(entry):
+    parsed = entry.get("published_parsed")
+    if parsed:
+        try:
+            return datetime(*parsed[:6]).strftime("%Y-%m-%d")
+        except (TypeError, ValueError):
+            pass
+    raw = entry.get("published") or entry.get("updated")
+    if raw:
+        try:
+            return parsedate_to_datetime(raw).date().isoformat()
+        except (TypeError, ValueError):
+            pass
+    return None
+
+
+def entrees_recentes(feed, dies=FINESTRE_RSS_DIES):
+    if not feed or not feed.get("entries"):
+        return []
+    avui = datetime.now(timezone.utc).date()
+    recent = []
+    for entry in feed["entries"][:6]:
+        data = data_feed(entry)
+        if not data:
+            continue
+        try:
+            edat = datetime.fromisoformat(data).date()
+        except ValueError:
+            continue
+        if (avui - edat).days <= dies:
+            recent.append(entry)
+    return recent
+
+
 # ==============================================================================
 # [BLOC 3: RADAR DE XARXES, FÒRUMS, REVISTES I API OFICIAL DE META]
 # ==============================================================================
@@ -113,7 +151,7 @@ def cercar_xarxes_i_forums():
     for rss in rss_urls:
         try:
             feed = feedparser.parse(rss)
-            for entry in feed.entries[:6]:
+            for entry in entrees_recentes(feed):
                 titol = entry.get("title", "")
                 categoria, clau = classificar_text(titol)
                 troballes.append({
@@ -123,7 +161,7 @@ def cercar_xarxes_i_forums():
                     "titol": titol,
                     "extracte": entry.get("published", ""),
                     "enllac": entry.get("link", ""),
-                    "data": datetime.now().strftime("%Y-%m-%d")
+                    "data": data_feed(entry)
                 })
         except Exception:
             pass
@@ -246,38 +284,49 @@ def cercar_estudis_pubmed():
 # ==============================================================================
 # [BLOC 6: LICITACIONS I SUBVENCIONS B2B DEDUPLICADES (CATALUNYA)]
 # ==============================================================================
+def data_licitacio(item):
+    for camp in ("data_publicacio_anunci", "data_publicacio_contracte", "data_adjudicacio_contracte", "data_adjudicacio"):
+        valor = item.get(camp)
+        if valor:
+            return str(valor)[:10]
+    return None
+
+
+def titol_licitacio(item):
+    titol = (item.get("denominacio_expedient") or item.get("objecte_contracte") or item.get("descripcio") or "").strip()
+    if titol.lower() in {"", "no", "n/a", "none", "null"}:
+        return "Contracte de jardineria i zones verdes"
+    return titol
+
+
 def cercar_licitacions_catalunya():
     oportunitats = []
     vistos = set()
-    any_actual = str(datetime.now().year)
-    url = "https://" + "analisi." + "transparenciacatalunya.cat" + "/resource/ybgg-dgi6.json?$limit=40&$q=jardineria"
+    url = "https://" + "analisi." + "transparenciacatalunya.cat" + "/resource/ybgg-dgi6.json?$limit=200&$q=jardineria"
     try:
         res = requests.get(url, headers=HEADERS, timeout=15)
         if res.status_code == 200:
             for item in res.json():
-                data_raw = str(item.get("data_publicacio_anunci") or item.get("data_adjudicacio") or "")[:10]
-                if data_raw and not data_raw.startswith(any_actual):
-                    continue
-
                 enllac_exp = item.get("enllac_publicacio")
                 if isinstance(enllac_exp, dict):
                     enllac_exp = enllac_exp.get("url", "")
                 enllac_final = enllac_exp or ("https://" + "contractaciopublica." + "cat")
 
-                if enllac_final in vistos:
+                clau = item.get("id_intern") or enllac_final or (item.get("nom_organ", "") + "|" + titol_licitacio(item))
+                if clau in vistos:
                     continue
-                vistos.add(enllac_final)
+                vistos.add(clau)
 
-                titol_exp = item.get("denominacio_expedient") or item.get("objecte_contracte") or item.get("descripcio") or "Contracte de jardineria i zones verdes"
                 oportunitats.append({
                     "organisme": item.get("nom_organ") or item.get("departament_ens") or "Administració Pública Catalunya",
-                    "expedient": titol_exp,
+                    "expedient": titol_licitacio(item),
                     "pressupost": item.get("pressupost_licitacio") or item.get("valor_estimat_contracte") or "Consultar plec",
-                    "data": data_raw or datetime.now().strftime("%Y-%m-%d"),
+                    "data": data_licitacio(item),
                     "enllac": enllac_final
                 })
     except Exception:
         pass
+    oportunitats.sort(key=lambda op: op["data"] or "", reverse=True)
     return oportunitats[:15]
 
 # ==============================================================================

@@ -2,4 +2,5 @@ playwright
 pdfplumber
 beautifulsoup4
 requests
+feedparser
 Pillow>=10.1.0
