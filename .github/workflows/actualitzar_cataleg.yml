@@ -16,7 +16,7 @@ permissions:
 jobs:
   actualitzar:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 60
 
     steps:
       - name: Descarregar repositori
@@ -49,11 +49,18 @@ jobs:
       - name: Substituir imatges per fotografies botàniques públiques
         run: python bot_imatges_publices.py
 
+      - name: Generar imatges de referència amb Gemini
+        continue-on-error: true
+        env:
+          GOOGLE_API_KEY: ${{ secrets.GOOGLE_API_KEY }}
+          GEMINI_IMAGE_MODEL: ${{ vars.GEMINI_IMAGE_MODEL }}
+        run: python bot_generar_imatges_ia.py
+
       - name: Guardar catàleg i fotos a GitHub
         run: |
           git config --local user.email "bot@gardenlookbarcelona.com"
           git config --local user.name "GardenLook Bot"
-          git add data/cataleg.json data/cataleg_anterior.json data/credits_imatges.json data/estat_actualitzacio.json data/imatges_rebutjades.json img/plantes/ img/plantes_propies/ img/imatges_descartades/ img/imatges_pendents/
+          git add data/cataleg.json data/cataleg_anterior.json data/credits_imatges.json data/estat_actualitzacio.json data/imatges_rebutjades.json data/imatges_generades.json img/plantes/ img/plantes_propies/ img/imatges_descartades/ img/imatges_pendents/ img/imatges_generades_per_validar/ img/imatges_generades_validades/
           git commit -m "Actualització automàtica divendres: catàleg i fotos netes" || exit 0
           git pull --rebase origin main || true
           git push
