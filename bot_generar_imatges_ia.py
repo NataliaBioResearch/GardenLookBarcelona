@@ -48,6 +48,8 @@ def reconciliar_estats(estats, productes):
         ean = str(planta.get("ean", "")).strip()
         if not ean:
             continue
+        if planta.get("disponible") is False and ean not in estats:
+            continue
         estat = estats.setdefault(ean, {})
         validada = cercar_imatge(DIR_VALIDES, ean)
         rebutjada = cercar_imatge(DIR_DESCARTADES, ean)
@@ -190,6 +192,8 @@ def executar():
     pendents = []
 
     for planta in cataleg:
+        if planta.get("disponible") is False:
+            continue
         imatge = planta.get("imatge", "")
         if imatge and os.path.isfile(imatge):
             continue

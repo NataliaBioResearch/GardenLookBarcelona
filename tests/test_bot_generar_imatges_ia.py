@@ -1,4 +1,5 @@
 import base64
+import json
 import os
 import shutil
 import tempfile
@@ -140,6 +141,31 @@ class ReconcileReviewsTests(unittest.TestCase):
             self.assertEqual(states["123"]["estat"], "validada")
             self.assertTrue(states["123"]["fitxer"].endswith("validated/123.png"))
             self.assertEqual(plant["imatge"], "")
+
+    @patch.dict(os.environ, {"GOOGLE_API_KEY": "test-api-key"})
+    @patch("bot_generar_imatges_ia.generar_imatge")
+    def test_does_not_generate_images_for_archived_products(self, generate):
+        with tempfile.TemporaryDirectory() as tmp:
+            catalog_path = os.path.join(tmp, "catalog.json")
+            state_path = os.path.join(tmp, "states.json")
+            pending_path = os.path.join(tmp, "pending")
+            with open(catalog_path, "w", encoding="utf-8") as catalog_file:
+                json.dump([{
+                    "ean": "123",
+                    "nom_botanic": "Citrus limon",
+                    "disponible": False,
+                    "imatge": "",
+                }], catalog_file)
+
+            with patch.object(bot_generar_imatges_ia, "RUTES_CATALEG", (catalog_path,)), patch.object(
+                bot_generar_imatges_ia, "RUTA_ESTATS", state_path
+            ), patch.object(bot_generar_imatges_ia, "DIR_PENDENTS", pending_path):
+                bot_generar_imatges_ia.executar()
+
+            generate.assert_not_called()
+            self.assertEqual(os.listdir(pending_path), [])
+            with open(state_path, encoding="utf-8") as state_file:
+                self.assertEqual(json.load(state_file), {})
 
 
 if __name__ == "__main__":

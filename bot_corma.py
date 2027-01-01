@@ -5,6 +5,8 @@ import math
 import time
 import glob
 import shutil
+from datetime import datetime, timezone
+
 import requests
 import pdfplumber
 from playwright.sync_api import sync_playwright
@@ -208,6 +210,32 @@ def preservar_dades_revisades(productes, catalegs_anteriors):
         planta["revisada"] = True
     return productes
 
+
+def actualitzar_disponibilitat(productes, catalegs_anteriors, data_actual=None):
+    data_actual = data_actual or datetime.now(timezone.utc).date().isoformat()
+    disponibles_per_ean = {}
+    for planta in productes:
+        ean = str(planta.get("ean", "")).strip()
+        if not ean:
+            continue
+        planta["disponible"] = True
+        planta["darrera_disponibilitat"] = data_actual
+        disponibles_per_ean[ean] = planta
+
+    històriques_per_ean = {}
+    for cataleg in catalegs_anteriors:
+        for planta in cataleg:
+            ean = str(planta.get("ean", "")).strip()
+            if ean and ean not in disponibles_per_ean:
+                històriques_per_ean.setdefault(ean, dict(planta))
+
+    for planta in històriques_per_ean.values():
+        planta["disponible"] = False
+        disponibles_per_ean[str(planta["ean"]).strip()] = planta
+
+    return list(disponibles_per_ean.values())
+
+
 def obtenir_foto_wikimedia(nom_botanic, ruta_desti):
     if not nom_botanic:
         return False
@@ -365,11 +393,11 @@ def executar():
             else:
                 especies_consultades[clau_especie] = ""
 
-    if os.path.exists(RUTA_CATALEG):
-        shutil.copy2(RUTA_CATALEG, RUTA_CATALEG_ANTERIOR)
+    cataleg = actualitzar_disponibilitat(cataleg, catalegs_anteriors)
 
     with open(RUTA_CATALEG, "w", encoding="utf-8") as f:
         json.dump(cataleg, f, ensure_ascii=False, indent=2)
+    shutil.copy2(RUTA_CATALEG, RUTA_CATALEG_ANTERIOR)
 
     print("✅ Base de dades actualitzada:", len(cataleg), "plantes | Fotos noves netes:", noves_fotos)
 

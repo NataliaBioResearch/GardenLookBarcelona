@@ -624,6 +624,7 @@
 
       <div class="filtres-rapids">
         <button class="chip-filtre" aria-pressed="false" onclick="filtreRapid('FAVORITS', this)">❤️ Favorits (<span id="comptador-favs">0</span>)</button>
+        <button id="toggle-historic" class="chip-filtre" aria-pressed="false" onclick="alternarHistoric(this)">🗂️ Mostrar també fitxes no disponibles</button>
       </div>
 
       <p id="comptador-resultats" class="comptador-resultats"></p>
@@ -1068,6 +1069,7 @@
   const filtresUbicacio = new Set();
   const filtresTipus = new Set();
   let nomesFavorits = false;
+  let incloureNoDisponibles = false;
   let modeLotAMida = false;
   let notaQualitatSeleccionada = 5;
   let carreto = JSON.parse(localStorage.getItem("gl_carreto") || "[]");
@@ -1262,6 +1264,17 @@
     return Array.from(grups.values());
   }
 
+  function variantsDisponibles(planta) {
+    return (planta.variants || [planta]).filter(variant => variant.disponible !== false);
+  }
+
+  function alternarHistoric(boto) {
+    incloureNoDisponibles = !incloureNoDisponibles;
+    boto.classList.toggle("actiu", incloureNoDisponibles);
+    boto.setAttribute("aria-pressed", String(incloureNoDisponibles));
+    filtrarCataleg(true);
+  }
+
   function obtenirIconesClima(planta) {
     const text = normalitzarText(
       (planta.nom_botanic || "") + " " + (planta.categoria || "") + " " + (planta.detall || "")
@@ -1351,15 +1364,20 @@
       ? '<label for="select-variant-fitxa" style="font-size:0.84rem; font-weight:700; display:block; margin-top:0.6rem;">📐 Tria la mida o presentació:</label>' +
         '<select id="select-variant-fitxa" class="selector-variant" onchange="actualitzarPreuFitxa()">' +
         variants.map(variant =>
-          '<option value="' + variant.ean + '" data-pvp="' + Number(variant.pvp) + '"' + (variant.ean === planta.ean ? " selected" : "") + '>' +
+          '<option value="' + variant.ean + '" data-pvp="' + Number(variant.pvp) + '" data-disponible="' + (variant.disponible !== false) + '"' +
+          (variant.disponible === false ? " disabled" : "") +
+          (variant.ean === planta.ean ? " selected" : "") + '>' +
           (variant.nom_botanic || nomMostrar) + ' (' + (variant.detall || "Estàndard") + ') — ' +
-          Number(variant.pvp).toFixed(2).replace(".", ",") + ' €</option>'
+          Number(variant.pvp).toFixed(2).replace(".", ",") + ' €' +
+          (variant.disponible === false ? " — No disponible ara" : "") + '</option>'
         ).join("") + '</select>'
       : "";
     const imatge = planta.imatge ? '<img src="' + planta.imatge + '" alt="' + nomMostrar + '" style="width:100%; max-height:220px; object-fit:contain; border-radius:8px; margin-bottom:0.65rem;" />' : "";
     const link = window.location.origin + window.location.pathname + "?planta=" + encodeURIComponent(planta.ean || "");
     document.getElementById("fitxa-titol").textContent = "🌿 " + nomMostrar;
-    document.getElementById("fitxa-subtitol").textContent = "Categoria del viver: " + (planta.categoria || "");
+    document.getElementById("fitxa-subtitol").textContent =
+      "Categoria del viver: " + (planta.categoria || "") +
+      (planta.disponible === false ? " · No surt al PDF actual" : "");
     document.getElementById("fitxa-contingut").innerHTML =
       imatge +
       (planta.nom_botanic ? '<p style="font-style:italic; color:var(--gris); margin-bottom:0.5rem;">' + planta.nom_botanic + '</p>' : "") +
@@ -1375,7 +1393,8 @@
       '<strong id="preu-fitxa-actual" data-preu="' + Number(planta.pvp) + '" style="font-size:1.25rem; color:var(--verd-fosc);">' + Number(planta.pvp).toFixed(2).replace(".", ",") + ' €</strong>' +
       '<div style="display:flex; gap:0.5rem;">' +
       '<button class="btn-secundari" style="width:auto;" onclick="navigator.clipboard.writeText(\'' + link + '\').then(() => mostrarToast(\'🔗 Enllaç copiat!\'))">🔗 Compartir</button>' +
-      '<button class="btn-afegir" onclick="afegirDesDeFitxa()">+ Afegir</button>' +
+      '<button id="btn-afegir-fitxa" class="btn-afegir" onclick="afegirDesDeFitxa()"' +
+      (planta.disponible === false ? " disabled" : "") + '>+ Afegir</button>' +
       '</div></div>';
     document.getElementById("modal-fitxa").dataset.eanActual = planta.ean || variants[0].ean || "";
     document.getElementById("modal-fitxa").classList.add("obert");
@@ -1389,12 +1408,13 @@
     document.getElementById("preu-fitxa-actual").textContent = preu.toFixed(2).replace(".", ",") + " €";
     document.getElementById("preu-fitxa-actual").dataset.preu = String(preu);
     document.getElementById("modal-fitxa").dataset.eanActual = select.value;
+    document.getElementById("btn-afegir-fitxa").disabled = opcio.dataset.disponible !== "true";
   }
 
   function afegirDesDeFitxa() {
     const ean = document.getElementById("modal-fitxa").dataset.eanActual;
     const producte = LOTS_FIXOS.concat(PRODUCTES_HORT, catalegSetmanal).find(item => item.ean === ean);
-    if (!producte) return;
+    if (!producte || producte.disponible === false) return;
     afegirCarreto({
       ...producte,
       nom: producte.nom_comu || producte.nom || producte.nom_botanic || "Planta de viver"
@@ -1426,19 +1446,35 @@
     contenidor.innerHTML = llista.map(p => {
       const nomMostrar = p.nom_comu || p.nom || p.nom_botanic;
       const detallNet = formatarDetallViver(p.detall);
+      const disponibles = variantsDisponibles(p);
+      const noDisponible = esSetmanal && disponibles.length === 0;
       const segellMascotes = (esSetmanal && esPetFriendly(p)) ? " • 🐾 Pet Friendly" : "";
       const subtitol = (p.nom_comu ? p.nom_botanic + " • " + (p.descripcio || detallNet) : p.descripcio || detallNet) + segellMascotes;
+      const dataDarreraDisponibilitat = p.darrera_disponibilitat
+        ? new Date(p.darrera_disponibilitat + "T00:00:00").toLocaleDateString("ca-ES")
+        : "Data no registrada";
+      const infoDisponibilitat = noDisponible
+        ? '<p class="detall">Darrera presència al catàleg: ' + dataDarreraDisponibilitat + '</p>'
+        : "";
       const preuTxt = Number(p.pvp).toFixed(2).replace(".", ",");
       const obj = JSON.stringify({ ean: p.ean, nom: nomMostrar, pvp: p.pvp }).replace(/"/g, "&quot;");
       const nomSegur = nomMostrar.replace(/'/g, "\\'");
-      const badge = esSetmanal ? '<span class="badge-urgencia">⏳ Només fins dilluns</span>' : '';
+      const badge = esSetmanal
+        ? (noDisponible
+          ? '<span class="badge-urgencia" style="background:#f1f3f2;color:#526057;">🗂️ No surt al PDF actual</span>'
+          : '<span class="badge-urgencia">⏳ Només fins dilluns</span>')
+        : '';
       const corIcona = favorits.has(p.ean) ? "❤️" : "🤍";
       const iconaCat = obtenirIconaCategoria(p.categoria);
-      const mides = esSetmanal && p.variants ? p.variants.length : 1;
+      const mides = esSetmanal && p.variants
+        ? (incloureNoDisponibles ? p.variants.length : disponibles.length)
+        : 1;
       const clima = esSetmanal ? obtenirIconesClima(p) : "";
       const esProducteHort = PRODUCTES_HORT.some(producte => producte.ean === p.ean);
       const nomSegurJS = String(p.ean || "").replace(/\\/g, "\\\\").replace(/'/g, "\\'");
-      const accioPrincipal = mides > 1
+      const accioPrincipal = noDisponible
+        ? '<button class="btn-afegir" disabled>No disponible</button>'
+        : mides > 1
         ? '<button class="btn-afegir" onclick="obrirFitxaBotanica(\'' + nomSegurJS + '\')">Veure ' + mides + ' opcions</button>'
         : '<button class="btn-afegir" onclick="afegirCarreto(' + obj + ', this)">+ Afegir</button>';
       const imatgeTargeta = p.imatge
@@ -1469,10 +1505,11 @@
             (p.descripcio && detallNet ? '<p class="detall">' + detallNet + '</p>' : '') +
             clima +
             '<p class="detall">' + subtitol + '</p>' +
+            infoDisponibilitat +
             creditImatge +
           '</div>' +
           '<div class="peu-targeta">' +
-            '<span class="preu">' + (mides > 1 ? '<small>Des de </small>' : '') + preuTxt + ' €</span>' +
+            '<span class="preu">' + (noDisponible ? '<small>Últim preu </small>' : mides > 1 ? '<small>Des de </small>' : '') + preuTxt + ' €</span>' +
             '<div class="accions-targeta">' +
               '<button class="btn-compartir" title="Guia de cura i mides" onclick="obrirFitxaBotanica(\'' + nomSegurJS + '\')">📖</button>' +
               '<button class="btn-compartir" title="Compartir per WhatsApp" onclick="compartirPlanta(\'' + nomSegur + '\', \'' + preuTxt + '\')">📤</button>' +
@@ -1528,6 +1565,7 @@
       catalegAgrupat = agruparCatalegPerEspecie(catalegSetmanal);
       renderitzarFiltresTipus();
       filtrarCataleg(true);
+      actualitzarCarretoUI();
       const plantaDirecta = new URLSearchParams(window.location.search).get("planta");
       if (plantaDirecta) setTimeout(() => obrirFitxaBotanica(plantaDirecta), 300);
 
@@ -1549,7 +1587,7 @@
 
   function renderitzarFiltresTipus() {
     const contenidor = document.getElementById("filtres-tipus");
-    const tipus = [...new Set(catalegAgrupat.map(planta => planta.categoria).filter(Boolean))]
+    const tipus = [...new Set(catalegSetmanal.map(planta => planta.categoria).filter(Boolean))]
       .sort((a, b) => a.localeCompare(b, "ca"));
     contenidor.replaceChildren();
     tipus.forEach(categoria => {
@@ -1627,13 +1665,18 @@
 
     const catalegFiltrable = catalegAgrupat.length ? catalegAgrupat : catalegSetmanal;
     let filtrats = catalegFiltrable.filter(p => {
-      const variants = p.variants || [p];
+      const variants = incloureNoDisponibles
+        ? (p.variants || [p])
+        : variantsDisponibles(p);
+      if (!variants.length) return false;
       if (nomesFavorits && !variants.some(variant => favorits.has(variant.ean))) return false;
       const totText = normalitzarText(variants.map(variant =>
         (variant.nom_botanic || "") + " " + (variant.nom_comu || "") + " " + (variant.detall || "") + " " + (variant.descripcio || "") + " " + (variant.ean || "")
       ).join(" "));
       const coincideixTipus = !filtresTipus.size || variants.some(variant => filtresTipus.has(variant.categoria));
-      const coincideixUbicacio = !filtresUbicacio.size || [...filtresUbicacio].some(ubicacio => coincideixAmbUbicacio(p, ubicacio));
+      const coincideixUbicacio = !filtresUbicacio.size || variants.some(variant =>
+        [...filtresUbicacio].some(ubicacio => coincideixAmbUbicacio(variant, ubicacio))
+      );
       return coincideixTipus && coincideixUbicacio && totText.includes(normalitzarText(text));
     });
 
@@ -1641,7 +1684,9 @@
     if (ordre === "DESC") filtrats = [...filtrats].sort((a, b) => b.pvp - a.pvp);
 
     const visibles = filtrats.slice(0, limitsVisibles);
-    document.getElementById("comptador-resultats").textContent = "Mostrant " + visibles.length + " de " + filtrats.length + " plantes disponibles";
+    document.getElementById("comptador-resultats").textContent = incloureNoDisponibles
+      ? "Mostrant " + visibles.length + " de " + filtrats.length + " espècies i fitxes (inclou no disponibles)"
+      : "Mostrant " + visibles.length + " de " + filtrats.length + " plantes disponibles";
     renderitzarTargetes(visibles, "graella-productes", true);
 
     const btnMes = document.getElementById("btn-carregar-mes");
@@ -1685,7 +1730,7 @@
       return;
     }
     titol.textContent = "🌱 Les millors opcions combinant (" + tagsAssessor.size + " criteris):";
-    let pool = [...catalegSetmanal];
+    let pool = catalegSetmanal.filter(p => p.disponible !== false);
     if (tagsAssessor.has("COMESTIBLE")) pool = [...PRODUCTES_HORT, ...pool];
     if (tagsAssessor.has("REGAL")) pool = [...PRODUCTES_HORT.slice(2), ...LOTS_FIXOS, ...pool];
 
@@ -1797,6 +1842,10 @@
   }
 
   function afegirCarreto(prod, boto) {
+    if (prod.disponible === false) {
+      mostrarToast("Aquesta planta ja no surt al PDF actual.");
+      return;
+    }
     const existent = carreto.find(i => i.ean === prod.ean);
     if (existent) existent.quantitat++;
     else carreto.push({ ...prod, quantitat: 1 });
@@ -1845,8 +1894,8 @@
     let categoriaObjectiu = prodComplet ? prodComplet.categoria : "AROMÀTICA";
     if (ultimItem.ean.startsWith("CAIXA-") || ultimItem.ean === "SUBS-MENSUAL") categoriaObjectiu = "AROMÀTICA";
 
-    let candidates = catalegSetmanal.filter(p => !eansAlCarreto.has(p.ean) && normalitzarText(p.categoria).includes(normalitzarText(categoriaObjectiu)));
-    if (candidates.length < 3) candidates = [...candidates, ...catalegSetmanal.filter(p => !eansAlCarreto.has(p.ean))];
+    let candidates = catalegSetmanal.filter(p => p.disponible !== false && !eansAlCarreto.has(p.ean) && normalitzarText(p.categoria).includes(normalitzarText(categoriaObjectiu)));
+    if (candidates.length < 3) candidates = [...candidates, ...catalegSetmanal.filter(p => p.disponible !== false && !eansAlCarreto.has(p.ean))];
 
     const seleccio = candidates.slice(0, 3);
     if (!seleccio.length) { contenidor.style.display = "none"; return; }
@@ -1885,12 +1934,16 @@
     llista.innerHTML = carreto.map(i => {
       const subtotal = i.pvp * i.quantitat;
       suma += subtotal;
+      const noDisponible = catalegSetmanal.some(p => p.ean === i.ean && p.disponible === false);
       return '<div class="item-carreto">' +
-        '<div style="flex:1;"><strong>' + i.nom + '</strong><br><small>' + i.pvp.toFixed(2) + ' € / ut.</small></div>' +
+        '<div style="flex:1;"><strong>' + i.nom + '</strong><br><small>' + i.pvp.toFixed(2) + ' € / ut.</small>' +
+          (noDisponible ? '<br><small style="color:#9a3412;">Ja no surt al PDF actual; elimina aquesta línia per continuar.</small>' : '') +
+        '</div>' +
         '<div>' +
           '<button onclick="canviarQuantitat(\'' + i.ean + '\', -1)" style="padding:2px 8px;">-</button>' +
           '<span style="margin:0 6px; font-weight:700;">' + i.quantitat + '</span>' +
-          '<button onclick="canviarQuantitat(\'' + i.ean + '\', 1)" style="padding:2px 8px;">+</button>' +
+          '<button onclick="canviarQuantitat(\'' + i.ean + '\', 1)" style="padding:2px 8px;"' +
+            (noDisponible ? ' disabled title="Ja no disponible"' : '') + '>+</button>' +
         '</div>' +
         '<div style="width:70px; text-align:right; font-weight:700;">' + subtotal.toFixed(2) + ' €</div>' +
       '</div>';
@@ -1916,6 +1969,19 @@
 
   function obrirCarreto() { actualitzarCarretoUI(); document.getElementById("modal-carreto").classList.add("obert"); }
   function tancarCarreto() { document.getElementById("modal-carreto").classList.remove("obert"); }
+
+  function validarProductesCarretoDisponibles() {
+    const noDisponibles = carreto.filter(item =>
+      catalegSetmanal.some(planta => planta.ean === item.ean && planta.disponible === false)
+    );
+    if (!noDisponibles.length) return true;
+    alert(
+      "Algunes plantes del carretó ja no surten al PDF actual: " +
+      noDisponibles.map(item => item.nom).join(", ") +
+      ". Elimina-les amb el botó – abans de continuar."
+    );
+    return false;
+  }
 
   function construirMissatgeComanda() {
     const nom = document.getElementById("client-nom").value.trim() || "(Pendent d'indicar)";
@@ -1944,11 +2010,13 @@
 
   function copiarComanda() {
     if (!carreto.length) return alert("Afegeix almenys un producte al carretó.");
+    if (!validarProductesCarretoDisponibles()) return;
     navigator.clipboard.writeText(construirMissatgeComanda()).then(() => mostrarToast("📋 Resum copiat! Ja el pots enganxar a Instagram o Email"));
   }
 
   function imprimirTiquet() {
     if (!carreto.length) return alert("Afegeix almenys un producte al carretó.");
+    if (!validarProductesCarretoDisponibles()) return;
     const nom = document.getElementById("client-nom").value.trim() || "Client / Entitat";
     const zona = document.getElementById("client-zona").value;
     const adreca = document.getElementById("client-adreca").value.trim() || "A concretar";
@@ -2054,6 +2122,7 @@
 
   function enviarPerWhatsApp() {
     if (!carreto.length) return alert("Afegeix almenys un producte al carretó.");
+    if (!validarProductesCarretoDisponibles()) return;
     const nom = document.getElementById("client-nom").value.trim();
     const adreca = document.getElementById("client-adreca").value.trim();
     const compromis = document.getElementById("accepta-compromis").checked;

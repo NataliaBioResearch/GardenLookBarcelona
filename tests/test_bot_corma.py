@@ -75,5 +75,56 @@ class PreservarDadesRevisadesTests(unittest.TestCase):
         self.assertEqual(product["nom_botanic"], "New PDF name")
 
 
+class ActualitzarDisponibilitatTests(unittest.TestCase):
+    def test_keeps_missing_products_as_unavailable_history_and_updates_returning_eans(self):
+        current = [
+            {"ean": "123", "nom_botanic": "New PDF name"},
+            {"ean": "789", "nom_botanic": "New plant"},
+        ]
+        previous = [[
+            {
+                "ean": "123",
+                "nom_botanic": "Old PDF name",
+                "imatge": "img/plantes/123.jpg",
+                "disponible": False,
+                "darrera_disponibilitat": "2026-12-18",
+            },
+            {
+                "ean": "456",
+                "nom_botanic": "Archived plant",
+                "descripcio": "Reviewed history",
+                "disponible": True,
+            },
+        ]]
+
+        merged = bot_corma.actualitzar_disponibilitat(
+            current, previous, data_actual="2027-01-01"
+        )
+        by_ean = {plant["ean"]: plant for plant in merged}
+
+        self.assertEqual(set(by_ean), {"123", "456", "789"})
+        self.assertTrue(by_ean["123"]["disponible"])
+        self.assertEqual(by_ean["123"]["darrera_disponibilitat"], "2027-01-01")
+        self.assertEqual(by_ean["123"]["nom_botanic"], "New PDF name")
+        self.assertFalse(by_ean["456"]["disponible"])
+        self.assertEqual(by_ean["456"]["descripcio"], "Reviewed history")
+        self.assertTrue(by_ean["789"]["disponible"])
+        self.assertEqual(by_ean["789"]["darrera_disponibilitat"], "2027-01-01")
+
+    def test_keeps_the_last_known_date_for_a_product_that_stays_archived(self):
+        merged = bot_corma.actualitzar_disponibilitat(
+            [],
+            [[{
+                "ean": "456",
+                "disponible": False,
+                "darrera_disponibilitat": "2026-12-18",
+            }]],
+            data_actual="2027-01-01",
+        )
+
+        self.assertEqual(merged[0]["disponible"], False)
+        self.assertEqual(merged[0]["darrera_disponibilitat"], "2026-12-18")
+
+
 if __name__ == "__main__":
     unittest.main()

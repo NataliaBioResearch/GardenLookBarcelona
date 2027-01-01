@@ -109,6 +109,8 @@ def generar_llistat_imatges_pendents(productes):
         writer = csv.writer(f, lineterminator="\n")
         writer.writerow(["ean", "nom_botanic", "nom_comu", "categoria", "observacio"])
         for planta in productes:
+            if planta.get("disponible") is False:
+                continue
             imatge = planta.get("imatge", "")
             if not imatge or not os.path.isfile(imatge):
                 writer.writerow([
@@ -401,6 +403,8 @@ def executar():
 
     for catalog_path, products in product_catalogs.items():
         for product in products:
+            if product.get("disponible") is False:
+                continue
             nom_cerca = nom_per_cercar_imatge(product)
             species_key = clau_especie(nom_cerca)
             ean = product.get("ean", "")
@@ -473,9 +477,14 @@ def executar():
     if product_catalogs:
         generar_llistat_imatges_pendents(product_catalogs.get(RUTES_CATALEG[0], []))
 
-    total = sum(len(products) for products in product_catalogs.values())
-    updated = sum(bool(product.get("imatge")) for products in product_catalogs.values() for product in products)
-    print(f"✅ Imatges públiques aplicades: {updated}/{total} registres.")
+    products_available = [
+        product
+        for products in product_catalogs.values()
+        for product in products
+        if product.get("disponible") is not False
+    ]
+    updated = sum(bool(product.get("imatge")) for product in products_available)
+    print(f"✅ Imatges públiques aplicades: {updated}/{len(products_available)} registres disponibles.")
     if species_without_images:
         sample = ", ".join(sorted(species_without_images)[:20])
         print(f"⚠️ Sense imatge pública amb llicència adequada: {len(species_without_images)} espècies ({sample}).")

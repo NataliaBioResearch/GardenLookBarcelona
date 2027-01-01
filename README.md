@@ -13,4 +13,7 @@ La generació d'imatges de referència amb Gemini també s'executa si el secret 
 
 Cada importació reflecteix les plantes que apareixen al PDF més recent. Per a les fitxes que hi continuen,
 es conserven els camps revisats manualment associats al mateix EAN; les fitxes absents del PDF no es mantenen
-com a disponibles.
+com a disponibles, però resten a l'històric amb les seves dades i imatges. El catàleg públic mostra per defecte
+només les plantes del PDF actual; activa «Mostrar també fitxes no disponibles» per consultar l'històric.
+Les fitxes històriques no es poden afegir a la comanda. La data «darrera disponibilitat» només es registra
+per a plantes observades en una importació nova; per a les fitxes prèvies a aquesta funció pot ser desconeguda.

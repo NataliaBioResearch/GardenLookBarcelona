@@ -1,4 +1,5 @@
 import csv
+import json
 import os
 import tempfile
 import unittest
@@ -183,6 +184,55 @@ class LlistatImatgesPendentsTests(unittest.TestCase):
             with open(report_path, encoding="utf-8", newline="") as f:
                 rows = list(csv.DictReader(f))
             self.assertEqual([row["ean"] for row in rows], ["123", "456", "789"])
+
+    def test_excludes_archived_products_from_the_pending_image_report(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            report_path = os.path.join(tmp, "llistat.csv")
+            with patch.object(bot_imatges_publices, "DIR_PENDENTS", tmp), patch.object(
+                bot_imatges_publices, "RUTA_IMATGES_PENDENTS", report_path
+            ):
+                bot_imatges_publices.generar_llistat_imatges_pendents([
+                    {"ean": "123", "nom_botanic": "Citrus limon", "imatge": ""},
+                    {
+                        "ean": "456",
+                        "nom_botanic": "Mentha spicata",
+                        "imatge": "",
+                        "disponible": False,
+                    },
+                ])
+
+            with open(report_path, encoding="utf-8", newline="") as f:
+                rows = list(csv.DictReader(f))
+            self.assertEqual([row["ean"] for row in rows], ["123"])
+
+    def test_does_not_search_for_images_for_archived_products(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            catalog_path = os.path.join(tmp, "catalog.json")
+            with open(catalog_path, "w", encoding="utf-8") as catalog_file:
+                json.dump([{
+                    "ean": "123",
+                    "nom_botanic": "Citrus limon",
+                    "disponible": False,
+                    "imatge": "",
+                }], catalog_file)
+
+            with patch.object(bot_imatges_publices, "RUTES_CATALEG", (catalog_path,)), patch.object(
+                bot_imatges_publices, "RUTA_CREDITS", os.path.join(tmp, "credits.json")
+            ), patch.object(
+                bot_imatges_publices, "RUTA_IMATGES_REBUTJADES", os.path.join(tmp, "rejected.json")
+            ), patch.object(
+                bot_imatges_publices, "DIR_PENDENTS", os.path.join(tmp, "pending")
+            ), patch.object(
+                bot_imatges_publices,
+                "RUTA_IMATGES_PENDENTS",
+                os.path.join(tmp, "pending", "llistat.csv"),
+            ), patch(
+                "bot_imatges_publices.buscar_imatge_publica",
+                side_effect=AssertionError("archived products must not trigger image searches"),
+            ) as search:
+                bot_imatges_publices.executar()
+
+            search.assert_not_called()
 
     def test_moves_rejected_files_to_the_review_folder_and_records_reason(self):
         with tempfile.TemporaryDirectory() as tmp:
