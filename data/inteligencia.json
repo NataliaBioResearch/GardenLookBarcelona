@@ -1,5 +1,5 @@
 {
-  "actualitzat": "2027-01-01 13:33",
+  "actualitzat": "2027-01-01 15:57",
   "meta_api_activa": false,
   "calendari_mes": {
     "mes": "Gener",
@@ -312,9 +312,9 @@
     },
     {
       "planta_o_tema": "Monstera (Costella d'Adam)",
-      "index_actual": 15.7,
+      "index_actual": 15.6,
       "index_anterior": 17.4,
-      "variacio_percentatge": -10.1,
+      "variacio_percentatge": -10.3,
       "tendencia": "BAIXA"
     },
     {
@@ -326,9 +326,9 @@
     },
     {
       "planta_o_tema": "Ficus d'interior",
-      "index_actual": 22.8,
+      "index_actual": 22.9,
       "index_anterior": 27.1,
-      "variacio_percentatge": -15.9,
+      "variacio_percentatge": -15.7,
       "tendencia": "BAIXA"
     },
     {
@@ -340,16 +340,16 @@
     },
     {
       "planta_o_tema": "Cactus i crasses",
-      "index_actual": 57.6,
+      "index_actual": 57.7,
       "index_anterior": 70.8,
-      "variacio_percentatge": -18.7,
+      "variacio_percentatge": -18.6,
       "tendencia": "BAIXA"
     },
     {
       "planta_o_tema": "Àloe vera",
       "index_actual": 44.9,
       "index_anterior": 57.0,
-      "variacio_percentatge": -21.3,
+      "variacio_percentatge": -21.2,
       "tendencia": "BAIXA"
     },
     {
@@ -427,67 +427,109 @@
   ],
   "licitacions_b2b": [
     {
-      "organisme": "Ajuntament de la Pobla de Claramunt",
-      "expedient": "No",
-      "pressupost": "120",
-      "data": "2027-01-01",
-      "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/b5715712-0b5a-4be3-883d-e8a2886c7cc8/300924463"
+      "organisme": "Ajuntament de Manlleu",
+      "expedient": "JERROS RAMS PREGO",
+      "pressupost": "190.08",
+      "data": "2026-12-14",
+      "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/2cb68db5-15d9-498c-a87b-03c2cfb49b96/300968546"
     },
     {
-      "organisme": "Ajuntament de l'Arboç",
-      "expedient": "Retallar xiprers",
-      "pressupost": "560",
-      "data": "2027-01-01",
-      "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/0ac7035e-62b7-4dee-b342-3bb6bac1a3e7/300930696"
+      "organisme": "Ajuntament de Manlleu",
+      "expedient": "Salvia arbustiva / vinca minor / nandina 1 lt / Romaní rastrer m.13 / Romaní rastrer petit",
+      "pressupost": "193.24",
+      "data": "2026-12-14",
+      "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/2cb68db5-15d9-498c-a87b-03c2cfb49b96/300968546"
     },
     {
-      "organisme": "Departament de Drets Socials i Inclusió",
-      "expedient": "RGG Sant Llorenç. Garden Dicoma. Productes jardineria.",
-      "pressupost": "400",
-      "data": "2027-01-01",
-      "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/565bb1ba-ab4d-40d5-a714-74cf7b4c7140/300828753"
+      "organisme": "Forestal Catalana, SA",
+      "expedient": "Manteniment motoserra",
+      "pressupost": "81.57",
+      "data": "2026-12-14",
+      "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/54ca279e-96fe-4313-a82a-a31ead32195a/300938298"
     },
     {
-      "organisme": "Ajuntament de Sant Vicenç de Montalt",
-      "expedient": "ADEQUCIÓ PARTERRE ROTONDA TURÓ DEL SOL ENTRE LA CTRA. BV5034 I AV. SOT DEL CAMP",
-      "pressupost": "5858.25",
-      "data": "2027-01-01",
-      "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/537604a3-6eb9-49a2-811f-7a5684e060e5/300929735"
+      "organisme": "Forestal Catalana, SA",
+      "expedient": "Manteniment desbrossadores, Reparació estris pesca",
+      "pressupost": "492.74",
+      "data": "2026-12-14",
+      "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/1acd11ad-7d16-48dd-b572-d284214f768f/300968829"
+    },
+    {
+      "organisme": "Forestal Catalana, SA",
+      "expedient": "Lloguer Kutoba",
+      "pressupost": "825.03",
+      "data": "2026-12-14",
+      "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/1acd11ad-7d16-48dd-b572-d284214f768f/300968829"
+    },
+    {
+      "organisme": "Forestal Catalana, SA",
+      "expedient": "Manteniment motoserres",
+      "pressupost": "74.64",
+      "data": "2026-12-14",
+      "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/1acd11ad-7d16-48dd-b572-d284214f768f/300968829"
+    },
+    {
+      "organisme": "Forestal Catalana, SA",
+      "expedient": "Material jardineria (JAR13)",
+      "pressupost": "94.34",
+      "data": "2026-12-14",
+      "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/1acd11ad-7d16-48dd-b572-d284214f768f/300968829"
+    },
+    {
+      "organisme": "Ajuntament de Manlleu",
+      "expedient": "Assessorament i elaboració d'informe Can Trias centre de Jardineria",
+      "pressupost": "57",
+      "data": "2026-12-14",
+      "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/2cb68db5-15d9-498c-a87b-03c2cfb49b96/300968546"
+    },
+    {
+      "organisme": "Forestal Catalana, SA",
+      "expedient": "Manteniment desbrossadora i motosserra",
+      "pressupost": "648.54",
+      "data": "2026-12-14",
+      "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/54ca279e-96fe-4313-a82a-a31ead32195a/300938298"
+    },
+    {
+      "organisme": "Forestal Catalana, SA",
+      "expedient": "Manteniment motosserra",
+      "pressupost": "109.73",
+      "data": "2026-12-14",
+      "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/54ca279e-96fe-4313-a82a-a31ead32195a/300938298"
+    },
+    {
+      "organisme": "Companyia Local d'Actuacions Urbanístiques Santboianes, SA",
+      "expedient": "Contracte de subministrament de material per a dues instal·lacions fotovoltaiques d’autoconsum col·lectiu en naus industrials de l'empresa municipal CLAUS de Sant Boi de Llobregat. En concret, per la compra i subministrament del material per dur a terme les obres per l'execució de dues instal·lacions fotovoltaiques d’autoconsum col·lectiu.",
+      "pressupost": "101516.17",
+      "data": "2026-12-11",
+      "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/ea01bbd1-2780-4a7a-86ea-663144b4f8d7/300967249"
+    },
+    {
+      "organisme": "TECSAL, SA",
+      "expedient": "Rènting d' un camió grua per als serveis de jardineria de Tecsal, S.A.",
+      "pressupost": "67200",
+      "data": "2026-12-10",
+      "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/27f70532-8692-4799-831b-ee22fd5e94f3/300965747"
+    },
+    {
+      "organisme": "Ajuntament de Sant Jordi Desvalls",
+      "expedient": "JARDINERIA",
+      "pressupost": "6497.7",
+      "data": "2026-12-10",
+      "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/2ae8bf1b-68a2-4988-827d-b708239f7de1/300966421"
+    },
+    {
+      "organisme": "Ajuntament de Sant Jordi Desvalls",
+      "expedient": "JARDINERIA ESCOLA",
+      "pressupost": "1846.46",
+      "data": "2026-12-10",
+      "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/2ae8bf1b-68a2-4988-827d-b708239f7de1/300966421"
     },
     {
       "organisme": "Ajuntament de Sabadell",
-      "expedient": "Subministrament de material de decoració nadalenc destinat a la campanya de Nadal 2026/2027 per a la façana oest de l'edifici consistorial i el seu interior",
-      "pressupost": "7996.1",
-      "data": "2027-01-01",
-      "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/4216cb31-c718-4f77-8790-30144527d445/300925404"
-    },
-    {
-      "organisme": "Consell Català de l'Esport",
-      "expedient": "Servei de jardineria de diverses instal·lacions del CCE",
-      "pressupost": "5128.98",
-      "data": "2027-01-01",
-      "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/3a15ca7c-627f-46ed-b839-563bdc2f0aab/300923944"
-    },
-    {
-      "organisme": "Ajuntament de Bagà",
-      "expedient": "JARDINERIA DEL MUNICIPI",
-      "pressupost": "39926.5",
-      "data": "2027-01-01",
-      "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/5819b28d-2a61-4730-b1eb-cf5f6a9cbd7f/300923127"
-    },
-    {
-      "organisme": "Ajuntament de Badalona",
-      "expedient": "Reparació de jardineres de l'Av. Marquès de Montroig",
-      "pressupost": "39000",
-      "data": "2027-01-01",
-      "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/7bbbc080-e368-4be8-b280-65737a006b85/300923775"
-    },
-    {
-      "organisme": "Ajuntament de Sabadell",
-      "expedient": "Redacció del projecte, direcció, muntatge i desmuntatge de la decoració nadalenca de diversos espais municipals",
-      "pressupost": "3440",
-      "data": "2027-01-01",
-      "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/e03cc79c-86ff-4287-a816-7bf71d324d5e/300927389"
+      "expedient": "L'objecte del contracte és el subministrament de maquinària de jardineria necessària per a les brigades municipals. Aquesta maquinària es destinarà a les tasques de manteniment, reparació i reposició dels espais verds que el personal propi realitza al Parc Catalunya i al Parc Central del Vallès",
+      "pressupost": "15730",
+      "data": "2026-12-09",
+      "enllac": "https://contractaciopublica.cat/ca/detall-publicacio/f57324d5-8cd1-4adc-aff9-c3fbfc47df64/300948757"
     }
   ]
 }
