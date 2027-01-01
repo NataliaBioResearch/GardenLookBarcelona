@@ -1,7 +1,9 @@
+import csv
 import html
 import json
 import os
 import re
+import shutil
 import time
 import unicodedata
 from html.parser import HTMLParser
@@ -10,8 +12,12 @@ import requests
 
 DIR_FOTOS = "img/plantes"
 DIR_PROPIES = "img/plantes_propies"
+DIR_DESCARTADES = "img/imatges_descartades"
+DIR_PENDENTS = "img/imatges_pendents"
 RUTES_CATALEG = ("data/cataleg.json", "data/cataleg_anterior.json")
 RUTA_CREDITS = "data/credits_imatges.json"
+RUTA_IMATGES_REBUTJADES = "data/imatges_rebutjades.json"
+RUTA_IMATGES_PENDENTS = os.path.join(DIR_PENDENTS, "llistat.csv")
 API_COMMONS = "https://commons.wikimedia.org/w/api.php"
 API_INATURALIST = "https://api.inaturalist.org/v1/taxa"
 API_GBIF = "https://api.gbif.org/v1/occurrence/search"
@@ -56,7 +62,7 @@ def normalitzar(value):
 
 def clau_especie(nom_botanic):
     parts = re.findall(r"[A-Za-zÀ-ÿ]+", nom_botanic or "")
-    if not parts:
+    if not parts or normalitzar(parts[0]) in NOMS_NO_TAXONOMICS:
         return ""
     return " ".join(parts[:2]).strip()
 
@@ -66,6 +72,52 @@ def clau_genere(nom_botanic):
     if not parts or normalitzar(parts[0]) in NOMS_NO_TAXONOMICS:
         return ""
     return parts[0]
+
+
+def nom_per_cercar_imatge(producte):
+    nom = producte.get("nom_botanic", "")
+    tokens = re.findall(r"[A-Za-zÀ-ÿ]+", nom)
+    if len(tokens) == 1 and normalitzar(tokens[0]) == "citrus":
+        detall = normalitzar(producte.get("detall", ""))
+        if any(term in detall for term in ("limon", "llimo", "eureka")):
+            return "Citrus limon"
+        if any(term in detall for term in ("naranja", "taronja", "orange")):
+            return "Citrus sinensis"
+        return ""
+    return nom
+
+
+def enviar_a_descartades(ean, motiu):
+    if not ean:
+        return
+    os.makedirs(DIR_DESCARTADES, exist_ok=True)
+    for extension in EXTENSIONS_PERMESES:
+        path = os.path.join(DIR_FOTOS, ean + extension)
+        if os.path.isfile(path):
+            desti = os.path.join(DIR_DESCARTADES, ean + extension)
+            if os.path.exists(desti):
+                os.remove(desti)
+            shutil.move(path, desti)
+    if motiu:
+        with open(os.path.join(DIR_DESCARTADES, ean + ".txt"), "w", encoding="utf-8") as f:
+            f.write(motiu + "\n")
+
+
+def generar_llistat_imatges_pendents(productes):
+    os.makedirs(DIR_PENDENTS, exist_ok=True)
+    with open(RUTA_IMATGES_PENDENTS, "w", encoding="utf-8", newline="") as f:
+        writer = csv.writer(f, lineterminator="\n")
+        writer.writerow(["ean", "nom_botanic", "nom_comu", "categoria", "observacio"])
+        for planta in productes:
+            imatge = planta.get("imatge", "")
+            if not imatge or not os.path.isfile(imatge):
+                writer.writerow([
+                    planta.get("ean", ""),
+                    planta.get("nom_botanic", ""),
+                    planta.get("nom_comu", ""),
+                    planta.get("categoria", ""),
+                    "Cal afegir una imatge verificada",
+                ])
 
 
 def eliminar_imatges_anteriors(ean, excepte=None):
@@ -236,6 +288,10 @@ def buscar_imatge_commons(nom):
         "format": "json",
     }
     tokens = normalitzar(nom).split()
+    termes_no_botanics = {
+        "animal", "bird", "butterfly", "crab", "fish", "fiddler",
+        "insect", "mollusk", "snail", "spider",
+    }
 
     for query in (f'intitle:"{nom}"', f'"{nom}"'):
         params = {**params_base, "gsrsearch": query}
@@ -247,7 +303,10 @@ def buscar_imatge_commons(nom):
             metadata = info.get("extmetadata", {})
             title = page.get("title", "")
             description = netejar_html(metadata.get("ImageDescription", {}).get("value", ""))
-            candidate_tokens = re.findall(r"[a-z0-9]+", normalitzar(title + " " + description))
+            text_candidat = normalitzar(title + " " + description)
+            candidate_tokens = re.findall(r"[a-z0-9]+", text_candidat)
+            if termes_no_botanics.intersection(candidate_tokens):
+                continue
             if not any(candidate_tokens[index:index + len(tokens)] == tokens for index in range(len(candidate_tokens))):
                 continue
 
@@ -288,6 +347,8 @@ def buscar_imatge_commons(nom):
 def buscar_imatge_publica(nom_botanic, imatges_representatives=None):
     especie = clau_especie(nom_botanic)
     if not especie:
+        if not clau_genere(nom_botanic):
+            return None
         return buscar_imatge_inaturalist(nom_botanic) or buscar_imatge_gbif(nom_botanic)
 
     image = buscar_imatge_commons(especie)
@@ -326,6 +387,11 @@ def executar():
             credits = json.load(credits_file)
     else:
         credits = {}
+    if os.path.exists(RUTA_IMATGES_REBUTJADES):
+        with open(RUTA_IMATGES_REBUTJADES, encoding="utf-8") as f:
+            rebutjades = json.load(f)
+    else:
+        rebutjades = {}
     product_catalogs = {}
     for catalog_path in RUTES_CATALEG:
         if not os.path.exists(catalog_path):
@@ -335,21 +401,34 @@ def executar():
 
     for catalog_path, products in product_catalogs.items():
         for product in products:
-            species_key = clau_especie(product.get("nom_botanic", ""))
-            if not species_key:
-                product["imatge"] = ""
-                ean = product.get("ean", "")
-                if ean:
-                    eliminar_imatges_anteriors(ean)
-                    credits.pop(ean, None)
-                continue
-
+            nom_cerca = nom_per_cercar_imatge(product)
+            species_key = clau_especie(nom_cerca)
             ean = product.get("ean", "")
             own_image = os.path.join(DIR_PROPIES, ean + ".jpg")
             if ean and os.path.isfile(own_image):
                 product["imatge"] = own_image
                 credits.pop(ean, None)
+                rebutjades.pop(ean, None)
                 continue
+
+            imatge_rebutjada = ean in rebutjades
+            if imatge_rebutjada:
+                enviar_a_descartades(ean, rebutjades.pop(ean))
+
+            if not species_key:
+                product["imatge"] = ""
+                if ean:
+                    if not imatge_rebutjada:
+                        enviar_a_descartades(
+                            ean,
+                            "Sense nom botànic verificable; cal una imatge pròpia validada.",
+                        )
+                    credits.pop(ean, None)
+                continue
+
+            if imatge_rebutjada:
+                product["imatge"] = ""
+                credits.pop(ean, None)
 
             existing_image = product.get("imatge", "")
             if ean in credits and existing_image and os.path.isfile(existing_image):
@@ -358,7 +437,7 @@ def executar():
             if species_key not in species_images:
                 try:
                     species_images[species_key] = buscar_imatge_publica(
-                        product.get("nom_botanic", ""),
+                        nom_cerca,
                         representative_images,
                     )
                 except requests.RequestException as error:
@@ -388,6 +467,11 @@ def executar():
 
     with open(RUTA_CREDITS, "w", encoding="utf-8") as credits_file:
         json.dump(credits, credits_file, ensure_ascii=False, indent=2)
+    with open(RUTA_IMATGES_REBUTJADES, "w", encoding="utf-8") as f:
+        json.dump(rebutjades, f, ensure_ascii=False, indent=2)
+
+    if product_catalogs:
+        generar_llistat_imatges_pendents(product_catalogs.get(RUTES_CATALEG[0], []))
 
     total = sum(len(products) for products in product_catalogs.values())
     updated = sum(bool(product.get("imatge")) for products in product_catalogs.values() for product in products)

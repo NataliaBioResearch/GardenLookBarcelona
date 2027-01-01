@@ -161,8 +161,8 @@
       justify-content: space-between;
       gap: 0.65rem;
     }
-    .grup-ubicacions { display: flex; flex-wrap: wrap; align-items: center; gap: 0.45rem; }
-    .grup-ubicacions span { font-size: 0.86rem; font-weight: 700; color: var(--verd-fosc); margin-right: 0.25rem; }
+    .grup-ubicacions, .grup-tipus-planta { display: flex; flex-wrap: wrap; align-items: center; gap: 0.45rem; }
+    .grup-ubicacions span, .grup-tipus-planta span { font-size: 0.86rem; font-weight: 700; color: var(--verd-fosc); margin-right: 0.25rem; }
     .btn-ubicacio {
       background: var(--blanc);
       border: 1px solid #b8cec0;
@@ -174,6 +174,7 @@
       cursor: pointer;
     }
     .btn-ubicacio.actiu, .btn-ubicacio:hover { background: var(--verd-mig); color: var(--blanc); border-color: var(--verd-mig); }
+    .grup-tipus-planta { margin: 0.75rem 0; }
     .btn-assessor {
       background: linear-gradient(135deg, var(--verd-mig), var(--verd-fosc));
       color: var(--blanc);
@@ -518,6 +519,8 @@
     .caixa-suggeriments { margin-top: 0.9rem; padding: 0.85rem; background: #f4f8f5; border: 1px dashed #9ec1ab; border-radius: 10px; }
     .caixa-suggeriments h4 { font-size: 0.86rem; color: var(--verd-fosc); margin-bottom: 0.55rem; }
     .llista-suggeriments { display: grid; grid-template-columns: repeat(auto-fit, minmax(145px, 1fr)); gap: 0.55rem; }
+    .imatge-pendent { height: 210px; background: #f1f5f2; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0.45rem; color: var(--gris); font-size: 0.78rem; font-weight: 600; }
+    .imatge-pendent img { width: 76px; height: 76px; object-fit: contain; }
     .mini-sug { background: var(--blanc); border: 1px solid #e0e7e2; border-radius: 8px; padding: 0.55rem; display: flex; flex-direction: column; justify-content: space-between; font-size: 0.78rem; }
     .mini-sug strong { color: var(--verd-fosc); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
     .mini-sug-peu { display: flex; justify-content: space-between; align-items: center; margin-top: 0.4rem; }
@@ -596,20 +599,16 @@
       <div class="assistent-ubicacio">
         <div class="grup-ubicacions">
           <span>🧭 Ubicació:</span>
-          <button class="btn-ubicacio actiu" onclick="filtreUbicacio('TOT', this)">Totes</button>
-          <button class="btn-ubicacio" onclick="filtreUbicacio('SOL', this)">☀️ Ple sol / Balcó</button>
-          <button class="btn-ubicacio" onclick="filtreUbicacio('INTERIOR', this)">🛋️ Interior</button>
-          <button class="btn-ubicacio" onclick="filtreUbicacio('RESISTENT', this)">🛡️ Principiants</button>
-          <button class="btn-ubicacio" onclick="filtreUbicacio('MASCOTES', this)">🐾 Pet Friendly</button>
+          <button class="btn-ubicacio" data-ubicacio="SOL" aria-pressed="false" onclick="alternarFiltreUbicacio('SOL', this)">☀️ Ple sol / Balcó</button>
+          <button class="btn-ubicacio" data-ubicacio="INTERIOR" aria-pressed="false" onclick="alternarFiltreUbicacio('INTERIOR', this)">🛋️ Interior</button>
+          <button class="btn-ubicacio" data-ubicacio="RESISTENT" aria-pressed="false" onclick="alternarFiltreUbicacio('RESISTENT', this)">🛡️ Principiants</button>
+          <button class="btn-ubicacio" data-ubicacio="MASCOTES" aria-pressed="false" onclick="alternarFiltreUbicacio('MASCOTES', this)">🐾 Pet Friendly</button>
         </div>
         <button class="btn-assessor" onclick="obrirAssessor()">🪄 Troba la teva planta ideal (Test)</button>
       </div>
 
       <div class="barra-filtres">
         <input type="text" id="cercador" placeholder="Cerca per nom de planta (ex. Lavandula, Cyclamen, Enciam...)" oninput="filtrarCataleg(true)" />
-        <select id="filtre-categoria" onchange="filtrarCataleg(true)">
-          <option value="TOTES">Totes les categories</option>
-        </select>
         <select id="ordre-preu" onchange="filtrarCataleg(true)">
           <option value="DEFECTE">Ordre del viver</option>
           <option value="ASC">Preu: de més baix a més alt</option>
@@ -617,14 +616,14 @@
         </select>
       </div>
 
+      <div class="grup-tipus-planta">
+        <span>🌿 Tipus de planta:</span>
+        <div id="filtres-tipus" class="grup-ubicacions"></div>
+      </div>
+      <p style="font-size:0.78rem; color:var(--gris); margin:-0.45rem 0 0.8rem;">Pots seleccionar diverses opcions d'ubicació i de tipus alhora.</p>
+
       <div class="filtres-rapids">
-        <button class="chip-filtre" onclick="filtreRapid('', this)">Totes</button>
-        <button class="chip-filtre" onclick="filtreRapid('FAVORITS', this)">❤️ Favorits (<span id="comptador-favs">0</span>)</button>
-        <button class="chip-filtre" onclick="filtreRapid('AROMÀTICA', this)">🌿 Aromàtiques</button>
-        <button class="chip-filtre" onclick="filtreRapid('INTERIOR', this)">🪴 Interior</button>
-        <button class="chip-filtre" onclick="filtreRapid('CACTUS', this)">🌵 Cactus i Crasses</button>
-        <button class="chip-filtre" onclick="filtreRapid('TEMPORADA', this)">🌸 Temporada</button>
-        <button class="chip-filtre" onclick="filtreRapid('ARBUSTIVA', this)">🌳 Arbustiva</button>
+        <button class="chip-filtre" aria-pressed="false" onclick="filtreRapid('FAVORITS', this)">❤️ Favorits (<span id="comptador-favs">0</span>)</button>
       </div>
 
       <p id="comptador-resultats" class="comptador-resultats"></p>
@@ -1066,7 +1065,8 @@
   let catalegAgrupat = [];
   let creditsImatges = {};
   let limitsVisibles = 24;
-  let filtreUbicacioActual = "TOT";
+  const filtresUbicacio = new Set();
+  const filtresTipus = new Set();
   let nomesFavorits = false;
   let modeLotAMida = false;
   let notaQualitatSeleccionada = 5;
@@ -1196,6 +1196,7 @@
 
   function obtenirIconaCategoria(cat) {
     const c = normalitzarText(cat);
+    if (c.includes("MIX")) return "🪴";
     if (c.includes("CACTUS") || c.includes("CRASS")) return "🌵";
     if (c.includes("AROMATICA")) return "🌿";
     if (c.includes("INTERIOR")) return "🪴";
@@ -1207,29 +1208,36 @@
     return "🌱";
   }
 
+  function obtenirClauBotanica(planta) {
+    const nomOriginal = (planta.nom_botanic || "").trim();
+    if (!nomOriginal) return "ean:" + planta.ean;
+    const nomSenseCultivar = nomOriginal.replace(/['"“‘][^'"”’]*['"”’]/g, " ");
+    const parts = nomSenseCultivar.match(/[A-Za-zÀ-ÿ]+/g) || [];
+    const genere = parts[0] || "";
+    const noTaxonomics = ["BOUQUET", "COL", "COMPOSICION", "CRASAS", "CRASSAS", "CULINARIA", "HELECHOS", "HERBA", "HIERBA", "MIX", "ROSAL", "TRONCO"];
+    if (!genere || noTaxonomics.includes(normalitzarText(genere))) {
+      return "nom:" + normalitzarText(nomOriginal);
+    }
+    if (parts.length === 1 || ["SP", "SPP"].includes(normalitzarText(parts[1] || ""))) {
+      return "genere:" + normalitzarText(genere);
+    }
+    const segon = normalitzarText(parts[1]);
+    const especies = segon === "X" && parts[2] ? "X " + parts[2] : parts[1];
+    return "especie:" + normalitzarText(genere + " " + especies);
+  }
+
   function obtenirNomNetEspecie(planta) {
-    const nom = normalitzarText(planta.nom_botanic || "");
-    if (nom.includes("ECHINOCACTUS GRUSONII")) return "Seient de sogra";
-    if (nom.includes("ALOE VERA") || nom.includes("ALOE BARBADENSIS")) return "Àloe vera";
-    if (nom.includes("PELARGONIUM")) return "Gerani";
-    if (nom.includes("VIOLA")) return "Pensament";
-    if (nom.includes("OSTEOSPERMUM")) return "Margarida de botó";
-    if (nom.includes("PICEA") || nom.includes("ABIES")) return "Avet";
-    if (nom.includes("VIOLA")) return "Pensament / Viola";
-    if (nom.includes("LAVANDULA")) return "Lavanda";
-    if (nom.includes("ROSMARINUS") || nom.includes("SALVIA ROSMARINUS")) return "Romaní";
-    if (nom.includes("MONSTERA")) return "Costella d'Adam (Monstera)";
-    if (nom.includes("SANSEVIERIA")) return "Llengua de sogra";
-    if (planta.nom_comu) return planta.nom_comu;
-    const parts = (planta.nom_botanic || "").trim().split(/\s+/);
-    return parts.length > 1 ? parts.slice(0, 2).join(" ") : (planta.nom_botanic || "Planta de viver");
+    const nomComu = (planta.nom_comu || "").trim();
+    if (nomComu && !nomComu.includes("...") && normalitzarText(nomComu) !== normalitzarText(planta.nom_botanic || "")) {
+      return nomComu;
+    }
+    return (planta.nom_botanic || "").trim() || nomComu || "Planta de viver";
   }
 
   function agruparCatalegPerEspecie(plantes) {
     const grups = new Map();
     plantes.forEach(planta => {
-      const nomAgrupat = obtenirNomNetEspecie(planta);
-      const clau = normalitzarText(nomAgrupat);
+      const clau = obtenirClauBotanica(planta);
       if (!grups.has(clau)) {
         grups.set(clau, {
           ...planta,
@@ -1241,6 +1249,7 @@
       }
       const grup = grups.get(clau);
       if (!grup.variants.some(variant => variant.ean === planta.ean)) grup.variants.push(planta);
+      grup.nom_comu = obtenirNomNetEspecie(grup);
       if (Number(planta.pvp) < Number(grup.pvp)) {
         grup.pvp = Number(planta.pvp);
         grup.ean = planta.ean;
@@ -1251,22 +1260,6 @@
       }
     });
     return Array.from(grups.values());
-  }
-
-  function obtenirImatgeRepresentativa(planta) {
-    const genere = normalitzarText((planta.nom_botanic || "").match(/^[A-Za-zÀ-ÿ]+/)?.[0] || "").toLowerCase();
-    if (!genere || ["col", "composicion", "crasas", "culinaria", "helechos", "herba", "hierba", "mix", "rosal", "tronco"].includes(genere)) {
-      return null;
-    }
-    const plantaDelMateixGenere = catalegSetmanal.find(candidate =>
-      candidate.ean !== planta.ean &&
-      candidate.imatge &&
-      !candidate.imatge.includes("corma.es/intranet") &&
-      normalitzarText((candidate.nom_botanic || "").match(/^[A-Za-zÀ-ÿ]+/)?.[0] || "").toLowerCase() === genere
-    );
-    return plantaDelMateixGenere
-      ? { imatge: plantaDelMateixGenere.imatge, ean: plantaDelMateixGenere.ean }
-      : null;
   }
 
   function obtenirIconesClima(planta) {
@@ -1370,6 +1363,7 @@
     document.getElementById("fitxa-contingut").innerHTML =
       imatge +
       (planta.nom_botanic ? '<p style="font-style:italic; color:var(--gris); margin-bottom:0.5rem;">' + planta.nom_botanic + '</p>' : "") +
+      (planta.descripcio ? '<p style="margin-bottom:0.5rem;">' + planta.descripcio + '</p>' : "") +
       (planta.detall ? '<p style="margin-bottom:0.5rem;">' + formatarDetallViver(planta.detall) + '</p>' : "") +
       selectorMides +
       '<div class="caixa-substrat">🪴 ' + recomanarSubstrat(planta) + '</div>' +
@@ -1433,7 +1427,7 @@
       const nomMostrar = p.nom_comu || p.nom || p.nom_botanic;
       const detallNet = formatarDetallViver(p.detall);
       const segellMascotes = (esSetmanal && esPetFriendly(p)) ? " • 🐾 Pet Friendly" : "";
-      const subtitol = (p.nom_comu ? p.nom_botanic + " • " + detallNet : detallNet) + segellMascotes;
+      const subtitol = (p.nom_comu ? p.nom_botanic + " • " + (p.descripcio || detallNet) : p.descripcio || detallNet) + segellMascotes;
       const preuTxt = Number(p.pvp).toFixed(2).replace(".", ",");
       const obj = JSON.stringify({ ean: p.ean, nom: nomMostrar, pvp: p.pvp }).replace(/"/g, "&quot;");
       const nomSegur = nomMostrar.replace(/'/g, "\\'");
@@ -1445,14 +1439,11 @@
       const esProducteHort = PRODUCTES_HORT.some(producte => producte.ean === p.ean);
       const nomSegurJS = String(p.ean || "").replace(/\\/g, "\\\\").replace(/'/g, "\\'");
       const accioPrincipal = mides > 1
-        ? '<button class="btn-afegir" onclick="obrirFitxaBotanica(\'' + nomSegurJS + '\')">Veure ' + mides + ' varietats</button>'
+        ? '<button class="btn-afegir" onclick="obrirFitxaBotanica(\'' + nomSegurJS + '\')">Veure ' + mides + ' opcions</button>'
         : '<button class="btn-afegir" onclick="afegirCarreto(' + obj + ', this)">+ Afegir</button>';
-      const imatgeRepresentativa = !p.imatge ? obtenirImatgeRepresentativa(p) : null;
       const imatgeTargeta = p.imatge
         ? { imatge: p.imatge, ean: p.eanImatge || p.ean, representativa: false }
-        : imatgeRepresentativa
-          ? { ...imatgeRepresentativa, representativa: true }
-          : null;
+        : null;
       const creditImatge = esSetmanal && imatgeTargeta
         ? renderitzarCreditImatge(imatgeTargeta.ean, imatgeTargeta.representativa)
         : "";
@@ -1461,9 +1452,9 @@
       if (p.retallPos) {
         blocVisual = '<div class="retall-poster" style="background-image:url(\'' + p.imatge + '\'); background-position:' + p.retallPos + '; background-size:' + (p.retallZoom || '250%') + ';" onclick="ampliarImatge(\'' + p.imatge + '\')" title="Clica per veure el pòster complet"></div>';
       } else if (imatgeTargeta && !imatgeTargeta.imatge.includes("corma.es/intranet")) {
-        blocVisual = '<img src="' + imatgeTargeta.imatge + '" alt="' + nomMostrar + '" class="targeta-img-real' + (esProducteHort ? ' imatge-hort' : '') + '" loading="lazy" onclick="ampliarImatge(this.src)" onerror="this.outerHTML=\'<div class=\\\'capcalera-botanica\\\'><span class=\\\'icona\\\'>' + iconaCat + '</span><span class=\\\'ref\\\'>REF. VIVER ' + p.ean + '</span></div>\'" />';
+        blocVisual = '<img src="' + imatgeTargeta.imatge + '" alt="' + nomMostrar + '" class="targeta-img-real' + (esProducteHort ? ' imatge-hort' : '') + '" loading="lazy" onclick="ampliarImatge(this.src)" onerror="this.outerHTML=\'<div class=\\\'imatge-pendent\\\'><img src=\\\'img/planta-sense-imatge.svg\\\' alt=\\\'\\\'><span>Imatge pendent de validació</span></div>\'" />';
       } else {
-        blocVisual = '<div class="capcalera-botanica"><span class="icona">' + iconaCat + '</span><span class="ref">REF. VIVER ' + p.ean + '</span></div>';
+        blocVisual = '<div class="imatge-pendent"><img src="img/planta-sense-imatge.svg" alt=""><span>Imatge pendent de validació</span></div>';
       }
 
       return '<article class="targeta revelar">' +
@@ -1475,6 +1466,7 @@
             (mides > 1 ? ' <span class="badge-mides">📐 ' + mides + ' mides</span>' : '') +
             '<h3>' + nomMostrar + '</h3>' +
             (p.nom_botanic ? '<p style="font-size:0.82rem; color:var(--gris); font-style:italic;">' + p.nom_botanic + '</p>' : '') +
+            (p.descripcio && detallNet ? '<p class="detall">' + detallNet + '</p>' : '') +
             clima +
             '<p class="detall">' + subtitol + '</p>' +
             creditImatge +
@@ -1534,15 +1526,7 @@
           "Catàleg anterior disponible mentre arriba el nou fascicle.";
       }
       catalegAgrupat = agruparCatalegPerEspecie(catalegSetmanal);
-
-      const select = document.getElementById("filtre-categoria");
-      const cats = [...new Set(catalegAgrupat.map(p => p.categoria))];
-      cats.forEach(c => {
-        const opt = document.createElement("option");
-        opt.value = c;
-        opt.textContent = c;
-        select.appendChild(opt);
-      });
+      renderitzarFiltresTipus();
       filtrarCataleg(true);
       const plantaDirecta = new URLSearchParams(window.location.search).get("planta");
       if (plantaDirecta) setTimeout(() => obrirFitxaBotanica(plantaDirecta), 300);
@@ -1563,72 +1547,94 @@
     }
   }
 
-  function filtreUbicacio(tipus, boto) {
-    filtreUbicacioActual = tipus;
-    document.querySelectorAll('.btn-ubicacio').forEach(b => b.classList.remove('actiu'));
-    boto.classList.add('actiu');
+  function renderitzarFiltresTipus() {
+    const contenidor = document.getElementById("filtres-tipus");
+    const tipus = [...new Set(catalegAgrupat.map(planta => planta.categoria).filter(Boolean))]
+      .sort((a, b) => a.localeCompare(b, "ca"));
+    contenidor.replaceChildren();
+    tipus.forEach(categoria => {
+      const boto = document.createElement("button");
+      boto.type = "button";
+      boto.className = "btn-ubicacio";
+      boto.textContent = obtenirIconaCategoria(categoria) + " " + categoria;
+      boto.setAttribute("aria-pressed", "false");
+      boto.addEventListener("click", () => alternarFiltreTipus(categoria, boto));
+      contenidor.appendChild(boto);
+    });
+  }
+
+  function alternarFiltreTipus(tipus, boto) {
+    if (filtresTipus.has(tipus)) {
+      filtresTipus.delete(tipus);
+      boto.classList.remove("actiu");
+      boto.setAttribute("aria-pressed", "false");
+    } else {
+      filtresTipus.add(tipus);
+      boto.classList.add("actiu");
+      boto.setAttribute("aria-pressed", "true");
+    }
+    desactivarFiltreRapid();
     filtrarCataleg(true);
   }
 
-  function filtreRapid(paraulaCat, boto) {
-    document.querySelectorAll('.chip-filtre').forEach(b => b.classList.remove('actiu'));
-    if (boto) boto.classList.add('actiu');
-
-    if (paraulaCat === "FAVORITS") {
-      nomesFavorits = true;
-      filtrarCataleg(true);
-      return;
+  function alternarFiltreUbicacio(ubicacio, boto) {
+    if (filtresUbicacio.has(ubicacio)) {
+      filtresUbicacio.delete(ubicacio);
+      boto.classList.remove("actiu");
+      boto.setAttribute("aria-pressed", "false");
+    } else {
+      filtresUbicacio.add(ubicacio);
+      boto.classList.add("actiu");
+      boto.setAttribute("aria-pressed", "true");
     }
-
-    nomesFavorits = false;
-    filtreUbicacioActual = "TOT";
-    document.querySelectorAll('.btn-ubicacio').forEach(b => b.classList.remove('actiu'));
-    const btnTotesUbi = document.querySelector('.btn-ubicacio');
-    if (btnTotesUbi) btnTotesUbi.classList.add('actiu');
-
-    const select = document.getElementById("filtre-categoria");
-    let trobat = "TOTES";
-    if (paraulaCat) {
-      const cercaNorm = normalitzarText(paraulaCat);
-      for (let i = 0; i < select.options.length; i++) {
-        if (normalitzarText(select.options[i].value).includes(cercaNorm)) {
-          trobat = select.options[i].value;
-          break;
-        }
-      }
-    }
-    select.value = trobat;
+    desactivarFiltreRapid();
     filtrarCataleg(true);
+  }
+
+  function desactivarFiltreRapid() {
+    nomesFavorits = false;
+    document.querySelectorAll(".chip-filtre").forEach(b => {
+      b.classList.remove("actiu");
+      b.setAttribute("aria-pressed", "false");
+    });
+  }
+
+  function filtreRapid(paraulaCat, boto) {
+    if (paraulaCat !== "FAVORITS") return;
+    nomesFavorits = !nomesFavorits;
+    if (boto) boto.classList.toggle("actiu", nomesFavorits);
+    if (boto) boto.setAttribute("aria-pressed", String(nomesFavorits));
+    filtrarCataleg(true);
+  }
+
+  function coincideixAmbUbicacio(planta, ubicacio) {
+    const categoria = normalitzarText(planta.categoria);
+    if (ubicacio === "SOL") {
+      return ["AROMATICA", "CACTUS", "ARBUSTIVA", "BAIX REQUERIMENT", "TEMPORADA", "FRUITERS", "ARBRES"].some(k => categoria.includes(k));
+    }
+    if (ubicacio === "INTERIOR") return categoria.includes("INTERIOR");
+    if (ubicacio === "RESISTENT") {
+      return ["CACTUS", "BAIX REQUERIMENT", "AROMATICA", "GRAMINIES"].some(k => categoria.includes(k));
+    }
+    if (ubicacio === "MASCOTES") return esPetFriendly(planta);
+    return true;
   }
 
   function filtrarCataleg(reiniciarLimit) {
     if (reiniciarLimit) limitsVisibles = 24;
     const text = document.getElementById("cercador").value.toLowerCase();
-    const cat = document.getElementById("filtre-categoria").value;
     const ordre = document.getElementById("ordre-preu").value;
 
     const catalegFiltrable = catalegAgrupat.length ? catalegAgrupat : catalegSetmanal;
     let filtrats = catalegFiltrable.filter(p => {
       const variants = p.variants || [p];
       if (nomesFavorits && !variants.some(variant => favorits.has(variant.ean))) return false;
-      const catNorm = normalitzarText(p.categoria);
-      const coincideixCat = cat === "TOTES" || p.categoria === cat;
       const totText = normalitzarText(variants.map(variant =>
-        (variant.nom_botanic || "") + " " + (variant.nom_comu || "") + " " + (variant.detall || "") + " " + (variant.ean || "")
+        (variant.nom_botanic || "") + " " + (variant.nom_comu || "") + " " + (variant.detall || "") + " " + (variant.descripcio || "") + " " + (variant.ean || "")
       ).join(" "));
-
-      let coincideixUbicacio = true;
-      if (filtreUbicacioActual === "SOL") {
-        coincideixUbicacio = ["AROMATICA", "CACTUS", "ARBUSTIVA", "BAIX REQUERIMENT", "TEMPORADA"].some(k => catNorm.includes(k));
-      } else if (filtreUbicacioActual === "INTERIOR") {
-        coincideixUbicacio = catNorm.includes("INTERIOR");
-      } else if (filtreUbicacioActual === "RESISTENT") {
-        coincideixUbicacio = ["CACTUS", "BAIX REQUERIMENT", "AROMATICA", "GRAMINIES"].some(k => catNorm.includes(k));
-      } else if (filtreUbicacioActual === "MASCOTES") {
-        coincideixUbicacio = esPetFriendly(p);
-      }
-
-      return coincideixCat && coincideixUbicacio && totText.includes(normalitzarText(text));
+      const coincideixTipus = !filtresTipus.size || variants.some(variant => filtresTipus.has(variant.categoria));
+      const coincideixUbicacio = !filtresUbicacio.size || [...filtresUbicacio].some(ubicacio => coincideixAmbUbicacio(p, ubicacio));
+      return coincideixTipus && coincideixUbicacio && totText.includes(normalitzarText(text));
     });
 
     if (ordre === "ASC") filtrats = [...filtrats].sort((a, b) => a.pvp - b.pvp);
@@ -1693,7 +1699,7 @@
       if (tagsAssessor.has("OLOR") && (text.includes("AROMATICA") || text.includes("LAVANDULA") || text.includes("ROSMARINUS") || text.includes("JASMIN") || text.includes("MENTHA") || text.includes("THYMUS") || text.includes("CITRUS"))) punts += 5;
       if (tagsAssessor.has("FLOR") && (text.includes("TEMPORADA") || text.includes("FLOR") || text.includes("CYCLAMEN") || text.includes("HIBISCUS") || text.includes("ROSA") || text.includes("BOUGAINVILLEA"))) punts += 5;
       if (tagsAssessor.has("COMESTIBLE") && (text.includes("HORT") || text.includes("LLAVORS") || text.includes("FRUIT") || text.includes("FRAGARIA") || text.includes("CITRUS") || text.includes("OLEA") || text.includes("PLANTER"))) punts += 6;
-      if (tagsAssessor.has("SINGULAR") && (text.includes("MOTORAS") || text.includes("SUGGERIMENTS") || text.includes("PALMER") || text.includes("CONIFER") || text.includes("AQUATICA") || text.includes("CACTUS"))) punts += 4;
+      if (tagsAssessor.has("SINGULAR") && (text.includes("PALMER") || text.includes("CONIFER") || text.includes("AQUATICA") || text.includes("CACTUS") || text.includes("MIX"))) punts += 4;
       if (tagsAssessor.has("FACIL") && (text.includes("CACTUS") || text.includes("BAIX REQUERIMENT") || text.includes("AROMATICA") || text.includes("GRAMINIES"))) punts += 3;
       if (tagsAssessor.has("MITJA") && (text.includes("TEMPORADA") || text.includes("INTERIOR") || text.includes("HORT"))) punts += 2;
       if (tagsAssessor.has("MASCOTES")) { if (esPetFriendly(p)) punts += 6; else punts -= 20; }
@@ -2089,7 +2095,13 @@
     else if (t.includes("salut")) termes = ["spathiphyllum", "nephrolepis", "ficus", "dypsis", "areca", "calathea"];
 
     mostrarSeccio('setmanal', null);
-    document.getElementById("filtre-categoria").value = "TOTES";
+    filtresUbicacio.clear();
+    filtresTipus.clear();
+    document.querySelectorAll(".btn-ubicacio").forEach(b => {
+      b.classList.remove("actiu");
+      b.setAttribute("aria-pressed", "false");
+    });
+    desactivarFiltreRapid();
     document.getElementById("cercador").value = "";
 
     const catalegFiltrable = catalegAgrupat.length ? catalegAgrupat : catalegSetmanal;

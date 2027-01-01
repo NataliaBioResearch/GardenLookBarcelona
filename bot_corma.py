@@ -79,6 +79,12 @@ PARAULES_CACTUS = [
     "SEMPERVIVUM", "SENECIO", "KALANCHOE", "LITHOPS", "CACTUS"
 ]
 
+CORRECCIONS_NOMS_BOTANICS = (
+    (r"\bATHYRIiUM\b", "Athyrium"),
+    (r"\bPUPUREA\b", "purpurea"),
+    (r"\bHELYCHRISUM\b", "Helichrysum"),
+)
+
 # ==============================================================================
 # [BLOC 2: DESCÀRREGA AUTOMÀTICA DEL PDF DE DISPONIBILITAT AMB PLAYWRIGHT]
 # ==============================================================================
@@ -129,8 +135,20 @@ def calcular_pvp(preu_base):
     brut = preu_base * MARGE_MULTIPLICADOR
     return round(math.ceil(brut * 10) / 10, 2)
 
-def obtenir_nom_catala(nom_botanic):
+def corregir_nom_botanic(nom_botanic):
+    for patro, substitucio in CORRECCIONS_NOMS_BOTANICS:
+        nom_botanic = re.sub(patro, substitucio, nom_botanic, flags=re.IGNORECASE)
+    return nom_botanic
+
+def obtenir_nom_catala(nom_botanic, detall=""):
     nb = nom_botanic.upper().strip()
+    detall_normalitzat = detall.upper()
+    if nb == "CITRUS":
+        if any(term in detall_normalitzat for term in ("LIMON", "LLIMO", "EUREKA")):
+            return "Llimoner"
+        if any(term in detall_normalitzat for term in ("NARANJA", "TARONJA", "ORANGE")):
+            return "Taronger"
+        return "Cítric"
     for clau, trad in TRADUCCIONS_DIRECTES.items():
         if nb.startswith(clau) or clau in nb:
             return trad
@@ -143,11 +161,52 @@ def obtenir_nom_catala(nom_botanic):
 
 def classificar_categoria_reial(nom_botanic, cat_original):
     nb = nom_botanic.upper()
+    categoria = (cat_original or "").strip().upper()
+    if any(k in nb for k in ["MIX", "COMPOSICION", "COMPOSICIÓN"]):
+        return "MIX"
     if any(k in nb for k in PARAULES_CACTUS):
         return "CACTUS I CRASSES"
     if any(k in nb for k in ["DRACAENA", "CORDYLINE", "DIONAEA", "NEPENTHES", "SARRACENIA", "DROSERA"]):
-        return "PLANTES D'INTERIOR"
-    return cat_original.strip().upper() if cat_original else "SELECCIÓ SETMANAL"
+        return "INTERIOR"
+    if categoria == "PLANTAS MOTORAS":
+        return "PLANTA TEMPORADA"
+    if categoria == "SUGGERIMENTS":
+        if any(k in nb for k in ["CITRUS", "FRAGARIA", "MALUS", "PRUNUS", "RIBES", "VACCINIUM", "OLEA"]):
+            return "FRUITERS"
+        if any(k in nb for k in ["MENTHA", "THYMUS", "ROSMARINUS", "SALVIA", "OCIMUM", "ORIGANUM", "ALLIUM"]):
+            return "AROMÀTIQUES"
+        if any(k in nb for k in ["MONSTERA", "FICUS", "SPATHIPHYLLUM", "ANTHURIUM", "DRACAENA", "NEPHROLEPIS"]):
+            return "INTERIOR"
+        if any(k in nb for k in ["BOUGAINVILLEA", "HEDERA", "PASSIFLORA", "JASMINUM", "TRACHELOSPERMUM"]):
+            return "ENFILADISSA"
+        if any(k in nb for k in ["CHAMAEROPS", "PHOENIX", "HOWEA", "WASHINGTONIA", "YUCCA"]):
+            return "PALMERES I PALMERIFORMES"
+        if any(k in nb for k in ["ABIES", "PICEA", "QUERCUS", "EUCALYPTUS", "ACER", "CUPRESSUS", "PINUS"]):
+            return "ARBRES"
+        return "ALTRES PLANTES"
+    if categoria == "PLANTES D'INTERIOR":
+        return "INTERIOR"
+    return categoria or "SELECCIÓ SETMANAL"
+
+def preservar_dades_revisades(productes, catalegs_anteriors):
+    anteriors_per_ean = {}
+    for cataleg in catalegs_anteriors:
+        for planta in cataleg:
+            if planta.get("ean"):
+                anteriors_per_ean.setdefault(planta["ean"], planta)
+
+    for planta in productes:
+        anterior = anteriors_per_ean.get(planta.get("ean"))
+        if not anterior or not anterior.get("revisada"):
+            continue
+        for camp in ("nom_botanic", "nom_comu", "categoria", "descripcio"):
+            if anterior.get(camp):
+                planta[camp] = anterior[camp]
+        planta["nom_botanic"] = corregir_nom_botanic(planta.get("nom_botanic", ""))
+        if not planta.get("detall") and anterior.get("detall"):
+            planta["detall"] = anterior["detall"]
+        planta["revisada"] = True
+    return productes
 
 def obtenir_foto_wikimedia(nom_botanic, ruta_desti):
     if not nom_botanic:
@@ -216,6 +275,7 @@ def extreure_productes_pdf(ruta_pdf):
                     parts_nom = re.split(r"\s{2,}|\bM\d+\b|\bC\d+\b|\bH\d+\b", abans_ean)
                     nom_botanic = parts_nom[0].strip() if parts_nom else abans_ean
                     detall = abans_ean[len(nom_botanic):].strip()
+                    nom_botanic = corregir_nom_botanic(nom_botanic)
 
                     if len(nom_botanic) < 3:
                         continue
@@ -224,7 +284,7 @@ def extreure_productes_pdf(ruta_pdf):
                         "ean": ean,
                         "categoria": classificar_categoria_reial(nom_botanic, categoria_actual),
                         "nom_botanic": nom_botanic,
-                        "nom_comu": obtenir_nom_catala(nom_botanic),
+                        "nom_comu": obtenir_nom_catala(nom_botanic, detall),
                         "detall": detall or "Format seleccionat al viver del Maresme",
                         "pvp": calcular_pvp(preu_base),
                         "imatge": ""
@@ -235,6 +295,12 @@ def executar():
     os.makedirs("data", exist_ok=True)
     os.makedirs(DIR_FOTOS, exist_ok=True)
     os.makedirs(DIR_PROPIES, exist_ok=True)
+
+    catalegs_anteriors = []
+    for ruta in (RUTA_CATALEG, RUTA_CATALEG_ANTERIOR):
+        if os.path.exists(ruta):
+            with open(ruta, encoding="utf-8") as f:
+                catalegs_anteriors.append(json.load(f))
 
     if os.path.exists(RUTA_CATALEG) and not os.path.exists(RUTA_CATALEG_ANTERIOR):
         shutil.copy2(RUTA_CATALEG, RUTA_CATALEG_ANTERIOR)
@@ -260,6 +326,7 @@ def executar():
             shutil.copy2(RUTA_CATALEG_ANTERIOR, RUTA_CATALEG)
         return
 
+    preservar_dades_revisades(cataleg, catalegs_anteriors)
     especies_consultades = {}
     noves_fotos = 0
 

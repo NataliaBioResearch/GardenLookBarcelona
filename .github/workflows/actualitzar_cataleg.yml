@@ -53,7 +53,7 @@ jobs:
         run: |
           git config --local user.email "bot@gardenlookbarcelona.com"
           git config --local user.name "GardenLook Bot"
-          git add data/cataleg.json data/cataleg_anterior.json data/credits_imatges.json data/estat_actualitzacio.json img/plantes/
+          git add data/cataleg.json data/cataleg_anterior.json data/credits_imatges.json data/estat_actualitzacio.json data/imatges_rebutjades.json img/plantes/ img/plantes_propies/ img/imatges_descartades/ img/imatges_pendents/
           git commit -m "Actualització automàtica divendres: catàleg i fotos netes" || exit 0
           git pull --rebase origin main || true
           git push

@@ -1,7 +1,7 @@
 [
   {
     "ean": "8429282007743",
-    "categoria": "PLANTAS MOTORAS",
+    "categoria": "PLANTA TEMPORADA",
     "nom_botanic": "CYCLAMEN PERSICUM",
     "detall": "CYCLA 14",
     "cost": 2.36,
@@ -12,7 +12,7 @@
   },
   {
     "ean": "8429282390210",
-    "categoria": "PLANTAS MOTORAS",
+    "categoria": "PLANTA TEMPORADA",
     "nom_botanic": "CYCLAMEN PERSICUM 'MINI'",
     "detall": "CYMIN 10,5",
     "cost": 1.0,
@@ -23,7 +23,7 @@
   },
   {
     "ean": "8429282003134",
-    "categoria": "PLANTAS MOTORAS",
+    "categoria": "PLANTA TEMPORADA",
     "nom_botanic": "OSTEOSPERMUM ECKLONIS",
     "detall": "DIMOR 13",
     "cost": 1.27,
@@ -34,7 +34,7 @@
   },
   {
     "ean": "8429282055294",
-    "categoria": "PLANTAS MOTORAS",
+    "categoria": "PLANTA TEMPORADA",
     "nom_botanic": "PELARGONIUM X HEDERAEFOLIA",
     "detall": "GEHIE 13 E",
     "cost": 1.73,
@@ -45,7 +45,7 @@
   },
   {
     "ean": "8429282007880",
-    "categoria": "PLANTAS MOTORAS",
+    "categoria": "PLANTA TEMPORADA",
     "nom_botanic": "PELARGONIUM X HORTORUM",
     "detall": "GEZON 13",
     "cost": 1.27,
@@ -56,7 +56,7 @@
   },
   {
     "ean": "8429282014314",
-    "categoria": "PLANTAS MOTORAS",
+    "categoria": "PLANTA TEMPORADA",
     "nom_botanic": "VIOLA CORNUTA",
     "detall": "VICOR 10,5",
     "cost": 0.54,
@@ -67,7 +67,7 @@
   },
   {
     "ean": "8429282011450",
-    "categoria": "PLANTAS MOTORAS",
+    "categoria": "PLANTA TEMPORADA",
     "nom_botanic": "VIOLA X WITROCKIANA",
     "detall": "PENSA 10,5",
     "cost": 0.53,
@@ -78,7 +78,7 @@
   },
   {
     "ean": "8447125500084",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ARBRES",
     "nom_botanic": "Abies",
     "detall": "5ABIE Branca avet 5 kg nordmanniana E",
     "cost": 13.05,
@@ -89,7 +89,7 @@
   },
   {
     "ean": "8429282606045",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ALTRES PLANTES",
     "nom_botanic": "ACALYPHA REPTANS",
     "detall": "ACREP 15,5x15,5-2,5L Mediterrània",
     "cost": 5.39,
@@ -100,7 +100,7 @@
   },
   {
     "ean": "8429282923548",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ALTRES PLANTES",
     "nom_botanic": "ACALYPHA REPTANS",
     "detall": "ACREP 18 Penjador",
     "cost": 5.51,
@@ -111,7 +111,7 @@
   },
   {
     "ean": "8447125267802",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "CACTUS I CRASSES",
     "nom_botanic": "AEONIUM",
     "detall": "UNIQ WHEELS AEUWH 13 Pot Cover",
     "cost": 3.48,
@@ -122,7 +122,7 @@
   },
   {
     "ean": "8429282406836",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "AROMÀTIQUES",
     "nom_botanic": "ALLIUM SCHOENOPRASUM",
     "detall": "CIBUL 10,5",
     "cost": 0.74,
@@ -133,7 +133,7 @@
   },
   {
     "ean": "8429282406829",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "AROMÀTIQUES",
     "nom_botanic": "ALLIUM SCHOENOPRASUM",
     "detall": "CIBUL 13",
     "cost": 1.3,
@@ -144,7 +144,7 @@
   },
   {
     "ean": "8429282918865",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "CACTUS I CRASSES",
     "nom_botanic": "ALOE",
     "detall": "VERA ALOES 14 Bossa ECO",
     "cost": 4.03,
@@ -155,7 +155,7 @@
   },
   {
     "ean": "8447125173509",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "INTERIOR",
     "nom_botanic": "ANTHURIUM ANDRAEANUM",
     "detall": "ANTHU 14 Vermell E",
     "cost": 7.98,
@@ -166,7 +166,7 @@
   },
   {
     "ean": "8429282436369",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ALTRES PLANTES",
     "nom_botanic": "ARGYRANTHEMUM FRUTESCENS (Blanca-flor",
     "detall": "MABSI 13",
     "cost": 1.9,
@@ -177,7 +177,7 @@
   },
   {
     "ean": "8429282048616",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ALTRES PLANTES",
     "nom_botanic": "ARGYRANTHEMUM FRUTESCENS (Blanca-flor",
     "detall": "MABSI 10L",
     "cost": 11.31,
@@ -188,7 +188,7 @@
   },
   {
     "ean": "8429282443329",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ALTRES PLANTES",
     "nom_botanic": "ARGYRANTHEMUM FRUTESCENS (Colores)",
     "detall": "MAMIX 2,5L",
     "cost": 3.28,
@@ -199,7 +199,7 @@
   },
   {
     "ean": "8429282969638",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ALTRES PLANTES",
     "nom_botanic": "ATRIPLEX NUMMULARIFOLIA 'SILVER HOLLY'©",
     "detall": "ATRNU 2,5L",
     "cost": 3.95,
@@ -210,7 +210,7 @@
   },
   {
     "ean": "8429282767722",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ALTRES PLANTES",
     "nom_botanic": "BEGONIA X BENARIENSIS 'Big'",
     "detall": "BEXBE 25 Centre-Terrina",
     "cost": 7.0,
@@ -221,7 +221,7 @@
   },
   {
     "ean": "8429282008542",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ALTRES PLANTES",
     "nom_botanic": "BEGONIA X HIEMALIS",
     "detall": "BEELA 13",
     "cost": 2.89,
@@ -232,7 +232,7 @@
   },
   {
     "ean": "8429282767715",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ALTRES PLANTES",
     "nom_botanic": "BEGONIA x HYBRIDA 'DRAGON WING'",
     "detall": "BEGDR 25 Centre-Terrina",
     "cost": 6.5,
@@ -243,7 +243,7 @@
   },
   {
     "ean": "8429282647369",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ALTRES PLANTES",
     "nom_botanic": "BELLIS PERENNIS 'Tasso'",
     "detall": "BELTA 10,5",
     "cost": 0.64,
@@ -254,7 +254,7 @@
   },
   {
     "ean": "8429282657993",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ALTRES PLANTES",
     "nom_botanic": "BORONIA CRENULATA",
     "detall": "BORCR 15,5x15,5-2,5L Mediterrània",
     "cost": 5.45,
@@ -265,7 +265,7 @@
   },
   {
     "ean": "8429282425790",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ENFILADISSA",
     "nom_botanic": "BOUGAINVILLEA SP.",
     "detall": "BOUGA 11x11-2L 1 canya/tut.75",
     "cost": 4.52,
@@ -276,7 +276,7 @@
   },
   {
     "ean": "8429282086915",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ENFILADISSA",
     "nom_botanic": "BOUGAINVILLEA SP.",
     "detall": "BOUGA 15L 3canya/tut.180",
     "cost": 47.16,
@@ -287,7 +287,7 @@
   },
   {
     "ean": "8429282857324",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ENFILADISSA",
     "nom_botanic": "BOUGAINVILLEA SP.",
     "detall": "BOUGA 2,5L 3canya/tut.60",
     "cost": 7.2,
@@ -298,7 +298,7 @@
   },
   {
     "ean": "8447125506925",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ALTRES PLANTES",
     "nom_botanic": "Bouquet",
     "detall": "5BOUQ Bouquet eucaliptus gran E",
     "cost": 15.5,
@@ -309,7 +309,7 @@
   },
   {
     "ean": "8447125506901",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ALTRES PLANTES",
     "nom_botanic": "Bouquet",
     "detall": "5BOUQ Bouquet eucaliptus petit E",
     "cost": 8.5,
@@ -320,7 +320,7 @@
   },
   {
     "ean": "8429282009099",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ALTRES PLANTES",
     "nom_botanic": "BRASSICA OLERACEA VAR.ACEPHALA 'CRISPA'",
     "detall": "COLES 13",
     "cost": 1.45,
@@ -331,7 +331,7 @@
   },
   {
     "ean": "8429282645938",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ALTRES PLANTES",
     "nom_botanic": "BULBINE FRUTESCENS 'HALLMARCK'",
     "detall": "BULHA 4,5L MC",
     "cost": 8.32,
@@ -342,7 +342,7 @@
   },
   {
     "ean": "8429282245497",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ALTRES PLANTES",
     "nom_botanic": "BUXUS SEMPERVIRENS",
     "detall": "BUXUS 3L Piramd.60/80 H",
     "cost": 17.5,
@@ -353,7 +353,7 @@
   },
   {
     "ean": "8429282362361",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "MIX",
     "nom_botanic": "CACTUS MIX",
     "detall": "CACTU 25 E",
     "cost": 27.9,
@@ -364,7 +364,7 @@
   },
   {
     "ean": "8429282005978",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ALTRES PLANTES",
     "nom_botanic": "CALENDULA OFFICINALIS",
     "detall": "CALOF 10,5",
     "cost": 0.72,
@@ -375,7 +375,7 @@
   },
   {
     "ean": "8429282009631",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ALTRES PLANTES",
     "nom_botanic": "CALLISTEMON",
     "detall": "LAEVIS CALLI 5L",
     "cost": 6.56,
@@ -386,7 +386,7 @@
   },
   {
     "ean": "8429282009594",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ALTRES PLANTES",
     "nom_botanic": "CALLISTEMON",
     "detall": "LAEVIS CALLI 10L",
     "cost": 13.37,
@@ -397,7 +397,7 @@
   },
   {
     "ean": "8429282015571",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ALTRES PLANTES",
     "nom_botanic": "CAMELLIA JAPONICA",
     "detall": "CAMEL 3L E",
     "cost": 9.87,
@@ -408,7 +408,7 @@
   },
   {
     "ean": "8429282477164",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ALTRES PLANTES",
     "nom_botanic": "CEANOTHUS THYRSIFLORUS VAR.",
     "detall": "REPENS CEANO 15,5x15,5-2,5L Mediterrània",
     "cost": 5.29,
@@ -419,7 +419,7 @@
   },
   {
     "ean": "8429282009761",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ALTRES PLANTES",
     "nom_botanic": "CESTRUM NOCTURNUM",
     "detall": "CENOC 17",
     "cost": 2.85,
@@ -430,7 +430,7 @@
   },
   {
     "ean": "8429282477157",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ALTRES PLANTES",
     "nom_botanic": "CISTUS X PURPUREUS",
     "detall": "CIPUR 15,5x15,5-2,5L Mediterrània",
     "cost": 4.85,
@@ -441,29 +441,29 @@
   },
   {
     "ean": "8429282487521",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "FRUITERS",
     "nom_botanic": "CITRUS",
     "detall": "LIMON LLIMO 5L TT Copa 90 E",
     "cost": 21.95,
     "pvp": 46.5,
-    "imatge": "img/plantes/8429282487521.jpg",
-    "nom_comu": "Citrus",
+    "imatge": "",
+    "nom_comu": "Llimoner",
     "revisada": true
   },
   {
     "ean": "8429282895784",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "FRUITERS",
     "nom_botanic": "CITRUS",
     "detall": "LIMON LLIMO 25 Limonero Eureka E",
     "cost": 17.95,
     "pvp": 37.9,
-    "imatge": "img/plantes/8429282895784.jpg",
-    "nom_comu": "Citrus",
+    "imatge": "",
+    "nom_comu": "Llimoner",
     "revisada": true
   },
   {
     "ean": "8447125149535",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ALTRES PLANTES",
     "nom_botanic": "CODIAEUM VARIEGATUM VAR.",
     "detall": "PICTUM 'PETRA' CROPE 20 E",
     "cost": 12.97,
@@ -474,7 +474,7 @@
   },
   {
     "ean": "8429282974304",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "MIX",
     "nom_botanic": "COMPOSICIÓN MIX NAVIDAD",
     "detall": "CENAV Centre Taula Flor seca Pequeño E",
     "cost": 7.95,
@@ -485,7 +485,7 @@
   },
   {
     "ean": "8447125143755",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "MIX",
     "nom_botanic": "COMPOSICIÓN MIX NAVIDAD",
     "detall": "CENAV Decor.varis Merry Christmas E",
     "cost": 7.99,
@@ -496,7 +496,7 @@
   },
   {
     "ean": "8429282553165",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "MIX",
     "nom_botanic": "COMPOSICIÓN MIX PLANTAS OTOÑO",
     "detall": "CENOT Cesta MC E",
     "cost": 17.99,
@@ -507,7 +507,7 @@
   },
   {
     "ean": "8429282956249",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "MIX",
     "nom_botanic": "COMPOSICIÓN MIX PLANTAS P",
     "detall": "CENPR 30 Prese.nº2 E",
     "cost": 16.95,
@@ -518,7 +518,7 @@
   },
   {
     "ean": "8429282922244",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "MIX",
     "nom_botanic": "COMPOSICION PLANTAS",
     "detall": "MACETA DECOR COMPO C Prese.nº8 E",
     "cost": 19.5,
@@ -529,7 +529,7 @@
   },
   {
     "ean": "8447125506765",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ALTRES PLANTES",
     "nom_botanic": "Corona",
     "detall": "5CORO Corona Nadal 50 cm nordmanniana E",
     "cost": 23.45,
@@ -540,7 +540,7 @@
   },
   {
     "ean": "8447125506741",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ALTRES PLANTES",
     "nom_botanic": "Corona",
     "detall": "5CORO Corona Nadal 30 cm nordmanniana E",
     "cost": 12.65,
@@ -551,7 +551,7 @@
   },
   {
     "ean": "8447125506758",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ALTRES PLANTES",
     "nom_botanic": "Corona",
     "detall": "5CORO Corona Nadal 40 cm nordmanniana E",
     "cost": 17.15,
@@ -562,7 +562,7 @@
   },
   {
     "ean": "8447125062537",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "MIX",
     "nom_botanic": "CRASAS MIX",
     "detall": "CRAMX 9 Pot Cover",
     "cost": 2.15,
@@ -573,7 +573,7 @@
   },
   {
     "ean": "8429282827822",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "MIX",
     "nom_botanic": "CRASAS MIX",
     "detall": "CRAMX 15 Penjador",
     "cost": 5.38,
@@ -584,7 +584,7 @@
   },
   {
     "ean": "8447125332425",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "CACTUS I CRASSES",
     "nom_botanic": "CRASSULA SP",
     "detall": "CRASU Decor.zenc Navidad 7cms E",
     "cost": 2.88,
@@ -595,7 +595,7 @@
   },
   {
     "ean": "8447125332449",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "CACTUS I CRASSES",
     "nom_botanic": "CRASSULA SP",
     "detall": "CRASU Decor.zenc Navidad 12cms E",
     "cost": 7.19,
@@ -606,7 +606,7 @@
   },
   {
     "ean": "8447125332395",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "CACTUS I CRASSES",
     "nom_botanic": "CRASSULA SP",
     "detall": "CRASU Decor.Fusta Penjador Arbre de Nadal E",
     "cost": 5.27,
@@ -617,7 +617,7 @@
   },
   {
     "ean": "8447125332418",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "CACTUS I CRASSES",
     "nom_botanic": "CRASSULA SP",
     "detall": "CRASU Decor.Fusta Penjador Estrelleta Nadal E",
     "cost": 4.25,
@@ -628,7 +628,7 @@
   },
   {
     "ean": "8429282553271",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "CACTUS I CRASSES",
     "nom_botanic": "CRASSULA SP",
     "detall": "CRASU 9",
     "cost": 1.19,
@@ -639,7 +639,7 @@
   },
   {
     "ean": "8429282976605",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "CACTUS I CRASSES",
     "nom_botanic": "CRASSULA SP",
     "detall": "CRASU 5,5 Pot Cover E",
     "cost": 0.65,
@@ -650,7 +650,7 @@
   },
   {
     "ean": "8429282830327",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "CACTUS I CRASSES",
     "nom_botanic": "CRASSULA SP",
     "detall": "CRASU 17",
     "cost": 4.11,
@@ -661,7 +661,7 @@
   },
   {
     "ean": "8429282645792",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "CACTUS I CRASSES",
     "nom_botanic": "CRASSULA SP",
     "detall": "CRASU 5L",
     "cost": 10.5,
@@ -672,7 +672,7 @@
   },
   {
     "ean": "8447125332432",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "CACTUS I CRASSES",
     "nom_botanic": "CRASSULA SP",
     "detall": "CRASU Decor.Fang Navidad 12cms E",
     "cost": 6.64,
@@ -683,7 +683,7 @@
   },
   {
     "ean": "8447125193132",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "CACTUS I CRASSES",
     "nom_botanic": "CRASSULA SP",
     "detall": "CRASU 13 Pot Cover",
     "cost": 2.75,
@@ -694,7 +694,7 @@
   },
   {
     "ean": "8447125332456",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "CACTUS I CRASSES",
     "nom_botanic": "CRASSULA SP",
     "detall": "CRASU Decor. Navidad Pizarra + pie E",
     "cost": 6.58,
@@ -705,7 +705,7 @@
   },
   {
     "ean": "8447125332517",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "CACTUS I CRASSES",
     "nom_botanic": "CRASSULA SP",
     "detall": "CRASU Decor.Fusta Penjador Estrella Nadal",
     "cost": 5.27,
@@ -716,7 +716,7 @@
   },
   {
     "ean": "8429282008948",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ALTRES PLANTES",
     "nom_botanic": "CYCLAMEN PERSICUM",
     "detall": "CYCLA 18 8/10 Flores",
     "cost": 4.15,
@@ -727,7 +727,7 @@
   },
   {
     "ean": "8447125007200",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ALTRES PLANTES",
     "nom_botanic": "CYCLAMEN PERSICUM",
     "detall": "CYCLA 7,5L Bicolor 'Vivaldi'",
     "cost": 8.65,
@@ -738,7 +738,7 @@
   },
   {
     "ean": "8447125141249",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ALTRES PLANTES",
     "nom_botanic": "CYCLAMEN PERSICUM",
     "detall": "CYCLA 13 Petit Moulin",
     "cost": 2.59,
@@ -749,7 +749,7 @@
   },
   {
     "ean": "8429282729928",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ALTRES PLANTES",
     "nom_botanic": "CYCLAMEN PERSICUM",
     "detall": "CYCLA 13 MC Indiaka",
     "cost": 2.59,
@@ -760,7 +760,7 @@
   },
   {
     "ean": "8429282858499",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ALTRES PLANTES",
     "nom_botanic": "CYCLAMEN PERSICUM",
     "detall": "CYCLA 35 Centre-Terrina",
     "cost": 20.6,
@@ -771,7 +771,7 @@
   },
   {
     "ean": "8447125007217",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ALTRES PLANTES",
     "nom_botanic": "CYCLAMEN PERSICUM",
     "detall": "CYCLA 13 Dijx©",
     "cost": 2.59,
@@ -782,7 +782,7 @@
   },
   {
     "ean": "8429282446641",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ALTRES PLANTES",
     "nom_botanic": "CYCLAMEN PERSICUM",
     "detall": "CYCLA 22 Centre-Terrina",
     "cost": 4.8,
@@ -793,7 +793,7 @@
   },
   {
     "ean": "8447125194757",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ALTRES PLANTES",
     "nom_botanic": "CYCLAMEN PERSICUM",
     "detall": "CYCLA 13 MC Illusia©",
     "cost": 2.59,
@@ -804,7 +804,7 @@
   },
   {
     "ean": "8429282102288",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ALTRES PLANTES",
     "nom_botanic": "CYCLAMEN PERSICUM",
     "detall": "CYCLA 25 Centre-Terrina",
     "cost": 6.75,
@@ -815,7 +815,7 @@
   },
   {
     "ean": "8429282942884",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ALTRES PLANTES",
     "nom_botanic": "CYCLAMEN PERSICUM 'MINI'",
     "detall": "CYMIN 19 Centre-Terrina Absolu ©",
     "cost": 4.2,
@@ -826,7 +826,7 @@
   },
   {
     "ean": "8447125093203",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ALTRES PLANTES",
     "nom_botanic": "CYCLAMEN PERSICUM 'MINI'",
     "detall": "CYMIN 19 Centre-Terrina",
     "cost": 3.45,
@@ -837,7 +837,7 @@
   },
   {
     "ean": "8429282529726",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ALTRES PLANTES",
     "nom_botanic": "DIANTHUS CARYOPHYLLUS 'MINI'",
     "detall": "TELNE 13 MC E",
     "cost": 1.81,
@@ -848,7 +848,7 @@
   },
   {
     "ean": "8447125095269",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ALTRES PLANTES",
     "nom_botanic": "DIANTHUS CARYOPHYLLUS 'MINI'",
     "detall": "TELNE 13 MC Diadeur ©",
     "cost": 1.9,
@@ -859,7 +859,7 @@
   },
   {
     "ean": "8447125095238",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ALTRES PLANTES",
     "nom_botanic": "DIANTHUS CULTIVARS 'DIANTICA'",
     "detall": "DIATI 13 MC",
     "cost": 1.78,
@@ -870,7 +870,7 @@
   },
   {
     "ean": "8429282771163",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ALTRES PLANTES",
     "nom_botanic": "DICHONDRA MICRANTHA 'SILVER FALLS'",
     "detall": "DICSI 18 Penjador",
     "cost": 4.57,
@@ -881,7 +881,7 @@
   },
   {
     "ean": "8429282885013",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ALTRES PLANTES",
     "nom_botanic": "DIOSPYROS",
     "detall": "KAKI DIOKA 20 Centre-Terrina Mediterrania E",
     "cost": 8.4,
@@ -892,7 +892,7 @@
   },
   {
     "ean": "8447125299858",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "INTERIOR",
     "nom_botanic": "DRACAENA DEREMENSIS 'COMPACTA'",
     "detall": "DRCOM 27 Tro30/60/90/120 E",
     "cost": 42.89,
@@ -903,7 +903,7 @@
   },
   {
     "ean": "8447125299810",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "INTERIOR",
     "nom_botanic": "DRACAENA FRAGANS 'GREEN JEWELL'",
     "detall": "DRFGR 27 Tro30/60/90/120 E",
     "cost": 42.89,
@@ -914,7 +914,7 @@
   },
   {
     "ean": "8447125299841",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "INTERIOR",
     "nom_botanic": "DRACAENA FRAGANS 'SILINDO'",
     "detall": "DRFSI 27 Tro30/60/90/120 E",
     "cost": 42.89,
@@ -925,7 +925,7 @@
   },
   {
     "ean": "8429282954276",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "CACTUS I CRASSES",
     "nom_botanic": "ECHEVERIA PULVINATA DEVOTION",
     "detall": "ECPDE 13",
     "cost": 3.48,
@@ -936,7 +936,7 @@
   },
   {
     "ean": "8429282559655",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ALTRES PLANTES",
     "nom_botanic": "ESCALLONIA 'Red Carpet'",
     "detall": "ESRCA 5L",
     "cost": 7.2,
@@ -947,7 +947,7 @@
   },
   {
     "ean": "8429282559662",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ALTRES PLANTES",
     "nom_botanic": "ESCALLONIA 'Red Carpet'",
     "detall": "ESRCA 5L Test color",
     "cost": 7.62,
@@ -958,7 +958,7 @@
   },
   {
     "ean": "8447125500206",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ARBRES",
     "nom_botanic": "Eucalyptus gunnii",
     "detall": "5EUCG Eucaliptus gunny “baby blue” E",
     "cost": 5.75,
@@ -969,7 +969,7 @@
   },
   {
     "ean": "8447125506659",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ARBRES",
     "nom_botanic": "Eucalyptus gunnii",
     "detall": "5EUCG Eucaliptus gunny “baby blue” tenyit lila",
     "cost": 7.65,
@@ -980,7 +980,7 @@
   },
   {
     "ean": "8447125506642",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ARBRES",
     "nom_botanic": "Eucalyptus gunnii",
     "detall": "5EUCG Eucaliptus gunny “baby blue” tenyit",
     "cost": 7.65,
@@ -991,7 +991,7 @@
   },
   {
     "ean": "8447125506635",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ARBRES",
     "nom_botanic": "Eucalyptus gunnii",
     "detall": "5EUCG Eucaliptus gunny “baby blue” tenyit",
     "cost": 7.65,
@@ -1002,7 +1002,7 @@
   },
   {
     "ean": "8447125500176",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ARBRES",
     "nom_botanic": "Eucalyptus spp.",
     "detall": "5EUCS Eucaliptus bola 5 poms E",
     "cost": 20.75,
@@ -1013,7 +1013,7 @@
   },
   {
     "ean": "8447125506673",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ARBRES",
     "nom_botanic": "Eucalyptus spp.",
     "detall": "5EUCS Eucaliptus cinerea tenyit rosa E",
     "cost": 7.65,
@@ -1024,7 +1024,7 @@
   },
   {
     "ean": "8447125506666",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ARBRES",
     "nom_botanic": "Eucalyptus spp.",
     "detall": "5EUCS Eucaliptus cinerea tenyit vermell E",
     "cost": 7.65,
@@ -1035,7 +1035,7 @@
   },
   {
     "ean": "8447125506680",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ARBRES",
     "nom_botanic": "Eucalyptus spp.",
     "detall": "5EUCS Eucaliptus cinerea tenyit lila E",
     "cost": 7.5,
@@ -1046,7 +1046,7 @@
   },
   {
     "ean": "8447125500183",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ARBRES",
     "nom_botanic": "Eucalyptus spp.",
     "detall": "5EUCS Eucaliptus cinerea natural E",
     "cost": 5.75,
@@ -1057,7 +1057,7 @@
   },
   {
     "ean": "8429282817441",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ALTRES PLANTES",
     "nom_botanic": "EUONYMUS FORTUNEI 'GOLDEN HARLEQUIN'",
     "detall": "EUHAR 5L Test color",
     "cost": 7.82,
@@ -1068,7 +1068,7 @@
   },
   {
     "ean": "8429282503054",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ALTRES PLANTES",
     "nom_botanic": "EUONYMUS JAPONICUS 'AUREUS' ( LUNA)",
     "detall": "EULUN 5L Test color",
     "cost": 7.51,
@@ -1079,7 +1079,7 @@
   },
   {
     "ean": "8429282895906",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ALTRES PLANTES",
     "nom_botanic": "EUONYMUS JAPONICUS 'GOLDEN ROCKET'",
     "detall": "EUJGO 5L Test color",
     "cost": 7.59,
@@ -1090,7 +1090,7 @@
   },
   {
     "ean": "8429282534768",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ALTRES PLANTES",
     "nom_botanic": "EUONYMUS JAPONICUS 'MICROPHYLLUS'",
     "detall": "EUPUL 5L Test color",
     "cost": 7.67,
@@ -1101,7 +1101,7 @@
   },
   {
     "ean": "8429282784262",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ALTRES PLANTES",
     "nom_botanic": "Euonymus japonicus 'Paloma Blanca'",
     "detall": "EUPBL 5L Test color",
     "cost": 7.82,
@@ -1112,7 +1112,7 @@
   },
   {
     "ean": "8447125096372",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ALTRES PLANTES",
     "nom_botanic": "EUPHORBIA",
     "detall": "MINERS MERLOT EUPME 2,5L",
     "cost": 3.98,
@@ -1123,7 +1123,7 @@
   },
   {
     "ean": "8429282045714",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ALTRES PLANTES",
     "nom_botanic": "EUPHORBIA PULCHERRIMA",
     "detall": "PONSE 6L",
     "cost": 14.5,
@@ -1134,7 +1134,7 @@
   },
   {
     "ean": "8429282085635",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ALTRES PLANTES",
     "nom_botanic": "EUPHORBIA PULCHERRIMA",
     "detall": "PONSE 20 Centre-Terrina",
     "cost": 6.55,
@@ -1145,7 +1145,7 @@
   },
   {
     "ean": "8429282487507",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ALTRES PLANTES",
     "nom_botanic": "EUPHORBIA PULCHERRIMA",
     "detall": "PONSE 10,5 Uniflora",
     "cost": 1.36,
@@ -1156,7 +1156,7 @@
   },
   {
     "ean": "8429282210426",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ALTRES PLANTES",
     "nom_botanic": "EUPHORBIA PULCHERRIMA",
     "detall": "POMIX 3,5L",
     "cost": 7.85,
@@ -1167,7 +1167,7 @@
   },
   {
     "ean": "8429282210372",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ALTRES PLANTES",
     "nom_botanic": "EUPHORBIA PULCHERRIMA",
     "detall": "POMIX 10,5",
     "cost": 1.75,
@@ -1178,7 +1178,7 @@
   },
   {
     "ean": "8429282210457",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ALTRES PLANTES",
     "nom_botanic": "EUPHORBIA PULCHERRIMA",
     "detall": "POMIX 25 Centre-Terrina",
     "cost": 11.66,
@@ -1189,7 +1189,7 @@
   },
   {
     "ean": "8429282045738",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ALTRES PLANTES",
     "nom_botanic": "EUPHORBIA PULCHERRIMA",
     "detall": "PONSE 6L Copa creu 60/70 Bola 40/45",
     "cost": 17.95,
@@ -1200,7 +1200,7 @@
   },
   {
     "ean": "8429282408977",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ALTRES PLANTES",
     "nom_botanic": "EUPHORBIA PULCHERRIMA 'PRINCETTIA'",
     "detall": "PONPR 13 MC",
     "cost": 3.0,
@@ -1211,7 +1211,7 @@
   },
   {
     "ean": "8447125177132",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ALTRES PLANTES",
     "nom_botanic": "EUPHORBIA X MARTINII 'Ascot Rainbow'",
     "detall": "EUXMA 2,5L",
     "cost": 3.6,
@@ -1222,7 +1222,7 @@
   },
   {
     "ean": "8429282004421",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ALTRES PLANTES",
     "nom_botanic": "EURYOPS CHRYSANTHEMOIDES",
     "detall": "EURIO 5L",
     "cost": 5.55,
@@ -1233,7 +1233,7 @@
   },
   {
     "ean": "8429282254581",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ALTRES PLANTES",
     "nom_botanic": "EURYOPS PECTINATUS",
     "detall": "EURPE 5L",
     "cost": 5.55,
@@ -1244,7 +1244,7 @@
   },
   {
     "ean": "8429282931451",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "INTERIOR",
     "nom_botanic": "FICUS",
     "detall": "AMSTEL KING FIAMS 26 3canya/tut.120 E",
     "cost": 19.97,
@@ -1255,7 +1255,7 @@
   },
   {
     "ean": "8429282020759",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "INTERIOR",
     "nom_botanic": "FICUS BENJAMINA 'DANIELLE'",
     "detall": "FIDAN 22 Alç. 150 E",
     "cost": 22.8,
@@ -1266,7 +1266,7 @@
   },
   {
     "ean": "8429282931468",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "INTERIOR",
     "nom_botanic": "FICUS CYATHISTIPULA",
     "detall": "FICYA 26 3canya/tut.120 E",
     "cost": 19.97,
@@ -1277,7 +1277,7 @@
   },
   {
     "ean": "8429282931437",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "INTERIOR",
     "nom_botanic": "FICUS ELASTICA 'ABIDJAN'",
     "detall": "FIABI 26 3canya/tut.120 E",
     "cost": 19.97,
@@ -1288,7 +1288,7 @@
   },
   {
     "ean": "8429282931420",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "INTERIOR",
     "nom_botanic": "Ficus elastica 'Robusta'",
     "detall": "FIERO 26 3canya/tut.120 E",
     "cost": 19.97,
@@ -1299,7 +1299,7 @@
   },
   {
     "ean": "8429282931444",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "INTERIOR",
     "nom_botanic": "FICUS ELASTICA 'TINEKE'",
     "detall": "FITIN 26 3canya/tut.120 E",
     "cost": 19.97,
@@ -1310,7 +1310,7 @@
   },
   {
     "ean": "8429282931376",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "INTERIOR",
     "nom_botanic": "FICUS SP.",
     "detall": "FIMIX 26 3canya/tut.120 E",
     "cost": 19.97,
@@ -1321,7 +1321,7 @@
   },
   {
     "ean": "8429282436536",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ALTRES PLANTES",
     "nom_botanic": "FUCHSIA X HYBRIDA",
     "detall": "FUCSI 10,5",
     "cost": 1.5,
@@ -1332,7 +1332,7 @@
   },
   {
     "ean": "8429282009112",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ALTRES PLANTES",
     "nom_botanic": "GAZANIA X HYBRIDA 'GRANDIFLORA'",
     "detall": "GAZAN 10,5",
     "cost": 0.87,
@@ -1343,7 +1343,7 @@
   },
   {
     "ean": "8429282009006",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ALTRES PLANTES",
     "nom_botanic": "GAZANIA X HYBRIDA 'GRANDIFLORA'",
     "detall": "GAZAN 13",
     "cost": 1.7,
@@ -1354,7 +1354,7 @@
   },
   {
     "ean": "8429282865060",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "CACTUS I CRASSES",
     "nom_botanic": "GYMNOCALYCIUM SP (INJERTO)",
     "detall": "GYMSP Saf.20 E",
     "cost": 50.8,
@@ -1365,7 +1365,7 @@
   },
   {
     "ean": "8447125105593",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ALTRES PLANTES",
     "nom_botanic": "Helechos Sp",
     "detall": "HELEF 14x14-2L MC",
     "cost": 3.98,
@@ -1376,7 +1376,7 @@
   },
   {
     "ean": "8429282851414",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ALTRES PLANTES",
     "nom_botanic": "HELICHRYSUM THIANSCHANICUM",
     "detall": "HETRI 10,5 E",
     "cost": 0.99,
@@ -1387,7 +1387,7 @@
   },
   {
     "ean": "8429282288517",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ALTRES PLANTES",
     "nom_botanic": "HEUCHERA HYBRIDA 'Terra Nova'",
     "detall": "HEUHY 14x14-2L MC",
     "cost": 3.76,
@@ -1398,7 +1398,7 @@
   },
   {
     "ean": "8429282005503",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ALTRES PLANTES",
     "nom_botanic": "HIBISCUS ROSA-SINENSIS",
     "detall": "HIBIS 3L",
     "cost": 6.69,
@@ -1409,7 +1409,7 @@
   },
   {
     "ean": "8447125236778",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ALTRES PLANTES",
     "nom_botanic": "HIBISCUS ROSA-SINENSIS",
     "detall": "HIBIS 17",
     "cost": 6.25,
@@ -1420,7 +1420,7 @@
   },
   {
     "ean": "8429282538575",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "PALMERES I PALMERIFORMES",
     "nom_botanic": "HOWEA FORSTERIANA",
     "detall": "KENTI 22 Alt.180/200 E",
     "cost": 47.35,
@@ -1431,7 +1431,7 @@
   },
   {
     "ean": "8429282139765",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "PALMERES I PALMERIFORMES",
     "nom_botanic": "HOWEA FORSTERIANA",
     "detall": "KENTI 18 Alç.100/125 E",
     "cost": 26.27,
@@ -1442,7 +1442,7 @@
   },
   {
     "ean": "8429282004285",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ALTRES PLANTES",
     "nom_botanic": "HYACINTHUS ORIENTALIS",
     "detall": "JACIN 7 H",
     "cost": 0.77,
@@ -1453,7 +1453,7 @@
   },
   {
     "ean": "8429282945519",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ALTRES PLANTES",
     "nom_botanic": "HYPERICUM MIRACLE",
     "detall": "HYPMI 5L Test color Night©",
     "cost": 7.82,
@@ -1464,7 +1464,7 @@
   },
   {
     "ean": "8447125500220",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ALTRES PLANTES",
     "nom_botanic": "Ilex verticillata",
     "detall": "5ILEX Ilex 40 cm H",
     "cost": 8.5,
@@ -1475,7 +1475,7 @@
   },
   {
     "ean": "8447125500237",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ALTRES PLANTES",
     "nom_botanic": "Ilex verticillata",
     "detall": "5ILEX Ilex 50 cm H",
     "cost": 12.5,
@@ -1486,7 +1486,7 @@
   },
   {
     "ean": "8429282003998",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ENFILADISSA",
     "nom_botanic": "JASMINUM GRANDIFLORUM",
     "detall": "JAGRA 5L 3canya/tut.120",
     "cost": 9.2,
@@ -1497,7 +1497,7 @@
   },
   {
     "ean": "8447125103452",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ALTRES PLANTES",
     "nom_botanic": "LANTANA",
     "detall": "CAMARA LANTA 14 Bandana ©",
     "cost": 1.97,
@@ -1508,7 +1508,7 @@
   },
   {
     "ean": "8447125202568",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ALTRES PLANTES",
     "nom_botanic": "LAVANDULA ANGUSTIFOLIA LA",
     "detall": "DIVA VINTAGE LADVI 17",
     "cost": 2.5,
@@ -1519,7 +1519,7 @@
   },
   {
     "ean": "8429282867293",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ALTRES PLANTES",
     "nom_botanic": "Lavandula dentata var. 'Evermore Blue'",
     "detall": "LADEV 5L",
     "cost": 4.54,
@@ -1530,7 +1530,7 @@
   },
   {
     "ean": "8429282405884",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ALTRES PLANTES",
     "nom_botanic": "MATTHIOLA",
     "detall": "INCANA 'DOBLE' ALDOB 13",
     "cost": 1.73,
@@ -1541,7 +1541,7 @@
   },
   {
     "ean": "8429282406874",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ALTRES PLANTES",
     "nom_botanic": "MELISSA OFFICINALIS",
     "detall": "MELIS 10,5",
     "cost": 0.74,
@@ -1552,7 +1552,7 @@
   },
   {
     "ean": "8429282761874",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "AROMÀTIQUES",
     "nom_botanic": "MENTHA SP (Sabores)",
     "detall": "MENSA 13 Etiqueta",
     "cost": 2.0,
@@ -1563,7 +1563,7 @@
   },
   {
     "ean": "8429282010842",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "AROMÀTIQUES",
     "nom_botanic": "MENTHA SUAVEOLENS",
     "detall": "MENTA 10,5",
     "cost": 0.74,
@@ -1574,7 +1574,7 @@
   },
   {
     "ean": "8429282112492",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "AROMÀTIQUES",
     "nom_botanic": "MENTHA SUAVEOLENS",
     "detall": "MENTA 16",
     "cost": 1.9,
@@ -1585,7 +1585,7 @@
   },
   {
     "ean": "8429282539879",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "INTERIOR",
     "nom_botanic": "MONSTERA DELICIOSA",
     "detall": "MOSTE 17 E",
     "cost": 7.4,
@@ -1596,7 +1596,7 @@
   },
   {
     "ean": "8429282413438",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "INTERIOR",
     "nom_botanic": "MONSTERA DELICIOSA",
     "detall": "MOSTE 14 E",
     "cost": 6.12,
@@ -1607,7 +1607,7 @@
   },
   {
     "ean": "8447125182778",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "INTERIOR",
     "nom_botanic": "MONSTERA",
     "detall": "MONKEY MONKE 28 1canya/tut.100/120 E",
     "cost": 22.95,
@@ -1618,7 +1618,7 @@
   },
   {
     "ean": "8429282762628",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ALTRES PLANTES",
     "nom_botanic": "MUEHLENBECKIA COMPLEXA",
     "detall": "MUECO 22 Penjador E",
     "cost": 7.02,
@@ -1629,7 +1629,7 @@
   },
   {
     "ean": "8447125506871",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ALTRES PLANTES",
     "nom_botanic": "Muérdago",
     "detall": "5MUER Ram de la sort 25 unitats E",
     "cost": 1.79,
@@ -1640,7 +1640,7 @@
   },
   {
     "ean": "8447125506895",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ALTRES PLANTES",
     "nom_botanic": "Muérdago",
     "detall": "5MUER Caixa vesc E",
     "cost": 18.9,
@@ -1651,7 +1651,7 @@
   },
   {
     "ean": "8429282896262",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ALTRES PLANTES",
     "nom_botanic": "MUHLENBECKIA COMPLEXA",
     "detall": "PINK CAMUFLAGE MUCPI 18 Penjador",
     "cost": 5.81,
@@ -1662,7 +1662,7 @@
   },
   {
     "ean": "8447125506826",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ALTRES PLANTES",
     "nom_botanic": "Musgo",
     "detall": "5MUSG Caixa molsa blanca E",
     "cost": 7.3,
@@ -1673,7 +1673,7 @@
   },
   {
     "ean": "8447125506819",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ALTRES PLANTES",
     "nom_botanic": "Musgo",
     "detall": "5MUSG Caixa molsa verda E",
     "cost": 5.9,
@@ -1684,7 +1684,7 @@
   },
   {
     "ean": "8429282217937",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "INTERIOR",
     "nom_botanic": "NEPHROLEPIS CORDATA",
     "detall": "NEPCO 2,5L",
     "cost": 4.06,
@@ -1695,7 +1695,7 @@
   },
   {
     "ean": "8429282885006",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "FRUITERS",
     "nom_botanic": "OLEA EUROPAEA",
     "detall": "OLIVO 20 Centre-Terrina Mediterrania E",
     "cost": 8.4,
@@ -1706,7 +1706,7 @@
   },
   {
     "ean": "8429282406799",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "AROMÀTIQUES",
     "nom_botanic": "ORIGANUM VULGARE SSP.",
     "detall": "VIRIDE ORENG 13",
     "cost": 1.3,
@@ -1717,7 +1717,7 @@
   },
   {
     "ean": "8429282406881",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "AROMÀTIQUES",
     "nom_botanic": "ORIGANUM VULGARE SSP.",
     "detall": "VIRIDE ORENG 10,5",
     "cost": 0.74,
@@ -1728,7 +1728,7 @@
   },
   {
     "ean": "8447125095146",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ALTRES PLANTES",
     "nom_botanic": "PACHIRA AQUATICA",
     "detall": "PACHA 17 Tro.Trean 20/40 E",
     "cost": 9.75,
@@ -1739,7 +1739,7 @@
   },
   {
     "ean": "8429282092688",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ENFILADISSA",
     "nom_botanic": "PASSIFLORA VIOLACEA",
     "detall": "PASVI 5L 3canya/tut.120",
     "cost": 10.55,
@@ -1750,7 +1750,7 @@
   },
   {
     "ean": "8429282519925",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ALTRES PLANTES",
     "nom_botanic": "PELARGONIUM CITRODORUM",
     "detall": "PECIT 13 Bye Mosquitos",
     "cost": 2.28,
@@ -1761,7 +1761,7 @@
   },
   {
     "ean": "8429282811746",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ALTRES PLANTES",
     "nom_botanic": "PELARGONIUM",
     "detall": "HYBRID tipo 'Caliente' PELIS 25 Penjador",
     "cost": 6.15,
@@ -1772,7 +1772,7 @@
   },
   {
     "ean": "8429282812293",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ALTRES PLANTES",
     "nom_botanic": "PELARGONIUM",
     "detall": "HYBRID Flor doble' tipo Calliope' PELID 25 Penjador",
     "cost": 6.15,
@@ -1783,7 +1783,7 @@
   },
   {
     "ean": "8429282007811",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ALTRES PLANTES",
     "nom_botanic": "PELARGONIUM X HORTORUM",
     "detall": "GEZON 25 Centre-Terrina",
     "cost": 6.32,
@@ -1794,7 +1794,7 @@
   },
   {
     "ean": "8429282321832",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ALTRES PLANTES",
     "nom_botanic": "PENNISETUM ALOPECUROIDES 'HAMELN'",
     "detall": "PENAH 14x14-2L MC",
     "cost": 2.46,
@@ -1805,7 +1805,7 @@
   },
   {
     "ean": "8429282818639",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ALTRES PLANTES",
     "nom_botanic": "PERICALLIS HYBRIDA",
     "detall": "CINER 13",
     "cost": 2.1,
@@ -1816,7 +1816,7 @@
   },
   {
     "ean": "8429282406904",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ALTRES PLANTES",
     "nom_botanic": "PETROSELINUM CRISPUM",
     "detall": "PEREJ 10,5",
     "cost": 0.74,
@@ -1827,7 +1827,7 @@
   },
   {
     "ean": "8429282606663",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ALTRES PLANTES",
     "nom_botanic": "PETROSELINUM CRISPUM",
     "detall": "PEREJ 13",
     "cost": 1.3,
@@ -1838,7 +1838,7 @@
   },
   {
     "ean": "8429282406898",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ALTRES PLANTES",
     "nom_botanic": "PETROSELINUM CRISPUM PARAMOUNT",
     "detall": "PEFRA 10,5",
     "cost": 0.74,
@@ -1849,7 +1849,7 @@
   },
   {
     "ean": "8429282096945",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ALTRES PLANTES",
     "nom_botanic": "PETUNIA X HYBRIDA (PENDULA ESQUEJE)",
     "detall": "PETPE 13 Esqueix",
     "cost": 1.84,
@@ -1860,7 +1860,7 @@
   },
   {
     "ean": "8429282197062",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ALTRES PLANTES",
     "nom_botanic": "PHORMIUM",
     "detall": "TENAX 'PURPUREUM' FORPU 5L",
     "cost": 9.9,
@@ -1871,7 +1871,7 @@
   },
   {
     "ean": "8429282039645",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ALTRES PLANTES",
     "nom_botanic": "PLECTRANTHUS AUSTRALIS",
     "detall": "DINER 13 Penjador",
     "cost": 2.29,
@@ -1882,7 +1882,7 @@
   },
   {
     "ean": "8429282458224",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ALTRES PLANTES",
     "nom_botanic": "PLECTRANTHUS AUSTRALIS",
     "detall": "DINER 18 MC Penjador",
     "cost": 5.79,
@@ -1893,7 +1893,7 @@
   },
   {
     "ean": "8429282847066",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ALTRES PLANTES",
     "nom_botanic": "PLECTRANTHUS CILIATUS 'EASY GOLD'",
     "detall": "PLEGO 13 Penjador",
     "cost": 3.29,
@@ -1904,7 +1904,7 @@
   },
   {
     "ean": "8429282012259",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ALTRES PLANTES",
     "nom_botanic": "PRIMULA VULGARIS",
     "detall": "PRIAC 10,5",
     "cost": 0.88,
@@ -1915,7 +1915,7 @@
   },
   {
     "ean": "8429282866951",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "FRUITERS",
     "nom_botanic": "PRUNUS ARMENIACA APRICOLD",
     "detall": "PRAAP 7L MC Albaricoque Enano Aprigold E",
     "cost": 15.95,
@@ -1926,7 +1926,7 @@
   },
   {
     "ean": "8447125500282",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ARBRES",
     "nom_botanic": "Quercus spp.",
     "detall": "5QUER Roure tenyit vermell E",
     "cost": 18.6,
@@ -1937,7 +1937,7 @@
   },
   {
     "ean": "8429282318191",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ALTRES PLANTES",
     "nom_botanic": "RHODODENDRON INDICUM",
     "detall": "AZALE 13",
     "cost": 3.89,
@@ -1948,7 +1948,7 @@
   },
   {
     "ean": "8429282026140",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "AROMÀTIQUES",
     "nom_botanic": "ROSMARINUS OFFICINALIS",
     "detall": "ROMAN 10,5 E",
     "cost": 0.76,
@@ -1959,7 +1959,7 @@
   },
   {
     "ean": "8429282248757",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "AROMÀTIQUES",
     "nom_botanic": "ROSMARINUS OFFICINALIS 'PROSTRATUS'",
     "detall": "PROST 25 Centre-Terrina",
     "cost": 6.1,
@@ -1970,7 +1970,7 @@
   },
   {
     "ean": "8429282040160",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ALTRES PLANTES",
     "nom_botanic": "RUTA GRAVEOLENS",
     "detall": "RUDAS 10,5 E",
     "cost": 0.74,
@@ -1981,7 +1981,7 @@
   },
   {
     "ean": "8429282501661",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "AROMÀTIQUES",
     "nom_botanic": "Salvia",
     "detall": "SALVA 5L",
     "cost": 7.03,
@@ -1992,7 +1992,7 @@
   },
   {
     "ean": "8429282026027",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "AROMÀTIQUES",
     "nom_botanic": "SALVIA OFFICINALIS",
     "detall": "SALOF 10,5 E",
     "cost": 0.76,
@@ -2003,7 +2003,7 @@
   },
   {
     "ean": "8447125287718",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ALTRES PLANTES",
     "nom_botanic": "SCHLUMBERGERA",
     "detall": "SCHLU 10,5",
     "cost": 2.95,
@@ -2014,7 +2014,7 @@
   },
   {
     "ean": "8429282971372",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ALTRES PLANTES",
     "nom_botanic": "SEMPONIUM SURREAL ©",
     "detall": "SEMPO 17",
     "cost": 7.9,
@@ -2025,7 +2025,7 @@
   },
   {
     "ean": "8447125346859",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ALTRES PLANTES",
     "nom_botanic": "SKIMMIA JAPONICA 'RUBELLA'",
     "detall": "SKIMI 24 H",
     "cost": 22.55,
@@ -2036,7 +2036,7 @@
   },
   {
     "ean": "8429282013362",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ALTRES PLANTES",
     "nom_botanic": "SOLANUM JASMINOIDES",
     "detall": "SOLJA 5L 3canya/tut.120",
     "cost": 8.05,
@@ -2047,7 +2047,7 @@
   },
   {
     "ean": "8429282070105",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ALTRES PLANTES",
     "nom_botanic": "SOLENOSTEMON HYBRIDA SCUTELLARIOIDES",
     "detall": "COLHY 13",
     "cost": 2.49,
@@ -2058,7 +2058,7 @@
   },
   {
     "ean": "8429282761638",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ALTRES PLANTES",
     "nom_botanic": "SOLENOSTEMON HYBRIDA SCUTELLARIOIDES",
     "detall": "COLHY 26 Penjador",
     "cost": 6.3,
@@ -2069,7 +2069,7 @@
   },
   {
     "ean": "8429282343124",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ALTRES PLANTES",
     "nom_botanic": "Stipa tenuissima, Nasella tenuissima 'Pony Tails'",
     "detall": "STITE 5L",
     "cost": 5.67,
@@ -2080,7 +2080,7 @@
   },
   {
     "ean": "8447125266713",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ALTRES PLANTES",
     "nom_botanic": "STRELITZIA AUGUSTA (-ALBA)",
     "detall": "STREL 5L 3 plantas",
     "cost": 15.5,
@@ -2091,7 +2091,7 @@
   },
   {
     "ean": "8429282638657",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ALTRES PLANTES",
     "nom_botanic": "STRELITZIA NICOLAI",
     "detall": "STNIC 9L",
     "cost": 20.31,
@@ -2102,7 +2102,7 @@
   },
   {
     "ean": "8429282021619",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ALTRES PLANTES",
     "nom_botanic": "TEUCRIUM FRUTICANS",
     "detall": "TEUCR 10L Bola 35/40",
     "cost": 16.67,
@@ -2113,7 +2113,7 @@
   },
   {
     "ean": "8429282401343",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "AROMÀTIQUES",
     "nom_botanic": "THYMUS VULGARIS 'COMPACTUS'",
     "detall": "FARIG 13",
     "cost": 1.3,
@@ -2124,7 +2124,7 @@
   },
   {
     "ean": "8429282248726",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "AROMÀTIQUES",
     "nom_botanic": "THYMUS VULGARIS 'COMPACTUS'",
     "detall": "FARIG 25 Centre-Terrina",
     "cost": 6.1,
@@ -2135,7 +2135,7 @@
   },
   {
     "ean": "8429282045240",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "AROMÀTIQUES",
     "nom_botanic": "THYMUS VULGARIS 'COMPACTUS'",
     "detall": "FARIG 10,5 E",
     "cost": 0.76,
@@ -2146,7 +2146,7 @@
   },
   {
     "ean": "8429282549397",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "AROMÀTIQUES",
     "nom_botanic": "THYMUS VULGARIS 'COMPACTUS'",
     "detall": "FARIG 16",
     "cost": 2.46,
@@ -2157,7 +2157,7 @@
   },
   {
     "ean": "8429282088599",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "AROMÀTIQUES",
     "nom_botanic": "THYMUS X CITRIODORUS 'AUREOVARIEGATA'",
     "detall": "FAAUR 10,5 E",
     "cost": 0.76,
@@ -2168,7 +2168,7 @@
   },
   {
     "ean": "8429282859373",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ALTRES PLANTES",
     "nom_botanic": "TILLANDSIA SP.",
     "detall": "TILAN Bolsa Nature 10x6x22",
     "cost": 3.15,
@@ -2179,7 +2179,7 @@
   },
   {
     "ean": "8429282633577",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ALTRES PLANTES",
     "nom_botanic": "TILLANDSIA SP.",
     "detall": "TILAN A dojo Prese.nº10",
     "cost": 11.25,
@@ -2190,7 +2190,7 @@
   },
   {
     "ean": "8429282345807",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ALTRES PLANTES",
     "nom_botanic": "TILLANDSIA USNEOIDES",
     "detall": "TILUS A dojo",
     "cost": 5.55,
@@ -2201,7 +2201,7 @@
   },
   {
     "ean": "8429282480454",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ALTRES PLANTES",
     "nom_botanic": "TRADESCANTIA ZEBRINA",
     "detall": "TRADE 13 MC",
     "cost": 2.29,
@@ -2212,7 +2212,7 @@
   },
   {
     "ean": "8429282363740",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ALTRES PLANTES",
     "nom_botanic": "TRADESCANTIA ZEBRINA",
     "detall": "TRADE 13 Penjador",
     "cost": 2.29,
@@ -2223,7 +2223,7 @@
   },
   {
     "ean": "8429282458248",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ALTRES PLANTES",
     "nom_botanic": "TRADESCANTIA ZEBRINA",
     "detall": "TRADE 18 MC Penjador",
     "cost": 5.79,
@@ -2234,7 +2234,7 @@
   },
   {
     "ean": "8429282896248",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ALTRES PLANTES",
     "nom_botanic": "TRIFOLIUM",
     "detall": "REPENS TRIRE 18 Penjador",
     "cost": 4.65,
@@ -2245,7 +2245,7 @@
   },
   {
     "ean": "8429282934636",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ALTRES PLANTES",
     "nom_botanic": "TRONCO-TIÓ",
     "detall": "CATIO sin formato Tro. 15/10 cm E",
     "cost": 2.5,
@@ -2256,7 +2256,7 @@
   },
   {
     "ean": "8447125192210",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ALTRES PLANTES",
     "nom_botanic": "VIOLA CORNUTA",
     "detall": "VICOR 13 Tricolor",
     "cost": 1.56,
@@ -2267,7 +2267,7 @@
   },
   {
     "ean": "8429282817205",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ALTRES PLANTES",
     "nom_botanic": "VIOLA CORNUTA",
     "detall": "VICOR 13 'Endurio'",
     "cost": 1.45,
@@ -2278,7 +2278,7 @@
   },
   {
     "ean": "8429282469664",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ALTRES PLANTES",
     "nom_botanic": "VIOLA CORNUTA",
     "detall": "VICOR 20 Centre-Terrina",
     "cost": 2.99,
@@ -2289,7 +2289,7 @@
   },
   {
     "ean": "8429282458194",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ALTRES PLANTES",
     "nom_botanic": "VIOLA CORNUTA",
     "detall": "VICOR 18 MC Penjador",
     "cost": 3.98,
@@ -2300,7 +2300,7 @@
   },
   {
     "ean": "8429282931345",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ALTRES PLANTES",
     "nom_botanic": "Viola x witrockiana 'Cats'",
     "detall": "PECAT 17",
     "cost": 2.98,
@@ -2311,7 +2311,7 @@
   },
   {
     "ean": "8429282518447",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ALTRES PLANTES",
     "nom_botanic": "VISCUM",
     "detall": "MUERD sin formato E",
     "cost": 1.79,
@@ -2322,7 +2322,7 @@
   },
   {
     "ean": "8429282892271",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "CACTUS I CRASSES",
     "nom_botanic": "YUCCA ROSTRATA",
     "detall": "YUCRO 35 Tr. 20/30 E",
     "cost": 131.8,
@@ -2333,7 +2333,7 @@
   },
   {
     "ean": "8447125166143",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "CACTUS I CRASSES",
     "nom_botanic": "YUCCA ROSTRATA",
     "detall": "YUCRO 10L Extra E",
     "cost": 27.99,
@@ -2344,7 +2344,7 @@
   },
   {
     "ean": "8429282068515",
-    "categoria": "SUGGERIMENTS",
+    "categoria": "ALTRES PLANTES",
     "nom_botanic": "ZANTEDESCHIA AETHIOPICA",
     "detall": "CALAS 15L",
     "cost": 22.5,
@@ -3049,7 +3049,7 @@
   {
     "ean": "8447125234125",
     "categoria": "PLANTA TEMPORADA",
-    "nom_botanic": "Athyriium niponicum 'Crested Surf'",
+    "nom_botanic": "Athyrium niponicum 'Crested Surf'",
     "detall": "ATCRE 2,5L E",
     "cost": 3.95,
     "pvp": 9.9,
@@ -3235,7 +3235,7 @@
   },
   {
     "ean": "8429282631276",
-    "categoria": "PLANTA TEMPORADA",
+    "categoria": "MIX",
     "nom_botanic": "Carex mix",
     "detall": "CARMX 14x14-2L MC",
     "cost": 2.52,
@@ -3621,7 +3621,7 @@
   {
     "ean": "8447125155550",
     "categoria": "PLANTA TEMPORADA",
-    "nom_botanic": "Digitalis pupurea 'Hanabee'",
+    "nom_botanic": "Digitalis purpurea 'Hanabee'",
     "detall": "DIGHA 2,5L",
     "cost": 3.4,
     "pvp": 8.5,
@@ -3984,7 +3984,7 @@
   {
     "ean": "8447125088681",
     "categoria": "PLANTA TEMPORADA",
-    "nom_botanic": "HELYCHRISUM PETIOLARE",
+    "nom_botanic": "Helichrysum PETIOLARE",
     "detall": "HELPE 5L",
     "cost": 6.97,
     "pvp": 14.9,
@@ -5193,7 +5193,7 @@
   },
   {
     "ean": "8429282810633",
-    "categoria": "PLANTA TEMPORADA",
+    "categoria": "CACTUS I CRASSES",
     "nom_botanic": "SENECIO 'Mandraliscae'",
     "detall": "SENMA 14",
     "cost": 3.65,
@@ -5204,7 +5204,7 @@
   },
   {
     "ean": "8429282827938",
-    "categoria": "PLANTA TEMPORADA",
+    "categoria": "CACTUS I CRASSES",
     "nom_botanic": "Senecio 'Ruby Necklace'",
     "detall": "SERNE 15 Penjador",
     "cost": 5.35,
@@ -5215,7 +5215,7 @@
   },
   {
     "ean": "8429282644566",
-    "categoria": "PLANTA TEMPORADA",
+    "categoria": "CACTUS I CRASSES",
     "nom_botanic": "SENECIO AQUARINE",
     "detall": "SENAQ 14",
     "cost": 3.65,
@@ -5226,7 +5226,7 @@
   },
   {
     "ean": "8429282926808",
-    "categoria": "PLANTA TEMPORADA",
+    "categoria": "CACTUS I CRASSES",
     "nom_botanic": "SENECIO AQUARINE",
     "detall": "SENAQ 2,5L Dry Paradise",
     "cost": 4.97,
@@ -5237,7 +5237,7 @@
   },
   {
     "ean": "8429282623196",
-    "categoria": "PLANTA TEMPORADA",
+    "categoria": "CACTUS I CRASSES",
     "nom_botanic": "SENECIO CEPHALOPHORUS Curio Cephalophorus",
     "detall": "SENCE 14",
     "cost": 3.65,
@@ -5248,7 +5248,7 @@
   },
   {
     "ean": "8429282004117",
-    "categoria": "PLANTA TEMPORADA",
+    "categoria": "CACTUS I CRASSES",
     "nom_botanic": "SENECIO CINERARIA 'SILVER DUST'",
     "detall": "CIMAR 10,5",
     "cost": 0.7,
@@ -5259,7 +5259,7 @@
   },
   {
     "ean": "8429282636325",
-    "categoria": "PLANTA TEMPORADA",
+    "categoria": "CACTUS I CRASSES",
     "nom_botanic": "Senecio crassissimus",
     "detall": "SENCR 14",
     "cost": 3.65,
@@ -5270,7 +5270,7 @@
   },
   {
     "ean": "8429282623189",
-    "categoria": "PLANTA TEMPORADA",
+    "categoria": "CACTUS I CRASSES",
     "nom_botanic": "SENECIO HIMALAYA",
     "detall": "SENHI 14",
     "cost": 3.65,
@@ -5281,7 +5281,7 @@
   },
   {
     "ean": "8429282827877",
-    "categoria": "PLANTA TEMPORADA",
+    "categoria": "CACTUS I CRASSES",
     "nom_botanic": "Senecio jacobsenii",
     "detall": "SENJA 15 Penjador",
     "cost": 5.35,
@@ -5292,7 +5292,7 @@
   },
   {
     "ean": "8429282623172",
-    "categoria": "PLANTA TEMPORADA",
+    "categoria": "CACTUS I CRASSES",
     "nom_botanic": "SENECIO KILIMANJARO",
     "detall": "SENKI 14",
     "cost": 3.65,
@@ -5303,7 +5303,7 @@
   },
   {
     "ean": "8429282644573",
-    "categoria": "PLANTA TEMPORADA",
+    "categoria": "MIX",
     "nom_botanic": "Senecio mix",
     "detall": "SENMI 14",
     "cost": 3.65,
@@ -5314,7 +5314,7 @@
   },
   {
     "ean": "8429282909184",
-    "categoria": "PLANTA TEMPORADA",
+    "categoria": "CACTUS I CRASSES",
     "nom_botanic": "Senecio rowleyanus",
     "detall": "SENRO 16 Penjador E",
     "cost": 7.52,
@@ -5666,7 +5666,7 @@
   },
   {
     "ean": "8429282880391",
-    "categoria": "PLANTA TEMPORADA",
+    "categoria": "MIX",
     "nom_botanic": "CULINARIA MIX",
     "detall": "CULMI TRIOH! J40 Chef E",
     "cost": 7.21,
@@ -5677,7 +5677,7 @@
   },
   {
     "ean": "8429282880377",
-    "categoria": "PLANTA TEMPORADA",
+    "categoria": "MIX",
     "nom_botanic": "CULINARIA MIX",
     "detall": "CULMI TRIOH! J40 Fresh E",
     "cost": 7.21,
@@ -5996,7 +5996,7 @@
   },
   {
     "ean": "8429282736179",
-    "categoria": "CACTUS I CRASSES",
+    "categoria": "MIX",
     "nom_botanic": "Aeonium mix",
     "detall": "AEOMI 14",
     "cost": 4.17,
@@ -6029,7 +6029,7 @@
   },
   {
     "ean": "8429282922688",
-    "categoria": "CACTUS I CRASSES",
+    "categoria": "MIX",
     "nom_botanic": "Agave mix",
     "detall": "AGAMX 40 Centre-Terrina E",
     "cost": 42.52,
@@ -6040,7 +6040,7 @@
   },
   {
     "ean": "8429282798399",
-    "categoria": "CACTUS I CRASSES",
+    "categoria": "MIX",
     "nom_botanic": "Agave mix",
     "detall": "AGAMX 20 Centre-Terrina E",
     "cost": 11.67,
@@ -6128,7 +6128,7 @@
   },
   {
     "ean": "8447125149610",
-    "categoria": "CACTUS I CRASSES",
+    "categoria": "MIX",
     "nom_botanic": "CACTUS MIX",
     "detall": "CACTU 10,5 Colección E",
     "cost": 3.98,
@@ -6139,7 +6139,7 @@
   },
   {
     "ean": "8429282450129",
-    "categoria": "CACTUS I CRASSES",
+    "categoria": "MIX",
     "nom_botanic": "CACTUS MIX",
     "detall": "CACTU Saf.20 FLOR ART 5,5 E",
     "cost": 13.45,
@@ -6150,7 +6150,7 @@
   },
   {
     "ean": "8429282976575",
-    "categoria": "CACTUS I CRASSES",
+    "categoria": "MIX",
     "nom_botanic": "CACTUS MIX",
     "detall": "CACTU 5,5 Pot Cover E",
     "cost": 0.67,
@@ -6161,7 +6161,7 @@
   },
   {
     "ean": "8429282865053",
-    "categoria": "CACTUS I CRASSES",
+    "categoria": "MIX",
     "nom_botanic": "CACTUS MIX",
     "detall": "CACTU Saf.20 Colors E",
     "cost": 11.72,
@@ -6172,7 +6172,7 @@
   },
   {
     "ean": "8429282067372",
-    "categoria": "CACTUS I CRASSES",
+    "categoria": "MIX",
     "nom_botanic": "CACTUS MIX",
     "detall": "CACTU 40 E",
     "cost": 168.5,
@@ -6183,7 +6183,7 @@
   },
   {
     "ean": "8447125255748",
-    "categoria": "CACTUS I CRASSES",
+    "categoria": "MIX",
     "nom_botanic": "CACTUS MIX",
     "detall": "CACTU 13 Injertos E",
     "cost": 3.86,
@@ -6194,7 +6194,7 @@
   },
   {
     "ean": "8429282865428",
-    "categoria": "CACTUS I CRASSES",
+    "categoria": "MIX",
     "nom_botanic": "CACTUS MIX",
     "detall": "CACTU Decor.Cristall Pera Tequila E",
     "cost": 10.96,
@@ -6205,7 +6205,7 @@
   },
   {
     "ean": "8429282430206",
-    "categoria": "CACTUS I CRASSES",
+    "categoria": "MIX",
     "nom_botanic": "CACTUS MIX",
     "detall": "CACTU 22 Centre-Terrina E",
     "cost": 10.85,
@@ -6216,7 +6216,7 @@
   },
   {
     "ean": "8429282469688",
-    "categoria": "CACTUS I CRASSES",
+    "categoria": "MIX",
     "nom_botanic": "CACTUS MIX",
     "detall": "CACTU 17 Etiqueta E",
     "cost": 8.55,
@@ -6227,7 +6227,7 @@
   },
   {
     "ean": "8429282865091",
-    "categoria": "CACTUS I CRASSES",
+    "categoria": "MIX",
     "nom_botanic": "CACTUS MIX",
     "detall": "CACTU Saf.06 (7,5cm) Flor Artificial E",
     "cost": 7.2,
@@ -6238,7 +6238,7 @@
   },
   {
     "ean": "8429282450136",
-    "categoria": "CACTUS I CRASSES",
+    "categoria": "MIX",
     "nom_botanic": "CACTUS MIX",
     "detall": "CACTU Saf.12 FLOR ART.8,5 E",
     "cost": 17.76,
@@ -6249,7 +6249,7 @@
   },
   {
     "ean": "8429282469671",
-    "categoria": "CACTUS I CRASSES",
+    "categoria": "MIX",
     "nom_botanic": "CACTUS MIX",
     "detall": "CACTU 13 Etiqueta E",
     "cost": 2.86,
@@ -6260,7 +6260,7 @@
   },
   {
     "ean": "8447125255731",
-    "categoria": "CACTUS I CRASSES",
+    "categoria": "MIX",
     "nom_botanic": "CACTUS MIX",
     "detall": "CACTU Saf.08 Injertos 8,5 E",
     "cost": 22.75,
@@ -6271,7 +6271,7 @@
   },
   {
     "ean": "8429282865435",
-    "categoria": "CACTUS I CRASSES",
+    "categoria": "MIX",
     "nom_botanic": "CACTUS MIX",
     "detall": "CACTU Decor.Cristall Lyon lumieres E",
     "cost": 10.96,
@@ -6282,7 +6282,7 @@
   },
   {
     "ean": "8429282022524",
-    "categoria": "CACTUS I CRASSES",
+    "categoria": "MIX",
     "nom_botanic": "CACTUS MIX",
     "detall": "CACTU Saf.20 E",
     "cost": 11.2,
@@ -6293,7 +6293,7 @@
   },
   {
     "ean": "8429282391309",
-    "categoria": "CACTUS I CRASSES",
+    "categoria": "MIX",
     "nom_botanic": "CACTUS MIX",
     "detall": "CACTU 13 E",
     "cost": 3.67,
@@ -6359,7 +6359,7 @@
   },
   {
     "ean": "8447125255755",
-    "categoria": "CACTUS I CRASSES",
+    "categoria": "MIX",
     "nom_botanic": "CRASAS MIX",
     "detall": "CRAMX 18 Penjador Composició E",
     "cost": 6.56,
@@ -8339,7 +8339,7 @@
   },
   {
     "ean": "8447125153204",
-    "categoria": "ARBUSTIVA",
+    "categoria": "INTERIOR",
     "nom_botanic": "CORDYLINE AUSTRALIS 'PASO DOBLE'",
     "detall": "COAPA 4,5L MC",
     "cost": 9.08,
@@ -8350,7 +8350,7 @@
   },
   {
     "ean": "8429282947377",
-    "categoria": "ARBUSTIVA",
+    "categoria": "INTERIOR",
     "nom_botanic": "CORDYLINE AUSTRALIS 'RED STAR'",
     "detall": "CORDY 4,5L MC",
     "cost": 9.22,
@@ -8361,7 +8361,7 @@
   },
   {
     "ean": "8447125075148",
-    "categoria": "ARBUSTIVA",
+    "categoria": "MIX",
     "nom_botanic": "Cordyline mix",
     "detall": "CORIX 4,5L MC",
     "cost": 9.13,
@@ -11419,7 +11419,7 @@
   },
   {
     "ean": "8447125297830",
-    "categoria": "ARBUSTIVA",
+    "categoria": "CACTUS I CRASSES",
     "nom_botanic": "YUCCA",
     "detall": "ELATA YUCEL 5L E",
     "cost": 9.32,
@@ -12288,7 +12288,7 @@
   },
   {
     "ean": "8429282117206",
-    "categoria": "PALMERES I PALMERIFORMES",
+    "categoria": "INTERIOR",
     "nom_botanic": "DRACAENA CONCINNA",
     "detall": "DRMAR 16 Tro.15/45 E",
     "cost": 8.2,
@@ -12299,7 +12299,7 @@
   },
   {
     "ean": "8429282005824",
-    "categoria": "PALMERES I PALMERIFORMES",
+    "categoria": "INTERIOR",
     "nom_botanic": "DRACAENA CONCINNA",
     "detall": "DRMAR 30 Tro15/30/60/90/120 E",
     "cost": 35.65,
@@ -12310,7 +12310,7 @@
   },
   {
     "ean": "8429282005855",
-    "categoria": "PALMERES I PALMERIFORMES",
+    "categoria": "INTERIOR",
     "nom_botanic": "DRACAENA CONCINNA",
     "detall": "DRMAR 20 Tro.15/30/60 E",
     "cost": 12.96,
@@ -12321,7 +12321,7 @@
   },
   {
     "ean": "8429282096938",
-    "categoria": "PALMERES I PALMERIFORMES",
+    "categoria": "INTERIOR",
     "nom_botanic": "DRACAENA CONCINNA",
     "detall": "DRMAR 22 Tro.15/30/60/90 E",
     "cost": 19.95,
@@ -12332,7 +12332,7 @@
   },
   {
     "ean": "8429282135149",
-    "categoria": "PALMERES I PALMERIFORMES",
+    "categoria": "INTERIOR",
     "nom_botanic": "DRACAENA CONCINNA",
     "detall": "DRMAR 25 Tro.15/45/75/120 E",
     "cost": 30.24,
@@ -12343,7 +12343,7 @@
   },
   {
     "ean": "8429282432521",
-    "categoria": "PALMERES I PALMERIFORMES",
+    "categoria": "INTERIOR",
     "nom_botanic": "DRACAENA CONCINNA",
     "detall": "DRMAR 22 Tro.15/45/75 E",
     "cost": 16.5,
@@ -12354,7 +12354,7 @@
   },
   {
     "ean": "8429282009488",
-    "categoria": "PALMERES I PALMERIFORMES",
+    "categoria": "INTERIOR",
     "nom_botanic": "DRACAENA CONCINNA",
     "detall": "DRMAR 14 Tro.10/30 E",
     "cost": 4.97,
@@ -12365,7 +12365,7 @@
   },
   {
     "ean": "8447125299889",
-    "categoria": "PALMERES I PALMERIFORMES",
+    "categoria": "INTERIOR",
     "nom_botanic": "DRACAENA CONCINNA",
     "detall": "DRMAR 22 Tro.15/30/45/75 E",
     "cost": 17.9,
@@ -12376,7 +12376,7 @@
   },
   {
     "ean": "8429282457814",
-    "categoria": "PALMERES I PALMERIFORMES",
+    "categoria": "INTERIOR",
     "nom_botanic": "DRACAENA DEREMENSIS 'JANET LIND'",
     "detall": "DRAJL 22 Tro.30/60/90 E",
     "cost": 38.95,
@@ -12387,7 +12387,7 @@
   },
   {
     "ean": "8429282932823",
-    "categoria": "PALMERES I PALMERIFORMES",
+    "categoria": "INTERIOR",
     "nom_botanic": "DRACAENA DEREMENSIS 'JANET LIND'",
     "detall": "DRAJL 22 Alç. 90 Ramif. E",
     "cost": 54.8,
@@ -12398,7 +12398,7 @@
   },
   {
     "ean": "8429282391941",
-    "categoria": "PALMERES I PALMERIFORMES",
+    "categoria": "INTERIOR",
     "nom_botanic": "DRACAENA DEREMENSIS 'JANET LIND'",
     "detall": "DRAJL 17 Tro.15/45 E",
     "cost": 14.05,
@@ -12409,7 +12409,7 @@
   },
   {
     "ean": "8429282432514",
-    "categoria": "PALMERES I PALMERIFORMES",
+    "categoria": "INTERIOR",
     "nom_botanic": "DRACAENA DEREMENSIS 'JANET LIND'",
     "detall": "DRAJL 25 Tro30/60/90/120 E",
     "cost": 48.6,
@@ -12420,7 +12420,7 @@
   },
   {
     "ean": "8429282362309",
-    "categoria": "PALMERES I PALMERIFORMES",
+    "categoria": "INTERIOR",
     "nom_botanic": "DRACAENA DEREMENSIS 'JANET LIND'",
     "detall": "DRAJL 20 Tro.15/30/60 E",
     "cost": 21.6,
@@ -12431,7 +12431,7 @@
   },
   {
     "ean": "8429282457883",
-    "categoria": "PALMERES I PALMERIFORMES",
+    "categoria": "INTERIOR",
     "nom_botanic": "DRACAENA FRAGRANS 'LEMON LIME'",
     "detall": "DRLLI 22 Tro.30/60/90 E",
     "cost": 37.8,
@@ -12596,7 +12596,7 @@
   },
   {
     "ean": "8429282932816",
-    "categoria": "PALMERES I PALMERIFORMES",
+    "categoria": "CACTUS I CRASSES",
     "nom_botanic": "YUCCA 'JUMBO'",
     "detall": "YUCJU 15L Tro.90 E",
     "cost": 48.6,
@@ -12607,7 +12607,7 @@
   },
   {
     "ean": "8429282932793",
-    "categoria": "PALMERES I PALMERIFORMES",
+    "categoria": "CACTUS I CRASSES",
     "nom_botanic": "YUCCA 'JUMBO'",
     "detall": "YUCJU 25 Tro.60 E",
     "cost": 37.8,
@@ -12618,7 +12618,7 @@
   },
   {
     "ean": "8429282351488",
-    "categoria": "PALMERES I PALMERIFORMES",
+    "categoria": "CACTUS I CRASSES",
     "nom_botanic": "YUCCA ELEPHANTIPES",
     "detall": "YUCCA 20 Tro.30/60 E",
     "cost": 12.96,
@@ -12629,7 +12629,7 @@
   },
   {
     "ean": "8447125304286",
-    "categoria": "PALMERES I PALMERIFORMES",
+    "categoria": "CACTUS I CRASSES",
     "nom_botanic": "YUCCA ELEPHANTIPES",
     "detall": "YUCCA 30L Copa E",
     "cost": 78.95,
@@ -12640,7 +12640,7 @@
   },
   {
     "ean": "8429282088537",
-    "categoria": "PALMERES I PALMERIFORMES",
+    "categoria": "CACTUS I CRASSES",
     "nom_botanic": "YUCCA ELEPHANTIPES",
     "detall": "YUCCA 22 Tro.30/60/90 E",
     "cost": 21.6,
@@ -12651,7 +12651,7 @@
   },
   {
     "ean": "8429282114182",
-    "categoria": "PALMERES I PALMERIFORMES",
+    "categoria": "CACTUS I CRASSES",
     "nom_botanic": "YUCCA ELEPHANTIPES",
     "detall": "YUCCA 25 Tro30/60/90/120 E",
     "cost": 40.75,
@@ -12887,8 +12887,8 @@
     "detall": "LIMON LLIMO 27 MC Copa 120 E",
     "cost": 29.95,
     "pvp": 62.9,
-    "imatge": "img/plantes/8447125256059.jpg",
-    "nom_comu": "Citrus",
+    "imatge": "",
+    "nom_comu": "Llimoner",
     "revisada": true
   },
   {
@@ -12899,7 +12899,7 @@
     "cost": 107.0,
     "pvp": 224.9,
     "imatge": "img/plantes/8429282647512.jpg",
-    "nom_comu": "Citrus Sinensis",
+    "nom_comu": "Taronger",
     "revisada": true
   },
   {
@@ -15445,7 +15445,7 @@
   },
   {
     "ean": "8447125255847",
-    "categoria": "FRUITERS",
+    "categoria": "INTERIOR",
     "nom_botanic": "Sarracenia sp.",
     "detall": "SARRA 8,5 E",
     "cost": 5.41,

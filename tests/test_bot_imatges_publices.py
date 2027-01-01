@@ -1,3 +1,6 @@
+import csv
+import os
+import tempfile
 import unittest
 from unittest.mock import MagicMock, patch
 
@@ -100,11 +103,46 @@ class BuscarImatgeRepresentativaTests(unittest.TestCase):
     @patch("bot_imatges_publices.buscar_imatge_gbif", return_value=None)
     @patch("bot_imatges_publices.buscar_imatge_inaturalist", return_value=None)
     @patch("bot_imatges_publices.buscar_imatge_commons", return_value=None)
-    def test_does_not_search_generic_mix_names_as_genera(self, commons, _inat, _gbif):
+    def test_does_not_search_generic_mix_names(self, commons, _inat, _gbif):
         image = bot_imatges_publices.buscar_imatge_publica("CRASAS MIX")
 
         self.assertIsNone(image)
-        commons.assert_called_once_with("CRASAS MIX")
+        commons.assert_not_called()
+
+    @patch("bot_imatges_publices.requests.get")
+    def test_rejects_animal_photo_matching_a_plant_genus_name(self, get):
+        response = MagicMock()
+        response.json.return_value = {
+            "query": {
+                "pages": {
+                    "1": {
+                        "title": "File:Citrus fiddler crab (Austruca citrus).jpg",
+                        "imageinfo": [{
+                            "url": "https://example.org/crab.jpg",
+                            "thumburl": "https://example.org/crab-thumb.jpg",
+                            "extmetadata": {
+                                "ImageDescription": {"value": "Austruca citrus, a fiddler crab"},
+                                "LicenseShortName": {"value": "CC BY 4.0"},
+                                "Artist": {"value": "Photographer"},
+                            },
+                        }],
+                    },
+                },
+            },
+        }
+        get.return_value = response
+
+        self.assertIsNone(bot_imatges_publices.buscar_imatge_commons("Citrus"))
+        self.assertEqual(get.call_count, 2)
+
+    def test_resolves_a_generic_citrus_name_from_its_viver_description(self):
+        self.assertEqual(
+            bot_imatges_publices.nom_per_cercar_imatge({
+                "nom_botanic": "CITRUS",
+                "detall": "LIMON LLIMO 25 Limonero Eureka E",
+            }),
+            "Citrus limon",
+        )
 
     @patch("bot_imatges_publices.buscar_imatge_gbif", return_value=None)
     @patch("bot_imatges_publices.buscar_imatge_inaturalist", return_value=None)
@@ -127,6 +165,43 @@ class BuscarImatgeRepresentativaTests(unittest.TestCase):
             [call.args[0] for call in commons.call_args_list],
             ["Achyranthes carminata", "Achyranthes", "Achyranthes panache"],
         )
+
+
+class LlistatImatgesPendentsTests(unittest.TestCase):
+    def test_writes_catalog_entries_without_existing_images(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            report_path = os.path.join(tmp, "llistat.csv")
+            with patch.object(bot_imatges_publices, "DIR_PENDENTS", tmp), patch.object(
+                bot_imatges_publices, "RUTA_IMATGES_PENDENTS", report_path
+            ):
+                bot_imatges_publices.generar_llistat_imatges_pendents([
+                    {"ean": "123", "nom_botanic": "Citrus limon", "imatge": ""},
+                    {"ean": "456", "nom_botanic": "Mentha spicata", "imatge": "missing.jpg"},
+                    {"ean": "789", "nom_botanic": "Rosa canina", "imatge": ""},
+                ])
+
+            with open(report_path, encoding="utf-8", newline="") as f:
+                rows = list(csv.DictReader(f))
+            self.assertEqual([row["ean"] for row in rows], ["123", "456", "789"])
+
+    def test_moves_rejected_files_to_the_review_folder_and_records_reason(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            photos = os.path.join(tmp, "photos")
+            rejected = os.path.join(tmp, "rejected")
+            os.makedirs(photos)
+            source = os.path.join(photos, "123.jpg")
+            with open(source, "wb") as f:
+                f.write(b"discarded")
+            with patch.object(bot_imatges_publices, "DIR_FOTOS", photos), patch.object(
+                bot_imatges_publices, "DIR_DESCARTADES", rejected
+            ):
+                bot_imatges_publices.enviar_a_descartades("123", "Not the same species")
+
+            self.assertFalse(os.path.exists(source))
+            with open(os.path.join(rejected, "123.jpg"), "rb") as f:
+                self.assertEqual(f.read(), b"discarded")
+            with open(os.path.join(rejected, "123.txt"), encoding="utf-8") as f:
+                self.assertEqual(f.read().strip(), "Not the same species")
 
 
 if __name__ == "__main__":
