@@ -17,3 +17,14 @@ com a disponibles, però resten a l'històric amb les seves dades i imatges. El 
 només les plantes del PDF actual; activa «Mostrar també fitxes no disponibles» per consultar l'històric.
 Les fitxes històriques no es poden afegir a la comanda. La data «darrera disponibilitat» només es registra
 per a plantes observades en una importació nova; per a les fitxes prèvies a aquesta funció pot ser desconeguda.
+
+## Article botànic mensual
+
+El workflow **Esborrany mensual de ciència botànica** s'executa el primer dia de cada mes i també es pot
+llançar manualment des de **Actions** amb un període `AAAA-MM`. Cerca estudis de botànica i horticultura a
+PubMed publicats durant el mes indicat, els resumeix en català amb Gemini i crea un esquema SVG original.
+Cal configurar `GOOGLE_API_KEY` com a secret d'Actions; `GEMINI_TEXT_MODEL` és una variable opcional.
+
+El workflow obre un PR en esborrany, no publica directament. Revisa el resum, les cites, el text i el gràfic;
+només en fusionar el PR apareixerà a **Revista i Guies**. L'esquema es genera a partir de les idees clau de
+l'article i no reutilitza imatges dels editors.
