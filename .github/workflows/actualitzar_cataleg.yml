@@ -29,7 +29,7 @@ jobs:
 
       - name: Instal·lar dependències i navegador
         run: |
-          pip install requests pdfplumber playwright
+          pip install -r requirements.txt
           playwright install chromium
 
       - name: Netejar fotos antigues si s'ha sol·licitat

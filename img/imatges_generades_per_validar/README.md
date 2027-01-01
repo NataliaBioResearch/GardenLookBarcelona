@@ -2,6 +2,7 @@
 
 El catàleg setmanal pot generar una imatge de referència amb Gemini per cada
 producte sense imatge verificable. Revisa el nom/EAN amb `data/imatges_generades.json`.
+Cada imatge pendent porta una marca d'aigua amb el nom Garden Look Barcelona.
 
 - Per validar-la, mou `EAN.png` o `EAN.jpg` a `img/imatges_generades_validades/`.
 - Per rebutjar-la, mou-la a `img/imatges_descartades/ia/`.

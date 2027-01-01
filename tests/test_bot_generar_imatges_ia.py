@@ -3,7 +3,10 @@ import os
 import shutil
 import tempfile
 import unittest
+from io import BytesIO
 from unittest.mock import MagicMock, patch
+
+from PIL import Image
 
 import bot_generar_imatges_ia
 
@@ -47,6 +50,38 @@ class ParseGeneratedImageTests(unittest.TestCase):
             bot_generar_imatges_ia.descodificar_imatge_generada(image_data),
             (image_bytes, ".png"),
         )
+
+    def test_adds_the_brand_watermark_to_generated_image_pixels(self):
+        original = BytesIO()
+        Image.new("RGB", (320, 240), "white").save(original, format="PNG")
+
+        watermarked = bot_generar_imatges_ia.afegir_marca_aigua(
+            original.getvalue(), ".png"
+        )
+
+        with Image.open(BytesIO(watermarked)) as image:
+            self.assertEqual(image.format, "PNG")
+            self.assertEqual(image.size, (320, 240))
+            self.assertNotEqual(
+                image.getpixel((image.width - 15, image.height - 15)),
+                (255, 255, 255, 255),
+            )
+
+    def test_preserves_jpeg_format_when_adding_the_brand_watermark(self):
+        original = BytesIO()
+        Image.new("RGB", (320, 240), "white").save(original, format="JPEG")
+
+        watermarked = bot_generar_imatges_ia.afegir_marca_aigua(
+            original.getvalue(), ".jpg"
+        )
+
+        with Image.open(BytesIO(watermarked)) as image:
+            self.assertEqual(image.format, "JPEG")
+            self.assertEqual(image.size, (320, 240))
+            self.assertNotEqual(
+                image.getpixel((image.width - 15, image.height - 15)),
+                (255, 255, 255),
+            )
 
     @patch("bot_generar_imatges_ia.requests.post")
     def test_sends_the_key_in_a_header_and_uses_the_catalog_prompt(self, post):

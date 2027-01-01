@@ -2,3 +2,4 @@ playwright
 pdfplumber
 beautifulsoup4
 requests
+Pillow>=10.1.0

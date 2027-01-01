@@ -5,8 +5,10 @@ import os
 import re
 import time
 from datetime import datetime, timezone
+from io import BytesIO
 
 import requests
+from PIL import Image, ImageDraw, ImageFont
 
 RUTES_CATALEG = ("data/cataleg.json", "data/cataleg_anterior.json")
 RUTA_ESTATS = "data/imatges_generades.json"
@@ -17,6 +19,7 @@ MODEL_PER_DEFECTE = "gemini-2.5-flash-image"
 API_GENERATIVE_LANGUAGE = "https://generativelanguage.googleapis.com/v1beta/models"
 EXTENSIONS_PERMESES = {".png", ".jpg", ".jpeg"}
 ESTATS_REVISATS = {"pendent", "validada", "rebutjada"}
+MARCA_AIGUA = "GARDEN LOOK BARCELONA"
 
 
 def llegir_json(path, valor_per_defecte):
@@ -103,6 +106,54 @@ def descodificar_imatge_generada(response_data):
     raise ValueError("Gemini no ha retornat cap imatge a la resposta.")
 
 
+def afegir_marca_aigua(image_bytes, extensio):
+    with Image.open(BytesIO(image_bytes)) as original:
+        imatge = original.convert("RGBA")
+
+    amplada, alcada = imatge.size
+    mida_base = min(amplada, alcada)
+    marge = max(4, round(mida_base * 0.025))
+    padding = max(4, round(mida_base * 0.015))
+    mida_font = max(8, min(36, round(mida_base * 0.035)))
+    font = ImageFont.load_default(size=mida_font)
+    capa_marca = Image.new("RGBA", imatge.size, (0, 0, 0, 0))
+    dibuix = ImageDraw.Draw(capa_marca)
+    caixa_text = dibuix.textbbox((0, 0), MARCA_AIGUA, font=font)
+    ample_text = caixa_text[2] - caixa_text[0]
+    alt_text = caixa_text[3] - caixa_text[1]
+
+    while ample_text + 2 * padding > amplada - 2 * marge and mida_font > 8:
+        mida_font -= 1
+        font = ImageFont.load_default(size=mida_font)
+        caixa_text = dibuix.textbbox((0, 0), MARCA_AIGUA, font=font)
+        ample_text = caixa_text[2] - caixa_text[0]
+        alt_text = caixa_text[3] - caixa_text[1]
+
+    ample_caixa = ample_text + 2 * padding
+    alt_caixa = alt_text + 2 * padding
+    esquerra = max(0, amplada - marge - ample_caixa)
+    superior = max(0, alcada - marge - alt_caixa)
+    dibuix.rounded_rectangle(
+        (esquerra, superior, esquerra + ample_caixa, superior + alt_caixa),
+        radius=max(3, alt_caixa // 3),
+        fill=(22, 48, 32, 190),
+    )
+    dibuix.text(
+        (esquerra + padding - caixa_text[0], superior + padding - caixa_text[1]),
+        MARCA_AIGUA,
+        font=font,
+        fill=(255, 255, 255, 245),
+    )
+    imatge = Image.alpha_composite(imatge, capa_marca)
+
+    sortida = BytesIO()
+    if extensio == ".jpg":
+        imatge.convert("RGB").save(sortida, format="JPEG", quality=95, optimize=True)
+    else:
+        imatge.save(sortida, format="PNG", optimize=True)
+    return sortida.getvalue()
+
+
 def generar_imatge(planta, api_key, model):
     endpoint = f"{API_GENERATIVE_LANGUAGE}/{model}:generateContent"
     response = requests.post(
@@ -157,6 +208,7 @@ def executar():
             continue
 
         contingut, extensio = generar_imatge(planta, api_key, model)
+        contingut = afegir_marca_aigua(contingut, extensio)
         path = os.path.join(DIR_PENDENTS, ean + extensio)
         with open(path, "wb") as f:
             f.write(contingut)
