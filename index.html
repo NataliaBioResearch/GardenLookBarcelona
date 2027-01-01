@@ -598,9 +598,11 @@
     <div id="zona-cataleg">
       <div class="assistent-ubicacio">
         <div class="grup-ubicacions">
-          <span>🧭 Ubicació:</span>
-          <button class="btn-ubicacio" data-ubicacio="SOL" aria-pressed="false" onclick="alternarFiltreUbicacio('SOL', this)">☀️ Ple sol / Balcó</button>
-          <button class="btn-ubicacio" data-ubicacio="INTERIOR" aria-pressed="false" onclick="alternarFiltreUbicacio('INTERIOR', this)">🛋️ Interior</button>
+          <span>🧭 Ubicació (pots triar-ne més d'una):</span>
+          <button class="btn-ubicacio actiu" data-ubicacio="TOT" aria-pressed="true" onclick="alternarFiltreUbicacio('TOT', this)">Totes</button>
+          <button class="btn-ubicacio" data-ubicacio="PLE_SOL" aria-pressed="false" onclick="alternarFiltreUbicacio('PLE_SOL', this)">☀️ Ple sol / Balcó</button>
+          <button class="btn-ubicacio" data-ubicacio="SOL_SEMIOMBRA" aria-pressed="false" onclick="alternarFiltreUbicacio('SOL_SEMIOMBRA', this)">⛅ Sol / semiombra</button>
+          <button class="btn-ubicacio" data-ubicacio="INTERIOR" aria-pressed="false" onclick="alternarFiltreUbicacio('INTERIOR', this)">🛋️ Interior lluminós</button>
           <button class="btn-ubicacio" data-ubicacio="RESISTENT" aria-pressed="false" onclick="alternarFiltreUbicacio('RESISTENT', this)">🛡️ Principiants</button>
           <button class="btn-ubicacio" data-ubicacio="MASCOTES" aria-pressed="false" onclick="alternarFiltreUbicacio('MASCOTES', this)">🐾 Pet Friendly</button>
         </div>
@@ -1210,6 +1212,26 @@
     return "🌱";
   }
 
+  function obtenirEtiquetaCategoria(categoria) {
+    const normalitzada = normalitzarText(categoria);
+    return ["PLANTA TEMPORADA", "PLANTAS MOTORAS"].includes(normalitzada)
+      ? "PLANTA DE TEMPORADA"
+      : categoria;
+  }
+
+  function obtenirExposicio(planta) {
+    const text = normalitzarText(
+      (planta.nom_botanic || "") + " " + (planta.categoria || "") + " " + (planta.detall || "")
+    );
+    if (text.includes("INTERIOR") || text.includes("MONSTERA") || text.includes("FICUS") || text.includes("CALATHEA") || text.includes("SPATHIPHYLLUM")) {
+      return "INTERIOR";
+    }
+    if (text.includes("CACTUS") || text.includes("MEDITERR") || text.includes("AROM") || text.includes("LAVANDULA") || text.includes("ROSMARINUS")) {
+      return "PLE_SOL";
+    }
+    return "SOL_SEMIOMBRA";
+  }
+
   function obtenirClauBotanica(planta) {
     const nomOriginal = (planta.nom_botanic || "").trim();
     if (!nomOriginal) return "ean:" + planta.ean;
@@ -1280,9 +1302,10 @@
       (planta.nom_botanic || "") + " " + (planta.categoria || "") + " " + (planta.detall || "")
     );
     const etiquetes = [];
-    if (text.includes("INTERIOR") || text.includes("MONSTERA") || text.includes("FICUS") || text.includes("CALATHEA") || text.includes("SPATHIPHYLLUM")) {
+    const exposicio = obtenirExposicio(planta);
+    if (exposicio === "INTERIOR") {
       etiquetes.push("🏠 Interior lluminós");
-    } else if (text.includes("CACTUS") || text.includes("MEDITERR") || text.includes("AROM") || text.includes("LAVANDULA") || text.includes("ROSMARINUS")) {
+    } else if (exposicio === "PLE_SOL") {
       etiquetes.push("☀️ Ple sol");
     } else {
       etiquetes.push("⛅ Sol / semiombra");
@@ -1498,7 +1521,7 @@
         badge + blocVisual +
         '<div class="targeta-cos">' +
           '<div>' +
-            '<span class="etiqueta">' + p.categoria + '</span>' +
+            '<span class="etiqueta">' + obtenirEtiquetaCategoria(p.categoria) + '</span>' +
             (mides > 1 ? ' <span class="badge-mides">📐 ' + mides + ' mides</span>' : '') +
             '<h3>' + nomMostrar + '</h3>' +
             (p.nom_botanic ? '<p style="font-size:0.82rem; color:var(--gris); font-style:italic;">' + p.nom_botanic + '</p>' : '') +
@@ -1594,7 +1617,7 @@
       const boto = document.createElement("button");
       boto.type = "button";
       boto.className = "btn-ubicacio";
-      boto.textContent = obtenirIconaCategoria(categoria) + " " + categoria;
+      boto.textContent = obtenirIconaCategoria(categoria) + " " + obtenirEtiquetaCategoria(categoria);
       boto.setAttribute("aria-pressed", "false");
       boto.addEventListener("click", () => alternarFiltreTipus(categoria, boto));
       contenidor.appendChild(boto);
@@ -1616,15 +1639,19 @@
   }
 
   function alternarFiltreUbicacio(ubicacio, boto) {
-    if (filtresUbicacio.has(ubicacio)) {
+    if (ubicacio === "TOT") {
+      filtresUbicacio.clear();
+    } else if (filtresUbicacio.has(ubicacio)) {
       filtresUbicacio.delete(ubicacio);
-      boto.classList.remove("actiu");
-      boto.setAttribute("aria-pressed", "false");
     } else {
       filtresUbicacio.add(ubicacio);
-      boto.classList.add("actiu");
-      boto.setAttribute("aria-pressed", "true");
     }
+    document.querySelectorAll("[data-ubicacio]").forEach(botoUbicacio => {
+      const filtre = botoUbicacio.dataset.ubicacio;
+      const actiu = filtre === "TOT" ? filtresUbicacio.size === 0 : filtresUbicacio.has(filtre);
+      botoUbicacio.classList.toggle("actiu", actiu);
+      botoUbicacio.setAttribute("aria-pressed", String(actiu));
+    });
     desactivarFiltreRapid();
     filtrarCataleg(true);
   }
@@ -1647,10 +1674,14 @@
 
   function coincideixAmbUbicacio(planta, ubicacio) {
     const categoria = normalitzarText(planta.categoria);
+    if (ubicacio === "PLE_SOL") return obtenirExposicio(planta) === "PLE_SOL";
     if (ubicacio === "SOL") {
       return ["AROMATICA", "CACTUS", "ARBUSTIVA", "BAIX REQUERIMENT", "TEMPORADA", "FRUITERS", "ARBRES"].some(k => categoria.includes(k));
     }
-    if (ubicacio === "INTERIOR") return categoria.includes("INTERIOR");
+    if (ubicacio === "SOL_SEMIOMBRA") {
+      return obtenirExposicio(planta) === "SOL_SEMIOMBRA";
+    }
+    if (ubicacio === "INTERIOR") return obtenirExposicio(planta) === "INTERIOR";
     if (ubicacio === "RESISTENT") {
       return ["CACTUS", "BAIX REQUERIMENT", "AROMATICA", "GRAMINIES"].some(k => categoria.includes(k));
     }
@@ -1760,7 +1791,7 @@
         '<div>' +
           '<div style="font-size:1.5rem; margin-bottom:4px;">' + obtenirIconaCategoria(p.categoria) + '</div>' +
           '<strong>' + nomMostrar + '</strong>' +
-          '<span style="color:#666; font-size:0.7rem; display:block;">' + p.categoria + '</span>' +
+          '<span style="color:#666; font-size:0.7rem; display:block;">' + obtenirEtiquetaCategoria(p.categoria) + '</span>' +
         '</div>' +
         '<div class="mini-sug-peu">' +
           '<span style="font-weight:700; color:var(--verd-fosc);">' + preuTxt + ' €</span>' +
@@ -1905,7 +1936,7 @@
       const nomMostrar = p.nom_comu || p.nom_botanic;
       const obj = JSON.stringify({ ean: p.ean, nom: nomMostrar, pvp: p.pvp }).replace(/"/g, "&quot;");
       return '<div class="mini-sug">' +
-        '<div><strong>' + nomMostrar + '</strong><span style="color:#666; font-size:0.72rem; display:block;">' + p.categoria + '</span></div>' +
+        '<div><strong>' + nomMostrar + '</strong><span style="color:#666; font-size:0.72rem; display:block;">' + obtenirEtiquetaCategoria(p.categoria) + '</span></div>' +
         '<div class="mini-sug-peu">' +
           '<span style="font-weight:700; color:var(--verd-fosc);">' + Number(p.pvp).toFixed(2).replace(".", ",") + ' €</span>' +
           '<button class="btn-mini-afegir" onclick="afegirCarreto(' + obj + ', this)">+ Afegir</button>' +

@@ -14,7 +14,7 @@ class ClassificarCategoriaTests(unittest.TestCase):
     def test_reclassifies_legacy_categories_and_mix(self):
         self.assertEqual(
             bot_corma.classificar_categoria_reial("VIOLA CORNUTA", "PLANTAS MOTORAS"),
-            "PLANTA TEMPORADA",
+            "PLANTA DE TEMPORADA",
         )
         self.assertEqual(
             bot_corma.classificar_categoria_reial("COMPOSICIÓN MIX NAVIDAD", "SUGGERIMENTS"),

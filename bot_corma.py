@@ -171,7 +171,7 @@ def classificar_categoria_reial(nom_botanic, cat_original):
     if any(k in nb for k in ["DRACAENA", "CORDYLINE", "DIONAEA", "NEPENTHES", "SARRACENIA", "DROSERA"]):
         return "INTERIOR"
     if categoria == "PLANTAS MOTORAS":
-        return "PLANTA TEMPORADA"
+        return "PLANTA DE TEMPORADA"
     if categoria == "SUGGERIMENTS":
         if any(k in nb for k in ["CITRUS", "FRAGARIA", "MALUS", "PRUNUS", "RIBES", "VACCINIUM", "OLEA"]):
             return "FRUITERS"
