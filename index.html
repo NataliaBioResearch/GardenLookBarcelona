@@ -604,7 +604,7 @@
     <div id="zona-cataleg">
       <div class="assistent-ubicacio">
         <div class="grup-ubicacions">
-          <span>🧭 Ubicació (pots triar-ne més d'una):</span>
+          <span>🧭 Ubicació (multi-selecció):</span>
           <button class="btn-ubicacio actiu" data-ubicacio="TOT" aria-pressed="true" onclick="alternarFiltreUbicacio('TOT', this)">Totes</button>
           <button class="btn-ubicacio" data-ubicacio="PLE_SOL" aria-pressed="false" onclick="alternarFiltreUbicacio('PLE_SOL', this)">☀️ Ple sol / Balcó</button>
           <button class="btn-ubicacio" data-ubicacio="SOL_SEMIOMBRA" aria-pressed="false" onclick="alternarFiltreUbicacio('SOL_SEMIOMBRA', this)">⛅ Sol / semiombra</button>
@@ -625,10 +625,28 @@
       </div>
 
       <div class="grup-tipus-planta">
-        <span>🌿 Tipus de planta:</span>
+        <span>🌿 Categoria:</span>
         <div id="filtres-tipus" class="grup-ubicacions"></div>
       </div>
-      <p style="font-size:0.78rem; color:var(--gris); margin:-0.45rem 0 0.8rem;">Pots seleccionar diverses opcions d'ubicació i de tipus alhora.</p>
+
+      <div class="grup-tipus-planta">
+        <span>💧 Reg:</span>
+        <div id="filtres-reg" class="grup-ubicacions">
+          <button class="btn-ubicacio" data-reg="baix" aria-pressed="false" onclick="alternarFiltreReg('baix', this)">💧 Reg baix / Espaiat</button>
+          <button class="btn-ubicacio" data-reg="moderat" aria-pressed="false" onclick="alternarFiltreReg('moderat', this)">💧 Reg moderat / Regular</button>
+        </div>
+      </div>
+
+      <div class="grup-tipus-planta">
+        <span>☀️ Llum:</span>
+        <div id="filtres-llum" class="grup-ubicacions">
+          <button class="btn-ubicacio" data-llum="sol" aria-pressed="false" onclick="alternarFiltreLlum('sol', this)">☀️ Sol directe</button>
+          <button class="btn-ubicacio" data-llum="indirecta" aria-pressed="false" onclick="alternarFiltreLlum('indirecta', this)">⛅ Llum indirecta / Semiombra</button>
+          <button class="btn-ubicacio" data-llum="interior" aria-pressed="false" onclick="alternarFiltreLlum('interior', this)">🛋️ Interior</button>
+        </div>
+      </div>
+
+      <p style="font-size:0.78rem; color:var(--gris); margin:-0.45rem 0 0.8rem;">Pots combinar múltiples filtres d'ubicació, categoria, reg i llum alhora.</p>
 
       <div class="filtres-rapids">
         <button class="chip-filtre" aria-pressed="false" onclick="filtreRapid('FAVORITS', this)">❤️ Favorits (<span id="comptador-favs">0</span>)</button>
@@ -646,11 +664,11 @@
     <div class="banner-estat">
       <strong>✨ Transformació integral en una sola entrega (150 € — Transport inclòs):</strong> Cada lot inclou entre 10 i 18 plantes grans seleccionades amb rigor al viver, transport propi VIP inclòs i pagament al rebre-les. <em>(Clica qualsevol imatge per ampliar el pòster complet)</em>.
     </div>
-    <div class="banner-lot-mida">
-      <strong>🎨 Crea el teu Lot a Mida de 150 €</strong>
-      <p>Tria les plantes que prefereixis al catàleg setmanal. En arribar als 150 €, el transport propi VIP queda inclòs.</p>
-      <button class="btn-afegir" style="margin-top:0.65rem;" onclick="iniciarLotAMida()">🚀 Començar el meu Lot a Mida</button>
-      <div id="estat-lot-mida" style="margin-top:0.75rem; display:none;"></div>
+    <div class="banner-lot-mida" style="position: sticky; top: 4.5rem; z-index: 95; box-shadow: 0 4px 16px rgba(0,0,0,0.08); background: linear-gradient(135deg, #eaf3ed, #fdf8ee); border: 2px solid var(--verd-mig);">
+      <strong>🎨 Crea el teu Lot a Mida (Sempre a la vista)</strong>
+      <p style="margin: 0.3rem 0; font-size: 0.9rem;"><strong>Què és un lot a mida?</strong> És un paquet personalitzat on tu tries lliurement les plantes que vulguis del catàleg setmanal fins assolir els <strong>150 €</strong>. Així aconsegueixes exactament el que necessites per al teu jardí o terrassa amb el <strong>transport propi VIP inclòs</strong> a Barcelona, Maresme i Girona, pagant només en rebre-ho.</p>
+      <button class="btn-afegir" style="margin-top:0.65rem;" onclick="iniciarLotAMida()">🚀 Començar / Gestionar el meu Lot a Mida</button>
+      <div id="estat-lot-mida" style="margin-top:0.75rem; display:block;"></div>
     </div>
     <div class="graella" id="graella-lots"></div>
   </section>
@@ -1084,6 +1102,8 @@
   let limitsVisibles = 24;
   const filtresUbicacio = new Set();
   const filtresTipus = new Set();
+  const filtresReg = new Set();
+  const filtresLlum = new Set();
   let nomesFavorits = false;
   let incloureNoDisponibles = false;
   let modeLotAMida = false;
@@ -1147,10 +1167,16 @@
     document.getElementById("visor-img").classList.add("obert");
   }
 
-  function compartirPlanta(nom, preu) {
-    const text = "🌿 Mira aquesta planta de Garden Look Barcelona: *" + nom + "* (" + preu + " €). La pots veure al seu catàleg aquí: " + window.location.href;
-    const url = "https://wa.me" + "/?text=" + encodeURIComponent(text);
-    window.open(url, "_blank");
+  function consultarPlantaWhatsApp(nom, preu) {
+    const telefon = atob(TELEFON_B64);
+    const msg = "Hola Garden Look Barcelona! Tinc dubtes sobre la planta *" + nom + "* (" + preu + " €) que he vist al vostre catàleg. Em podeu donar més informació o consells de cura?";
+    window.open("https://wa.me/" + telefon + "?text=" + encodeURIComponent(msg), "_blank");
+  }
+
+  function consultarPlantaCorreu(nom, preu) {
+    const assumpte = "Consulta sobre la planta: " + nom;
+    const cos = "Hola Garden Look Barcelona,\n\nTinc dubtes sobre la planta " + nom + " (" + preu + " €) del vostre catàleg setmanal.\n\nEm podríeu indicar disponibilitat o consells de cura?\n\nGràcies!";
+    window.open("mailto:gardenlookbarcelona@gmail.com?subject=" + encodeURIComponent(assumpte) + "&body=" + encodeURIComponent(cos), "_blank");
   }
 
   function consultaRapidaWhatsApp() {
@@ -1483,8 +1509,8 @@
     contenidor.innerHTML = llista.map(p => {
       const nomMostrar = p.nom_comu || p.nom || p.nom_botanic;
       const detallNet = formatarDetallViver(p.detall);
-      const disponibles = variantsDisponibles(p);
-      const noDisponible = esSetmanal && disponibles.length === 0;
+      const variantsValides = variantsDisponibles(p);
+      const noDisponible = esSetmanal && variantsValides.length === 0;
       const segellMascotes = (esSetmanal && esPetFriendly(p)) ? " • 🐾 Pet Friendly" : "";
       const subtitol = (p.nom_comu ? p.nom_botanic + " • " + (p.descripcio || detallNet) : p.descripcio || detallNet) + segellMascotes;
       const dataDarreraDisponibilitat = p.darrera_disponibilitat
@@ -1493,8 +1519,11 @@
       const infoDisponibilitat = noDisponible
         ? '<p class="detall">Darrera presència al catàleg: ' + dataDarreraDisponibilitat + '</p>'
         : "";
-      const preuTxt = Number(p.pvp).toFixed(2).replace(".", ",");
-      const obj = JSON.stringify({ ean: p.ean, nom: nomMostrar, pvp: p.pvp }).replace(/"/g, "&quot;");
+      const preuMinim = p.variants && p.variants.length
+        ? Math.min(...p.variants.map(v => Number(v.pvp) || 0))
+        : Number(p.pvp);
+      const preuTxt = preuMinim.toFixed(2).replace(".", ",");
+      const obj = JSON.stringify({ ean: p.ean, nom: nomMostrar, pvp: preuMinim }).replace(/"/g, "&quot;");
       const nomSegur = nomMostrar.replace(/'/g, "\\'");
       const badge = esSetmanal
         ? (noDisponible
@@ -1502,17 +1531,32 @@
           : '<span class="badge-urgencia">⏳ Només fins dilluns</span>')
         : '';
       const corIcona = favorits.has(p.ean) ? "❤️" : "🤍";
-      const iconaCat = obtenirIconaCategoria(p.categoria);
       const mides = esSetmanal && p.variants
-        ? (incloureNoDisponibles ? p.variants.length : disponibles.length)
+        ? (incloureNoDisponibles ? p.variants.length : variantsValides.length)
         : 1;
       const clima = esSetmanal ? obtenirIconesClima(p) : "";
       const esProducteHort = PRODUCTES_HORT.some(producte => producte.ean === p.ean);
       const nomSegurJS = String(p.ean || "").replace(/\\/g, "\\\\").replace(/'/g, "\\'");
+      
+      let selectorVariantsHtml = "";
+      if (esSetmanal && p.variants && p.variants.length > 0) {
+        const llistaVariants = incloureNoDisponibles ? p.variants : variantsValides;
+        if (llistaVariants.length > 1) {
+          selectorVariantsHtml = '<select class="selector-variant" onchange="actualitzarPreuTargeta(this)">' +
+            llistaVariants.map(v => {
+              const textVar = (v.detall || v.nom || "Format estàndard") + " — " + Number(v.pvp).toFixed(2).replace(".", ",") + " €" + (v.disponible === false ? " (No disponible)" : "");
+              const dadesVar = JSON.stringify({ ean: v.ean, nom: nomMostrar + " (" + (v.detall || "Estàndard") + ")", pvp: v.pvp }).replace(/"/g, "&quot;");
+              return '<option value="' + dadesVar + '">' + textVar + '</option>';
+            }).join("") +
+          '</select>';
+        }
+      }
+
+      const preuRenderitzat = 'Des de ' + preuTxt + ' €';
       const accioPrincipal = noDisponible
         ? '<button class="btn-afegir" disabled>No disponible</button>'
-        : mides > 1
-        ? '<button class="btn-afegir" onclick="obrirFitxaBotanica(\'' + nomSegurJS + '\')">Veure ' + mides + ' opcions</button>'
+        : selectorVariantsHtml
+        ? '<button class="btn-afegir" onclick="afegirVariantSeleccionada(this)">+ Afegir tria</button>'
         : '<button class="btn-afegir" onclick="afegirCarreto(' + obj + ', this)">+ Afegir</button>';
       const imatgeTargeta = p.imatge
         ? { imatge: p.imatge, ean: p.eanImatge || p.ean, representativa: false }
@@ -1652,7 +1696,33 @@
     filtrarCataleg(true);
   }
 
-  function alternarFiltreUbicacio(ubicacio, boto) {
+  function alternarFiltreReg(reg, boto) {
+    if (filtresReg.has(reg)) {
+      filtresReg.delete(reg);
+      boto.classList.remove("actiu");
+      boto.setAttribute("aria-pressed", "false");
+    } else {
+      filtresReg.add(reg);
+      boto.classList.add("actiu");
+      boto.setAttribute("aria-pressed", "true");
+    }
+    desactivarFiltreRapid();
+    filtrarCataleg(true);
+  }
+
+  function alternarFiltreLlum(llum, boto) {
+    if (filtresLlum.has(llum)) {
+      filtresLlum.delete(llum);
+      boto.classList.remove("actiu");
+      boto.setAttribute("aria-pressed", "false");
+    } else {
+      filtresLlum.add(llum);
+      boto.classList.add("actiu");
+      boto.setAttribute("aria-pressed", "true");
+    }
+    desactivarFiltreRapid();
+    filtrarCataleg(true);
+  }
     if (ubicacio === "TOT") {
       filtresUbicacio.clear();
     } else if (filtresUbicacio.has(ubicacio)) {
@@ -1719,10 +1789,12 @@
         (variant.nom_botanic || "") + " " + (variant.nom_comu || "") + " " + (variant.detall || "") + " " + (variant.descripcio || "") + " " + (variant.ean || "")
       ).join(" "));
       const coincideixTipus = !filtresTipus.size || variants.some(variant => filtresTipus.has(variant.categoria));
+      const coincideixReg = !filtresReg.size || variants.some(variant => filtresReg.has(variant.reg));
+      const coincideixLlum = !filtresLlum.size || variants.some(variant => filtresLlum.has(variant.llum));
       const coincideixUbicacio = !filtresUbicacio.size || variants.some(variant =>
         [...filtresUbicacio].some(ubicacio => coincideixAmbUbicacio(variant, ubicacio))
       );
-      return coincideixTipus && coincideixUbicacio && totText.includes(normalitzarText(text));
+      return coincideixTipus && coincideixReg && coincideixLlum && coincideixUbicacio && totText.includes(normalitzarText(text));
     });
 
     if (ordre === "ASC") filtrats = [...filtrats].sort((a, b) => a.pvp - b.pvp);
@@ -1866,23 +1938,20 @@
   function actualitzarBarraLotAMida() {
     const caixa = document.getElementById("estat-lot-mida");
     if (!caixa) return;
-    if (!modeLotAMida) {
-      caixa.style.display = "none";
-      return;
-    }
     const total = carreto.reduce((suma, item) => suma + Number(item.pvp) * item.quantitat, 0);
     const falta = Math.max(0, 150 - total);
     const percentatge = Math.min(100, Math.round(total / 150 * 100));
     caixa.style.display = "block";
     caixa.innerHTML =
-      '<div style="background:#fff; padding:0.75rem; border-radius:10px; border:1px solid #cbd5ce;">' +
-        '<div style="display:flex; justify-content:space-between; gap:0.5rem; flex-wrap:wrap; font-size:0.85rem; font-weight:700;">' +
-          '<span>Progrés del Lot a Mida: ' + total.toFixed(2).replace(".", ",") + ' € / 150,00 €</span>' +
-          '<span style="color:' + (falta === 0 ? "#16a34a" : "var(--terra)") + ';">' +
-            (falta === 0 ? "✅ Transport VIP inclòs" : "Falten " + falta.toFixed(2).replace(".", ",") + " €") +
-          '</span>' +
+      '<div style="background:var(--blanc); padding:0.9rem; border-radius:10px; border:1px solid #c8d8ce;">' +
+        '<div style="display:flex; justify-content:space-between; align-items:center; font-size:0.88rem; font-weight:700; color:var(--verd-fosc); margin-bottom:0.35rem;">' +
+          '<span>🏡 Progrés Lot a Mida (Transport VIP inclòs a 150 €)</span>' +
+          '<span>' + total.toFixed(2).replace(".", ",") + ' € / 150,00 €</span>' +
         '</div>' +
         '<div class="progres-fons"><div class="progres-omplert" style="width:' + percentatge + '%;"></div></div>' +
+        '<p style="font-size:0.8rem; color:var(--gris); margin-top:0.45rem;">' +
+          (falta === 0 ? '🎉 <strong>Enhorabona!</strong> Has assolit o superat els 150 €. Transport VIP 100% inclòs!' : 'Falten <strong>' + falta.toFixed(2).replace(".", ",") + ' €</strong> en plantes per assolir el lot de 150 € amb transport VIP inclòs!') +
+        '</p>' +
       '</div>';
   }
 
@@ -2211,6 +2280,8 @@
     mostrarSeccio('setmanal', null);
     filtresUbicacio.clear();
     filtresTipus.clear();
+    filtresReg.clear();
+    filtresLlum.clear();
     document.querySelectorAll(".btn-ubicacio").forEach(b => {
       b.classList.remove("actiu");
       b.setAttribute("aria-pressed", "false");

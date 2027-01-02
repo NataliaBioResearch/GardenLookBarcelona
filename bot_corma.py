@@ -190,6 +190,32 @@ def classificar_categoria_reial(nom_botanic, cat_original):
         return "INTERIOR"
     return categoria or "SELECCIÓ SETMANAL"
 
+def deduir_llum(nom_botanic, categoria):
+    nb = nom_botanic.upper()
+    cat = (categoria or "").upper()
+    if "CACTUS" in cat or any(k in nb for k in PARAULES_CACTUS):
+        return "Sol directe o molta llum"
+    if "INTERIOR" in cat or any(k in nb for k in ["MONSTERA", "SPATHIPHYLLUM", "FICUS", "CALATHEA", "DRACAENA", "NEPHROLEPIS", "ZAMIOCULCAS", "SANSEVIERIA"]):
+        return "Interior lluminós sense sol directe"
+    if "AROMÀTIQUES" in cat or "FRUITERS" in cat or "TEMPORADA" in cat or "ENFILADISSA" in cat or "PALMERES" in cat or "ARBRES" in cat:
+        return "Sol directe o semiombra"
+    return "Llum indirecta o semiombra"
+
+def deduir_reg(nom_botanic, categoria):
+    nb = nom_botanic.upper()
+    cat = (categoria or "").upper()
+    if "CACTUS" in cat or any(k in nb for k in PARAULES_CACTUS):
+        return "Poc reg (deixar assecar completament el substrat entre regs)"
+    if "INTERIOR" in cat:
+        return "Moderat (deixar assecar la capa superior del substrat entre regs)"
+    if "AROMÀTIQUES" in cat:
+        return "Moderat (evitar entollaments)"
+    if "FRUITERS" in cat or "ARBRES" in cat or "PALMERES" in cat:
+        return "Regular i abundant en períodes de creixement"
+    if "TEMPORADA" in cat:
+        return "Constant (mantenir el substrat lleugerament humit)"
+    return "Moderat"
+
 def preservar_dades_revisades(productes, catalegs_anteriors):
     anteriors_per_ean = {}
     for cataleg in catalegs_anteriors:
@@ -199,15 +225,24 @@ def preservar_dades_revisades(productes, catalegs_anteriors):
 
     for planta in productes:
         anterior = anteriors_per_ean.get(planta.get("ean"))
-        if not anterior or not anterior.get("revisada"):
-            continue
-        for camp in ("nom_botanic", "nom_comu", "categoria", "descripcio"):
-            if anterior.get(camp):
-                planta[camp] = anterior[camp]
-        planta["nom_botanic"] = corregir_nom_botanic(planta.get("nom_botanic", ""))
-        if not planta.get("detall") and anterior.get("detall"):
-            planta["detall"] = anterior["detall"]
-        planta["revisada"] = True
+        if anterior:
+            if anterior.get("revisada"):
+                for camp in ("nom_botanic", "nom_comu", "categoria", "descripcio", "reg", "llum"):
+                    if anterior.get(camp):
+                        planta[camp] = anterior[camp]
+                planta["nom_botanic"] = corregir_nom_botanic(planta.get("nom_botanic", ""))
+                if not planta.get("detall") and anterior.get("detall"):
+                    planta["detall"] = anterior["detall"]
+                planta["revisada"] = True
+            else:
+                for camp in ("reg", "llum"):
+                    if anterior.get(camp) and not planta.get(camp):
+                        planta[camp] = anterior[camp]
+        
+        if not planta.get("reg"):
+            planta["reg"] = deduir_reg(planta.get("nom_botanic", ""), planta.get("categoria", ""))
+        if not planta.get("llum"):
+            planta["llum"] = deduir_llum(planta.get("nom_botanic", ""), planta.get("categoria", ""))
     return productes
 
 
@@ -220,6 +255,10 @@ def actualitzar_disponibilitat(productes, catalegs_anteriors, data_actual=None):
             continue
         planta["disponible"] = True
         planta["darrera_disponibilitat"] = data_actual
+        if not planta.get("reg"):
+            planta["reg"] = deduir_reg(planta.get("nom_botanic", ""), planta.get("categoria", ""))
+        if not planta.get("llum"):
+            planta["llum"] = deduir_llum(planta.get("nom_botanic", ""), planta.get("categoria", ""))
         disponibles_per_ean[ean] = planta
 
     històriques_per_ean = {}
@@ -231,6 +270,10 @@ def actualitzar_disponibilitat(productes, catalegs_anteriors, data_actual=None):
 
     for planta in històriques_per_ean.values():
         planta["disponible"] = False
+        if not planta.get("reg"):
+            planta["reg"] = deduir_reg(planta.get("nom_botanic", ""), planta.get("categoria", ""))
+        if not planta.get("llum"):
+            planta["llum"] = deduir_llum(planta.get("nom_botanic", ""), planta.get("categoria", ""))
         disponibles_per_ean[str(planta["ean"]).strip()] = planta
 
     return list(disponibles_per_ean.values())
@@ -308,14 +351,18 @@ def extreure_productes_pdf(ruta_pdf):
                     if len(nom_botanic) < 3:
                         continue
 
+                    cat_reial = classificar_categoria_reial(nom_botanic, categoria_actual)
                     productes.append({
                         "ean": ean,
-                        "categoria": classificar_categoria_reial(nom_botanic, categoria_actual),
+                        "categoria": cat_reial,
                         "nom_botanic": nom_botanic,
                         "nom_comu": obtenir_nom_catala(nom_botanic, detall),
                         "detall": detall or "Format seleccionat al viver del Maresme",
+                        "cost": preu_base,
                         "pvp": calcular_pvp(preu_base),
-                        "imatge": ""
+                        "imatge": "",
+                        "reg": deduir_reg(nom_botanic, cat_reial),
+                        "llum": deduir_llum(nom_botanic, cat_reial)
                     })
     return productes
 
@@ -339,11 +386,28 @@ def executar():
     if not ruta_pdf:
         pdfs = glob.glob("*.pdf") + glob.glob("data/*.pdf")
         if not pdfs:
-            print("⚠️ No s'ha trobat cap PDF setmanal.")
-            if os.path.exists(RUTA_CATALEG_ANTERIOR):
-                shutil.copy2(RUTA_CATALEG_ANTERIOR, RUTA_CATALEG)
-                print("✅ Es manté el catàleg anterior disponible.")
-            return
+            print("⚠️ No s'ha trobat cap PDF setmanal. Regenerant el catàleg existent amb els camps 'reg' i 'llum'...")
+            ruta_base = RUTA_CATALEG_ANTERIOR if os.path.exists(RUTA_CATALEG_ANTERIOR) else RUTA_CATALEG
+            if os.path.exists(ruta_base):
+                with open(ruta_base, encoding="utf-8") as f:
+                    cataleg_existent = json.load(f)
+                for prod in cataleg_existent:
+                    nb = prod.get("nom_botanic", "")
+                    cat = prod.get("categoria", "")
+                    if not prod.get("reg"):
+                        prod["reg"] = deduir_reg(nb, cat)
+                    if not prod.get("llum"):
+                        prod["llum"] = deduir_llum(nb, cat)
+                    if "cost" not in prod and "pvp" in prod:
+                        prod["cost"] = round(prod["pvp"] / MARGE_MULTIPLICADOR, 2)
+                with open(RUTA_CATALEG, "w", encoding="utf-8") as f:
+                    json.dump(cataleg_existent, f, ensure_ascii=False, indent=2)
+                shutil.copy2(RUTA_CATALEG, RUTA_CATALEG_ANTERIOR)
+                print("✅ Catàleg regenerat amb èxit amb els camps 'reg' i 'llum':", len(cataleg_existent), "plantes.")
+                return
+            else:
+                print("⚠️ No s'ha trobat cap catàleg anterior ni PDF.")
+                return
         pdfs.sort(key=os.path.getmtime, reverse=True)
         ruta_pdf = pdfs[0]
 
