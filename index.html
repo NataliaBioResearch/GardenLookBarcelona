@@ -1530,6 +1530,10 @@
       return;
     }
     contenidor.innerHTML = llista.map(p => {
+      // Filtrar plantes pendents de validació, sense imatge o no revisades
+      if (esSetmanal && (p.revisada !== true || !p.imatge || p.imatge.includes("pendent"))) {
+        return "";
+      }
       const nomMostrar = p.nom_comu || p.nom || p.nom_botanic;
       const detallNet = formatarDetallViver(p.detall);
       const variantsValides = variantsDisponibles(p);
