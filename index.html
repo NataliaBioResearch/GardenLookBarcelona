@@ -1839,6 +1839,9 @@
 
     const catalegFiltrable = catalegAgrupat.length ? catalegAgrupat : catalegSetmanal;
     let filtrats = catalegFiltrable.filter(p => {
+      // Nova regla: només plantes amb imatge validada (revisada === true)
+      if (p.revisada !== true || !p.imatge) return false;
+
       const variants = variantsDisponibles(p);
       if (!variants.length) return false;
       if (nomesFavorits && !variants.some(variant => favorits.has(variant.ean))) return false;

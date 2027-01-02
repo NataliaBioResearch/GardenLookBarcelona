@@ -6,7 +6,6 @@ import time
 import glob
 import shutil
 from datetime import datetime, timezone
-
 import requests
 import pdfplumber
 from playwright.sync_api import sync_playwright
@@ -469,29 +468,17 @@ def executar():
         
         # 4. Qualsevol altra imatge (nova cercada/descarregada o que no té marca d'aigua/valida)
         prod["revisada"] = False
-        parts = prod["nom_botanic"].upper().split()
-        clau_especie = " ".join(parts[:2]) if len(parts) >= 2 else prod["nom_botanic"].upper()
-
-        if clau_especie in especies_consultades:
-            ruta_previa = especies_consultades[clau_especie]
-            if ruta_previa and os.path.exists(ruta_previa):
-                shutil.copy2(ruta_previa, ruta_pendent)
-                prod["imatge"] = ruta_pendent
-                prod["revisada"] = False
-            else:
-                prod["imatge"] = ""
-                prod["revisada"] = False
+        # JA NO REUTILITZEM IMATGES PER CLAU_ESPECIE.
+        # Si tenim una imatge a l'anterior però no està marcada com a 'revisada' o 
+        # simplement volem forçar la revisió de totes les fotos noves o genèriques.
+        if obtenir_foto_wikimedia(prod["nom_botanic"], ruta_pendent):
+            prod["imatge"] = ruta_pendent
+            prod["revisada"] = False
+            noves_fotos += 1
+            time.sleep(0.25)
         else:
-            if obtenir_foto_wikimedia(prod["nom_botanic"], ruta_pendent):
-                prod["imatge"] = ruta_pendent
-                prod["revisada"] = False
-                especies_consultades[clau_especie] = ruta_pendent
-                noves_fotos += 1
-                time.sleep(0.25)
-            else:
-                especies_consultades[clau_especie] = ""
-                prod["imatge"] = ""
-                prod["revisada"] = False
+            prod["imatge"] = ""
+            prod["revisada"] = False
 
     cataleg = actualitzar_disponibilitat(cataleg, catalegs_anteriors)
 
