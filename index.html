@@ -1149,18 +1149,7 @@
   }
 
   function renderitzarCreditImatge(ean, imatgeRepresentativa = false) {
-    const credit = creditsImatges[ean];
-    if (!credit || !credit.source || !credit.license) return "";
-    const source = /^https:\/\//i.test(credit.source) ? credit.source : "";
-    const licenseUrl = /^https:\/\//i.test(credit.license_url || "") ? credit.license_url : "";
-    const title = escaparHTML(credit.title || "Wikimedia Commons");
-    const creator = credit.creator ? " · " + escaparHTML(credit.creator) : "";
-    const license = escaparHTML(credit.license);
-    const tipusImatge = imatgeRepresentativa || credit.representative
-      ? "Imatge representativa del gènere: "
-      : "Foto: ";
-    return '<p class="credit-imatge">' + tipusImatge + '<a href="' + escaparHTML(source) + '" target="_blank" rel="noopener noreferrer">' + title + '</a>' +
-      creator + (licenseUrl ? ' · <a href="' + escaparHTML(licenseUrl) + '" target="_blank" rel="noopener noreferrer">' + license + '</a>' : " · " + license) + '</p>';
+    return "";
   }
 
   /* # [BLOC 17: LÒGICA DEL CATÀLEG, FILTRES, PET FRIENDLY I FITXA DE CURA] */

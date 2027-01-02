@@ -1,0 +1,2 @@
+./index.html:    .credit-imatge { font-size: 0.68rem; color: var(--gris); overflow-wrap: anywhere; margin: -0.5rem 0 0.7rem; }
+./index.html:    .credit-imatge a { color: var(--verd-mig); }
