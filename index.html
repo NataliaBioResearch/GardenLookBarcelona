@@ -677,7 +677,6 @@
           <div class="filtres-rapids" style="display:flex; gap:8px; align-items:center;">
             <button class="chip-filtre" aria-pressed="false" onclick="filtreRapid('FAVORITS', this)">❤️ Favorits (<span id="comptador-favs">0</span>)</button>
             <button class="chip-filtre" style="background:#fce8e6; color:#c53030; border:1px solid #f5c6cb;" onclick="netejarTotsFiltres()">🗑️ Netejar filtres</button>
-            <button id="toggle-historic" class="chip-filtre" aria-pressed="false" onclick="alternarHistoric(this)">🗂️ No disponibles</button>
           </div>
         </div>
       </div>
@@ -1845,9 +1844,7 @@
 
     const catalegFiltrable = catalegAgrupat.length ? catalegAgrupat : catalegSetmanal;
     let filtrats = catalegFiltrable.filter(p => {
-      const variants = incloureNoDisponibles
-        ? (p.variants || [p])
-        : variantsDisponibles(p);
+      const variants = variantsDisponibles(p);
       if (!variants.length) return false;
       if (nomesFavorits && !variants.some(variant => favorits.has(variant.ean))) return false;
       const totText = normalitzarText(variants.map(variant =>
@@ -1866,9 +1863,7 @@
     if (ordre === "DESC") filtrats = [...filtrats].sort((a, b) => b.pvp - a.pvp);
 
     const visibles = filtrats.slice(0, limitsVisibles);
-    document.getElementById("comptador-resultats").textContent = incloureNoDisponibles
-      ? "Mostrant " + visibles.length + " de " + filtrats.length + " espècies i fitxes (inclou no disponibles)"
-      : "Mostrant " + visibles.length + " de " + filtrats.length + " plantes disponibles";
+    document.getElementById("comptador-resultats").textContent = "Mostrant " + visibles.length + " de " + filtrats.length + " plantes disponibles";
     renderitzarTargetes(visibles, "graella-productes", true);
 
     const btnMes = document.getElementById("btn-carregar-mes");
