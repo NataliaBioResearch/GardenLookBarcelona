@@ -602,55 +602,67 @@
     </div>
 
     <div id="zona-cataleg">
-      <div class="assistent-ubicacio">
-        <div class="grup-ubicacions">
-          <span>🧭 Ubicació (multi-selecció):</span>
-          <button class="btn-ubicacio actiu" data-ubicacio="TOT" aria-pressed="true" onclick="alternarFiltreUbicacio('TOT', this)">Totes</button>
-          <button class="btn-ubicacio" data-ubicacio="PLE_SOL" aria-pressed="false" onclick="alternarFiltreUbicacio('PLE_SOL', this)">☀️ Ple sol / Balcó</button>
-          <button class="btn-ubicacio" data-ubicacio="SOL_SEMIOMBRA" aria-pressed="false" onclick="alternarFiltreUbicacio('SOL_SEMIOMBRA', this)">⛅ Sol / semiombra</button>
-          <button class="btn-ubicacio" data-ubicacio="INTERIOR" aria-pressed="false" onclick="alternarFiltreUbicacio('INTERIOR', this)">🛋️ Interior lluminós</button>
-          <button class="btn-ubicacio" data-ubicacio="RESISTENT" aria-pressed="false" onclick="alternarFiltreUbicacio('RESISTENT', this)">🛡️ Principiants</button>
-          <button class="btn-ubicacio" data-ubicacio="MASCOTES" aria-pressed="false" onclick="alternarFiltreUbicacio('MASCOTES', this)">🐾 Pet Friendly</button>
+      <div class="panell-filtres-unificat" style="background:#f4f7f5; border:1px solid #d1dfd6; border-radius:12px; padding:16px; margin-bottom:1rem; box-shadow:0 2px 8px rgba(0,0,0,0.03);">
+        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px; flex-wrap:wrap; gap:8px;">
+          <h3 style="margin:0; font-size:1.05rem; color:#163020;">🌿 Filtres i Cerca Unificats</h3>
+          <button class="btn-assessor" style="padding:6px 12px; font-size:0.85rem;" onclick="obrirAssessor()">🪄 Troba la teva planta ideal (Test)</button>
         </div>
-        <button class="btn-assessor" onclick="obrirAssessor()">🪄 Troba la teva planta ideal (Test)</button>
-      </div>
 
-      <div class="barra-filtres">
-        <input type="text" id="cercador" placeholder="Cerca per nom de planta (ex. Lavandula, Cyclamen, Enciam...)" oninput="filtrarCataleg(true)" />
-        <select id="ordre-preu" onchange="filtrarCataleg(true)">
-          <option value="DEFECTE">Ordre del viver</option>
-          <option value="ASC">Preu: de més baix a més alt</option>
-          <option value="DESC">Preu: de més alt a més baix</option>
-        </select>
-      </div>
-
-      <div class="grup-tipus-planta">
-        <span>🌿 Categoria:</span>
-        <div id="filtres-tipus" class="grup-ubicacions"></div>
-      </div>
-
-      <div class="grup-tipus-planta">
-        <span>💧 Reg:</span>
-        <div id="filtres-reg" class="grup-ubicacions">
-          <button class="btn-ubicacio" data-reg="baix" aria-pressed="false" onclick="alternarFiltreReg('baix', this)">💧 Reg baix / Espaiat</button>
-          <button class="btn-ubicacio" data-reg="moderat" aria-pressed="false" onclick="alternarFiltreReg('moderat', this)">💧 Reg moderat / Regular</button>
+        <div class="barra-filtres" style="margin-bottom:12px;">
+          <input type="text" id="cercador" placeholder="Cerca per nom de planta (ex. Lavandula, Cyclamen, Enciam...)" oninput="filtrarCataleg(true)" style="flex:1; padding:8px 12px; border:1px solid #ccc; border-radius:8px;" />
+          <select id="ordre-preu" onchange="filtrarCataleg(true)" style="padding:8px 12px; border:1px solid #ccc; border-radius:8px;">
+            <option value="DEFECTE">Ordre del viver</option>
+            <option value="ASC">Preu: de més baix a més alt</option>
+            <option value="DESC">Preu: de més alt a més baix</option>
+          </select>
         </div>
-      </div>
 
-      <div class="grup-tipus-planta">
-        <span>☀️ Llum:</span>
-        <div id="filtres-llum" class="grup-ubicacions">
-          <button class="btn-ubicacio" data-llum="sol" aria-pressed="false" onclick="alternarFiltreLlum('sol', this)">☀️ Sol directe</button>
-          <button class="btn-ubicacio" data-llum="indirecta" aria-pressed="false" onclick="alternarFiltreLlum('indirecta', this)">⛅ Llum indirecta / Semiombra</button>
-          <button class="btn-ubicacio" data-llum="interior" aria-pressed="false" onclick="alternarFiltreLlum('interior', this)">🛋️ Interior</button>
+        <!-- Ubicació & Estils -->
+        <div class="grup-tipus-planta" style="margin-bottom:10px;">
+          <span style="font-weight:600; font-size:0.9rem; color:#2c5e3b; display:block; margin-bottom:6px;">🧭 Ubicació / Estil:</span>
+          <div class="grup-ubicacions" style="display:flex; flex-wrap:wrap; gap:6px;">
+            <button class="btn-ubicacio actiu" data-ubicacio="TOT" aria-pressed="true" onclick="alternarFiltreUbicacio('TOT', this)">Totes</button>
+            <button class="btn-ubicacio" data-ubicacio="EXTERIOR" aria-pressed="false" onclick="alternarFiltreUbicacio('EXTERIOR', this)">🌳 Exterior</button>
+            <button class="btn-ubicacio" data-ubicacio="INTERIOR" aria-pressed="false" onclick="alternarFiltreUbicacio('INTERIOR', this)">🛋️ Interior</button>
+            <button class="btn-ubicacio" data-ubicacio="PLE_SOL" aria-pressed="false" onclick="alternarFiltreUbicacio('PLE_SOL', this)">☀️ Ple sol / Balcó</button>
+            <button class="btn-ubicacio" data-ubicacio="SOL_SEMIOMBRA" aria-pressed="false" onclick="alternarFiltreUbicacio('SOL_SEMIOMBRA', this)">⛅ Semiombra</button>
+            <button class="btn-ubicacio" data-ubicacio="RESISTENT" aria-pressed="false" onclick="alternarFiltreUbicacio('RESISTENT', this)">🛡️ Principiants</button>
+            <button class="btn-ubicacio" data-ubicacio="MASCOTES" aria-pressed="false" onclick="alternarFiltreUbicacio('MASCOTES', this)">🐾 Pet Friendly</button>
+          </div>
         </div>
-      </div>
 
-      <p style="font-size:0.78rem; color:var(--gris); margin:-0.45rem 0 0.8rem;">Pots combinar múltiples filtres d'ubicació, categoria, reg i llum alhora.</p>
+        <!-- Categoria -->
+        <div class="grup-tipus-planta" style="margin-bottom:10px;">
+          <span style="font-weight:600; font-size:0.9rem; color:#2c5e3b; display:block; margin-bottom:6px;">🌿 Categoria:</span>
+          <div id="filtres-tipus" class="grup-ubicacions" style="display:flex; flex-wrap:wrap; gap:6px;"></div>
+        </div>
 
-      <div class="filtres-rapids">
-        <button class="chip-filtre" aria-pressed="false" onclick="filtreRapid('FAVORITS', this)">❤️ Favorits (<span id="comptador-favs">0</span>)</button>
-        <button id="toggle-historic" class="chip-filtre" aria-pressed="false" onclick="alternarHistoric(this)">🗂️ Mostrar també fitxes no disponibles</button>
+        <!-- Reg -->
+        <div class="grup-tipus-planta" style="margin-bottom:10px;">
+          <span style="font-weight:600; font-size:0.9rem; color:#2c5e3b; display:block; margin-bottom:6px;">💧 Reg:</span>
+          <div id="filtres-reg" class="grup-ubicacions" style="display:flex; flex-wrap:wrap; gap:6px;">
+            <button class="btn-ubicacio" data-reg="baix" aria-pressed="false" onclick="alternarFiltreReg('baix', this)">💧 Reg baix / Espaiat</button>
+            <button class="btn-ubicacio" data-reg="moderat" aria-pressed="false" onclick="alternarFiltreReg('moderat', this)">💧 Reg moderat / Regular</button>
+          </div>
+        </div>
+
+        <!-- Llum -->
+        <div class="grup-tipus-planta" style="margin-bottom:6px;">
+          <span style="font-weight:600; font-size:0.9rem; color:#2c5e3b; display:block; margin-bottom:6px;">☀️ Llum:</span>
+          <div id="filtres-llum" class="grup-ubicacions" style="display:flex; flex-wrap:wrap; gap:6px;">
+            <button class="btn-ubicacio" data-llum="sol" aria-pressed="false" onclick="alternarFiltreLlum('sol', this)">☀️ Sol directe</button>
+            <button class="btn-ubicacio" data-llum="indirecta" aria-pressed="false" onclick="alternarFiltreLlum('indirecta', this)">⛅ Llum indirecta / Semiombra</button>
+            <button class="btn-ubicacio" data-llum="interior" aria-pressed="false" onclick="alternarFiltreLlum('interior', this)">🛋️ Interior</button>
+          </div>
+        </div>
+
+        <div style="display:flex; justify-content:space-between; align-items:center; margin-top:10px; border-top:1px solid #e2ece6; padding-top:10px; flex-wrap:wrap; gap:8px;">
+          <p style="font-size:0.78rem; color:var(--gris); margin:0;">Pots combinar múltiples filtres d'ubicació, categoria, reg i llum alhora.</p>
+          <div class="filtres-rapids" style="display:flex; gap:8px; align-items:center;">
+            <button class="chip-filtre" aria-pressed="false" onclick="filtreRapid('FAVORITS', this)">❤️ Favorits (<span id="comptador-favs">0</span>)</button>
+            <button id="toggle-historic" class="chip-filtre" aria-pressed="false" onclick="alternarHistoric(this)">🗂️ No disponibles</button>
+          </div>
+        </div>
       </div>
 
       <p id="comptador-resultats" class="comptador-resultats"></p>
@@ -2164,10 +2176,6 @@
       '<p><strong>Client:</strong> ' + nom + '<br><strong>Zona i Adreça:</strong> [' + zona + '] ' + adreca + '<br><strong>Modalitat:</strong> ' + modalitat + '<br><strong>Logística:</strong> ' + franja + ' (' + acces + ')</p>' +
       '<table><thead><tr><th>Ut.</th><th>Producte</th><th style="text-align:right">Subtotal</th></tr></thead><tbody>' + files + '</tbody></table>' +
       '<h3 style="text-align:right">Total estimat: ' + total.toFixed(2) + ' €</h3>' + blocRegalHtml +
-      '<script>window.print();<\/script></body></html>'
-      '<p style="font-size:0.85rem;color:#555;margin-top:1.5rem">Condicions: Pagament contra reemborsament després de revisar el producte a l\'entrega (dijous/divendres). Subjecte a disponibilitat real i selecció de qualitat dels dilluns al viver.</p>' +
-      '<script>window.print();<\/script></body></html>'
-      '<script>window.print();<\\/script></body></html>'
       '<p style="font-size:0.85rem;color:#555;margin-top:1.5rem">Condicions: Pagament contra reemborsament després de revisar el producte a l\'entrega (dijous/divendres). Subjecte a disponibilitat real i selecció de qualitat dels dilluns al viver.</p>' +
       '<script>window.print();<\/script></body></html>'
     );
@@ -2190,15 +2198,13 @@
         '<p><strong>🌡️ Temperatura:</strong> ' + consells.fred + '</p>' +
         '<p><strong>🪴 Substrat:</strong> ' + recomanarSubstrat(planta) + '</p>' +
         '<p><strong>💡 Consell:</strong> ' + consells.truc + '</p>' +
-      '<script>window.print();<\/script></body></html>'
-      '</article>';
+        '</article>';
     }).join("");
     finestra.document.write(
       '<!doctype html><html lang="ca"><head><meta charset="utf-8"><title>Guia de cures - Garden Look Barcelona</title>' +
       '<style>body{font-family:Arial,sans-serif;max-width:760px;margin:24px auto;padding:0 16px;color:#1c241e}h1{color:#163020;border-bottom:2px solid #2c5e3b;padding-bottom:8px}p{margin:5px 0;font-size:14px}@media print{body{margin:0 auto}}</style>' +
       '</head><body><h1>🌿 Guia personalitzada de cures</h1>' +
       '<p>Garden Look Barcelona · Planta viva seleccionada al Maresme</p>' + fitxes +
-      '<script>window.print();<\\/script></body></html>'
       '<script>window.print();<\/script></body></html>'
     );
     finestra.document.close();
