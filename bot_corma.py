@@ -17,7 +17,8 @@ from playwright.sync_api import sync_playwright
 MARGE_MULTIPLICADOR = 2.1
 DIR_FOTOS = "img/plantes"
 DIR_PROPIES = "img/plantes_propies"
-DIR_PENDENTS = "img/imatges_pendents"
+DIR_PENDENTS = "img/imatges_generades_per_validar"
+DIR_VALIDADES = "img/imatges_generades_validades"
 DIR_TMP = "tmp_descarga"
 RUTA_CATALEG = "data/cataleg.json"
 RUTA_CATALEG_ANTERIOR = "data/cataleg_anterior.json"
@@ -375,7 +376,9 @@ def executar():
     os.makedirs("data", exist_ok=True)
     os.makedirs(DIR_FOTOS, exist_ok=True)
     os.makedirs(DIR_PROPIES, exist_ok=True)
+    os.makedirs(DIR_VALIDADES, exist_ok=True)
     os.makedirs(DIR_PENDENTS, exist_ok=True)
+    os.makedirs(DIR_VALIDADES, exist_ok=True)
 
     catalegs_anteriors = []
     for ruta in (RUTA_CATALEG, RUTA_CATALEG_ANTERIOR):
@@ -439,31 +442,32 @@ def executar():
     for prod in cataleg:
         ean = prod["ean"]
         ruta_propia = os.path.join(DIR_PROPIES, ean + ".jpg")
+        ruta_validada = os.path.join(DIR_VALIDADES, ean + ".jpg")
         ruta_desti = os.path.join(DIR_FOTOS, ean + ".jpg")
         ruta_pendent = os.path.join(DIR_PENDENTS, ean + ".jpg")
         anterior = anteriors_per_ean.get(ean, {})
 
-        # 1. Si existeix a la carpeta d'imatges validades (DIR_PROPIES)
+        # 1. Si existeix a la carpeta d'imatges validades (manulament mogudes a DIR_VALIDADES)
+        if os.path.exists(ruta_validada):
+            shutil.copy2(ruta_validada, ruta_desti)
+            prod["imatge"] = ruta_desti
+            prod["revisada"] = True
+            continue
+
+        # 2. Si existeix a la carpeta d'imatges pròpies (mantenim la lògica anterior per compatibilitat)
         if os.path.exists(ruta_propia):
             shutil.copy2(ruta_propia, ruta_desti)
             prod["imatge"] = ruta_desti
             prod["revisada"] = True
             continue
 
-        # 2. Si ja existeix a DIR_FOTOS amb mida vàlida i el producte anterior estava marcat com a revisat
+        # 3. Si ja existeix a DIR_FOTOS amb mida vàlida i el producte anterior estava marcat com a revisat
         if anterior.get("revisada") and os.path.exists(ruta_desti) and os.path.getsize(ruta_desti) > 4500:
             prod["imatge"] = ruta_desti
-            # Només marquem com revisada si realment tenim imatge local
-            prod["revisada"] = True if (ruta_desti and ruta_desti.startswith("img/")) else False
+            prod["revisada"] = True
             continue
-        ruta_png = os.path.join(DIR_FOTOS, ean + ".png")
-        if anterior.get("revisada") and os.path.exists(ruta_png) and os.path.getsize(ruta_png) > 4500:
-            prod["imatge"] = ruta_png
-            # Només marquem com revisada si realment tenim imatge local
-            prod["revisada"] = True if (ruta_png and ruta_png.startswith("img/")) else False
-            continue
-
-        # 3. Qualsevol imatge no provinent directament del catàleg original net validat o carpeta d'imatges validades (nova cercada/descarregada)
+        
+        # 4. Qualsevol altra imatge (nova cercada/descarregada o que no té marca d'aigua/valida)
         prod["revisada"] = False
         parts = prod["nom_botanic"].upper().split()
         clau_especie = " ".join(parts[:2]) if len(parts) >= 2 else prod["nom_botanic"].upper()
