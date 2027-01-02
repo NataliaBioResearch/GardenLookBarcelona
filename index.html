@@ -1301,6 +1301,10 @@
   }
 
   function obtenirClauBotanica(planta) {
+    const nomComu = (planta.nom_comu || "").trim();
+    if (nomComu) {
+      return "comu:" + nomComu.toLowerCase().replace(/\s+/g, " ");
+    }
     const nomOriginal = (planta.nom_botanic || "").trim();
     if (!nomOriginal) return "ean:" + planta.ean;
     const nomSenseCultivar = nomOriginal.replace(/['"“‘][^'"”’]*['"”’]/g, " ");
@@ -1458,7 +1462,7 @@
           '<option value="' + variant.ean + '" data-pvp="' + Number(variant.pvp) + '" data-disponible="' + (variant.disponible !== false) + '"' +
           (variant.disponible === false ? " disabled" : "") +
           (variant.ean === planta.ean ? " selected" : "") + '>' +
-          (variant.nom_botanic || nomMostrar) + ' (' + (variant.detall || "Estàndard") + ') — ' +
+          (variant.nom_botanic ? variant.nom_botanic + " — " : "") + (variant.detall || "Estàndard") + ' — ' +
           Number(variant.pvp).toFixed(2).replace(".", ",") + ' €' +
           (variant.disponible === false ? " — No disponible ara" : "") + '</option>'
         ).join("") + '</select>'
@@ -1572,7 +1576,7 @@
         if (llistaVariants.length > 1) {
           selectorVariantsHtml = '<select class="selector-variant" onchange="actualitzarPreuTargeta(this)">' +
             llistaVariants.map(v => {
-              const textVar = (v.detall || v.nom || "Format estàndard") + " — " + Number(v.pvp).toFixed(2).replace(".", ",") + " €" + (v.disponible === false ? " (No disponible)" : "");
+              const textVar = (v.nom_botanic ? v.nom_botanic + " — " : "") + (v.detall || v.nom || "Format estàndard") + " — " + Number(v.pvp).toFixed(2).replace(".", ",") + " €" + (v.disponible === false ? " (No disponible)" : "");
               const dadesVar = JSON.stringify({ ean: v.ean, nom: nomMostrar + " (" + (v.detall || "Estàndard") + ")", pvp: v.pvp }).replace(/"/g, "&quot;");
               return '<option value="' + dadesVar + '">' + textVar + '</option>';
             }).join("") +
