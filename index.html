@@ -617,12 +617,12 @@
           </select>
         </div>
 
-        <!-- Graella de 4 columnes per alinear perfectament les categories de filtres -->
-        <div class="graella-filtres-principals" style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin-bottom: 10px; align-items: start;">
+        <!-- Graella de 4 files horitzontals separades per una línia suau -->
+        <div class="graella-filtres-principals" style="display: flex; flex-direction: column; gap: 10px; margin-bottom: 10px;">
           <!-- Ubicació & Estils -->
-          <div class="grup-tipus-planta" style="margin: 0; display: flex; flex-direction: column; height: 100%;">
-            <span style="font-weight:600; font-size:0.9rem; color:#2c5e3b; display:block; margin-bottom:6px; white-space: nowrap;">🧭 Ubicació / Estil:</span>
-            <div class="grup-ubicacions" style="display:flex; flex-wrap:wrap; gap:6px; align-content: flex-start;">
+          <div class="grup-tipus-planta" style="margin: 0; display: flex; flex-direction: row; align-items: center; padding-bottom: 10px; border-bottom: 1px solid #e2ece6; gap: 12px;">
+            <span style="font-weight:600; font-size:0.9rem; color:#2c5e3b; width: 150px; min-width: 150px; white-space: nowrap;">🧭 Ubicació / Estil:</span>
+            <div class="grup-ubicacions" style="display:flex; flex-wrap:wrap; gap:6px; flex: 1; align-items: center;">
               <button class="btn-ubicacio actiu" data-ubicacio="TOT" aria-pressed="true" onclick="alternarFiltreUbicacio('TOT', this)">Totes</button>
               <button class="btn-ubicacio" data-ubicacio="EXTERIOR" aria-pressed="false" onclick="alternarFiltreUbicacio('EXTERIOR', this)">🌳 Exterior</button>
               <button class="btn-ubicacio" data-ubicacio="INTERIOR" aria-pressed="false" onclick="alternarFiltreUbicacio('INTERIOR', this)">🛋️ Interior</button>
@@ -634,24 +634,24 @@
           </div>
 
           <!-- Categoria -->
-          <div class="grup-tipus-planta" style="margin: 0; display: flex; flex-direction: column; height: 100%;">
-            <span style="font-weight:600; font-size:0.9rem; color:#2c5e3b; display:block; margin-bottom:6px; white-space: nowrap;">🌿 Categoria:</span>
-            <div id="filtres-tipus" class="grup-ubicacions" style="display:flex; flex-wrap:wrap; gap:6px; align-content: flex-start;"></div>
+          <div class="grup-tipus-planta" style="margin: 0; display: flex; flex-direction: row; align-items: center; padding-bottom: 10px; border-bottom: 1px solid #e2ece6; gap: 12px;">
+            <span style="font-weight:600; font-size:0.9rem; color:#2c5e3b; width: 150px; min-width: 150px; white-space: nowrap;">🌿 Categoria:</span>
+            <div id="filtres-tipus" class="grup-ubicacions" style="display:flex; flex-wrap:wrap; gap:6px; flex: 1; align-items: center;"></div>
           </div>
 
           <!-- Reg -->
-          <div class="grup-tipus-planta" style="margin: 0; display: flex; flex-direction: column; height: 100%;">
-            <span style="font-weight:600; font-size:0.9rem; color:#2c5e3b; display:block; margin-bottom:6px; white-space: nowrap;">💧 Reg:</span>
-            <div id="filtres-reg" class="grup-ubicacions" style="display:flex; flex-wrap:wrap; gap:6px; align-content: flex-start;">
+          <div class="grup-tipus-planta" style="margin: 0; display: flex; flex-direction: row; align-items: center; padding-bottom: 10px; border-bottom: 1px solid #e2ece6; gap: 12px;">
+            <span style="font-weight:600; font-size:0.9rem; color:#2c5e3b; width: 150px; min-width: 150px; white-space: nowrap;">💧 Reg:</span>
+            <div id="filtres-reg" class="grup-ubicacions" style="display:flex; flex-wrap:wrap; gap:6px; flex: 1; align-items: center;">
               <button class="btn-ubicacio" data-reg="baix" aria-pressed="false" onclick="alternarFiltreReg('baix', this)">💧 Reg baix / Espaiat</button>
               <button class="btn-ubicacio" data-reg="moderat" aria-pressed="false" onclick="alternarFiltreReg('moderat', this)">💧 Reg moderat / Regular</button>
             </div>
           </div>
 
           <!-- Llum -->
-          <div class="grup-tipus-planta" style="margin: 0; display: flex; flex-direction: column; height: 100%;">
-            <span style="font-weight:600; font-size:0.9rem; color:#2c5e3b; display:block; margin-bottom:6px; white-space: nowrap;">☀️ Llum:</span>
-            <div id="filtres-llum" class="grup-ubicacions" style="display:flex; flex-wrap:wrap; gap:6px; align-content: flex-start;">
+          <div class="grup-tipus-planta" style="margin: 0; display: flex; flex-direction: row; align-items: center; gap: 12px;">
+            <span style="font-weight:600; font-size:0.9rem; color:#2c5e3b; width: 150px; min-width: 150px; white-space: nowrap;">☀️ Llum:</span>
+            <div id="filtres-llum" class="grup-ubicacions" style="display:flex; flex-wrap:wrap; gap:6px; flex: 1; align-items: center;">
               <button class="btn-ubicacio" data-llum="sol" aria-pressed="false" onclick="alternarFiltreLlum('sol', this)">☀️ Sol directe</button>
               <button class="btn-ubicacio" data-llum="indirecta" aria-pressed="false" onclick="alternarFiltreLlum('indirecta', this)">⛅ Llum indirecta / Semiombra</button>
               <button class="btn-ubicacio" data-llum="interior" aria-pressed="false" onclick="alternarFiltreLlum('interior', this)">🛋️ Interior</button>
@@ -660,14 +660,15 @@
         </div>
 
         <style>
-          @media (max-width: 1024px) {
-            .graella-filtres-principals {
-              grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+          @media (max-width: 768px) {
+            .grup-tipus-planta {
+              flex-direction: column !important;
+              align-items: flex-start !important;
+              gap: 6px !important;
             }
-          }
-          @media (max-width: 640px) {
-            .graella-filtres-principals {
-              grid-template-columns: 1fr !important;
+            .grup-tipus-planta > span {
+              width: auto !important;
+              min-width: auto !important;
             }
           }
         </style>
@@ -1753,7 +1754,8 @@
   }
 
   function alternarFiltreUbicacio(ubicacio, boto) {
-      filtresUbicacio.clear();
+    if (filtresUbicacio.has(ubicacio)) {
+      filtresUbicacio.delete(ubicacio);
     } else if (filtresUbicacio.has(ubicacio)) {
       filtresUbicacio.delete(ubicacio);
     } else {
