@@ -617,44 +617,60 @@
           </select>
         </div>
 
-        <!-- Ubicació & Estils -->
-        <div class="grup-tipus-planta" style="margin-bottom:10px;">
-          <span style="font-weight:600; font-size:0.9rem; color:#2c5e3b; display:block; margin-bottom:6px;">🧭 Ubicació / Estil:</span>
-          <div class="grup-ubicacions" style="display:flex; flex-wrap:wrap; gap:6px;">
-            <button class="btn-ubicacio actiu" data-ubicacio="TOT" aria-pressed="true" onclick="alternarFiltreUbicacio('TOT', this)">Totes</button>
-            <button class="btn-ubicacio" data-ubicacio="EXTERIOR" aria-pressed="false" onclick="alternarFiltreUbicacio('EXTERIOR', this)">🌳 Exterior</button>
-            <button class="btn-ubicacio" data-ubicacio="INTERIOR" aria-pressed="false" onclick="alternarFiltreUbicacio('INTERIOR', this)">🛋️ Interior</button>
-            <button class="btn-ubicacio" data-ubicacio="PLE_SOL" aria-pressed="false" onclick="alternarFiltreUbicacio('PLE_SOL', this)">☀️ Ple sol / Balcó</button>
-            <button class="btn-ubicacio" data-ubicacio="SOL_SEMIOMBRA" aria-pressed="false" onclick="alternarFiltreUbicacio('SOL_SEMIOMBRA', this)">⛅ Semiombra</button>
-            <button class="btn-ubicacio" data-ubicacio="RESISTENT" aria-pressed="false" onclick="alternarFiltreUbicacio('RESISTENT', this)">🛡️ Principiants</button>
-            <button class="btn-ubicacio" data-ubicacio="MASCOTES" aria-pressed="false" onclick="alternarFiltreUbicacio('MASCOTES', this)">🐾 Pet Friendly</button>
+        <!-- Graella de 4 columnes per alinear perfectament les categories de filtres -->
+        <div class="graella-filtres-principals" style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin-bottom: 10px; align-items: start;">
+          <!-- Ubicació & Estils -->
+          <div class="grup-tipus-planta" style="margin: 0; display: flex; flex-direction: column; height: 100%;">
+            <span style="font-weight:600; font-size:0.9rem; color:#2c5e3b; display:block; margin-bottom:6px; white-space: nowrap;">🧭 Ubicació / Estil:</span>
+            <div class="grup-ubicacions" style="display:flex; flex-wrap:wrap; gap:6px; align-content: flex-start;">
+              <button class="btn-ubicacio actiu" data-ubicacio="TOT" aria-pressed="true" onclick="alternarFiltreUbicacio('TOT', this)">Totes</button>
+              <button class="btn-ubicacio" data-ubicacio="EXTERIOR" aria-pressed="false" onclick="alternarFiltreUbicacio('EXTERIOR', this)">🌳 Exterior</button>
+              <button class="btn-ubicacio" data-ubicacio="INTERIOR" aria-pressed="false" onclick="alternarFiltreUbicacio('INTERIOR', this)">🛋️ Interior</button>
+              <button class="btn-ubicacio" data-ubicacio="PLE_SOL" aria-pressed="false" onclick="alternarFiltreUbicacio('PLE_SOL', this)">☀️ Ple sol / Balcó</button>
+              <button class="btn-ubicacio" data-ubicacio="SOL_SEMIOMBRA" aria-pressed="false" onclick="alternarFiltreUbicacio('SOL_SEMIOMBRA', this)">⛅ Semiombra</button>
+              <button class="btn-ubicacio" data-ubicacio="RESISTENT" aria-pressed="false" onclick="alternarFiltreUbicacio('RESISTENT', this)">🛡️ Principiants</button>
+              <button class="btn-ubicacio" data-ubicacio="MASCOTES" aria-pressed="false" onclick="alternarFiltreUbicacio('MASCOTES', this)">🐾 Pet Friendly</button>
+            </div>
+          </div>
+
+          <!-- Categoria -->
+          <div class="grup-tipus-planta" style="margin: 0; display: flex; flex-direction: column; height: 100%;">
+            <span style="font-weight:600; font-size:0.9rem; color:#2c5e3b; display:block; margin-bottom:6px; white-space: nowrap;">🌿 Categoria:</span>
+            <div id="filtres-tipus" class="grup-ubicacions" style="display:flex; flex-wrap:wrap; gap:6px; align-content: flex-start;"></div>
+          </div>
+
+          <!-- Reg -->
+          <div class="grup-tipus-planta" style="margin: 0; display: flex; flex-direction: column; height: 100%;">
+            <span style="font-weight:600; font-size:0.9rem; color:#2c5e3b; display:block; margin-bottom:6px; white-space: nowrap;">💧 Reg:</span>
+            <div id="filtres-reg" class="grup-ubicacions" style="display:flex; flex-wrap:wrap; gap:6px; align-content: flex-start;">
+              <button class="btn-ubicacio" data-reg="baix" aria-pressed="false" onclick="alternarFiltreReg('baix', this)">💧 Reg baix / Espaiat</button>
+              <button class="btn-ubicacio" data-reg="moderat" aria-pressed="false" onclick="alternarFiltreReg('moderat', this)">💧 Reg moderat / Regular</button>
+            </div>
+          </div>
+
+          <!-- Llum -->
+          <div class="grup-tipus-planta" style="margin: 0; display: flex; flex-direction: column; height: 100%;">
+            <span style="font-weight:600; font-size:0.9rem; color:#2c5e3b; display:block; margin-bottom:6px; white-space: nowrap;">☀️ Llum:</span>
+            <div id="filtres-llum" class="grup-ubicacions" style="display:flex; flex-wrap:wrap; gap:6px; align-content: flex-start;">
+              <button class="btn-ubicacio" data-llum="sol" aria-pressed="false" onclick="alternarFiltreLlum('sol', this)">☀️ Sol directe</button>
+              <button class="btn-ubicacio" data-llum="indirecta" aria-pressed="false" onclick="alternarFiltreLlum('indirecta', this)">⛅ Llum indirecta / Semiombra</button>
+              <button class="btn-ubicacio" data-llum="interior" aria-pressed="false" onclick="alternarFiltreLlum('interior', this)">🛋️ Interior</button>
+            </div>
           </div>
         </div>
 
-        <!-- Categoria -->
-        <div class="grup-tipus-planta" style="margin-bottom:10px;">
-          <span style="font-weight:600; font-size:0.9rem; color:#2c5e3b; display:block; margin-bottom:6px;">🌿 Categoria:</span>
-          <div id="filtres-tipus" class="grup-ubicacions" style="display:flex; flex-wrap:wrap; gap:6px;"></div>
-        </div>
-
-        <!-- Reg -->
-        <div class="grup-tipus-planta" style="margin-bottom:10px;">
-          <span style="font-weight:600; font-size:0.9rem; color:#2c5e3b; display:block; margin-bottom:6px;">💧 Reg:</span>
-          <div id="filtres-reg" class="grup-ubicacions" style="display:flex; flex-wrap:wrap; gap:6px;">
-            <button class="btn-ubicacio" data-reg="baix" aria-pressed="false" onclick="alternarFiltreReg('baix', this)">💧 Reg baix / Espaiat</button>
-            <button class="btn-ubicacio" data-reg="moderat" aria-pressed="false" onclick="alternarFiltreReg('moderat', this)">💧 Reg moderat / Regular</button>
-          </div>
-        </div>
-
-        <!-- Llum -->
-        <div class="grup-tipus-planta" style="margin-bottom:6px;">
-          <span style="font-weight:600; font-size:0.9rem; color:#2c5e3b; display:block; margin-bottom:6px;">☀️ Llum:</span>
-          <div id="filtres-llum" class="grup-ubicacions" style="display:flex; flex-wrap:wrap; gap:6px;">
-            <button class="btn-ubicacio" data-llum="sol" aria-pressed="false" onclick="alternarFiltreLlum('sol', this)">☀️ Sol directe</button>
-            <button class="btn-ubicacio" data-llum="indirecta" aria-pressed="false" onclick="alternarFiltreLlum('indirecta', this)">⛅ Llum indirecta / Semiombra</button>
-            <button class="btn-ubicacio" data-llum="interior" aria-pressed="false" onclick="alternarFiltreLlum('interior', this)">🛋️ Interior</button>
-          </div>
-        </div>
+        <style>
+          @media (max-width: 1024px) {
+            .graella-filtres-principals {
+              grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+            }
+          }
+          @media (max-width: 640px) {
+            .graella-filtres-principals {
+              grid-template-columns: 1fr !important;
+            }
+          }
+        </style>
 
         <div style="display:flex; justify-content:space-between; align-items:center; margin-top:10px; border-top:1px solid #e2ece6; padding-top:10px; flex-wrap:wrap; gap:8px;">
           <p style="font-size:0.78rem; color:var(--gris); margin:0;">Pots combinar múltiples filtres d'ubicació, categoria, reg i llum alhora.</p>
@@ -1722,8 +1738,6 @@
     filtrarCataleg(true);
   }
 
-  function alternarFiltreUbicacio(ubicacio, boto) {
-
   function alternarFiltreLlum(llum, boto) {
     if (filtresLlum.has(llum)) {
       filtresLlum.delete(llum);
@@ -1737,7 +1751,8 @@
     desactivarFiltreRapid();
     filtrarCataleg(true);
   }
-    if (ubicacio === "TOT") {
+
+  function alternarFiltreUbicacio(ubicacio, boto) {
       filtresUbicacio.clear();
     } else if (filtresUbicacio.has(ubicacio)) {
       filtresUbicacio.delete(ubicacio);
