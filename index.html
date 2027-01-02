@@ -623,7 +623,6 @@
           <div class="grup-tipus-planta" style="margin: 0; display: flex; flex-direction: row; align-items: center; padding-bottom: 10px; border-bottom: 1px solid #e2ece6; gap: 12px;">
             <span style="font-weight:600; font-size:0.9rem; color:#2c5e3b; width: 150px; min-width: 150px; white-space: nowrap;">🧭 Ubicació / Estil:</span>
             <div class="grup-ubicacions" style="display:flex; flex-wrap:wrap; gap:6px; flex: 1; align-items: center;">
-              <button class="btn-ubicacio actiu" data-ubicacio="TOT" aria-pressed="true" onclick="alternarFiltreUbicacio('TOT', this)">Totes</button>
               <button class="btn-ubicacio" data-ubicacio="EXTERIOR" aria-pressed="false" onclick="alternarFiltreUbicacio('EXTERIOR', this)">🌳 Exterior</button>
               <button class="btn-ubicacio" data-ubicacio="INTERIOR" aria-pressed="false" onclick="alternarFiltreUbicacio('INTERIOR', this)">🛋️ Interior</button>
               <button class="btn-ubicacio" data-ubicacio="PLE_SOL" aria-pressed="false" onclick="alternarFiltreUbicacio('PLE_SOL', this)">☀️ Ple sol / Balcó</button>
@@ -677,6 +676,7 @@
           <p style="font-size:0.78rem; color:var(--gris); margin:0;">Pots combinar múltiples filtres d'ubicació, categoria, reg i llum alhora.</p>
           <div class="filtres-rapids" style="display:flex; gap:8px; align-items:center;">
             <button class="chip-filtre" aria-pressed="false" onclick="filtreRapid('FAVORITS', this)">❤️ Favorits (<span id="comptador-favs">0</span>)</button>
+            <button class="chip-filtre" style="background:#fce8e6; color:#c53030; border:1px solid #f5c6cb;" onclick="netejarTotsFiltres()">🗑️ Netejar filtres</button>
             <button id="toggle-historic" class="chip-filtre" aria-pressed="false" onclick="alternarHistoric(this)">🗂️ No disponibles</button>
           </div>
         </div>
@@ -1756,17 +1756,13 @@
   function alternarFiltreUbicacio(ubicacio, boto) {
     if (filtresUbicacio.has(ubicacio)) {
       filtresUbicacio.delete(ubicacio);
-    } else if (filtresUbicacio.has(ubicacio)) {
-      filtresUbicacio.delete(ubicacio);
+      boto.classList.remove("actiu");
+      boto.setAttribute("aria-pressed", "false");
     } else {
       filtresUbicacio.add(ubicacio);
+      boto.classList.add("actiu");
+      boto.setAttribute("aria-pressed", "true");
     }
-    document.querySelectorAll("[data-ubicacio]").forEach(botoUbicacio => {
-      const filtre = botoUbicacio.dataset.ubicacio;
-      const actiu = filtre === "TOT" ? filtresUbicacio.size === 0 : filtresUbicacio.has(filtre);
-      botoUbicacio.classList.toggle("actiu", actiu);
-      botoUbicacio.setAttribute("aria-pressed", String(actiu));
-    });
     desactivarFiltreRapid();
     filtrarCataleg(true);
   }
@@ -1778,6 +1774,44 @@
       b.setAttribute("aria-pressed", "false");
     });
   }
+  function netejarTotsFiltres() {
+    filtresUbicacio.clear();
+    filtresTipus.clear();
+    filtresReg.clear();
+    filtresLlum.clear();
+    nomesFavorits = false;
+    incloureNoDisponibles = false;
+    document.getElementById("cercador").value = "";
+    document.getElementById("ordre-preu").value = "DEFECTE";
+    
+    document.querySelectorAll("[data-ubicacio]").forEach(b => {
+      b.classList.remove("actiu");
+      b.setAttribute("aria-pressed", "false");
+    });
+    document.querySelectorAll("[data-tipus]").forEach(b => {
+      b.classList.remove("actiu");
+      b.setAttribute("aria-pressed", "false");
+    });
+    document.querySelectorAll("[data-reg]").forEach(b => {
+      b.classList.remove("actiu");
+      b.setAttribute("aria-pressed", "false");
+    });
+    document.querySelectorAll("[data-llum]").forEach(b => {
+      b.classList.remove("actiu");
+      b.setAttribute("aria-pressed", "false");
+    });
+    document.querySelectorAll(".chip-filtre").forEach(b => {
+      b.classList.remove("actiu");
+      b.setAttribute("aria-pressed", "false");
+    });
+    const toggleHist = document.getElementById("toggle-historic");
+    if (toggleHist) {
+      toggleHist.classList.remove("actiu");
+      toggleHist.setAttribute("aria-pressed", "false");
+    }
+    filtrarCataleg(true);
+  }
+
 
   function filtreRapid(paraulaCat, boto) {
     if (paraulaCat !== "FAVORITS") return;
