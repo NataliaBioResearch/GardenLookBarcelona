@@ -357,9 +357,9 @@
     "detall": "5BOUQ Bouquet eucaliptus gran E",
     "cost": 15.5,
     "pvp": 32.9,
-    "imatge": "img/plantes/8447125506925.jpg",
+    "imatge": "img/imatges_generades_per_validar/8447125506925.jpg",
     "nom_comu": "-",
-    "revisada": true,
+    "revisada": false,
     "reg": "Moderat",
     "llum": "Llum indirecta o semiombra"
   },
@@ -370,9 +370,9 @@
     "detall": "5BOUQ Bouquet eucaliptus petit E",
     "cost": 8.5,
     "pvp": 17.9,
-    "imatge": "img/plantes/8447125506901.jpg",
+    "imatge": "img/imatges_generades_per_validar/8447125506901.jpg",
     "nom_comu": "-",
-    "revisada": true,
+    "revisada": false,
     "reg": "Moderat",
     "llum": "Llum indirecta o semiombra"
   },

@@ -17,6 +17,7 @@ from playwright.sync_api import sync_playwright
 MARGE_MULTIPLICADOR = 2.1
 DIR_FOTOS = "img/plantes"
 DIR_PROPIES = "img/plantes_propies"
+DIR_PENDENTS = "img/imatges_pendents"
 DIR_TMP = "tmp_descarga"
 RUTA_CATALEG = "data/cataleg.json"
 RUTA_CATALEG_ANTERIOR = "data/cataleg_anterior.json"
@@ -370,6 +371,7 @@ def executar():
     os.makedirs("data", exist_ok=True)
     os.makedirs(DIR_FOTOS, exist_ok=True)
     os.makedirs(DIR_PROPIES, exist_ok=True)
+    os.makedirs(DIR_PENDENTS, exist_ok=True)
 
     catalegs_anteriors = []
     for ruta in (RUTA_CATALEG, RUTA_CATALEG_ANTERIOR):
@@ -419,6 +421,14 @@ def executar():
         return
 
     preservar_dades_revisades(cataleg, catalegs_anteriors)
+    
+    # Map previ de revisats per EAN
+    anteriors_per_ean = {}
+    for cat_ant in catalegs_anteriors:
+        for p in cat_ant:
+            if p.get("ean"):
+                anteriors_per_ean[p["ean"]] = p
+
     especies_consultades = {}
     noves_fotos = 0
 
@@ -426,36 +436,52 @@ def executar():
         ean = prod["ean"]
         ruta_propia = os.path.join(DIR_PROPIES, ean + ".jpg")
         ruta_desti = os.path.join(DIR_FOTOS, ean + ".jpg")
+        ruta_pendent = os.path.join(DIR_PENDENTS, ean + ".jpg")
+        anterior = anteriors_per_ean.get(ean, {})
 
+        # 1. Si existeix a la carpeta d'imatges validades (DIR_PROPIES)
         if os.path.exists(ruta_propia):
             shutil.copy2(ruta_propia, ruta_desti)
             prod["imatge"] = ruta_desti
+            prod["revisada"] = True
             continue
 
-        if os.path.exists(ruta_desti) and os.path.getsize(ruta_desti) > 4500:
+        # 2. Si ja existeix a DIR_FOTOS amb mida vàlida i el producte anterior estava marcat com a revisat
+        if anterior.get("revisada") and os.path.exists(ruta_desti) and os.path.getsize(ruta_desti) > 4500:
             prod["imatge"] = ruta_desti
+            prod["revisada"] = True
             continue
         ruta_png = os.path.join(DIR_FOTOS, ean + ".png")
-        if os.path.exists(ruta_png) and os.path.getsize(ruta_png) > 4500:
+        if anterior.get("revisada") and os.path.exists(ruta_png) and os.path.getsize(ruta_png) > 4500:
             prod["imatge"] = ruta_png
+            prod["revisada"] = True
             continue
 
+        # 3. Qualsevol imatge no provinent directament del catàleg original net validat o carpeta d'imatges validades (nova cercada/descarregada)
+        prod["revisada"] = False
         parts = prod["nom_botanic"].upper().split()
         clau_especie = " ".join(parts[:2]) if len(parts) >= 2 else prod["nom_botanic"].upper()
 
         if clau_especie in especies_consultades:
             ruta_previa = especies_consultades[clau_especie]
             if ruta_previa and os.path.exists(ruta_previa):
-                shutil.copy2(ruta_previa, ruta_desti)
-                prod["imatge"] = ruta_desti
+                shutil.copy2(ruta_previa, ruta_pendent)
+                prod["imatge"] = ruta_pendent
+                prod["revisada"] = False
+            else:
+                prod["imatge"] = ""
+                prod["revisada"] = False
         else:
-            if obtenir_foto_wikimedia(prod["nom_botanic"], ruta_desti):
-                prod["imatge"] = ruta_desti
-                especies_consultades[clau_especie] = ruta_desti
+            if obtenir_foto_wikimedia(prod["nom_botanic"], ruta_pendent):
+                prod["imatge"] = ruta_pendent
+                prod["revisada"] = False
+                especies_consultades[clau_especie] = ruta_pendent
                 noves_fotos += 1
                 time.sleep(0.25)
             else:
                 especies_consultades[clau_especie] = ""
+                prod["imatge"] = ""
+                prod["revisada"] = False
 
     cataleg = actualitzar_disponibilitat(cataleg, catalegs_anteriors)
 
