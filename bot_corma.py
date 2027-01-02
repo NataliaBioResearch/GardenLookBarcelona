@@ -234,6 +234,10 @@ def preservar_dades_revisades(productes, catalegs_anteriors):
                 planta["nom_botanic"] = corregir_nom_botanic(planta.get("nom_botanic", ""))
                 if not planta.get("detall") and anterior.get("detall"):
                     planta["detall"] = anterior["detall"]
+                if not planta.get("imatge") or not planta.get("imatge").startswith("img/"):
+                    planta["revisada"] = False
+                else:
+                    planta["revisada"] = True
                 planta["revisada"] = True
             else:
                 for camp in ("reg", "llum"):
@@ -449,12 +453,14 @@ def executar():
         # 2. Si ja existeix a DIR_FOTOS amb mida vàlida i el producte anterior estava marcat com a revisat
         if anterior.get("revisada") and os.path.exists(ruta_desti) and os.path.getsize(ruta_desti) > 4500:
             prod["imatge"] = ruta_desti
-            prod["revisada"] = True
+            # Només marquem com revisada si realment tenim imatge local
+            prod["revisada"] = True if (ruta_desti and ruta_desti.startswith("img/")) else False
             continue
         ruta_png = os.path.join(DIR_FOTOS, ean + ".png")
         if anterior.get("revisada") and os.path.exists(ruta_png) and os.path.getsize(ruta_png) > 4500:
             prod["imatge"] = ruta_png
-            prod["revisada"] = True
+            # Només marquem com revisada si realment tenim imatge local
+            prod["revisada"] = True if (ruta_png and ruta_png.startswith("img/")) else False
             continue
 
         # 3. Qualsevol imatge no provinent directament del catàleg original net validat o carpeta d'imatges validades (nova cercada/descarregada)
