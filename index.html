@@ -1710,6 +1710,8 @@
     filtrarCataleg(true);
   }
 
+  function alternarFiltreUbicacio(ubicacio, boto) {
+
   function alternarFiltreLlum(llum, boto) {
     if (filtresLlum.has(llum)) {
       filtresLlum.delete(llum);
@@ -2162,6 +2164,10 @@
       '<p><strong>Client:</strong> ' + nom + '<br><strong>Zona i Adreça:</strong> [' + zona + '] ' + adreca + '<br><strong>Modalitat:</strong> ' + modalitat + '<br><strong>Logística:</strong> ' + franja + ' (' + acces + ')</p>' +
       '<table><thead><tr><th>Ut.</th><th>Producte</th><th style="text-align:right">Subtotal</th></tr></thead><tbody>' + files + '</tbody></table>' +
       '<h3 style="text-align:right">Total estimat: ' + total.toFixed(2) + ' €</h3>' + blocRegalHtml +
+      '<script>window.print();<\/script></body></html>'
+      '<p style="font-size:0.85rem;color:#555;margin-top:1.5rem">Condicions: Pagament contra reemborsament després de revisar el producte a l\'entrega (dijous/divendres). Subjecte a disponibilitat real i selecció de qualitat dels dilluns al viver.</p>' +
+      '<script>window.print();<\/script></body></html>'
+      '<script>window.print();<\\/script></body></html>'
       '<p style="font-size:0.85rem;color:#555;margin-top:1.5rem">Condicions: Pagament contra reemborsament després de revisar el producte a l\'entrega (dijous/divendres). Subjecte a disponibilitat real i selecció de qualitat dels dilluns al viver.</p>' +
       '<script>window.print();<\/script></body></html>'
     );
@@ -2184,6 +2190,7 @@
         '<p><strong>🌡️ Temperatura:</strong> ' + consells.fred + '</p>' +
         '<p><strong>🪴 Substrat:</strong> ' + recomanarSubstrat(planta) + '</p>' +
         '<p><strong>💡 Consell:</strong> ' + consells.truc + '</p>' +
+      '<script>window.print();<\/script></body></html>'
       '</article>';
     }).join("");
     finestra.document.write(
@@ -2192,6 +2199,7 @@
       '</head><body><h1>🌿 Guia personalitzada de cures</h1>' +
       '<p>Garden Look Barcelona · Planta viva seleccionada al Maresme</p>' + fitxes +
       '<script>window.print();<\\/script></body></html>'
+      '<script>window.print();<\/script></body></html>'
     );
     finestra.document.close();
   }
